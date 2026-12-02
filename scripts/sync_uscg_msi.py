@@ -14,10 +14,12 @@ MERGED_PATH = Path("data/lnm_polygons.geojson")
 # Set to False if you also want Point and Line LNM layers
 POLYGONS_ONLY = True
 
-HEADERS = {"User-Agent": "USCG-LNM-Map-Sync/1.0 (GitHub Actions)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; USCG-LNM-Map-Sync/1.0; +https://github.com)"
+}
 
 
-def discover_geojson_links() -> list[tuple[str, str]]:
+def discover_geojson_links() -> list[tuple[str, str, str]]:
     resp = requests.get(MSI_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
@@ -30,17 +32,22 @@ def discover_geojson_links() -> list[tuple[str, str]]:
             continue
 
         full_url = urljoin(MSI_URL, href)
-        filename = unquote(full_url.split("/")[-1])
+        url_filename = unquote(full_url.split("/")[-1])
+        label = a.get_text(" ", strip=True) or url_filename
 
-        if filename.startswith("Light List"):
+        # Skip Light List files
+        if "light list" in label.lower() or url_filename.lower().startswith("lightlist"):
             continue
-        if POLYGONS_ONLY and "polygon" not in filename.lower():
+
+        # Check the visible link text (e.g. "Safety Zones Polygon 1.geojson")
+        if POLYGONS_ONLY and "polygon" not in label.lower() and "polygon" not in url_filename.lower():
             continue
 
         if full_url not in seen:
             seen.add(full_url)
-            links.append((filename, full_url))
+            links.append((label, url_filename, full_url))
 
+    print(f"Discovered {len(links)} matching GeoJSON links on {MSI_URL}")
     return sorted(links, key=lambda x: x[0])
 
 
@@ -54,35 +61,33 @@ def sync_files():
     source_files = []
     features = []
 
-    for filename, url in links:
+    for label, url_filename, url in links:
         try:
             r = requests.get(url, headers=HEADERS, timeout=30)
             if r.status_code == 404:
-                print(f"Skipping 404 (inactive): {filename}")
+                print(f"Skipping 404 (inactive): {label} ({url_filename})")
                 continue
             r.raise_for_status()
             data = r.json()
         except Exception as exc:
-            print(f"Skipping {filename} due to error: {exc}")
+            print(f"Skipping {label} due to error: {exc}")
             continue
 
         if data.get("type") != "FeatureCollection":
             continue
 
-        fetched_raw[sanitize_filename(filename)] = data
-        source_files.append(filename)
+        fetched_raw[sanitize_filename(url_filename)] = data
+        source_files.append(label)
 
-        layer_name = filename.replace(".geojson", "")
+        layer_name = re.sub(r"\.geojson$", "", label, flags=re.IGNORECASE)
         for feat in data.get("features", []):
             feat.setdefault("properties", {})["uscg_layer"] = layer_name
             features.append(feat)
 
-    # Protect existing map data if NAVCEN is temporarily unreachable
     if not source_files:
         print("No valid GeoJSON files retrieved; keeping existing data.")
         return
 
-    # Write current raw files and remove stale ones
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     for existing in RAW_DIR.glob("*.geojson"):
         if existing.name not in fetched_raw:
@@ -93,7 +98,6 @@ def sync_files():
             json.dumps(data, indent=2, sort_keys=True), encoding="utf-8"
         )
 
-    # Only update merged file + timestamp when features actually change
     if MERGED_PATH.exists():
         try:
             old_data = json.loads(MERGED_PATH.read_text(encoding="utf-8"))
