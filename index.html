@@ -395,53 +395,78 @@
       }
     });
 
-    // --- Optional Live AIS (Open Waters AIS — No API Key Required) ---
+    // --- Optional Live AIS (Open Waters AIS /v1/stream — No API Key Required) ---
     let aisSocket = null;
     const aisMarkers = {};
+    const aisNames = {};
     const btnAis = document.getElementById("btn-ais");
+
+    function subscribeAisBounds() {
+      if (!aisSocket || aisSocket.readyState !== WebSocket.OPEN) return;
+      const b = map.getBounds();
+      aisSocket.send(JSON.stringify({
+        type: "subscribe",
+        bbox: [[b.getSouth(), b.getWest(), b.getNorth(), b.getEast()]],
+        snapshot: true
+      }));
+    }
+
+    map.on("moveend", () => {
+      if (aisSocket && aisSocket.readyState === WebSocket.OPEN) {
+        subscribeAisBounds();
+      }
+    });
 
     btnAis.onclick = () => {
       if (aisSocket) {
         aisSocket.close();
         aisSocket = null;
         aisLayer.clearLayers();
+        Object.keys(aisMarkers).forEach(k => delete aisMarkers[k]);
         btnAis.textContent = "AIS: Off";
         btnAis.classList.remove("active");
         return;
       }
 
-      const b = map.getBounds();
       aisSocket = new WebSocket("wss://ais.openwaters.io/v1/stream");
 
       aisSocket.onopen = () => {
-        btnAis.textContent = "AIS: Live";
+        btnAis.textContent = "AIS: Live (0)";
         btnAis.classList.add("active");
-        aisSocket.send(JSON.stringify({
-          BoundingBoxes: [[[b.getSouth(), b.getWest()], [b.getNorth(), b.getEast()]]]
-        }));
+        subscribeAisBounds();
       };
 
       aisSocket.onmessage = (ev) => {
         const msg = JSON.parse(ev.data);
-        const pos = msg.Message?.PositionReport || msg.position || msg;
-        const lat = pos.Latitude ?? pos.lat;
-        const lon = pos.Longitude ?? pos.lon;
-        if (lat == null || lon == null) return;
+        if (msg.type === "error") {
+          btnAis.textContent = `AIS: ${msg.message || "Zoom in"}`;
+          return;
+        }
+        if (msg.type !== "event") return;
 
-        const mmsi = msg.MetaData?.MMSI ?? msg.mmsi ?? "Unknown";
-        const name = String(msg.MetaData?.ShipName ?? msg.name ?? mmsi).trim();
-        const sog = pos.Sog ?? pos.sog ?? "?";
-        const cog = pos.Cog ?? pos.cog ?? "?";
+        const mmsi = msg.mmsi;
+        if (!mmsi) return;
+
+        const reportedName = msg.message?.Name || msg.message?.VesselName || msg.name;
+        if (reportedName) aisNames[mmsi] = String(reportedName).trim();
+
+        if (msg.lat == null || msg.lon == null) return;
+
+        const name = aisNames[mmsi] || `MMSI ${mmsi}`;
+        const sog = msg.message?.Sog ?? msg.sog ?? "?";
+        const cog = msg.message?.Cog ?? msg.cog ?? "?";
 
         if (!aisMarkers[mmsi]) {
-          aisMarkers[mmsi] = L.circleMarker([lat, lon], {
-            radius: 4, fillColor: "#38bdf8", color: "#fff", weight: 1, fillOpacity: 0.9
+          aisMarkers[mmsi] = L.circleMarker([msg.lat, msg.lon], {
+            radius: 5, fillColor: "#38bdf8", color: "#0f172a", weight: 1.5, fillOpacity: 0.95
           }).addTo(aisLayer);
+          btnAis.textContent = `AIS: Live (${Object.keys(aisMarkers).length})`;
         } else {
-          aisMarkers[mmsi].setLatLng([lat, lon]);
+          aisMarkers[mmsi].setLatLng([msg.lat, msg.lon]);
         }
+
         aisMarkers[mmsi].bindPopup(
-          `<strong>${escapeHtml(name)}</strong><br/>MMSI: ${escapeHtml(mmsi)}<br/>SOG: ${sog} kt | COG: ${cog}°`
+          `<strong>${escapeHtml(name)}</strong><br/>MMSI: ${escapeHtml(mmsi)}<br/>SOG: ${sog} kt | COG: ${cog}°<br/><small>Source: ${escapeHtml(msg.source || "Open Waters")}</small>`
         );
       };
 
