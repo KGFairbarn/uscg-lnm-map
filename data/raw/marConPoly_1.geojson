@@ -61,8 +61,7 @@
         "TITLE": "Chesapeake Channel - Potomac River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Upper Machodoc Creek Dahlgren Channel",
-        "WTRW_UID": 100116383115,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383115
       },
       "type": "Feature"
     },
@@ -115,8 +114,7 @@
         "TITLE": "East Penobscot Bay - Castine Harbor/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Castine Harbor",
-        "WTRW_UID": 100116381768,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381768
       },
       "type": "Feature"
     },
@@ -225,8 +223,7 @@
         "TITLE": "Main Channel - East River Main Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "East River Main Channel",
-        "WTRW_UID": 100116382167,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382167
       },
       "type": "Feature"
     },
@@ -283,8 +280,7 @@
         "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Virginia, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100119415117,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100119415117
       },
       "type": "Feature"
     },
@@ -333,8 +329,7 @@
         "TITLE": "Main Channel - Kill Van Kull/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Kill Van Kull",
-        "WTRW_UID": 100116382313,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382313
       },
       "type": "Feature"
     },
@@ -395,8 +390,7 @@
         "TITLE": "Chesapeake Channel - Tar Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Tar Bay",
-        "WTRW_UID": 100116382393,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382393
       },
       "type": "Feature"
     },
@@ -449,8 +443,7 @@
         "TITLE": "Sector Key West, Exclusive Economic Zone (EEZ)  - Sector Key West, Territorial Sea/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Key West, Territorial Sea",
-        "WTRW_UID": 100116383403,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383403
       },
       "type": "Feature"
     },
@@ -503,8 +496,7 @@
         "TITLE": "Delaware River - Upper Delaware River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Upper Delaware River",
-        "WTRW_UID": 100116382818,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382818
       },
       "type": "Feature"
     },
@@ -593,8 +585,7 @@
         "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     },
@@ -647,8 +638,7 @@
         "TITLE": "Sector Key West, Exclusive Economic Zone (EEZ)  - Sector Key West, Territorial Sea/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Key West, Territorial Sea",
-        "WTRW_UID": 100116384385,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384385
       },
       "type": "Feature"
     },
@@ -701,8 +691,7 @@
         "TITLE": "Venice Inlet - Matheny Creek/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Matheny Creek",
-        "WTRW_UID": 100116383919,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383919
       },
       "type": "Feature"
     },
@@ -755,8 +744,7 @@
         "TITLE": "Sector Charleston, Exclusive Economic Zone (EEZ) - Sector Charleston, Territorial Sea/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Charleston, Territorial Sea",
-        "WTRW_UID": 100116383726,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383726
       },
       "type": "Feature"
     },
@@ -809,8 +797,7 @@
         "TITLE": "Main Channel - East River Main Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "East River Main Channel",
-        "WTRW_UID": 100116382291,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382291
       },
       "type": "Feature"
     },
@@ -871,8 +858,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - East Bay To West Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "East Bay To West Bay",
-        "WTRW_UID": 100116384556,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384556
       },
       "type": "Feature"
     },
@@ -933,8 +919,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Bayou La Batre/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Bayou La Batre",
-        "WTRW_UID": 100116384735,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384735
       },
       "type": "Feature"
     },
@@ -991,8 +976,7 @@
         "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Carquinez Strait",
-        "WTRW_UID": 100116385512,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385512
       },
       "type": "Feature"
     },
@@ -1069,8 +1053,7 @@
         "TITLE": "Sector Miami, Submerged Land Act (SLA) - Port Everglades/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Port Everglades",
-        "WTRW_UID": 100116384314,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384314
       },
       "type": "Feature"
     },
@@ -1123,8 +1106,7 @@
         "TITLE": "General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Orleans Port Arthur",
-        "WTRW_UID": 100118285173,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100118285173
       },
       "type": "Feature"
     },
@@ -1177,8 +1159,7 @@
         "TITLE": "General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116382294,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382294
       },
       "type": "Feature"
     },
@@ -1231,8 +1212,7 @@
         "TITLE": "Main Channel - Hudson River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Hudson River",
-        "WTRW_UID": 100116382131,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382131
       },
       "type": "Feature"
     },
@@ -1357,8 +1337,7 @@
         "TITLE": "Sector Corpus Christi, Submerged Land Act (SLA) - Port Mansfield Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Port Mansfield Channel",
-        "WTRW_UID": 100116385125,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385125
       },
       "type": "Feature"
     },
@@ -1419,8 +1398,7 @@
         "TITLE": "Hillsborough Cut C Channel - Hillsborough River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Hillsborough River",
-        "WTRW_UID": 100116383358,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383358
       },
       "type": "Feature"
     },
@@ -1513,8 +1491,7 @@
         "TITLE": "Jenkins Island Flat - Skull Creek/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Skull Creek",
-        "WTRW_UID": 100116384282,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384282
       },
       "type": "Feature"
     },
@@ -1567,8 +1544,7 @@
         "TITLE": "Sector Charleston, Territorial Sea - Sector Charleston, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Charleston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384376,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384376
       },
       "type": "Feature"
     },
@@ -1617,8 +1593,7 @@
         "TITLE": "Canaveral Barge Canal - Banana River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Banana River",
-        "WTRW_UID": 100116383773,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383773
       },
       "type": "Feature"
     },
@@ -1675,8 +1650,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Pensacola Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Pensacola Bay",
-        "WTRW_UID": 100116384579,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384579
       },
       "type": "Feature"
     },
@@ -1729,8 +1703,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Brazos River Crossing/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Brazos River Crossing",
-        "WTRW_UID": 100116384761,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384761
       },
       "type": "Feature"
     },
@@ -1835,8 +1808,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Mississippi Sound/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Mississippi Sound",
-        "WTRW_UID": 100116384544,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384544
       },
       "type": "Feature"
     },
@@ -1889,8 +1861,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -1975,8 +1946,7 @@
         "TITLE": "Sector Northern New England, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Northern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116381693,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381693
       },
       "type": "Feature"
     },
@@ -2037,8 +2007,7 @@
         "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117260294
       },
       "type": "Feature"
     },
@@ -2091,8 +2060,7 @@
         "TITLE": "General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117260294
       },
       "type": "Feature"
     },
@@ -2141,8 +2109,7 @@
         "TITLE": "General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116382374,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382374
       },
       "type": "Feature"
     },
@@ -2199,8 +2166,7 @@
         "TITLE": "Banana River - Indian River North Section/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Indian River North Section",
-        "WTRW_UID": 100116384162,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384162
       },
       "type": "Feature"
     },
@@ -2253,8 +2219,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116384410,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384410
       },
       "type": "Feature"
     },
@@ -2307,8 +2272,7 @@
         "TITLE": "Clearwater Harbor - St Joseph Sound/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "St Joseph Sound",
-        "WTRW_UID": 100116383332,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383332
       },
       "type": "Feature"
     },
@@ -2377,8 +2341,7 @@
         "TITLE": "Fields Cut - Walls Cut/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Walls Cut",
-        "WTRW_UID": 100116384287,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384287
       },
       "type": "Feature"
     },
@@ -2431,8 +2394,7 @@
         "TITLE": "Elizabeth River - Elizabeth River Southern Branch/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Elizabeth River Southern Branch",
-        "WTRW_UID": 100116382754,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382754
       },
       "type": "Feature"
     },
@@ -2481,8 +2443,7 @@
         "TITLE": "Sector Miami, Submerged Land Act (SLA) - Port Everglades/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Port Everglades",
-        "WTRW_UID": 100116384314,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384314
       },
       "type": "Feature"
     },
@@ -2559,8 +2520,7 @@
         "TITLE": "Chesapeake Channel - Little Choptank River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Little Choptank River",
-        "WTRW_UID": 100116382449,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382449
       },
       "type": "Feature"
     },
@@ -2613,8 +2573,7 @@
         "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Frenchman Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Frenchman Bay",
-        "WTRW_UID": 100116381785,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381785
       },
       "type": "Feature"
     },
@@ -2667,8 +2626,7 @@
         "TITLE": "Sector Key West, Territorial Sea - Sector Key West, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Key West, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384388,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384388
       },
       "type": "Feature"
     },
@@ -2721,8 +2679,7 @@
         "TITLE": "Sector Key West, Territorial Sea - Sector Key West, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Key West, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384388,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384388
       },
       "type": "Feature"
     },
@@ -2775,8 +2732,7 @@
         "TITLE": "Sector Key West, Territorial Sea - Sector Key West, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Key West, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384388,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384388
       },
       "type": "Feature"
     },
@@ -3041,8 +2997,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384754,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384754
       },
       "type": "Feature"
     },
@@ -3239,8 +3194,7 @@
         "TITLE": "Port Arthur Canal - Sabine-Neches Canal/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sabine-Neches Canal",
-        "WTRW_UID": 100116385199,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385199
       },
       "type": "Feature"
     },
@@ -3485,8 +3439,7 @@
         "TITLE": "Sabine-Neches Canal - Neches River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Neches River",
-        "WTRW_UID": 100117404704,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117404704
       },
       "type": "Feature"
     },
@@ -3555,8 +3508,7 @@
         "TITLE": "The Rigolets - Lakes Pontchartrain And Maurepas/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Lakes Pontchartrain And Maurepas",
-        "WTRW_UID": 100117410918,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117410918
       },
       "type": "Feature"
     },
@@ -3613,8 +3565,7 @@
         "TITLE": "New Orleans To Baton Rouge - Lower Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Lower Mississippi River",
-        "WTRW_UID": 100118284592,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100118284592
       },
       "type": "Feature"
     },
@@ -3683,8 +3634,7 @@
         "TITLE": "Sector Delaware Bay, Submerged Land Act (SLA) - Barnegat Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Barnegat Inlet",
-        "WTRW_UID": 100116382918,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382918
       },
       "type": "Feature"
     },
@@ -3737,8 +3687,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -3791,8 +3740,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -3853,8 +3801,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -3915,8 +3862,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -3969,8 +3915,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -4035,8 +3980,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -4145,8 +4089,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Calcasieu Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Calcasieu Channel",
-        "WTRW_UID": 100116384877,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384877
       },
       "type": "Feature"
     },
@@ -4199,8 +4142,7 @@
         "TITLE": "Via Mississippi River And Harvey Canal - Algiers Alternate Route/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Algiers Alternate Route",
-        "WTRW_UID": 100116384711,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384711
       },
       "type": "Feature"
     },
@@ -4265,8 +4207,7 @@
         "TITLE": "Houston Ship Channel - Cedar Bayou Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Cedar Bayou Channel",
-        "WTRW_UID": 100116385182,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385182
       },
       "type": "Feature"
     },
@@ -4319,8 +4260,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sabine Bank Channel",
-        "WTRW_UID": 100116385188,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385188
       },
       "type": "Feature"
     },
@@ -4373,8 +4313,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -4427,8 +4366,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -4481,8 +4419,7 @@
         "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - West Penobscot Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "West Penobscot Bay",
-        "WTRW_UID": 100116381722,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381722
       },
       "type": "Feature"
     },
@@ -4535,8 +4472,7 @@
         "TITLE": "Sector Northern New England, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Northern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116381693,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381693
       },
       "type": "Feature"
     },
@@ -4721,8 +4657,7 @@
         "TITLE": "Mobile Channel - Mobile River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Mobile River",
-        "WTRW_UID": 100116385077,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385077
       },
       "type": "Feature"
     },
@@ -4783,8 +4718,7 @@
         "TITLE": "Approaches To San Diego Bay - San Diego Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "San Diego Bay",
-        "WTRW_UID": 100116385494,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385494
       },
       "type": "Feature"
     },
@@ -4837,8 +4771,7 @@
         "TITLE": "Sector Charleston, Territorial Sea - Sector Charleston, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Charleston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384376,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384376
       },
       "type": "Feature"
     },
@@ -4891,8 +4824,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -4945,8 +4877,7 @@
         "TITLE": "NAVAREA XII/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "NAVAREA XII",
-        "WTRW_UID": 100117271030,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117271030
       },
       "type": "Feature"
     },
@@ -4999,8 +4930,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -5089,8 +5019,7 @@
         "TITLE": "Mobile Channel - Fowl River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Fowl River",
-        "WTRW_UID": 100116384526,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384526
       },
       "type": "Feature"
     },
@@ -5159,8 +5088,7 @@
         "TITLE": "Niagara River - Lake Erie/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Lake Erie",
-        "WTRW_UID": 100116386091,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116386091
       },
       "type": "Feature"
     },
@@ -5233,8 +5161,7 @@
         "TITLE": "Houston Ship Channel - Bayport Ship Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Bayport Ship Channel",
-        "WTRW_UID": 100116385163,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385163
       },
       "type": "Feature"
     },
@@ -5291,8 +5218,7 @@
         "TITLE": "Sector Jacksonville, Submerged Land Act (SLA) - St Johns River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "St Johns River",
-        "WTRW_UID": 100116383440,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383440
       },
       "type": "Feature"
     },
@@ -5413,8 +5339,7 @@
         "TITLE": "Paradise Bay Estates Channel - Tampa Bay/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Tampa Bay",
-        "WTRW_UID": 100116383309,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383309
       },
       "type": "Feature"
     },
@@ -5523,8 +5448,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -5613,8 +5537,7 @@
         "TITLE": "Mobile Bar - Mobile Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Mobile Channel",
-        "WTRW_UID": 100116384527,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384527
       },
       "type": "Feature"
     },
@@ -5667,8 +5590,7 @@
         "TITLE": "Delaware River - Delaware River Main Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Delaware River Main Channel",
-        "WTRW_UID": 100116382796,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382796
       },
       "type": "Feature"
     },
@@ -5741,8 +5663,7 @@
         "TITLE": "Lake Salvador - Bayou Perot/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Bayou Perot",
-        "WTRW_UID": 100119174377,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100119174377
       },
       "type": "Feature"
     },
@@ -5795,8 +5716,7 @@
         "TITLE": "Houston Ship Channel - Cedar Bayou Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Cedar Bayou Channel",
-        "WTRW_UID": 100116385182,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385182
       },
       "type": "Feature"
     },
@@ -5849,8 +5769,7 @@
         "TITLE": "Houston Ship Channel - Cedar Bayou Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Cedar Bayou Channel",
-        "WTRW_UID": 100116385182,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385182
       },
       "type": "Feature"
     },
@@ -5931,8 +5850,7 @@
         "TITLE": "San Francisco Oakland Bay Bridge West Crossing - Oakland Inner Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Oakland Inner Harbor",
-        "WTRW_UID": 100116385443,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385443
       },
       "type": "Feature"
     },
@@ -5993,8 +5911,7 @@
         "TITLE": "San Francisco Bay - Oakland Outer Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Oakland Outer Harbor",
-        "WTRW_UID": 100116385428,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385428
       },
       "type": "Feature"
     },
@@ -6047,8 +5964,7 @@
         "TITLE": "Houma Navigation Canal - Timbalier Terrebonne Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Timbalier Terrebonne Bay",
-        "WTRW_UID": 100116384835,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384835
       },
       "type": "Feature"
     },
@@ -6101,8 +6017,7 @@
         "TITLE": "Sector New Orleans, Exclusive Economic Zone (EEZ) - Sector New Orleans, Territorial Sea/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector New Orleans, Territorial Sea",
-        "WTRW_UID": 100116384637,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384637
       },
       "type": "Feature"
     },
@@ -6155,8 +6070,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -6209,8 +6123,7 @@
         "TITLE": "Sector Southeastern New England, Territorial Sea - Sector Southeastern New England, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Southeastern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116987495,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116987495
       },
       "type": "Feature"
     },
@@ -6295,8 +6208,7 @@
         "TITLE": "Galveston Bay Entrance Channel - Galveston Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Galveston Bay",
-        "WTRW_UID": 100116385102,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385102
       },
       "type": "Feature"
     },
@@ -6393,8 +6305,7 @@
         "TITLE": "Indian River Inlet - Rehoboth Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Rehoboth Bay",
-        "WTRW_UID": 100117653883,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117653883
       },
       "type": "Feature"
     },
@@ -6483,8 +6394,7 @@
         "TITLE": "WEST END OF LAKE ERIE - SanduskyBay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "SanduskyBay",
-        "WTRW_UID": 100116386047,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116386047
       },
       "type": "Feature"
     },
@@ -6533,8 +6443,7 @@
         "TITLE": "Sector New Orleans, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector New Orleans, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384641,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384641
       },
       "type": "Feature"
     },
@@ -6595,8 +6504,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -6725,8 +6633,7 @@
         "TITLE": "Aransas Pass To Baffin Bay - Corpus Christi Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Corpus Christi Channel",
-        "WTRW_UID": 100116385152,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385152
       },
       "type": "Feature"
     },
@@ -7095,8 +7002,7 @@
         "TITLE": "Harlingen-Port Isabel - Arroyo Colorado Cutoff Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Arroyo Colorado Cutoff Channel",
-        "WTRW_UID": 100116384828,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384828
       },
       "type": "Feature"
     },
@@ -7149,8 +7055,7 @@
         "TITLE": "Sector San Francisco, Territorial Sea - Sector San Francisco, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector San Francisco, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385458,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385458
       },
       "type": "Feature"
     },
@@ -7203,8 +7108,7 @@
         "TITLE": "Absecon Inlet - Clam Creek/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Clam Creek",
-        "WTRW_UID": 100116382909,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382909
       },
       "type": "Feature"
     },
@@ -7309,8 +7213,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Mississippi Sound/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Mississippi Sound",
-        "WTRW_UID": 100116384544,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384544
       },
       "type": "Feature"
     },
@@ -7363,8 +7266,7 @@
         "TITLE": "Charleston Harbor - Charleston Harbor South Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Charleston Harbor South Channel",
-        "WTRW_UID": 100116384361,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384361
       },
       "type": "Feature"
     },
@@ -7501,8 +7403,7 @@
         "TITLE": "Victoria West Entrance Channel - San Antonio Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "San Antonio Bay",
-        "WTRW_UID": 100116384820,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384820
       },
       "type": "Feature"
     },
@@ -7611,8 +7512,7 @@
         "TITLE": "Fire Island Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Fire Island Inlet",
-        "WTRW_UID": 100116382180,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382180
       },
       "type": "Feature"
     },
@@ -7665,8 +7565,7 @@
         "TITLE": "Chesapeake Channel - James River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "James River",
-        "WTRW_UID": 100116382605,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382605
       },
       "type": "Feature"
     },
@@ -7731,8 +7630,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sabine Bank Channel",
-        "WTRW_UID": 100116385188,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385188
       },
       "type": "Feature"
     },
@@ -7785,8 +7683,7 @@
         "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Carquinez Strait",
-        "WTRW_UID": 100116385512,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385512
       },
       "type": "Feature"
     },
@@ -7843,8 +7740,7 @@
         "TITLE": "Chesapeake Channel - James River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "James River",
-        "WTRW_UID": 100116382605,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382605
       },
       "type": "Feature"
     },
@@ -7897,8 +7793,7 @@
         "TITLE": "James River - Elizabeth River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Elizabeth River",
-        "WTRW_UID": 100116382768,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382768
       },
       "type": "Feature"
     },
@@ -7959,8 +7854,7 @@
         "TITLE": "Breton/Chandeleur Icw Alternate Route - Baptiste Collette Bayou/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Baptiste Collette Bayou",
-        "WTRW_UID": 100116384884,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384884
       },
       "type": "Feature"
     },
@@ -8013,8 +7907,7 @@
         "TITLE": "Hillsborough Cut C Channel - Hillsborough River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Hillsborough River",
-        "WTRW_UID": 100116383358,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383358
       },
       "type": "Feature"
     },
@@ -8067,8 +7960,7 @@
         "TITLE": "Calibogue Sound Entrance - Calibogue Sound/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Calibogue Sound",
-        "WTRW_UID": 100116384283,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384283
       },
       "type": "Feature"
     },
@@ -8189,8 +8081,7 @@
         "TITLE": "Fort Jackson - Oglethorpe Range/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Oglethorpe Range",
-        "WTRW_UID": 100116383723,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383723
       },
       "type": "Feature"
     },
@@ -8271,8 +8162,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384754,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384754
       },
       "type": "Feature"
     },
@@ -8385,8 +8275,7 @@
         "TITLE": "Long Island Sound Eastern Part - New Haven Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Haven Harbor",
-        "WTRW_UID": 100116381591,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381591
       },
       "type": "Feature"
     },
@@ -8563,8 +8452,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384754,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384754
       },
       "type": "Feature"
     },
@@ -8617,8 +8505,7 @@
         "TITLE": "Chesapeake Channel - Honga River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Honga River",
-        "WTRW_UID": 100116382401,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382401
       },
       "type": "Feature"
     },
@@ -8715,8 +8602,7 @@
         "TITLE": "Tennessee Tombigbee River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Tennessee Tombigbee River",
-        "WTRW_UID": 100116385074,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385074
       },
       "type": "Feature"
     },
@@ -8769,8 +8655,7 @@
         "TITLE": "Long Island Sound Eastern Part - New London Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New London Harbor",
-        "WTRW_UID": 100116381561,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381561
       },
       "type": "Feature"
     },
@@ -8875,8 +8760,7 @@
         "TITLE": "Kings Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Kings Bay",
-        "WTRW_UID": 100116383743,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383743
       },
       "type": "Feature"
     },
@@ -8941,8 +8825,7 @@
         "TITLE": "Possession Sound - Snohomish River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Snohomish River",
-        "WTRW_UID": 100116385936,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385936
       },
       "type": "Feature"
     },
@@ -9075,8 +8958,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -9129,8 +9011,7 @@
         "TITLE": "Sector Columbia River, Submerged Land Act (SLA) - Chetco River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Chetco River",
-        "WTRW_UID": 100116385755,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385755
       },
       "type": "Feature"
     },
@@ -9183,8 +9064,7 @@
         "TITLE": "Patapsco River - Sparrows Point Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sparrows Point Channel",
-        "WTRW_UID": 100116382567,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382567
       },
       "type": "Feature"
     },
@@ -9409,8 +9289,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -9463,8 +9342,7 @@
         "TITLE": "Elizabeth River - Norfolk International Terminal/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Norfolk International Terminal",
-        "WTRW_UID": 100116382769,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382769
       },
       "type": "Feature"
     },
@@ -9517,8 +9395,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -9571,8 +9448,7 @@
         "TITLE": "Sector New Orleans, Submerged Land Act (SLA) - Atchafalaya Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Atchafalaya Channel",
-        "WTRW_UID": 100116384918,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384918
       },
       "type": "Feature"
     },
@@ -9641,8 +9517,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -9695,8 +9570,7 @@
         "TITLE": "Houma Navigation Canal - Timbalier Terrebonne Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Timbalier Terrebonne Bay",
-        "WTRW_UID": 100116384835,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384835
       },
       "type": "Feature"
     },
@@ -9749,8 +9623,7 @@
         "TITLE": "Breton/Chandeleur Icw Alternate Route - Baptiste Collette Bayou/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Baptiste Collette Bayou",
-        "WTRW_UID": 100116384884,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384884
       },
       "type": "Feature"
     },
@@ -9803,8 +9676,7 @@
         "TITLE": "Breton/Chandeleur Icw Alternate Route - Baptiste Collette Bayou/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Baptiste Collette Bayou",
-        "WTRW_UID": 100116384884,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384884
       },
       "type": "Feature"
     },
@@ -9857,8 +9729,7 @@
         "TITLE": "Breton/Chandeleur Icw Alternate Route - Baptiste Collette Bayou/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Baptiste Collette Bayou",
-        "WTRW_UID": 100116384884,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384884
       },
       "type": "Feature"
     },
@@ -9907,8 +9778,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -9997,8 +9867,7 @@
         "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Kennebec River Approach/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Kennebec River Approach",
-        "WTRW_UID": 100116381694,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381694
       },
       "type": "Feature"
     },
@@ -10051,8 +9920,7 @@
         "TITLE": "Sector Mobile, Territorial Sea - Sector Mobile, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Sector Mobile, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384736,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384736
       },
       "type": "Feature"
     },
@@ -10177,8 +10045,7 @@
         "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     },
@@ -10239,8 +10106,7 @@
         "TITLE": "New Jersey Intracoastal Waterway - Oyster Creek Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Oyster Creek Channel",
-        "WTRW_UID": 100116382917,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382917
       },
       "type": "Feature"
     },
@@ -10337,8 +10203,7 @@
         "TITLE": "East River Main Channel - Flushing Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Flushing Bay",
-        "WTRW_UID": 100116382136,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382136
       },
       "type": "Feature"
     },
@@ -10399,8 +10264,7 @@
         "TITLE": "Susquehanna River - Northeast River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Northeast River",
-        "WTRW_UID": 100116382497,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382497
       },
       "type": "Feature"
     },
@@ -10453,8 +10317,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     },
@@ -10507,8 +10370,7 @@
         "TITLE": "Sector Corpus Christi, Territorial Sea - Sector Corpus Christi, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384647,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384647
       },
       "type": "Feature"
     },
@@ -10561,8 +10423,7 @@
         "TITLE": "Sector Corpus Christi, Submerged Land Act (SLA) - Brazos Santiago Pass/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Brazos Santiago Pass",
-        "WTRW_UID": 100116385089,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385089
       },
       "type": "Feature"
     },
@@ -10615,8 +10476,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Port Hueneme/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Port Hueneme",
-        "WTRW_UID": 100116385577,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385577
       },
       "type": "Feature"
     },
@@ -10669,8 +10529,7 @@
         "TITLE": "Sector Columbia River, Territorial Sea - Sector Columbia River, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Sector Columbia River, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385741,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385741
       },
       "type": "Feature"
     },
@@ -10731,8 +10590,7 @@
         "TITLE": "Ohio River - Cumberland River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Cumberland River",
-        "WTRW_UID": 100116381248,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381248
       },
       "type": "Feature"
     },
@@ -10889,8 +10747,7 @@
         "TITLE": "Port Mansfield Channel - Land Cut-Arroyo Colorado/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Land Cut-Arroyo Colorado",
-        "WTRW_UID": 100116384792,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384792
       },
       "type": "Feature"
     },
@@ -10943,8 +10800,7 @@
         "TITLE": "Columbia River - Vancouver To Bonneville/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Vancouver To Bonneville",
-        "WTRW_UID": 100116385633,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385633
       },
       "type": "Feature"
     },
@@ -11017,8 +10873,7 @@
         "TITLE": "San Francisco Oakland Bay Bridge West Crossing - San Francisco Bay North Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "San Francisco Bay North Channel",
-        "WTRW_UID": 100116385434,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385434
       },
       "type": "Feature"
     },
@@ -11203,8 +11058,7 @@
         "TITLE": "Elk River Channel - Summit Bridge To Bull Minnow Point/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Summit Bridge To Bull Minnow Point",
-        "WTRW_UID": 100116382416,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382416
       },
       "type": "Feature"
     },
@@ -11553,8 +11407,7 @@
         "TITLE": "Sector New Orleans, Territorial Sea - Sector New Orleans, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector New Orleans, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384639,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384639
       },
       "type": "Feature"
     },
@@ -11623,8 +11476,7 @@
         "TITLE": "Sector North Carolina, Territorial Sea - Sector North Carolina, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector North Carolina, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100117222564,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117222564
       },
       "type": "Feature"
     },
@@ -11689,8 +11541,7 @@
         "TITLE": "Sector Charleston, Territorial Sea - Sector Charleston, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Charleston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384376,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384376
       },
       "type": "Feature"
     },
@@ -11743,8 +11594,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -11797,8 +11647,7 @@
         "TITLE": "Sector Corpus Christi, Territorial Sea - Sector Corpus Christi, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384647,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384647
       },
       "type": "Feature"
     },
@@ -11851,8 +11700,7 @@
         "TITLE": "Lake Salvador - Bayou Perot/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Bayou Perot",
-        "WTRW_UID": 100119174377,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100119174377
       },
       "type": "Feature"
     },
@@ -11909,8 +11757,7 @@
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381438
       },
       "type": "Feature"
     },
@@ -11963,8 +11810,7 @@
         "TITLE": "President Roads - Mystic River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Mystic River",
-        "WTRW_UID": 100116381898,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381898
       },
       "type": "Feature"
     },
@@ -12021,8 +11867,7 @@
         "TITLE": "James River - Hampton River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Hampton River",
-        "WTRW_UID": 100116382758,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382758
       },
       "type": "Feature"
     },
@@ -12075,8 +11920,7 @@
         "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
-        "WTRW_UID": 100116383169,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383169
       },
       "type": "Feature"
     },
@@ -12165,8 +12009,7 @@
         "TITLE": "Sector Miami, Submerged Land Act (SLA) - Fort Pierce Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Fort Pierce Inlet",
-        "WTRW_UID": 100116383374,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383374
       },
       "type": "Feature"
     },
@@ -12219,8 +12062,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Charleston, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Charleston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384309,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384309
       },
       "type": "Feature"
     },
@@ -12269,8 +12111,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Charleston, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Charleston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384309,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384309
       },
       "type": "Feature"
     },
@@ -12351,8 +12192,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Charleston, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Charleston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384309,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384309
       },
       "type": "Feature"
     },
@@ -12429,8 +12269,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -12507,8 +12346,7 @@
         "TITLE": "Sector New Orleans, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector New Orleans, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384641,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384641
       },
       "type": "Feature"
     },
@@ -12569,8 +12407,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Biloxi East Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Biloxi East Channel",
-        "WTRW_UID": 100116385044,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385044
       },
       "type": "Feature"
     },
@@ -12647,8 +12484,7 @@
         "TITLE": "Raritan River Cutoff Channel - Arthur Kill/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Arthur Kill",
-        "WTRW_UID": 100116382300,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382300
       },
       "type": "Feature"
     },
@@ -12705,8 +12541,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Biloxi East Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Biloxi East Channel",
-        "WTRW_UID": 100116385044,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385044
       },
       "type": "Feature"
     },
@@ -12759,8 +12594,7 @@
         "TITLE": "Hillsborough Cut C Channel - Hillsborough River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Hillsborough River",
-        "WTRW_UID": 100116383358,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383358
       },
       "type": "Feature"
     },
@@ -12873,8 +12707,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Long Beach Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Long Beach Channel",
-        "WTRW_UID": 100116385482,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385482
       },
       "type": "Feature"
     },
@@ -12927,8 +12760,7 @@
         "TITLE": "null - Back River Northwest Branch/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Back River Northwest Branch",
-        "WTRW_UID": 100117224183,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100117224183
       },
       "type": "Feature"
     },
@@ -13021,8 +12853,7 @@
         "TITLE": "San Francisco Oakland Bay Bridge West Crossing - San Francisco Bay North Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "San Francisco Bay North Channel",
-        "WTRW_UID": 100116385434,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385434
       },
       "type": "Feature"
     },
@@ -13075,8 +12906,7 @@
         "TITLE": "Bogue Sound - Bogue Sound New River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Bogue Sound New River",
-        "WTRW_UID": 100116382860,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382860
       },
       "type": "Feature"
     },
@@ -13129,8 +12959,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     },
@@ -13211,8 +13040,7 @@
         "TITLE": "Mobile Channel - TensawRiver/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "TensawRiver",
-        "WTRW_UID": 100116384530,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384530
       },
       "type": "Feature"
     },
@@ -13281,8 +13109,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Calcasieu Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Calcasieu Channel",
-        "WTRW_UID": 100116384877,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384877
       },
       "type": "Feature"
     },
@@ -13447,8 +13274,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Calcasieu Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Calcasieu Channel",
-        "WTRW_UID": 100116384877,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384877
       },
       "type": "Feature"
     },
@@ -13561,8 +13387,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Newport Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Newport Bay",
-        "WTRW_UID": 100116385463,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385463
       },
       "type": "Feature"
     },
@@ -13615,8 +13440,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Channel Islands Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Channel Islands Harbor",
-        "WTRW_UID": 100116385573,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385573
       },
       "type": "Feature"
     },
@@ -13677,8 +13501,7 @@
         "TITLE": "Chesapeake Channel - James River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "James River",
-        "WTRW_UID": 100116382605,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382605
       },
       "type": "Feature"
     },
@@ -13743,8 +13566,7 @@
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381438
       },
       "type": "Feature"
     },
@@ -13797,8 +13619,7 @@
         "TITLE": "Main Channel - Falmouth Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Falmouth Harbor",
-        "WTRW_UID": 100116382002,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382002
       },
       "type": "Feature"
     },
@@ -13851,8 +13672,7 @@
         "TITLE": "Providence River Approach - Providence River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Providence River",
-        "WTRW_UID": 100116382348,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382348
       },
       "type": "Feature"
     },
@@ -13997,8 +13817,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Long Beach Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Long Beach Channel",
-        "WTRW_UID": 100116385482,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385482
       },
       "type": "Feature"
     },
@@ -14107,8 +13926,7 @@
         "TITLE": "New Orleans To Baton Rouge - Lower Mississippi River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Lower Mississippi River",
-        "WTRW_UID": 100118284592,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100118284592
       },
       "type": "Feature"
     },
@@ -14177,8 +13995,7 @@
         "TITLE": "Cooper River - Town Creek Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Town Creek Channel",
-        "WTRW_UID": 100116384358,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384358
       },
       "type": "Feature"
     },
@@ -14279,8 +14096,7 @@
         "TITLE": "St Simons Sound - Brunswick River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Brunswick River",
-        "WTRW_UID": 100116383692,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383692
       },
       "type": "Feature"
     },
@@ -14337,8 +14153,7 @@
         "TITLE": "Sandy Point To Susquehanna River (Chart 12273) - Patapsco River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Patapsco River",
-        "WTRW_UID": 100116382557,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382557
       },
       "type": "Feature"
     },
@@ -14407,8 +14222,7 @@
         "TITLE": "Fort Mchenry Channel - Curtis Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Curtis Bay",
-        "WTRW_UID": 100116382568,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382568
       },
       "type": "Feature"
     },
@@ -14465,8 +14279,7 @@
         "TITLE": "Fort Mchenry Channel - Brewerton Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Brewerton Channel",
-        "WTRW_UID": 100116382418,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382418
       },
       "type": "Feature"
     },
@@ -14519,8 +14332,7 @@
         "TITLE": "Sandy Point To Susquehanna River (Chart 12273) - Patapsco River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Patapsco River",
-        "WTRW_UID": 100116382557,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382557
       },
       "type": "Feature"
     },
@@ -14577,8 +14389,7 @@
         "TITLE": "Upper Chesapeake Channel - Brewerton Channel Eastern Extension/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Brewerton Channel Eastern Extension",
-        "WTRW_UID": 100116382413,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382413
       },
       "type": "Feature"
     },
@@ -14639,8 +14450,7 @@
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381438
       },
       "type": "Feature"
     },
@@ -14697,8 +14507,7 @@
         "TITLE": "Chesapeake Channel - Sandy Point To Susquehanna River (Chart 12273)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sandy Point To Susquehanna River (Chart 12273)",
-        "WTRW_UID": 100116382419,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382419
       },
       "type": "Feature"
     },
@@ -14751,8 +14560,7 @@
         "TITLE": "Laguna Madre Channel - Brownsville Channel/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Brownsville Channel",
-        "WTRW_UID": 100116385092,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385092
       },
       "type": "Feature"
     },
@@ -14913,8 +14721,7 @@
         "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     },
@@ -14967,8 +14774,7 @@
         "TITLE": "The Rigolets - Lakes Pontchartrain And Maurepas/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Lakes Pontchartrain And Maurepas",
-        "WTRW_UID": 100116384857,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384857
       },
       "type": "Feature"
     },
@@ -15093,8 +14899,7 @@
         "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Carquinez Strait",
-        "WTRW_UID": 100116385512,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385512
       },
       "type": "Feature"
     },
@@ -15147,8 +14952,7 @@
         "TITLE": "Houston Ship Channel - Dickinson Bayou Channel/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Dickinson Bayou Channel",
-        "WTRW_UID": 100116385167,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385167
       },
       "type": "Feature"
     },
@@ -15277,8 +15081,7 @@
         "TITLE": "Pensacola Bay - Pensacola-Mobile/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Pensacola-Mobile",
-        "WTRW_UID": 100116384689,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384689
       },
       "type": "Feature"
     },
@@ -15387,8 +15190,7 @@
         "TITLE": "Pensacola Bay - Pensacola-Mobile/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Pensacola-Mobile",
-        "WTRW_UID": 100116384689,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384689
       },
       "type": "Feature"
     },
@@ -15469,8 +15271,7 @@
         "TITLE": "Pensacola Bay - Pensacola-Mobile/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Pensacola-Mobile",
-        "WTRW_UID": 100116384689,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384689
       },
       "type": "Feature"
     },
@@ -15539,8 +15340,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - East Bay To West Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "East Bay To West Bay",
-        "WTRW_UID": 100116384556,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384556
       },
       "type": "Feature"
     },
@@ -15653,8 +15453,7 @@
         "TITLE": "East Bay To West Bay - Wetappo Creek/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Wetappo Creek",
-        "WTRW_UID": 100116384676,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384676
       },
       "type": "Feature"
     },
@@ -15751,8 +15550,7 @@
         "TITLE": "Tombigbee River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Tombigbee River",
-        "WTRW_UID": 100116385081,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385081
       },
       "type": "Feature"
     },
@@ -15805,8 +15603,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Pass/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sabine Pass",
-        "WTRW_UID": 100116385196,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385196
       },
       "type": "Feature"
     },
@@ -15859,8 +15656,7 @@
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381438
       },
       "type": "Feature"
     },
@@ -15913,8 +15709,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -15987,8 +15782,7 @@
         "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Carquinez Strait",
-        "WTRW_UID": 100116385512,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385512
       },
       "type": "Feature"
     },
@@ -16349,8 +16143,7 @@
         "TITLE": "San Francisco Oakland Bay Bridge West Crossing - Oakland Inner Harbor/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Oakland Inner Harbor",
-        "WTRW_UID": 100116385443,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385443
       },
       "type": "Feature"
     },
@@ -16431,8 +16224,7 @@
         "TITLE": "Morehead City Harbor Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Morehead City Harbor Channel",
-        "WTRW_UID": 100116382870,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382870
       },
       "type": "Feature"
     },
@@ -16497,8 +16289,7 @@
         "TITLE": "San Francisco Bay - San Francisco Oakland Bay Bridge West Crossing/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "San Francisco Oakland Bay Bridge West Crossing",
-        "WTRW_UID": 100116385440,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385440
       },
       "type": "Feature"
     },
@@ -16551,8 +16342,7 @@
         "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383173
       },
       "type": "Feature"
     },
@@ -16777,8 +16567,7 @@
         "TITLE": "Lower Old River - Atchafalaya River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Atchafalaya River",
-        "WTRW_UID": 100118247228,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100118247228
       },
       "type": "Feature"
     },
@@ -16847,8 +16636,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     },
@@ -16909,8 +16697,7 @@
         "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116385453,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385453
       },
       "type": "Feature"
     },
@@ -16963,8 +16750,7 @@
         "TITLE": "Sector New Orleans, Exclusive Economic Zone (EEZ) - Sector New Orleans, Territorial Sea/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector New Orleans, Territorial Sea",
-        "WTRW_UID": 100116384637,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384637
       },
       "type": "Feature"
     },
@@ -17017,8 +16803,7 @@
         "TITLE": "Raritan Bay - Sandy Hook Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sandy Hook Bay",
-        "WTRW_UID": 100116382123,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116382123
       },
       "type": "Feature"
     },
@@ -17071,8 +16856,7 @@
         "TITLE": "The Rigolets - Lakes Pontchartrain And Maurepas/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Lakes Pontchartrain And Maurepas",
-        "WTRW_UID": 100116384857,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384857
       },
       "type": "Feature"
     },
@@ -17129,8 +16913,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -17183,8 +16966,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -17301,8 +17083,7 @@
         "TITLE": "New Orleans Harbor - New Orleans To Baton Rouge/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "New Orleans To Baton Rouge",
-        "WTRW_UID": 100119138784,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100119138784
       },
       "type": "Feature"
     },
@@ -17359,8 +17140,7 @@
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381438
       },
       "type": "Feature"
     },
@@ -17517,8 +17297,7 @@
         "TITLE": "Tennessee Tombigbee River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Tennessee Tombigbee River",
-        "WTRW_UID": 100116385074,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385074
       },
       "type": "Feature"
     },
@@ -17827,8 +17606,7 @@
         "TITLE": "Pensacola Bay - Pensacola-Mobile/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Pensacola-Mobile",
-        "WTRW_UID": 100116384689,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116384689
       },
       "type": "Feature"
     },
@@ -17881,8 +17659,7 @@
         "TITLE": "Sector Corpus Christi, Submerged Land Act (SLA) - Matagorda Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Matagorda Ship Channel",
-        "WTRW_UID": 100116385135,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385135
       },
       "type": "Feature"
     },
@@ -17935,8 +17712,7 @@
         "TITLE": "Kennebec River Approach - Kennebec River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Kennebec River",
-        "WTRW_UID": 100116381690,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381690
       },
       "type": "Feature"
     },
@@ -17989,8 +17765,7 @@
         "TITLE": "Kennebec River Approach - Kennebec River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Kennebec River",
-        "WTRW_UID": 100116381690,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116381690
       },
       "type": "Feature"
     },
@@ -18051,8 +17826,7 @@
         "TITLE": "Sector Columbia River, Submerged Land Act (SLA) - Yaquina Bay/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Yaquina Bay",
-        "WTRW_UID": 100116385759,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385759
       },
       "type": "Feature"
     },
@@ -18105,8 +17879,7 @@
         "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116383173
       },
       "type": "Feature"
     },
@@ -18159,8 +17932,7 @@
         "TITLE": "Houston Ship Channel - Trinity Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Trinity Bay",
-        "WTRW_UID": 100116385105,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385105
       },
       "type": "Feature"
     },
@@ -18209,8 +17981,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Survey Operations",
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490,
-        "uscg_layer": "Marine Construction Polygon_1"
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     }

@@ -57,8 +57,7 @@
         "TITLE": "Galveston Bay - Bolivar Peninsula/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Bolivar Peninsula",
-        "WTRW_UID": 100116384812,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116384812
       },
       "type": "Feature"
     },
@@ -239,8 +238,7 @@
         "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100117414264,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100117414264
       },
       "type": "Feature"
     },
@@ -389,8 +387,7 @@
         "TITLE": "Sector Mobile MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     },
@@ -531,8 +528,7 @@
         "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384629,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116384629
       },
       "type": "Feature"
     },
@@ -845,8 +841,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384317,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116384317
       },
       "type": "Feature"
     },
@@ -1151,8 +1146,7 @@
         "TITLE": "Sector Mobile, Territorial Sea - Sector Mobile, Submerged Land Act (SLA)/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Mobile, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384736,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116384736
       },
       "type": "Feature"
     },
@@ -1337,8 +1331,7 @@
         "TITLE": "New Orleans Port Arthur/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "New Orleans Port Arthur",
-        "WTRW_UID": 100118285173,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100118285173
       },
       "type": "Feature"
     },
@@ -1399,8 +1392,7 @@
         "TITLE": "New Orleans Port Arthur/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "New Orleans Port Arthur",
-        "WTRW_UID": 100118285173,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100118285173
       },
       "type": "Feature"
     },
@@ -1545,8 +1537,7 @@
         "TITLE": "Sector Lower Mississippi River MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     },
@@ -1599,8 +1590,7 @@
         "TITLE": "Ohio River - Monongahela River/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Monongahela River",
-        "WTRW_UID": 100116381354,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116381354
       },
       "type": "Feature"
     },
@@ -1981,8 +1971,7 @@
         "TITLE": "DISTRICT 11 - CGD-SW MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     },
@@ -2047,8 +2036,7 @@
         "TITLE": "Sector Humboldt Bay, Submerged Land Act (SLA)/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Humboldt Bay, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385478,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116385478
       },
       "type": "Feature"
     },
@@ -2101,8 +2089,7 @@
         "TITLE": "Sector Humboldt Bay, Submerged Land Act (SLA) - Noyo River/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Noyo River",
-        "WTRW_UID": 100116385406,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116385406
       },
       "type": "Feature"
     },
@@ -2493,8 +2480,7 @@
         "TITLE": "Sector Honolulu MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     },
@@ -2567,8 +2553,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -2713,8 +2698,7 @@
         "TITLE": "Sector Upper Mississippi River MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     },
@@ -2859,8 +2843,7 @@
         "TITLE": "Sector Upper Mississippi River MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     }

@@ -49,8 +49,7 @@
         "TITLE": "Isle Au Haut Bay - East Penobscot Bay/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
         "TYPE": "Marine Wildlife Migration",
         "WATERWAY_NAME": "East Penobscot Bay",
-        "WTRW_UID": 100116381718,
-        "uscg_layer": "TESS Advisory Polygon_1"
+        "WTRW_UID": 100116381718
       },
       "type": "Feature"
     },
@@ -103,8 +102,7 @@
         "TITLE": "Hog Island Channel - Cape Cod Canal Eastern Entrance/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
         "TYPE": "Marine Wildlife Migration",
         "WATERWAY_NAME": "Cape Cod Canal Eastern Entrance",
-        "WTRW_UID": 100116381922,
-        "uscg_layer": "TESS Advisory Polygon_1"
+        "WTRW_UID": 100116381922
       },
       "type": "Feature"
     },
@@ -157,8 +155,7 @@
         "TITLE": "Isle Au Haut Bay - East Penobscot Bay/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
         "TYPE": "Marine Wildlife Migration",
         "WATERWAY_NAME": "East Penobscot Bay",
-        "WTRW_UID": 100116381718,
-        "uscg_layer": "TESS Advisory Polygon_1"
+        "WTRW_UID": 100116381718
       },
       "type": "Feature"
     },
@@ -211,8 +208,7 @@
         "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
         "TYPE": "Marine Wildlife Migration",
         "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116382294,
-        "uscg_layer": "TESS Advisory Polygon_1"
+        "WTRW_UID": 100116382294
       },
       "type": "Feature"
     },
@@ -265,8 +261,7 @@
         "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
         "TYPE": "Marine Wildlife Migration",
         "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116382294,
-        "uscg_layer": "TESS Advisory Polygon_1"
+        "WTRW_UID": 100116382294
       },
       "type": "Feature"
     }

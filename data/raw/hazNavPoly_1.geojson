@@ -49,8 +49,7 @@
         "TITLE": "Sector Delaware Bay, Submerged Land Act (SLA) - Great Egg Harbor Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Great Egg Harbor Inlet",
-        "WTRW_UID": 100116382912,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382912
       },
       "type": "Feature"
     },
@@ -103,8 +102,7 @@
         "TITLE": "Indian River Inlet - Rehoboth Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Rehoboth Bay",
-        "WTRW_UID": 100116382925,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382925
       },
       "type": "Feature"
     },
@@ -161,8 +159,7 @@
         "TITLE": "Indian River Inlet - White Creek/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "White Creek",
-        "WTRW_UID": 100116382774,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382774
       },
       "type": "Feature"
     },
@@ -251,8 +248,7 @@
         "TITLE": "Indian River Inlet - Indian River Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Indian River Channel",
-        "WTRW_UID": 100116382777,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382777
       },
       "type": "Feature"
     },
@@ -305,8 +301,7 @@
         "TITLE": "Potomac River - Upper Machodoc Creek Dahlgren Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Upper Machodoc Creek Dahlgren Channel",
-        "WTRW_UID": 100116383115,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383115
       },
       "type": "Feature"
     },
@@ -359,8 +354,7 @@
         "TITLE": "Chesapeake Channel - Rappahannock River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Rappahannock River",
-        "WTRW_UID": 100116382642,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382642
       },
       "type": "Feature"
     },
@@ -413,8 +407,7 @@
         "TITLE": "Portland Harbor Approach - Portland Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Portland Harbor",
-        "WTRW_UID": 100116381867,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381867
       },
       "type": "Feature"
     },
@@ -467,8 +460,7 @@
         "TITLE": "Main Channel - Canapitsit Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Canapitsit Channel",
-        "WTRW_UID": 100116382069,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382069
       },
       "type": "Feature"
     },
@@ -517,8 +509,7 @@
         "TITLE": "Georges Bank And Nantucket Shoals - Chatham Harbor Approach/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sector Southeastern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116381754,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381754
       },
       "type": "Feature"
     },
@@ -595,8 +586,7 @@
         "TITLE": "Buzzards Bay Main Channel - Westport Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Westport Harbor",
-        "WTRW_UID": 100116382057,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382057
       },
       "type": "Feature"
     },
@@ -649,8 +639,7 @@
         "TITLE": "Sector Boston, Submerged Land Act (SLA) - Essex Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Essex Bay",
-        "WTRW_UID": 100116381890,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381890
       },
       "type": "Feature"
     },
@@ -703,8 +692,7 @@
         "TITLE": "Portsmouth To Cape Ann - Plum Island Sound/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Plum Island Sound",
-        "WTRW_UID": 100116382038,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382038
       },
       "type": "Feature"
     },
@@ -757,8 +745,7 @@
         "TITLE": "Portsmouth To Cape Ann - Plum Island Sound/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Plum Island Sound",
-        "WTRW_UID": 100116382038,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382038
       },
       "type": "Feature"
     },
@@ -807,8 +794,7 @@
         "TITLE": "Portsmouth To Cape Ann - Annisquam River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Annisquam River",
-        "WTRW_UID": 100116381887,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381887
       },
       "type": "Feature"
     },
@@ -861,8 +847,7 @@
         "TITLE": "Nahant Harbor - Lynn Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Lynn Harbor",
-        "WTRW_UID": 100116382031,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382031
       },
       "type": "Feature"
     },
@@ -911,8 +896,7 @@
         "TITLE": "Approaches To New York Nantucket Shoals To Five Fathom Bank - West Passage/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "West Passage",
-        "WTRW_UID": 100116382337,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382337
       },
       "type": "Feature"
     },
@@ -965,8 +949,7 @@
         "TITLE": "Approaches To New York Nantucket Shoals To Five Fathom Bank/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116382374,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382374
       },
       "type": "Feature"
     },
@@ -1019,8 +1002,7 @@
         "TITLE": "Nahant Harbor - Saugus River Approach Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Saugus River Approach Channel",
-        "WTRW_UID": 100116382032,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382032
       },
       "type": "Feature"
     },
@@ -1085,8 +1067,7 @@
         "TITLE": "Beverly Channel - Bass River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Bass River",
-        "WTRW_UID": 100116382036,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382036
       },
       "type": "Feature"
     },
@@ -1139,8 +1120,7 @@
         "TITLE": "Georges Bank And Nantucket Shoals - New Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Inlet",
-        "WTRW_UID": 100116381910,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381910
       },
       "type": "Feature"
     },
@@ -1193,8 +1173,7 @@
         "TITLE": "Plymouth Bay - The Nummet Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "The Nummet Channel",
-        "WTRW_UID": 100116382087,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382087
       },
       "type": "Feature"
     },
@@ -1247,8 +1226,7 @@
         "TITLE": "Georges Bank And Nantucket Shoals - Barnstable Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Barnstable Harbor",
-        "WTRW_UID": 100116381924,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381924
       },
       "type": "Feature"
     },
@@ -1301,8 +1279,7 @@
         "TITLE": "Georges Bank And Nantucket Shoals - Pollock Rip Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sector Southeastern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116381968,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381968
       },
       "type": "Feature"
     },
@@ -1355,8 +1332,7 @@
         "TITLE": "Buzzards Bay Main Channel - Westport Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Westport Harbor",
-        "WTRW_UID": 100116382057,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382057
       },
       "type": "Feature"
     },
@@ -1409,8 +1385,7 @@
         "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - Buzzards Bay Main Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Buzzards Bay Main Channel",
-        "WTRW_UID": 100116382049,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382049
       },
       "type": "Feature"
     },
@@ -1463,8 +1438,7 @@
         "TITLE": "Point Judith Harbor Of Refuge - Point Judith Pond/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Point Judith Pond",
-        "WTRW_UID": 100116382359,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382359
       },
       "type": "Feature"
     },
@@ -1521,8 +1495,7 @@
         "TITLE": "Approaches To New York Nantucket Shoals To Five Fathom Bank - Block Island/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sector Southeastern New England, Territorial Sea",
-        "WTRW_UID": 100116382364,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382364
       },
       "type": "Feature"
     },
@@ -1583,8 +1556,7 @@
         "TITLE": "Greenwich Bay - Warwick Cove/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Warwick Cove",
-        "WTRW_UID": 100116382327,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382327
       },
       "type": "Feature"
     },
@@ -1637,8 +1609,7 @@
         "TITLE": "Mount Hope Bay - Kickamuit River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Kickamuit River",
-        "WTRW_UID": 100116382334,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382334
       },
       "type": "Feature"
     },
@@ -1691,8 +1662,7 @@
         "TITLE": "Approaches To New York Nantucket Shoals To Five Fathom Bank - Little Narragansett Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Little Narragansett Bay",
-        "WTRW_UID": 100116381472,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381472
       },
       "type": "Feature"
     },
@@ -1745,8 +1715,7 @@
         "TITLE": "Approaches To New York Nantucket Shoals To Five Fathom Bank - Jones Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Jones Inlet",
-        "WTRW_UID": 100116382249,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382249
       },
       "type": "Feature"
     },
@@ -1819,8 +1788,7 @@
         "TITLE": "Jones Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Jones Inlet",
-        "WTRW_UID": 100116382249,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382249
       },
       "type": "Feature"
     },
@@ -1873,8 +1841,7 @@
         "TITLE": "Moriches Bay - Narrows Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Narrows Bay",
-        "WTRW_UID": 100116382229,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382229
       },
       "type": "Feature"
     },
@@ -1959,8 +1926,7 @@
         "TITLE": "Approaches To New York Nantucket Shoals To Five Fathom Bank - Fire Island Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Fire Island Inlet",
-        "WTRW_UID": 100116382180,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382180
       },
       "type": "Feature"
     },
@@ -2013,8 +1979,7 @@
         "TITLE": "Main Channel - Hudson River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Hudson River",
-        "WTRW_UID": 100116381494,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381494
       },
       "type": "Feature"
     },
@@ -2067,8 +2032,7 @@
         "TITLE": "Raritan Bay - Great Kills Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Great Kills Harbor",
-        "WTRW_UID": 100116382297,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382297
       },
       "type": "Feature"
     },
@@ -2121,8 +2085,7 @@
         "TITLE": "Block Island Sound And Gardiners Bay - Gardiners Bay South Entrance/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Gardiners Bay South Entrance",
-        "WTRW_UID": 100116382145,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382145
       },
       "type": "Feature"
     },
@@ -2187,8 +2150,7 @@
         "TITLE": "Great South Bay - North Side/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "North Side",
-        "WTRW_UID": 100116382235,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382235
       },
       "type": "Feature"
     },
@@ -2241,8 +2203,7 @@
         "TITLE": "Rockaway Inlet - Sheepshead Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sheepshead Bay",
-        "WTRW_UID": 100116382154,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382154
       },
       "type": "Feature"
     },
@@ -2303,8 +2264,7 @@
         "TITLE": "North Channel - The Raunt Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "The Raunt Channel",
-        "WTRW_UID": 100116382150,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382150
       },
       "type": "Feature"
     },
@@ -2409,8 +2369,7 @@
         "TITLE": "Shelter Island Sound South Channel - Little Peconic Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Little Peconic Bay",
-        "WTRW_UID": 100116382262,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382262
       },
       "type": "Feature"
     },
@@ -2463,8 +2422,7 @@
         "TITLE": "Quantuck Canal - Moriches Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Moriches Bay",
-        "WTRW_UID": 100116382234,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382234
       },
       "type": "Feature"
     },
@@ -2525,8 +2483,7 @@
         "TITLE": "Shinnecock Inlet - Shinnecock Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Shinnecock Bay",
-        "WTRW_UID": 100116382171,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382171
       },
       "type": "Feature"
     },
@@ -2583,8 +2540,7 @@
         "TITLE": "Long Island Sound Western Part - Milton Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Milton Harbor",
-        "WTRW_UID": 100116381639,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381639
       },
       "type": "Feature"
     },
@@ -2637,8 +2593,7 @@
         "TITLE": "Raritan River Cutoff Channel - Arthur Kill/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Arthur Kill",
-        "WTRW_UID": 100116382300,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382300
       },
       "type": "Feature"
     },
@@ -2747,8 +2702,7 @@
         "TITLE": "Shrewsbury River - Navesink River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Navesink River",
-        "WTRW_UID": 100116382114,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382114
       },
       "type": "Feature"
     },
@@ -2801,8 +2755,7 @@
         "TITLE": "Raritan Bay - Shrewsbury River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Shrewsbury River",
-        "WTRW_UID": 100116382115,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382115
       },
       "type": "Feature"
     },
@@ -2875,8 +2828,7 @@
         "TITLE": "General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382911
       },
       "type": "Feature"
     },
@@ -2929,8 +2881,7 @@
         "TITLE": "Sector Anchorage, Submerged Land Act (SLA) - Prince William Sound/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Prince William Sound",
-        "WTRW_UID": 100116385261,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385261
       },
       "type": "Feature"
     },
@@ -2983,8 +2934,7 @@
         "TITLE": "Sector Virginia, Submerged Land Act (SLA) - Chesapeake Channel/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Chesapeake Channel",
-        "WTRW_UID": 100116382464,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382464
       },
       "type": "Feature"
     },
@@ -3037,8 +2987,7 @@
         "TITLE": "Sector San Juan, Territorial Sea/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Sector San Juan, Territorial Sea",
-        "WTRW_UID": 100116384492,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384492
       },
       "type": "Feature"
     },
@@ -3115,8 +3064,7 @@
         "TITLE": "Radas Roosevelt Passage/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Radas Roosevelt Passage",
-        "WTRW_UID": 100116384432,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384432
       },
       "type": "Feature"
     },
@@ -3173,8 +3121,7 @@
         "TITLE": "Main Channel - New Jersey Pierhead/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Jersey Pierhead",
-        "WTRW_UID": 100116382305,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382305
       },
       "type": "Feature"
     },
@@ -3227,8 +3174,7 @@
         "TITLE": "General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384647,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384647
       },
       "type": "Feature"
     },
@@ -3281,8 +3227,7 @@
         "TITLE": "Sector Honolulu, Territorial Sea - Mokapu Peninsula/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Mokapu Peninsula",
-        "WTRW_UID": 100118266174,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100118266174
       },
       "type": "Feature"
     },
@@ -3343,8 +3288,7 @@
         "TITLE": "Chesapeake Channel - Horn Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Horn Harbor",
-        "WTRW_UID": 100116382703,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382703
       },
       "type": "Feature"
     },
@@ -3405,8 +3349,7 @@
         "TITLE": "Little Choptank River - Slaughter Creek/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Slaughter Creek",
-        "WTRW_UID": 100116382451,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382451
       },
       "type": "Feature"
     },
@@ -3459,8 +3402,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382828,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382828
       },
       "type": "Feature"
     },
@@ -3513,8 +3455,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382828,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382828
       },
       "type": "Feature"
     },
@@ -3583,8 +3524,7 @@
         "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382828,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382828
       },
       "type": "Feature"
     },
@@ -3637,8 +3577,7 @@
         "TITLE": "General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Port Mansfield Channel",
-        "WTRW_UID": 100116385125,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385125
       },
       "type": "Feature"
     },
@@ -3699,8 +3638,7 @@
         "TITLE": "Miami Beach Channel/General/Hazards To Navigation/Wrecks",
         "TYPE": "Wrecks",
         "WATERWAY_NAME": "Miami Beach Channel",
-        "WTRW_UID": 100116383976,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383976
       },
       "type": "Feature"
     },
@@ -3753,8 +3691,7 @@
         "TITLE": "Sector Charleston, Territorial Sea - Sector Charleston, Submerged Land Act (SLA)/General/Hazards To Navigation/Wrecks",
         "TYPE": "Wrecks",
         "WATERWAY_NAME": "Sector Charleston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384376,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384376
       },
       "type": "Feature"
     },
@@ -3807,8 +3744,7 @@
         "TITLE": "Elk River Channel - Summit Bridge To Bull Minnow Point/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Summit Bridge To Bull Minnow Point",
-        "WTRW_UID": 100116382416,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382416
       },
       "type": "Feature"
     },
@@ -3873,8 +3809,7 @@
         "TITLE": "General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Barataria Bay",
-        "WTRW_UID": 100116384935,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384935
       },
       "type": "Feature"
     },
@@ -3967,8 +3902,7 @@
         "TITLE": "Galveston Bay - Galveston Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Galveston Channel",
-        "WTRW_UID": 100116384746,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384746
       },
       "type": "Feature"
     },
@@ -4029,8 +3963,7 @@
         "TITLE": "Brewerton Channel Eastern Extension - Rock Hall Harbor/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Rock Hall Harbor",
-        "WTRW_UID": 100116382514,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382514
       },
       "type": "Feature"
     },
@@ -4083,8 +4016,7 @@
         "TITLE": "Main Channel - Menemsha Creek/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Menemsha Creek",
-        "WTRW_UID": 100116382048,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382048
       },
       "type": "Feature"
     },
@@ -4169,8 +4101,7 @@
         "TITLE": "Main Channel - Menemsha Creek/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Menemsha Creek",
-        "WTRW_UID": 100116382048,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382048
       },
       "type": "Feature"
     },
@@ -4247,8 +4178,7 @@
         "TITLE": "Shrewsbury River - Navesink River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Navesink River",
-        "WTRW_UID": 100116382114,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382114
       },
       "type": "Feature"
     },
@@ -4301,8 +4231,7 @@
         "TITLE": "Sector New Orleans, Territorial Sea - Sector New Orleans, Submerged Land Act (SLA)/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Sector New Orleans, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384639,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384639
       },
       "type": "Feature"
     },
@@ -4395,8 +4324,7 @@
         "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - Lewis Bay/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Lewis Bay",
-        "WTRW_UID": 100116381997,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381997
       },
       "type": "Feature"
     },
@@ -4449,8 +4377,7 @@
         "TITLE": "Isle Of Wight Bay - Assawoman Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Assawoman Bay",
-        "WTRW_UID": 100116382894,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382894
       },
       "type": "Feature"
     },
@@ -4499,8 +4426,7 @@
         "TITLE": "Sector Miami, Territorial Sea - Sector Miami, Submerged Land Act (SLA)/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sector Miami, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383813,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383813
       },
       "type": "Feature"
     },
@@ -4553,8 +4479,7 @@
         "TITLE": "Sector Southeastern New England, Territorial Sea - Sector Southeastern New England, Submerged Lands Act (SLA)/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sector Southeastern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116987495,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116987495
       },
       "type": "Feature"
     },
@@ -4607,8 +4532,7 @@
         "TITLE": "Rockaway Inlet - Sheepshead Bay/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sheepshead Bay",
-        "WTRW_UID": 100116382154,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382154
       },
       "type": "Feature"
     },
@@ -4665,8 +4589,7 @@
         "TITLE": "Sector New Orleans, Territorial Sea - Sector New Orleans, Submerged Land Act (SLA)/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Sector New Orleans, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384639,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384639
       },
       "type": "Feature"
     },
@@ -4723,8 +4646,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -4777,8 +4699,7 @@
         "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383173
       },
       "type": "Feature"
     },
@@ -4827,8 +4748,7 @@
         "TITLE": "Sector Anchorage, Territorial Sea - Sector Anchorage, Submerged Land Act (SLA)/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Sector Anchorage, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385232,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385232
       },
       "type": "Feature"
     },
@@ -4881,8 +4801,7 @@
         "TITLE": "New Orleans Harbor - New Orleans To Baton Rouge/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "New Orleans To Baton Rouge",
-        "WTRW_UID": 100119138784,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100119138784
       },
       "type": "Feature"
     },
@@ -4935,8 +4854,7 @@
         "TITLE": "James River - Appomattox River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Appomattox River",
-        "WTRW_UID": 100116382683,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382683
       },
       "type": "Feature"
     },
@@ -4989,8 +4907,7 @@
         "TITLE": "Core Sound - Lenoxville Point/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Lenoxville Point",
-        "WTRW_UID": 100118082811,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100118082811
       },
       "type": "Feature"
     },
@@ -5043,8 +4960,7 @@
         "TITLE": "New River Inlet - New River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New River",
-        "WTRW_UID": 100117174726,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100117174726
       },
       "type": "Feature"
     },
@@ -5101,8 +5017,7 @@
         "TITLE": "Lake Worth North/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Lake Worth North",
-        "WTRW_UID": 100116383788,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383788
       },
       "type": "Feature"
     },
@@ -5175,8 +5090,7 @@
         "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ) /General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Sector Honolulu, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116385701,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385701
       },
       "type": "Feature"
     },
@@ -5229,8 +5143,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
-        "WTRW_UID": 100116383746,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383746
       },
       "type": "Feature"
     },
@@ -5291,8 +5204,7 @@
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383296,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383296
       },
       "type": "Feature"
     },
@@ -5361,8 +5273,7 @@
         "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
-        "WTRW_UID": 100116383169,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383169
       },
       "type": "Feature"
     },
@@ -5415,8 +5326,7 @@
         "TITLE": "Chesapeake Channel - Lynnhaven Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Lynnhaven Inlet",
-        "WTRW_UID": 100116382628,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382628
       },
       "type": "Feature"
     },
@@ -5469,8 +5379,7 @@
         "TITLE": "Chesapeake Channel - Lynnhaven Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Lynnhaven Inlet",
-        "WTRW_UID": 100116382628,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382628
       },
       "type": "Feature"
     },
@@ -5523,8 +5432,7 @@
         "TITLE": "NAVAREA IV/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "NAVAREA IV",
-        "WTRW_UID": 100116382366,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382366
       },
       "type": "Feature"
     },
@@ -5585,8 +5493,7 @@
         "TITLE": "St Lucie River South Fork - St Lucie Canal/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "St Lucie Canal",
-        "WTRW_UID": 100116383956,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383956
       },
       "type": "Feature"
     },
@@ -5663,8 +5570,7 @@
         "TITLE": "New Orleans Harbor - New Orleans To Baton Rouge/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "New Orleans To Baton Rouge",
-        "WTRW_UID": 100119138784,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100119138784
       },
       "type": "Feature"
     },
@@ -5717,8 +5623,7 @@
         "TITLE": "Sector Delaware Bay, Submerged Land Act (SLA) - Barnegat Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Barnegat Inlet",
-        "WTRW_UID": 100116382918,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382918
       },
       "type": "Feature"
     },
@@ -5771,8 +5676,7 @@
         "TITLE": "Upper Chesapeake Channel - Stillpond Creek/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Stillpond Creek",
-        "WTRW_UID": 100116382424,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382424
       },
       "type": "Feature"
     },
@@ -5833,8 +5737,7 @@
         "TITLE": "Chesapeake Channel - Knapps Narrows West Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Knapps Narrows West Channel",
-        "WTRW_UID": 100116382453,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382453
       },
       "type": "Feature"
     },
@@ -5891,8 +5794,7 @@
         "TITLE": "San Joaquin River - Stockton Channel/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Stockton Channel",
-        "WTRW_UID": 100116385520,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385520
       },
       "type": "Feature"
     },
@@ -5953,8 +5855,7 @@
         "TITLE": "Sector Virginia, Submerged Land Act (SLA) - Chincoteague Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Chincoteague Channel",
-        "WTRW_UID": 100116383172,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383172
       },
       "type": "Feature"
     },
@@ -6007,8 +5908,7 @@
         "TITLE": "Mare Island Strait - Napa River/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Napa River",
-        "WTRW_UID": 100116385500,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385500
       },
       "type": "Feature"
     },
@@ -6061,8 +5961,7 @@
         "TITLE": "New York Slough - San Joaquin River/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "San Joaquin River",
-        "WTRW_UID": 100116385447,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385447
       },
       "type": "Feature"
     },
@@ -6115,8 +6014,7 @@
         "TITLE": "Sector Key West, Exclusive Economic Zone (EEZ)  - Sector Key West, Territorial Sea/General/Hazards To Navigation/Hazards",
         "TYPE": "Hazards",
         "WATERWAY_NAME": "Sector Key West, Territorial Sea",
-        "WTRW_UID": 100116384385,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384385
       },
       "type": "Feature"
     },
@@ -6213,8 +6111,7 @@
         "TITLE": "Mobile Channel - Theodore Ship Channel/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Theodore Ship Channel",
-        "WTRW_UID": 100116384525,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116384525
       },
       "type": "Feature"
     },
@@ -6275,8 +6172,7 @@
         "TITLE": "Suisun Bay - Sacramento River Deep Water Ship Channel/General/Hazards To Navigation/Wrecks",
         "TYPE": "Wrecks",
         "WATERWAY_NAME": "Sacramento River Deep Water Ship Channel",
-        "WTRW_UID": 100116385448,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385448
       },
       "type": "Feature"
     },
@@ -6345,8 +6241,7 @@
         "TITLE": "Tangier Sound - Big Thorofare/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Big Thorofare",
-        "WTRW_UID": 100116382544,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382544
       },
       "type": "Feature"
     },
@@ -6399,8 +6294,7 @@
         "TITLE": "Tangier Sound - Big Thorofare/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Big Thorofare",
-        "WTRW_UID": 100116382544,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382544
       },
       "type": "Feature"
     },
@@ -6497,8 +6391,7 @@
         "TITLE": "Mobile Channel - Mobile River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Mobile River",
-        "WTRW_UID": 100116385077,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385077
       },
       "type": "Feature"
     },
@@ -6551,8 +6444,7 @@
         "TITLE": "West Passage - Point Judith Harbor Of Refuge/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Point Judith Harbor Of Refuge",
-        "WTRW_UID": 100116382358,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116382358
       },
       "type": "Feature"
     },
@@ -6609,8 +6501,7 @@
         "TITLE": "Oceanside - Del Mar Boat Basin/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Del Mar Boat Basin",
-        "WTRW_UID": 100116385452,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385452
       },
       "type": "Feature"
     },
@@ -6679,8 +6570,7 @@
         "TITLE": "Sector North Carolina, Submerged Lands Act (SLA) - Oregon Inlet/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Oregon Inlet",
-        "WTRW_UID": 100116383163,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116383163
       },
       "type": "Feature"
     },
@@ -6733,8 +6623,7 @@
         "TITLE": "Bogue Sound/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Bogue Sound",
-        "WTRW_UID": 100117825141,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100117825141
       },
       "type": "Feature"
     },
@@ -6787,8 +6676,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Ventura Marina/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Ventura Marina",
-        "WTRW_UID": 100116385575,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100116385575
       },
       "type": "Feature"
     },
@@ -6869,8 +6757,7 @@
         "TITLE": "Bayou Grand Caillou - Lake Boudreaux/General/Hazards To Navigation/Obstructions",
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Lake Boudreaux",
-        "WTRW_UID": 100117578564,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100117578564
       },
       "type": "Feature"
     },
@@ -6935,8 +6822,7 @@
         "TITLE": "New Orleans To Baton Rouge - Lower Mississippi River/General/Hazards To Navigation/Shoaling Reported",
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Lower Mississippi River",
-        "WTRW_UID": 100118284592,
-        "uscg_layer": "Hazards to Navigation Polygon_1"
+        "WTRW_UID": 100118284592
       },
       "type": "Feature"
     }

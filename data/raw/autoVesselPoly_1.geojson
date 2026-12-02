@@ -45,8 +45,7 @@
         "TITLE": "Sector Charleston, Territorial Sea - Sector Charleston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Charleston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384376,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384376
       },
       "type": "Feature"
     },
@@ -119,8 +118,7 @@
         "TITLE": "Paradise Bay Estates Channel - Tampa Bay/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Tampa Bay",
-        "WTRW_UID": 100116383309,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116383309
       },
       "type": "Feature"
     },
@@ -173,8 +171,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384754,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384754
       },
       "type": "Feature"
     },
@@ -227,8 +224,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384754,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384754
       },
       "type": "Feature"
     },
@@ -281,8 +277,7 @@
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384754,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384754
       },
       "type": "Feature"
     },
@@ -343,8 +338,7 @@
         "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116385453,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116385453
       },
       "type": "Feature"
     },
@@ -413,8 +407,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Santa Barbara Harbor/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Santa Barbara Harbor",
-        "WTRW_UID": 100116385576,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116385576
       },
       "type": "Feature"
     },
@@ -475,8 +468,7 @@
         "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116385453,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116385453
       },
       "type": "Feature"
     },
@@ -537,8 +529,7 @@
         "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Mississippi Sound/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Mississippi Sound",
-        "WTRW_UID": 100116384544,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384544
       },
       "type": "Feature"
     },
@@ -599,8 +590,7 @@
         "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ) - Sector Mobile, Territorial Sea/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Mobile, Territorial Sea",
-        "WTRW_UID": 100116384645,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384645
       },
       "type": "Feature"
     },
@@ -653,8 +643,7 @@
         "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384629,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384629
       },
       "type": "Feature"
     },
@@ -715,8 +704,7 @@
         "TITLE": "Chesapeake Channel - Annapolis Harbor Channel/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Annapolis Harbor Channel",
-        "WTRW_UID": 100116382470,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116382470
       },
       "type": "Feature"
     },
@@ -777,8 +765,7 @@
         "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384629,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384629
       },
       "type": "Feature"
     },
@@ -855,8 +842,7 @@
         "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384629,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116384629
       },
       "type": "Feature"
     },
@@ -909,8 +895,7 @@
         "TITLE": "Sector San Francisco, Territorial Sea - Sector San Francisco, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
         "TYPE": null,
         "WATERWAY_NAME": "Sector San Francisco, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385466,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116385466
       },
       "type": "Feature"
     },
@@ -963,8 +948,7 @@
         "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations/RNA (AVO)",
         "TYPE": "RNA (AVO)",
         "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100117260294
       },
       "type": "Feature"
     },
@@ -1021,8 +1005,7 @@
         "TITLE": "NAVAREA XII/General/Autonomous Vessel Operations/RNA (AVO)",
         "TYPE": "RNA (AVO)",
         "WATERWAY_NAME": "NAVAREA XII",
-        "WTRW_UID": 100117271030,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100117271030
       },
       "type": "Feature"
     },
@@ -1075,8 +1058,7 @@
         "TITLE": "Santa Rosa Sound Entrance - Santa Rosa Sound/General/Autonomous Vessel Operations/RNA (AVO)",
         "TYPE": "RNA (AVO)",
         "WATERWAY_NAME": "Santa Rosa Sound",
-        "WTRW_UID": 100118425650,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100118425650
       },
       "type": "Feature"
     },
@@ -1133,8 +1115,7 @@
         "TITLE": "Sector Boston, Submerged Land Act (SLA) - Nahant Bay Approach/General/Autonomous Vessel Operations/Safety Zone (AVO)",
         "TYPE": "Safety Zone (AVO)",
         "WATERWAY_NAME": "Nahant Bay Approach",
-        "WTRW_UID": 100116382025,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116382025
       },
       "type": "Feature"
     },
@@ -1187,8 +1168,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Autonomous Vessel Operations/RNA (AVO)",
         "TYPE": "RNA (AVO)",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490,
-        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     }

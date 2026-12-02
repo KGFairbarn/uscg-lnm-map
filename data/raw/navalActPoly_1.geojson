@@ -61,8 +61,7 @@
         "TITLE": "Kaneohe Bay - Sampan Channel/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sampan Channel",
-        "WTRW_UID": 100116385686,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385686
       },
       "type": "Feature"
     },
@@ -147,8 +146,7 @@
         "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ)  - Sector Honolulu, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Honolulu, Territorial Sea",
-        "WTRW_UID": 100116385690,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385690
       },
       "type": "Feature"
     },
@@ -201,8 +199,7 @@
         "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ)  - Sector Honolulu, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Honolulu, Territorial Sea",
-        "WTRW_UID": 100116385690,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385690
       },
       "type": "Feature"
     },
@@ -255,8 +252,7 @@
         "TITLE": "Sector Honolulu, Territorial Sea - Pearl Harbor/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Pearl Harbor",
-        "WTRW_UID": 100116385699,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385699
       },
       "type": "Feature"
     },
@@ -309,8 +305,7 @@
         "TITLE": "Sector Honolulu, Territorial Sea - Kauai Island/General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "Kauai Island",
-        "WTRW_UID": 100116385718,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385718
       },
       "type": "Feature"
     },
@@ -363,8 +358,7 @@
         "TITLE": "Sector Honolulu, Territorial Sea - Kauai Island/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Kauai Island",
-        "WTRW_UID": 100116385718,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385718
       },
       "type": "Feature"
     },
@@ -417,8 +411,7 @@
         "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Honolulu, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116385701,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385701
       },
       "type": "Feature"
     },
@@ -475,8 +468,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
-        "WTRW_UID": 100116383746,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116383746
       },
       "type": "Feature"
     },
@@ -529,8 +521,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
-        "WTRW_UID": 100116383746,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116383746
       },
       "type": "Feature"
     },
@@ -583,8 +574,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384317,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384317
       },
       "type": "Feature"
     },
@@ -637,8 +627,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384317,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384317
       },
       "type": "Feature"
     },
@@ -695,8 +684,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
-        "WTRW_UID": 100116383746,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116383746
       },
       "type": "Feature"
     },
@@ -749,8 +737,7 @@
         "TITLE": "General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
-        "WTRW_UID": 100116383746,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116383746
       },
       "type": "Feature"
     },
@@ -807,8 +794,7 @@
         "TITLE": "General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116384410,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384410
       },
       "type": "Feature"
     },
@@ -861,8 +847,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116384410,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384410
       },
       "type": "Feature"
     },
@@ -915,8 +900,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116384410,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384410
       },
       "type": "Feature"
     },
@@ -969,8 +953,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116384410,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384410
       },
       "type": "Feature"
     },
@@ -1147,8 +1130,7 @@
         "TITLE": "General/Naval Activity/Naval Testing (Surface/Underwater)",
         "TYPE": "Naval Testing (Surface/Underwater)",
         "WATERWAY_NAME": "Port Madison And Port Orchard",
-        "WTRW_UID": 100116385843,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385843
       },
       "type": "Feature"
     },
@@ -1201,8 +1183,7 @@
         "TITLE": "Sector Mobile, Territorial Sea - Sector Mobile, Submerged Land Act (SLA)/General/Naval Activity/Naval Testing (Surface/Underwater)",
         "TYPE": "Naval Testing (Surface/Underwater)",
         "WATERWAY_NAME": "Sector Mobile, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384736,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384736
       },
       "type": "Feature"
     },
@@ -1275,8 +1256,7 @@
         "TITLE": "Sector San Diego, Exclusive Economic Zone (EEZ) - Sector San Diego, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector San Diego, Territorial Sea",
-        "WTRW_UID": 100116385450,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385450
       },
       "type": "Feature"
     },
@@ -1377,8 +1357,7 @@
         "TITLE": "Eastern Approach - East Passage/General/Naval Activity/Naval Testing (Surface/Underwater)",
         "TYPE": "Naval Testing (Surface/Underwater)",
         "WATERWAY_NAME": "East Passage",
-        "WTRW_UID": 100117255477,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100117255477
       },
       "type": "Feature"
     },
@@ -1459,8 +1438,7 @@
         "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ) /General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "Sector Honolulu, Exclusive Economic Zone (EEZ) ",
-        "WTRW_UID": 100116385701,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385701
       },
       "type": "Feature"
     },
@@ -1537,8 +1515,7 @@
         "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ)  - Sector Honolulu, Territorial Sea/General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "Sector Honolulu, Territorial Sea",
-        "WTRW_UID": 100116385690,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385690
       },
       "type": "Feature"
     },
@@ -1591,8 +1568,7 @@
         "TITLE": "Sector Miami, Territorial Sea - Sector Miami, Submerged Land Act (SLA)/General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "Sector Miami, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383813,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116383813
       },
       "type": "Feature"
     },
@@ -1653,8 +1629,7 @@
         "TITLE": "Admiralty Inlet - PortTownsend/General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "PortTownsend",
-        "WTRW_UID": 100116385847,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385847
       },
       "type": "Feature"
     },
@@ -1727,8 +1702,7 @@
         "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384629,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116384629
       },
       "type": "Feature"
     },
@@ -1781,8 +1755,7 @@
         "TITLE": "Los Angeles East Basin Channel - Cerritos Channel/General/Naval Activity/Military Operations",
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "Cerritos Channel",
-        "WTRW_UID": 100116385492,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385492
       },
       "type": "Feature"
     },
@@ -1851,8 +1824,7 @@
         "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Naval Activity/Naval Gunnery Exercises",
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100117260294
       },
       "type": "Feature"
     },
@@ -1901,8 +1873,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Naval Activity/Naval Testing (Surface/Underwater)",
         "TYPE": "Naval Testing (Surface/Underwater)",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490,
-        "uscg_layer": "Naval Activity Polygon_1"
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     }

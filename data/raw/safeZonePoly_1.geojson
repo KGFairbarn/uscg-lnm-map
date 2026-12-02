@@ -89,8 +89,7 @@
         "TITLE": "New Rochelle Harbor North Approach - Middle Channel/General/LAA/RNA/Temporary Regulated Navigation Zone",
         "TYPE": "Temporary Regulated Navigation Zone",
         "WATERWAY_NAME": "Middle Channel",
-        "WTRW_UID": 100116381667,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116381667
       },
       "type": "Feature"
     },
@@ -143,8 +142,7 @@
         "TITLE": "New Rochelle Harbor North Approach - Middle Channel/General/LAA/RNA/COTP Restriction",
         "TYPE": "COTP Restriction",
         "WATERWAY_NAME": "Middle Channel",
-        "WTRW_UID": 100116381667,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116381667
       },
       "type": "Feature"
     },
@@ -213,8 +211,7 @@
         "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Hampton Harbor/General/LAA/RNA/Temporary Regulated Navigation Zone",
         "TYPE": "Temporary Regulated Navigation Zone",
         "WATERWAY_NAME": "Hampton Harbor",
-        "WTRW_UID": 100116382107,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382107
       },
       "type": "Feature"
     },
@@ -283,8 +280,7 @@
         "TITLE": "General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "James River",
-        "WTRW_UID": 100116382605,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382605
       },
       "type": "Feature"
     },
@@ -397,8 +393,7 @@
         "TITLE": "James River - Willoughby Bay/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Willoughby Bay",
-        "WTRW_UID": 100116382764,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382764
       },
       "type": "Feature"
     },
@@ -455,8 +450,7 @@
         "TITLE": "General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "James River",
-        "WTRW_UID": 100116382605,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382605
       },
       "type": "Feature"
     },
@@ -529,8 +523,7 @@
         "TITLE": "Main Channel - Hudson River/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Hudson River",
-        "WTRW_UID": 100116382131,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382131
       },
       "type": "Feature"
     },
@@ -647,8 +640,7 @@
         "TITLE": "Long Island Sound Western Part - Larchmont Harbor East Entrance/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Larchmont Harbor East Entrance",
-        "WTRW_UID": 100116381643,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116381643
       },
       "type": "Feature"
     },
@@ -709,8 +701,7 @@
         "TITLE": "Main Channel - Hudson River/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Hudson River",
-        "WTRW_UID": 100116382131,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382131
       },
       "type": "Feature"
     },
@@ -787,8 +778,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/LAA/RNA/Temporary Regulated Navigation Zone",
         "TYPE": "Temporary Regulated Navigation Zone",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -897,8 +887,7 @@
         "TITLE": "Mobile Channel - Mobile River/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Mobile River",
-        "WTRW_UID": 100116385077,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116385077
       },
       "type": "Feature"
     },
@@ -955,8 +944,7 @@
         "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116382294,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382294
       },
       "type": "Feature"
     },
@@ -1097,8 +1085,7 @@
         "TITLE": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116382374,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116382374
       },
       "type": "Feature"
     },
@@ -1151,8 +1138,7 @@
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Morro Bay Channel/General/LAA/RNA/Temporary Regulated Navigation Zone",
         "TYPE": "Temporary Regulated Navigation Zone",
         "WATERWAY_NAME": "Morro Bay Channel",
-        "WTRW_UID": 100116385411,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116385411
       },
       "type": "Feature"
     },
@@ -1209,8 +1195,7 @@
         "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/LAA/RNA/COTP Restriction",
         "TYPE": "COTP Restriction",
         "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173,
-        "uscg_layer": "Safety Zones Polygon_1"
+        "WTRW_UID": 100116383173
       },
       "type": "Feature"
     }

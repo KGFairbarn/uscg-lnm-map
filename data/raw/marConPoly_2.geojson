@@ -49,8 +49,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Marine Construction Polygon_2"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -163,8 +162,7 @@
         "TITLE": "Lower Mississippi River - Illinois River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Illinois River",
-        "WTRW_UID": 100116381277,
-        "uscg_layer": "Marine Construction Polygon_2"
+        "WTRW_UID": 100116381277
       },
       "type": "Feature"
     },
@@ -217,8 +215,7 @@
         "TITLE": "Carquinez Strait - Suisun Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Suisun Bay",
-        "WTRW_UID": 100116385511,
-        "uscg_layer": "Marine Construction Polygon_2"
+        "WTRW_UID": 100116385511
       },
       "type": "Feature"
     },
@@ -271,8 +268,7 @@
         "TITLE": "Sector Corpus Christi, Territorial Sea - Sector Corpus Christi, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384647,
-        "uscg_layer": "Marine Construction Polygon_2"
+        "WTRW_UID": 100116384647
       },
       "type": "Feature"
     }

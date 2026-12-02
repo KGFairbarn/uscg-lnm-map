@@ -53,8 +53,7 @@
         "TITLE": "Aransas Bay Alternate Route - Aransas Bay/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Aransas Bay",
-        "WTRW_UID": 100116384795,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116384795
       },
       "type": "Feature"
     },
@@ -107,8 +106,7 @@
         "TITLE": "Mobile Channel - Mobile River/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Mobile River",
-        "WTRW_UID": 100116385077,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385077
       },
       "type": "Feature"
     },
@@ -161,8 +159,7 @@
         "TITLE": "Sector Columbia River, Exclusive Economic Zone (EEZ) - Sector Columbia River, Territorial Sea/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Columbia River, Territorial Sea",
-        "WTRW_UID": 100116385748,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385748
       },
       "type": "Feature"
     },
@@ -215,8 +212,7 @@
         "TITLE": "General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Kanawha River",
-        "WTRW_UID": 100116381292,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116381292
       },
       "type": "Feature"
     },
@@ -269,8 +265,7 @@
         "TITLE": "General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Columbia River, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385741,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385741
       },
       "type": "Feature"
     },
@@ -367,8 +362,7 @@
         "TITLE": "Houma Navigation Canal - Timbalier Terrebonne Bay/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Timbalier Terrebonne Bay",
-        "WTRW_UID": 100116384835,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116384835
       },
       "type": "Feature"
     },
@@ -421,8 +415,7 @@
         "TITLE": "Golden Gate Bridge - San Francisco Bay/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "San Francisco Bay",
-        "WTRW_UID": 100116385418,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385418
       },
       "type": "Feature"
     },
@@ -475,8 +468,7 @@
         "TITLE": "Sector Los Angeles, Territorial Sea - San Nicolas Island/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "San Nicolas Island",
-        "WTRW_UID": 100116385465,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385465
       },
       "type": "Feature"
     },
@@ -525,8 +517,7 @@
         "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116385453,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385453
       },
       "type": "Feature"
     },
@@ -663,8 +654,7 @@
         "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - West Passage/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "West Passage",
-        "WTRW_UID": 100116382337,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382337
       },
       "type": "Feature"
     },
@@ -885,8 +875,7 @@
         "TITLE": "Lower Old River - Atchafalaya River/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Atchafalaya River",
-        "WTRW_UID": 100118247228,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100118247228
       },
       "type": "Feature"
     },
@@ -975,8 +964,7 @@
         "TITLE": "LAKE MICHIGAN - Michigan City/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Michigan City",
-        "WTRW_UID": 100116386206,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116386206
       },
       "type": "Feature"
     },
@@ -1081,8 +1069,7 @@
         "TITLE": "Chesapeake Channel - Thimble Shoal Channel/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Thimble Shoal Channel",
-        "WTRW_UID": 100116382624,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382624
       },
       "type": "Feature"
     },
@@ -1187,8 +1174,7 @@
         "TITLE": "Chesapeake Channel - Chesapeake Bay/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Chesapeake Bay",
-        "WTRW_UID": 100116382603,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382603
       },
       "type": "Feature"
     },
@@ -1293,8 +1279,7 @@
         "TITLE": "Virginia Inside Passage - Chesapeake Bay Entrance/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Chesapeake Bay Entrance",
-        "WTRW_UID": 100116383194,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116383194
       },
       "type": "Feature"
     },
@@ -1399,8 +1384,7 @@
         "TITLE": "Chesapeake Channel - Chesapeake Bay/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Chesapeake Bay",
-        "WTRW_UID": 100116382603,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382603
       },
       "type": "Feature"
     },
@@ -1505,8 +1489,7 @@
         "TITLE": "Chesapeake Channel - York River/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "York River",
-        "WTRW_UID": 100116382619,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382619
       },
       "type": "Feature"
     },
@@ -1611,8 +1594,7 @@
         "TITLE": "Sector Virginia, Submerged Land Act (SLA) - North Channel/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "North Channel",
-        "WTRW_UID": 100116382691,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382691
       },
       "type": "Feature"
     },
@@ -1689,8 +1671,7 @@
         "TITLE": "Sector Delaware Bay, Submerged Land Act (SLA) - Barnegat Inlet/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Barnegat Inlet",
-        "WTRW_UID": 100116382918,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382918
       },
       "type": "Feature"
     },
@@ -1747,8 +1728,7 @@
         "TITLE": "Chesapeake Channel - Chesapeake Bay (Maryland) - Fifth District/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Chesapeake Bay (Maryland) - Fifth District",
-        "WTRW_UID": 100116382405,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382405
       },
       "type": "Feature"
     },
@@ -1865,8 +1845,7 @@
         "TITLE": "Strait of Juan De Fuca - Admiralty Inlet/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Admiralty Inlet",
-        "WTRW_UID": 100116385926,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385926
       },
       "type": "Feature"
     },
@@ -2249,8 +2228,7 @@
         "TITLE": "DISTRICT 9 - CGD-GL MSI/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": null,
-        "WTRW_UID": null,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": null
       },
       "type": "Feature"
     },
@@ -2311,8 +2289,7 @@
         "TITLE": "Munuscong Lake - West Neebish Channel Downbound/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "West Neebish Channel Downbound",
-        "WTRW_UID": 100116386471,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116386471
       },
       "type": "Feature"
     },
@@ -2365,8 +2342,7 @@
         "TITLE": "Gastineau Channel - Mendenhall Bar/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Mendenhall Bar",
-        "WTRW_UID": 100116385279,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385279
       },
       "type": "Feature"
     },
@@ -2423,8 +2399,7 @@
         "TITLE": "Sector Virginia, Submerged Land Act (SLA) - Chesapeake Channel/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Chesapeake Channel",
-        "WTRW_UID": 100117224627,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100117224627
       },
       "type": "Feature"
     },
@@ -2481,8 +2456,7 @@
         "TITLE": "LAKE HURON - SAGINAW BAY/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "SAGINAW BAY",
-        "WTRW_UID": 100116386126,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116386126
       },
       "type": "Feature"
     },
@@ -2547,8 +2521,7 @@
         "TITLE": "PORT HURON TO PTE AUX BARQUES - LAKE HURON/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "LAKE HURON",
-        "WTRW_UID": 100117873287,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100117873287
       },
       "type": "Feature"
     },
@@ -2601,8 +2574,7 @@
         "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - West Passage/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "West Passage",
-        "WTRW_UID": 100116382337,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116382337
       },
       "type": "Feature"
     },
@@ -2655,8 +2627,7 @@
         "TITLE": "Sitka Sound - Western Channel/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Western Channel",
-        "WTRW_UID": 100116385341,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385341
       },
       "type": "Feature"
     },
@@ -2709,8 +2680,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -2763,8 +2733,7 @@
         "TITLE": "San Francisco Oakland Bay Bridge West Crossing - San Francisco Bay North Channel/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "San Francisco Bay North Channel",
-        "WTRW_UID": 100116385434,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385434
       },
       "type": "Feature"
     },
@@ -2817,8 +2786,7 @@
         "TITLE": "Suisun Bay - Sacramento River Deep Water Ship Channel/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sacramento River Deep Water Ship Channel",
-        "WTRW_UID": 100116385448,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385448
       },
       "type": "Feature"
     },
@@ -2871,8 +2839,7 @@
         "TITLE": "Lower Mississippi River - Ohio River/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -2925,8 +2892,7 @@
         "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100117260294
       },
       "type": "Feature"
     },
@@ -2979,8 +2945,7 @@
         "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
-        "WTRW_UID": 100116383169,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116383169
       },
       "type": "Feature"
     },
@@ -3061,8 +3026,7 @@
         "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116385453,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385453
       },
       "type": "Feature"
     },
@@ -3123,8 +3087,7 @@
         "TITLE": "Puget Sound - Possession Sound/General/Miscellaneous",
         "TYPE": null,
         "WATERWAY_NAME": "Possession Sound",
-        "WTRW_UID": 100116385853,
-        "uscg_layer": "Miscellaneous Polygon_1"
+        "WTRW_UID": 100116385853
       },
       "type": "Feature"
     }

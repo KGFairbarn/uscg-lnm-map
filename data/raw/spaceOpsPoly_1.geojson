@@ -73,8 +73,7 @@
         "TITLE": "Sector San Diego, Exclusive Economic Zone (EEZ)/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
         "TYPE": "Commercial (Hazardous)",
         "WATERWAY_NAME": "Sector San Diego, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116385526,
-        "uscg_layer": "Space Operations Polygon_1"
+        "WTRW_UID": 100116385526
       },
       "type": "Feature"
     },
@@ -143,8 +142,7 @@
         "TITLE": "Sector San Diego, Exclusive Economic Zone (EEZ)/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
         "TYPE": "Commercial (Hazardous)",
         "WATERWAY_NAME": "Sector San Diego, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116385526,
-        "uscg_layer": "Space Operations Polygon_1"
+        "WTRW_UID": 100116385526
       },
       "type": "Feature"
     },
@@ -201,8 +199,7 @@
         "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
         "TYPE": "Commercial (Hazardous)",
         "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384317,
-        "uscg_layer": "Space Operations Polygon_1"
+        "WTRW_UID": 100116384317
       },
       "type": "Feature"
     },
@@ -263,8 +260,7 @@
         "TITLE": "District 7, Oceanic boundary to EEZ - Sector Charleston, Exclusive Economic Zone (EEZ)/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
         "TYPE": "Commercial (Hazardous)",
         "WATERWAY_NAME": "Sector Charleston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384309,
-        "uscg_layer": "Space Operations Polygon_1"
+        "WTRW_UID": 100116384309
       },
       "type": "Feature"
     },
@@ -321,8 +317,92 @@
         "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/Space Operations/Active RNA/Commercial (RNA)",
         "TYPE": "Commercial (RNA)",
         "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384317,
-        "uscg_layer": "Space Operations Polygon_1"
+        "WTRW_UID": 100116384317
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -150.26666999999998,
+              30.550000000000068
+            ],
+            [
+              -161.23332999999997,
+              28.516670000000033
+            ],
+            [
+              -171.03332999999998,
+              26.066670000000045
+            ],
+            [
+              -173.33332999999996,
+              25.883330000000058
+            ],
+            [
+              -179.11666999999997,
+              20.200000000000045
+            ],
+            [
+              -173.13332999999997,
+              22.133330000000058
+            ],
+            [
+              -168.53332999999998,
+              23.18333000000007
+            ],
+            [
+              -161.69999999999996,
+              24.900000000000034
+            ],
+            [
+              -157.76666999999998,
+              25.400000000000034
+            ],
+            [
+              -154.89999999999998,
+              24.766670000000033
+            ],
+            [
+              -153.81666999999996,
+              26.016670000000033
+            ],
+            [
+              -150.24999999999997,
+              29.383330000000058
+            ],
+            [
+              -150.26666999999998,
+              30.550000000000068
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59524,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1796169600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-150.26667,30.55],[-161.23333,28.51667],[-171.03333,26.06667],[-173.33333,25.88333],[-179.11667,20.2],[-173.13333,22.13333],[-168.53333,23.18333],[-161.7,24.9],[-157.76667,25.4],[-154.9,24.76667],[-153.81667,26.01667],[-150.25,29.38333],[-150.26667,30.55]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796252123000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Potential for space debris from the reentry of the Starship-Super Heavy Starship | Flight 15 | Starlink g31-1 Stage 2.\n\nHazardous operations space debris daily from December 16, 2026 to December 17, 2026 between 1217-1544 HST (2217-0144 UTC) in an area bounded by the following coordinates:\n09-09N 153-46E, \n10-48N 156-18E, \n14-04N 162-04E, \n16-07N 165-35E, \n20-38N 174-31E, \n22-43N 179-15E, \n24-51N 176-13W, \n25-53N 173-20W, \n26-04N 171-02W, \n28-31N 161-14W, \n30-33N 150-16W, \n29-23N 150-15W, \n26-01N 153-49W, \n24-46N 154-54W, \n25-24N 157-46W, \n24-54N 161-42W, \n23-11N 168-32W, \n22-08N 173-08W, \n20-12N 179-07W, \n19-21N 178-12E, \n18-13N 174-58E, \n17-02N 170-17E, \n15-11N 165-56E, \n11-55N 159-26E, \n08-48N 154-06E \n",
+        "END_DATE": 1797551999000,
+        "ESRI_OID": 59524,
+        "MODIFIED_DATE": 1796252130000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59524,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazardous Warning Area",
+        "TITLE": "NAVAREA XII/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
+        "TYPE": "Commercial (Hazardous)",
+        "WATERWAY_NAME": "NAVAREA XII",
+        "WTRW_UID": 100117271030
       },
       "type": "Feature"
     }

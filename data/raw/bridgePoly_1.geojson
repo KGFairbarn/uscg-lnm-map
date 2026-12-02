@@ -49,8 +49,7 @@
         "TITLE": "Alligator River/General/Bridges/Construction",
         "TYPE": "Construction",
         "WATERWAY_NAME": "Alligator River",
-        "WTRW_UID": 100116382857,
-        "uscg_layer": "Bridges Polygon_1"
+        "WTRW_UID": 100116382857
       },
       "type": "Feature"
     },
@@ -115,8 +114,7 @@
         "TITLE": "Raritan River Cutoff Channel - Raritan River/General/Bridges/Public Notice",
         "TYPE": "Public Notice",
         "WATERWAY_NAME": "Raritan River",
-        "WTRW_UID": 100116382111,
-        "uscg_layer": "Bridges Polygon_1"
+        "WTRW_UID": 100116382111
       },
       "type": "Feature"
     },
@@ -293,8 +291,7 @@
         "TITLE": "Lower Mississippi River - Illinois River/General/Bridges/Inspection",
         "TYPE": "Inspection",
         "WATERWAY_NAME": "Illinois River",
-        "WTRW_UID": 100116381277,
-        "uscg_layer": "Bridges Polygon_1"
+        "WTRW_UID": 100116381277
       },
       "type": "Feature"
     },
@@ -351,8 +348,7 @@
         "TITLE": "Chesapeake Channel - York River/General/Bridges/Maintenance",
         "TYPE": "Maintenance",
         "WATERWAY_NAME": "York River",
-        "WTRW_UID": 100116382619,
-        "uscg_layer": "Bridges Polygon_1"
+        "WTRW_UID": 100116382619
       },
       "type": "Feature"
     },
@@ -405,8 +401,7 @@
         "TITLE": "WEST END OF LAKE ERIE - Vermilion/General/Bridges/Inspection",
         "TYPE": "Inspection",
         "WATERWAY_NAME": "Vermilion",
-        "WTRW_UID": 100116386066,
-        "uscg_layer": "Bridges Polygon_1"
+        "WTRW_UID": 100116386066
       },
       "type": "Feature"
     }
