@@ -3,119 +3,462 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>USCG LNM Polygon Map</title>
+  <title>USV Situational Awareness Map</title>
+
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://ppete2.github.io/Leaflet.PolylineMeasure/Leaflet.PolylineMeasure.css" />
   <style>
-    html, body, #map { height: 100%; margin: 0; font-family: system-ui, sans-serif; }
-    #status {
-      position: absolute; bottom: 12px; left: 12px; z-index: 1000;
-      background: rgba(255, 255, 255, 0.92); padding: 6px 10px;
-      border-radius: 4px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); font-size: 13px;
+    :root {
+      --bg: rgba(15, 23, 42, 0.92);
+      --border: rgba(148, 163, 184, 0.3);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    html, body, #map { height: 100%; margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0f172a; }
+    .hud-box {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 6px; padding: 6px 10px; font-size: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.4); backdrop-filter: blur(4px);
+    }
+    #toolbar {
+      position: absolute; top: 10px; left: 54px; z-index: 1000;
+      display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    }
+    .btn {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      border-radius: 5px; padding: 6px 10px; font-size: 12px; cursor: pointer;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
+    #coords { position: absolute; bottom: 10px; left: 10px; z-index: 1000; font-family: ui-monospace, monospace; }
+    #status { position: absolute; bottom: 44px; left: 10px; z-index: 1000; }
+    #sidebar {
+      position: absolute; top: 0; right: 0; width: 340px; max-width: 90vw; height: 100%;
+      z-index: 1001; background: rgba(15, 23, 42, 0.96); color: var(--text);
+      border-left: 1px solid var(--border); transform: translateX(100%);
+      transition: transform 0.2s ease; display: flex; flex-direction: column;
+    }
+    #sidebar.open { transform: translateX(0); }
+    #sidebar-header {
+      padding: 12px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; font-weight: 600;
+    }
+    #sidebar-body { padding: 10px 12px; overflow-y: auto; flex: 1; font-size: 12px; }
+    .alert-card {
+      border: 1px solid var(--border); border-left: 3px solid #f59e0b;
+      border-radius: 4px; padding: 8px; margin-bottom: 8px; background: rgba(30, 41, 59, 0.7);
+    }
+    .alert-card.nws { border-left-color: #ef4444; }
+    .alert-card h4 { margin: 0 0 4px; font-size: 12px; color: #f8fafc; }
+    .alert-card .meta { color: var(--muted); font-size: 11px; margin-bottom: 4px; }
+    #drop-overlay {
+      display: none; position: fixed; inset: 0; z-index: 2000;
+      background: rgba(2, 132, 199, 0.25); border: 4px dashed #38bdf8;
+      align-items: center; justify-content: center; color: #fff; font-size: 22px; font-weight: 700;
+      pointer-events: none;
     }
     .popup-table { border-collapse: collapse; font-size: 12px; max-width: 300px; }
     .popup-table td { padding: 2px 6px 2px 0; vertical-align: top; }
     .popup-table td:first-child { font-weight: 600; color: #334155; }
+    #mission-banner {
+      display: none; position: absolute; top: 52px; left: 54px; z-index: 1000;
+      max-width: 420px; border-left: 4px solid #22c55e;
+    }
+    #mission-banner.warn { border-left-color: #ef4444; }
   </style>
 </head>
 <body>
   <div id="map"></div>
-  <div id="status">Loading USCG polygons...</div>
+  <div id="drop-overlay">Drop .geojson, .gpx, or .kml mission file to check USCG hazards</div>
+
+  <div id="toolbar">
+    <button id="btn-rings" class="btn" title="Click map to place 1/3/5/10 NM range rings">Range Rings</button>
+    <button id="btn-clear-rings" class="btn">Clear Rings</button>
+    <button id="btn-ais" class="btn" title="Connect live AISStream.io WebSocket">AIS: Off</button>
+    <button id="btn-sidebar" class="btn">BNM &amp; Alerts</button>
+  </div>
+
+  <div id="mission-banner" class="hud-box"></div>
+  <div id="status" class="hud-box">Loading USV situational awareness feeds...</div>
+  <div id="coords" class="hud-box">Move cursor for DD / DDM</div>
+
+  <aside id="sidebar">
+    <div id="sidebar-header">
+      <span>BNM &amp; Marine Alerts</span>
+      <button id="btn-close-sidebar" class="btn">Close</button>
+    </div>
+    <div id="sidebar-body">Loading alerts...</div>
+  </aside>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://ppete2.github.io/Leaflet.PolylineMeasure/Leaflet.PolylineMeasure.js"></script>
+  <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+  <script src="https://unpkg.com/leaflet-omnivore@0.3.4/leaflet-omnivore.min.js"></script>
+
   <script>
-    const DEFAULT_CENTER = [36.0, -82.0]; // [lat, lon]
-    const DEFAULT_ZOOM = 5;
+    const DEFAULT_CENTER = [43.07, -70.71]; // Adjust to your operating area [lat, lon]
+    const DEFAULT_ZOOM = 9;
 
-    const map = L.map("map").setView(DEFAULT_CENTER, DEFAULT_ZOOM);
+    const map = L.map("map", { zoomControl: true }).setView(DEFAULT_CENTER, DEFAULT_ZOOM);
 
+    // --- Base Maps ---
     const osm = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      attribution: "&copy; OpenStreetMap contributors"
+      maxZoom: 19, attribution: "&copy; OpenStreetMap"
     }).addTo(map);
 
-    const openSeaMap = L.tileLayer("https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png", {
-      maxZoom: 18,
-      attribution: "&copy; OpenSeaMap"
+    const dark = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+      maxZoom: 19, attribution: "&copy; OpenStreetMap &copy; CARTO"
     });
 
+    const sat = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 19, attribution: "&copy; Esri"
+    });
+
+    // --- Chart & Weather Overlays ---
+    const noaaEnc = L.tileLayer.wms(
+      "https://gis.charttools.noaa.gov/arcgis/rest/services/MCS/ENCOnline/MapServer/exts/MaritimeChartService/WMSServer",
+      { layers: "0,1,2,3,4,5,6,7", format: "image/png", transparent: true, attribution: "NOAA ENC" }
+    );
+
+    const openSeaMap = L.tileLayer("https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png", {
+      maxZoom: 18, attribution: "&copy; OpenSeaMap"
+    }).addTo(map);
+
+    const nexrad = L.tileLayer.wms("https://mesonet.agron.iastate.edu/cgi-bin/wms/nexrad/n0q.cgi", {
+      layers: "nexrad-n0q-900913", format: "image/png", transparent: true, opacity: 0.55, attribution: "IEM NEXRAD"
+    });
+
+    const nwsAlertsLayer = L.layerGroup().addTo(map);
+    const lnmPointsLayer = L.layerGroup();
+    const buoysLayer = L.layerGroup().addTo(map);
+    const aisLayer = L.layerGroup().addTo(map);
+    const missionLayer = L.layerGroup().addTo(map);
+    const ringsLayer = L.layerGroup().addTo(map);
+
     const layerControl = L.control.layers(
-      { "OpenStreetMap": osm },
-      { "OpenSeaMap Seamarks": openSeaMap },
-      { collapsed: false }
+      { "OpenStreetMap": osm, "Night / Dark": dark, "Satellite": sat },
+      {
+        "NOAA ENC Charts": noaaEnc,
+        "OpenSeaMap Seamarks": openSeaMap,
+        "NEXRAD Live Radar": nexrad,
+        "NWS Marine Alerts": nwsAlertsLayer,
+        "NDBC Live Buoys": buoysLayer,
+        "USCG Hazards & Discrepant ATONs": lnmPointsLayer,
+        "AIS Live Vessels": aisLayer,
+        "Dropped Mission Track": missionLayer
+      },
+      { collapsed: true }
     ).addTo(map);
 
-    const activeOverlays = {};
+    // --- Nautical Mile & Bearing Ruler ---
+    L.control.polylineMeasure({
+      position: "topleft",
+      unit: "nauticalmiles",
+      showBearings: true,
+      clearMeasurementsOnStop: false,
+      showClearControl: true,
+      showUnitControl: true
+    }).addTo(map);
 
-    function getColor(layerName = "") {
-      const name = layerName.toLowerCase();
-      if (name.includes("safety")) return "#dc2626";
-      if (name.includes("hazard")) return "#d97706";
-      if (name.includes("naval") || name.includes("space")) return "#7c3aed";
-      if (name.includes("autonomous")) return "#0891b2";
-      if (name.includes("construction")) return "#2563eb";
-      if (name.includes("event")) return "#16a34a";
-      return "#475569";
+    // --- Cursor DD / DDM Readout ---
+    function toDDM(deg, pos, neg) {
+      const hemi = deg >= 0 ? pos : neg;
+      const abs = Math.abs(deg);
+      const d = Math.floor(abs);
+      const m = ((abs - d) * 60).toFixed(3);
+      return `${d}° ${m}' ${hemi}`;
     }
+    map.on("mousemove", (e) => {
+      const { lat, lng } = e.latlng;
+      document.getElementById("coords").textContent =
+        `DD: ${lat.toFixed(5)}, ${lng.toFixed(5)}  |  DDM: ${toDDM(lat, "N", "S")}  ${toDDM(lng, "E", "W")}`;
+    });
 
+    // --- Helpers ---
     function escapeHtml(str) {
       return String(str).replace(/[&<>"']/g, m => ({
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
       }[m]));
     }
-
     function buildPopup(props) {
       const rows = Object.entries(props || {})
         .filter(([, v]) => v !== null && v !== undefined && String(v).trim() !== "")
         .map(([k, v]) => `<tr><td>${escapeHtml(k)}</td><td>${escapeHtml(v)}</td></tr>`)
         .join("");
-      return `<table class="popup-table">${rows || "<tr><td>No attributes</td></tr>"}</table>`;
+      return `<table class="popup-table">${rows || "<tr><td>No details</td></tr>"}</table>`;
+    }
+    function getColor(layerName = "") {
+      const n = layerName.toLowerCase();
+      if (n.includes("safety")) return "#dc2626";
+      if (n.includes("hazard")) return "#d97706";
+      if (n.includes("naval") || n.includes("space")) return "#7c3aed";
+      if (n.includes("autonomous")) return "#06b6d4";
+      if (n.includes("construction")) return "#2563eb";
+      if (n.includes("event")) return "#16a34a";
+      return "#64748b";
     }
 
-    async function loadPolygons() {
+    // --- USCG Polygons + Points/Lines ---
+    const activePolyOverlays = {};
+    let currentPolygonsGeoJSON = { type: "FeatureCollection", features: [] };
+
+    async function loadUSCG() {
       const status = document.getElementById("status");
       try {
         const res = await fetch(`./data/lnm_polygons.geojson?t=${Date.now()}`);
-        if (!res.ok) throw new Error(`HTTP ${res.status} (run the GitHub Action first)`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const geojson = await res.json();
+        currentPolygonsGeoJSON = geojson;
 
-        Object.entries(activeOverlays).forEach(([name, layer]) => {
+        Object.entries(activePolyOverlays).forEach(([k, layer]) => {
           map.removeLayer(layer);
           layerControl.removeLayer(layer);
-          delete activeOverlays[name];
+          delete activePolyOverlays[k];
         });
 
         const grouped = {};
-        for (const feat of geojson.features || []) {
-          const cat = feat.properties?.uscg_layer || "USCG Polygons";
-          (grouped[cat] ||= []).push(feat);
+        for (const f of geojson.features || []) {
+          const cat = f.properties?.uscg_layer || "USCG Polygons";
+          (grouped[cat] ||= []).push(f);
         }
 
         for (const [name, features] of Object.entries(grouped).sort()) {
           const color = getColor(name);
-          const group = L.geoJSON({ type: "FeatureCollection", features }, {
+          const grp = L.geoJSON({ type: "FeatureCollection", features }, {
             style: { color, weight: 2, fillColor: color, fillOpacity: 0.25 },
-            onEachFeature: (f, layer) => layer.bindPopup(buildPopup(f.properties))
+            onEachFeature: (f, l) => l.bindPopup(buildPopup(f.properties))
           }).addTo(map);
-
-          activeOverlays[name] = group;
-          layerControl.addOverlay(
-            group,
-            `<span style="color:${color};font-weight:bold;">&#9632;</span> ${escapeHtml(name)} (${features.length})`
-          );
+          activePolyOverlays[name] = grp;
+          layerControl.addOverlay(grp, `<span style="color:${color};">■</span> ${escapeHtml(name)} (${features.length})`);
         }
 
         const updated = geojson.metadata?.updated_utc
-          ? new Date(geojson.metadata.updated_utc).toLocaleString()
-          : "Unknown";
-        status.textContent = `Polygons: ${(geojson.features || []).length} | Updated: ${updated}`;
+          ? new Date(geojson.metadata.updated_utc).toLocaleString() : "Unknown";
+        status.textContent = `Polygons: ${(geojson.features || []).length} | Synced: ${updated}`;
       } catch (err) {
-        status.textContent = `Map waiting for data: ${err.message}`;
-        console.error(err);
+        status.textContent = `Waiting for USCG data (${err.message})`;
       }
+
+      // Optional Points & Lines
+      try {
+        const resPts = await fetch(`./data/lnm_points_lines.geojson?t=${Date.now()}`);
+        if (resPts.ok) {
+          const pts = await resPts.json();
+          lnmPointsLayer.clearLayers();
+          L.geoJSON(pts, {
+            pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+              radius: 5, fillColor: getColor(f.properties?.uscg_layer), color: "#fff", weight: 1, fillOpacity: 0.9
+            }),
+            style: f => ({ color: getColor(f.properties?.uscg_layer), weight: 2 }),
+            onEachFeature: (f, l) => l.bindPopup(buildPopup(f.properties))
+          }).addTo(lnmPointsLayer);
+        }
+      } catch (_) {}
     }
 
-    loadPolygons();
-    setInterval(loadPolygons, 15 * 60 * 1000);
+    // --- NDBC Live Buoys ---
+    async function loadBuoys() {
+      try {
+        const res = await fetch(`./data/ndbc_buoys.geojson?t=${Date.now()}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        buoysLayer.clearLayers();
+        L.geoJSON(data, {
+          pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+            radius: 5, fillColor: "#facc15", color: "#0f172a", weight: 1.5, fillOpacity: 0.9
+          }),
+          onEachFeature: (f, l) => {
+            const p = f.properties;
+            l.bindTooltip(`Buoy ${p.station}: ${p.wind_kt || ""} ${p.wave_m || ""}`.trim());
+            l.bindPopup(buildPopup(p));
+          }
+        }).addTo(buoysLayer);
+      } catch (_) {}
+    }
+
+    // --- NWS Marine Alerts & BNM Sidebar ---
+    let nwsCardsHtml = "";
+    let bnmCardsHtml = "";
+    function renderSidebar() {
+      document.getElementById("sidebar-body").innerHTML =
+        (nwsCardsHtml || "") + (bnmCardsHtml || "<p>No BNM alerts loaded yet.</p>");
+    }
+
+    async function loadNWSAlerts() {
+      try {
+        const res = await fetch("https://api.weather.gov/alerts/active?status=actual&message_type=alert");
+        if (!res.ok) return;
+        const data = await res.json();
+        nwsAlertsLayer.clearLayers();
+        const marine = (data.features || []).filter(f =>
+          /marine|gale|small craft|storm|hurricane|tsunami|rip|coastal/i.test(f.properties?.event || "")
+        );
+        L.geoJSON({ type: "FeatureCollection", features: marine.filter(f => f.geometry) }, {
+          style: { color: "#ef4444", weight: 2, dashArray: "4 4", fillColor: "#ef4444", fillOpacity: 0.12 },
+          onEachFeature: (f, l) => l.bindPopup(
+            `<strong>${escapeHtml(f.properties.event)}</strong><br/>${escapeHtml(f.properties.headline || "")}`
+          )
+        }).addTo(nwsAlertsLayer);
+
+        nwsCardsHtml = marine.slice(0, 15).map(f => `
+          <div class="alert-card nws">
+            <h4>NWS: ${escapeHtml(f.properties.event)}</h4>
+            <div class="meta">${escapeHtml(f.properties.areaDesc || "")}</div>
+            <div>${escapeHtml(f.properties.headline || "")}</div>
+          </div>
+        `).join("");
+        renderSidebar();
+      } catch (_) {}
+    }
+
+    async function loadBNM() {
+      try {
+        const res = await fetch(`./data/bnm_alerts.json?t=${Date.now()}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        bnmCardsHtml = (data.alerts || []).map(a => `
+          <div class="alert-card">
+            <h4>${escapeHtml(a.title)}</h4>
+            <div class="meta">${escapeHtml(a.sector)} · ${escapeHtml(a.pubDate)}</div>
+            <div>${escapeHtml(a.description)}</div>
+          </div>
+        `).join("");
+        renderSidebar();
+      } catch (_) {}
+    }
+
+    // --- Comms Range Rings (1, 3, 5, 10 NM) ---
+    let placingRings = false;
+    const btnRings = document.getElementById("btn-rings");
+    btnRings.onclick = () => {
+      placingRings = !placingRings;
+      btnRings.classList.toggle("active", placingRings);
+      map.getContainer().style.cursor = placingRings ? "crosshair" : "";
+    };
+    document.getElementById("btn-clear-rings").onclick = () => ringsLayer.clearLayers();
+
+    map.on("click", (e) => {
+      if (!placingRings) return;
+      placingRings = false;
+      btnRings.classList.remove("active");
+      map.getContainer().style.cursor = "";
+      ringsLayer.clearLayers();
+      L.circleMarker(e.latlng, { radius: 5, color: "#38bdf8", fillOpacity: 1 }).addTo(ringsLayer);
+      [1, 3, 5, 10].forEach(nm => {
+        L.circle(e.latlng, {
+          radius: nm * 1852, color: "#38bdf8", weight: 1.5, dashArray: "6 6", fill: false
+        }).bindTooltip(`${nm} NM`).addTo(ringsLayer);
+      });
+    });
+
+    // --- Drag-and-Drop Mission Intersection Checker ---
+    const dropOverlay = document.getElementById("drop-overlay");
+    window.addEventListener("dragover", e => { e.preventDefault(); dropOverlay.style.display = "flex"; });
+    window.addEventListener("dragleave", e => { if (e.relatedTarget === null) dropOverlay.style.display = "none"; });
+    window.addEventListener("drop", async (e) => {
+      e.preventDefault();
+      dropOverlay.style.display = "none";
+      const file = e.dataTransfer.files[0];
+      if (!file) return;
+      const text = await file.text();
+      missionLayer.clearLayers();
+
+      let layer;
+      const ext = file.name.split(".").pop().toLowerCase();
+      if (ext === "gpx") layer = omnivore.gpx.parse(text);
+      else if (ext === "kml") layer = omnivore.kml.parse(text);
+      else layer = L.geoJSON(JSON.parse(text));
+
+      layer.setStyle?.({ color: "#22c55e", weight: 3 });
+      layer.addTo(missionLayer);
+      if (layer.getBounds?.().isValid()) map.fitBounds(layer.getBounds(), { padding: [30, 30] });
+
+      // Turf.js intersection check against active USCG polygons
+      const missionGJ = layer.toGeoJSON();
+      const hits = [];
+      for (const mFeat of missionGJ.features || [missionGJ]) {
+        for (const pFeat of currentPolygonsGeoJSON.features || []) {
+          try {
+            if (turf.booleanIntersects(mFeat, pFeat)) {
+              hits.push(pFeat.properties?.uscg_layer || "USCG Zone");
+            }
+          } catch (_) {}
+        }
+      }
+      const banner = document.getElementById("mission-banner");
+      banner.style.display = "block";
+      if (hits.length) {
+        banner.classList.add("warn");
+        banner.innerHTML = `<strong>⚠ Hazard Intersection (${hits.length}):</strong> ${escapeHtml([...new Set(hits)].join(", "))}`;
+      } else {
+        banner.classList.remove("warn");
+        banner.innerHTML = `<strong>✓ Mission Clear:</strong> ${escapeHtml(file.name)} does not intersect active USCG polygons.`;
+      }
+    });
+
+    // --- Optional Live AIS (AISStream.io WebSocket) ---
+    let aisSocket = null;
+    const aisMarkers = {};
+    const btnAis = document.getElementById("btn-ais");
+    btnAis.onclick = () => {
+      if (aisSocket) {
+        aisSocket.close();
+        aisSocket = null;
+        aisLayer.clearLayers();
+        btnAis.textContent = "AIS: Off";
+        btnAis.classList.remove("active");
+        return;
+      }
+      let key = localStorage.getItem("aisstream_api_key");
+      if (!key) {
+        key = prompt("Enter your free AISStream.io API key (stored locally in your browser):");
+        if (!key) return;
+        localStorage.setItem("aisstream_api_key", key.trim());
+      }
+      const b = map.getBounds();
+      aisSocket = new WebSocket("wss://stream.aisstream.io/v0/stream");
+      aisSocket.onopen = () => {
+        btnAis.textContent = "AIS: Live";
+        btnAis.classList.add("active");
+        aisSocket.send(JSON.stringify({
+          APIKey: key,
+          BoundingBoxes: [[[b.getSouth(), b.getWest()], [b.getNorth(), b.getEast()]]]
+        }));
+      };
+      aisSocket.onmessage = (ev) => {
+        const msg = JSON.parse(ev.data);
+        const pos = msg.Message?.PositionReport;
+        if (!pos) return;
+        const mmsi = msg.MetaData?.MMSI;
+        const name = (msg.MetaData?.ShipName || mmsi || "Vessel").trim();
+        const ll = [pos.Latitude, pos.Longitude];
+        if (!aisMarkers[mmsi]) {
+          aisMarkers[mmsi] = L.circleMarker(ll, {
+            radius: 4, fillColor: "#38bdf8", color: "#fff", weight: 1, fillOpacity: 0.9
+          }).addTo(aisLayer);
+        } else {
+          aisMarkers[mmsi].setLatLng(ll);
+        }
+        aisMarkers[mmsi].bindPopup(`<strong>${escapeHtml(name)}</strong><br/>MMSI: ${mmsi}<br/>SOG: ${pos.Sog} kt | COG: ${pos.Cog}°`);
+      };
+      aisSocket.onerror = () => { btnAis.textContent = "AIS: Error"; };
+    };
+
+    // --- Sidebar Controls ---
+    const sidebar = document.getElementById("sidebar");
+    document.getElementById("btn-sidebar").onclick = () => sidebar.classList.toggle("open");
+    document.getElementById("btn-close-sidebar").onclick = () => sidebar.classList.remove("open");
+
+    // --- Initial Load & Auto-Refresh ---
+    function refreshAll() {
+      loadUSCG();
+      loadBuoys();
+      loadNWSAlerts();
+      loadBNM();
+    }
+    refreshAll();
+    setInterval(refreshAll, 15 * 60 * 1000);
   </script>
 </body>
 </html>
