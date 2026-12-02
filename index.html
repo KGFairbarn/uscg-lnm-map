@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USCG LNM Polygon Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    html, body, #map { height: 100%; margin: 0; font-family: system-ui, sans-serif; }
+    #status {
+      position: absolute; bottom: 12px; left: 12px; z-index: 1000;
+      background: rgba(255, 255, 255, 0.92); padding: 6px 10px;
+      border-radius: 4px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); font-size: 13px;
+    }
+    .popup-table { border-collapse: collapse; font-size: 12px; max-width: 300px; }
+    .popup-table td { padding: 2px 6px 2px 0; vertical-align: top; }
+    .popup-table td:first-child { font-weight: 600; color: #334155; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="status">Loading USCG polygons...</div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const DEFAULT_CENTER = [36.0, -82.0]; // [lat, lon]
+    const DEFAULT_ZOOM = 5;
+
+    const map = L.map("map").setView(DEFAULT_CENTER, DEFAULT_ZOOM);
+
+    const osm = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19,
+      attribution: "&copy; OpenStreetMap contributors"
+    }).addTo(map);
+
+    const openSeaMap = L.tileLayer("https://tiles.openseamap.org/seamark/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: "&copy; OpenSeaMap"
+    });
+
+    const layerControl = L.control.layers(
+      { "OpenStreetMap": osm },
+      { "OpenSeaMap Seamarks": openSeaMap },
+      { collapsed: false }
+    ).addTo(map);
+
+    const activeOverlays = {};
+
+    function getColor(layerName = "") {
+      const name = layerName.toLowerCase();
+      if (name.includes("safety")) return "#dc2626";
+      if (name.includes("hazard")) return "#d97706";
+      if (name.includes("naval") || name.includes("space")) return "#7c3aed";
+      if (name.includes("autonomous")) return "#0891b2";
+      if (name.includes("construction")) return "#2563eb";
+      if (name.includes("event")) return "#16a34a";
+      return "#475569";
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    function buildPopup(props) {
+      const rows = Object.entries(props || {})
+        .filter(([, v]) => v !== null && v !== undefined && String(v).trim() !== "")
+        .map(([k, v]) => `<tr><td>${escapeHtml(k)}</td><td>${escapeHtml(v)}</td></tr>`)
+        .join("");
+      return `<table class="popup-table">${rows || "<tr><td>No attributes</td></tr>"}</table>`;
+    }
+
+    async function loadPolygons() {
+      const status = document.getElementById("status");
+      try {
+        const res = await fetch(`./data/lnm_polygons.geojson?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status} (run the GitHub Action first)`);
+        const geojson = await res.json();
+
+        Object.entries(activeOverlays).forEach(([name, layer]) => {
+          map.removeLayer(layer);
+          layerControl.removeLayer(layer);
+          delete activeOverlays[name];
+        });
+
+        const grouped = {};
+        for (const feat of geojson.features || []) {
+          const cat = feat.properties?.uscg_layer || "USCG Polygons";
+          (grouped[cat] ||= []).push(feat);
+        }
+
+        for (const [name, features] of Object.entries(grouped).sort()) {
+          const color = getColor(name);
+          const group = L.geoJSON({ type: "FeatureCollection", features }, {
+            style: { color, weight: 2, fillColor: color, fillOpacity: 0.25 },
+            onEachFeature: (f, layer) => layer.bindPopup(buildPopup(f.properties))
+          }).addTo(map);
+
+          activeOverlays[name] = group;
+          layerControl.addOverlay(
+            group,
+            `<span style="color:${color};font-weight:bold;">&#9632;</span> ${escapeHtml(name)} (${features.length})`
+          );
+        }
+
+        const updated = geojson.metadata?.updated_utc
+          ? new Date(geojson.metadata.updated_utc).toLocaleString()
+          : "Unknown";
+        status.textContent = `Polygons: ${(geojson.features || []).length} | Updated: ${updated}`;
+      } catch (err) {
+        status.textContent = `Map waiting for data: ${err.message}`;
+        console.error(err);
+      }
+    }
+
+    loadPolygons();
+    setInterval(loadPolygons, 15 * 60 * 1000);
+  </script>
+</body>
+</html>
