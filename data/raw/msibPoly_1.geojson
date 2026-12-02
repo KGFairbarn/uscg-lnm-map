@@ -1,0 +1,2869 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.77757999999994,
+              29.379020000000025
+            ],
+            [
+              -94.78524999999996,
+              29.372910000000047
+            ],
+            [
+              -94.78721999999999,
+              29.371710000000064
+            ],
+            [
+              -94.78621999999996,
+              29.36877000000004
+            ],
+            [
+              -94.78457999999995,
+              29.37104000000005
+            ],
+            [
+              -94.77638999999994,
+              29.378070000000037
+            ],
+            [
+              -94.77757999999994,
+              29.379020000000025
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 22114,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1750809600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.77758,29.37902],[-94.78525,29.37291],[-94.78722,29.37171],[-94.78622,29.36877],[-94.78458,29.37104],[-94.77639,29.37807],[-94.77758,29.37902]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1750871919000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Bolivar Peninsula - GIWW - VTS Bolivar Directive --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no meeting or overtaking between Bolivar Peninsula Virtual Aid 22 (Bolivar Peninsula 22 V-AIS, LLNR-35947) and Bolivar Peninsula Light 14 (LLNR-35915). The VTS recommends mariners confirm their position in the GIWW with their Electronic Chart Display and Information Systems (ECDIS).  Bolivar Aids to Navigation are set in shoal water.  The VTS recommends confirming Bolivar Peninsula Virtual Aids to Navigation 19A (Bolivar Peninsula 19A V-AIS, LLNR-35942) and 22 (LLNR-35947) prior to making the turn to/from Bolivar and/or into the Alternate Inbound Channel.",
+        "END_DATE": 2082758399000,
+        "ESRI_OID": 22114,
+        "MODIFIED_DATE": 1750872658000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:galbay:bolpen",
+        "MSI_GROUP": "General",
+        "MSI_UID": 22114,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Galveston Bay - Bolivar Peninsula/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Bolivar Peninsula",
+        "WTRW_UID": 100116384812,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.02708999999999,
+              29.730990000000077
+            ],
+            [
+              -95.02961999999997,
+              29.728230000000053
+            ],
+            [
+              -95.02648999999997,
+              29.72685000000007
+            ],
+            [
+              -95.02343999999994,
+              29.723670000000027
+            ],
+            [
+              -95.02227999999997,
+              29.72195000000005
+            ],
+            [
+              -95.02219999999994,
+              29.70963000000006
+            ],
+            [
+              -95.02114999999998,
+              29.70682000000005
+            ],
+            [
+              -95.02019999999999,
+              29.703630000000032
+            ],
+            [
+              -95.01637999999997,
+              29.701230000000066
+            ],
+            [
+              -95.01214999999996,
+              29.700200000000052
+            ],
+            [
+              -95.00526999999994,
+              29.699420000000032
+            ],
+            [
+              -95.00026999999994,
+              29.698020000000042
+            ],
+            [
+              -94.99719999999996,
+              29.696210000000065
+            ],
+            [
+              -94.99242999999996,
+              29.69247000000007
+            ],
+            [
+              -94.98700999999994,
+              29.688120000000026
+            ],
+            [
+              -94.98599999999999,
+              29.68635000000006
+            ],
+            [
+              -94.98328999999995,
+              29.68264000000005
+            ],
+            [
+              -94.98258999999996,
+              29.681730000000073
+            ],
+            [
+              -94.98028999999997,
+              29.676810000000046
+            ],
+            [
+              -94.97775999999999,
+              29.677000000000078
+            ],
+            [
+              -94.98045999999994,
+              29.684380000000033
+            ],
+            [
+              -94.98346999999995,
+              29.68807000000004
+            ],
+            [
+              -94.99367999999998,
+              29.696800000000053
+            ],
+            [
+              -94.99946999999997,
+              29.70008000000007
+            ],
+            [
+              -95.00384999999994,
+              29.701490000000035
+            ],
+            [
+              -95.01109999999994,
+              29.702350000000024
+            ],
+            [
+              -95.01393999999999,
+              29.70321000000007
+            ],
+            [
+              -95.01629999999994,
+              29.704770000000053
+            ],
+            [
+              -95.01817999999997,
+              29.70709000000005
+            ],
+            [
+              -95.01908999999995,
+              29.70876000000004
+            ],
+            [
+              -95.01942999999994,
+              29.710330000000056
+            ],
+            [
+              -95.01950999999997,
+              29.719940000000065
+            ],
+            [
+              -95.01968999999997,
+              29.721990000000062
+            ],
+            [
+              -95.02036999999996,
+              29.72371000000004
+            ],
+            [
+              -95.02152999999998,
+              29.725610000000074
+            ],
+            [
+              -95.02543999999995,
+              29.729870000000062
+            ],
+            [
+              -95.02708999999999,
+              29.730990000000077
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 27034,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1756339200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.02709,29.73099],[-95.02962,29.72823],[-95.02649,29.72685],[-95.02344,29.72367],[-95.02228,29.72195],[-95.0222,29.70963],[-95.02115,29.70682],[-95.0202,29.70363],[-95.01638,29.70123],[-95.01215,29.7002],[-95.00527,29.69942],[-95.00027,29.69802],[-94.9972,29.69621],[-94.99243,29.69247],[-94.98701,29.68812],[-94.986,29.68635],[-94.98329,29.68264],[-94.98259,29.68173],[-94.98029,29.67681],[-94.97776,29.677],[-94.98046,29.68438],[-94.98347,29.68807],[-94.99368,29.6968],[-94.99947,29.70008],[-95.00385,29.70149],[-95.0111,29.70235],[-95.01394,29.70321],[-95.0163,29.70477],[-95.01818,29.70709],[-95.01909,29.70876],[-95.01943,29.71033],[-95.01951,29.71994],[-95.01969,29.72199],[-95.02037,29.72371],[-95.02153,29.72561],[-95.02544,29.72987],[-95.02709,29.73099]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1756391160000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Houston Ship Channel - Morgans Point - VTS USI Canal/San Jacinto Bay Channel Directive --- The USI Canal/San Jacinto Bay Channel has become increasingly trafficked over the last 2 years.  For various reasons, many tows attempt to reconfigure between Morgans Point and Exxon to go into or come out of the USI Canal.  This practice has resulted in several near miss situations between Morgans Point and the Exxon Terminal in the Houston Ship Channel.  In order to fulfill the VTS mission of reducing risk of collision, allision, damage, pollution, and injury, the following Directive is in effect and will be written as policy in documentation updates to the U.S. Coast Guard VTS Houston-Galveston User Guide: \u2022 Vessel Traffic Service Houston-Galveston Directs no barge work in the Houston Ship Channel between Morgans Point and Exxon for purposes of going into/out of the USI Canal. \u2022 ",
+        "END_DATE": 2082758399000,
+        "ESRI_OID": 27034,
+        "MODIFIED_DATE": 1756398024000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 27034,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100117414264,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -85.83876999999995,
+              24.65330000000006
+            ],
+            [
+              -83.90578999999997,
+              29.350270000000023
+            ],
+            [
+              -83.91228999999998,
+              30.30803000000003
+            ],
+            [
+              -84.57308999999998,
+              30.403350000000046
+            ],
+            [
+              -84.57251999999994,
+              30.722540000000038
+            ],
+            [
+              -83.72809999999998,
+              31.907230000000027
+            ],
+            [
+              -83.86010999999996,
+              32.38245000000006
+            ],
+            [
+              -85.02223999999995,
+              32.981100000000026
+            ],
+            [
+              -85.43489999999997,
+              34.66343000000006
+            ],
+            [
+              -86.25517999999994,
+              34.30780000000004
+            ],
+            [
+              -88.13701999999995,
+              34.474050000000034
+            ],
+            [
+              -88.56853999999998,
+              34.61811000000006
+            ],
+            [
+              -88.78859999999997,
+              35.147460000000024
+            ],
+            [
+              -90.25727999999998,
+              34.89570000000003
+            ],
+            [
+              -90.83132999999998,
+              34.035060000000044
+            ],
+            [
+              -90.94803999999993,
+              33.26222000000007
+            ],
+            [
+              -90.14380999999997,
+              33.08283000000006
+            ],
+            [
+              -90.86748999999998,
+              32.41316000000006
+            ],
+            [
+              -90.91131999999999,
+              31.762870000000078
+            ],
+            [
+              -91.32119999999998,
+              31.665230000000065
+            ],
+            [
+              -91.22725999999994,
+              30.945750000000032
+            ],
+            [
+              -89.97107999999997,
+              30.850720000000024
+            ],
+            [
+              -89.75409999999994,
+              30.125000000000057
+            ],
+            [
+              -89.28137999999996,
+              30.023540000000025
+            ],
+            [
+              -88.17263999999994,
+              28.910480000000064
+            ],
+            [
+              -88.13760999999994,
+              25.68966000000006
+            ],
+            [
+              -86.45902999999998,
+              26.301390000000026
+            ],
+            [
+              -86.71126999999996,
+              25.153130000000033
+            ],
+            [
+              -85.83876999999995,
+              24.65330000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 37972,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1753401600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-85.83877,24.6533],[-83.90579,29.35027],[-83.91229,30.30803],[-84.57309,30.40335],[-84.57252,30.72254],[-83.7281,31.90723],[-83.86011,32.38245],[-85.02224,32.9811],[-85.4349,34.66343],[-86.25518,34.3078],[-88.13702,34.47405],[-88.56854,34.61811],[-88.7886,35.14746],[-90.25728,34.8957],[-90.83133,34.03506],[-90.94804,33.26222],[-90.14381,33.08283],[-90.86749,32.41316],[-90.91132,31.76287],[-91.3212,31.66523],[-91.22726,30.94575],[-89.97108,30.85072],[-89.7541,30.125],[-89.28138,30.02354],[-88.17264,28.91048],[-88.13761,25.68966],[-86.45903,26.30139],[-86.71127,25.15313],[-85.83877,24.6533]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1772198454000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "--- Marine Safety Alert 02-24 - Inspections and Compliance Directorate --- DANGEROUS BYCATCH FROM DISCARDED MUNITIONS REMAINS A PRESENT DAY HAZARD --- This Safety Alert is being issued to raise awareness of lurking hazards caused by discarded munitions, which often contain active explosives or chemical agents. Although the practice of dumping munitions into the sea ceased in 1970, a significant amount remains hidden in coastal waters, posing a safety hazard to commercial fisherman, dredge operators, and others who trawl and work the ocean floor. \nRecently, a deckhand on a clamming vessel was severely burned when a canister was dredged up and brought onboard with clams and other debris. The canister likely contained mustard gas or another blistering agent, but did not display any obvious visual, audible, or odor indicators of discharging content. A member of the crew discovered the canister and threw it back overboard. Several hours later he developed a severe rash that required professional medical treatment. \nMustard gas is a chemical weapon developed during World War I. Millions of pounds of this product, other chemical weapons, bombs, torpedoes, artillery shells, and munitions were routinely disposed of and remain in U.S. coastal waters. Although many munition dump areas are well marked on navigation charts, numerous areas where munitions were discarded remain unmarked. There is also evidence suggesting that munitions were frequently \u201cshort dumped,\u201d meaning dumped outside of the designated areas by contractors hired to take them to the intended locations. \nThe Coast Guard previously issued Safety Alert 11-16 and Safety Alert 6-10 on this same topic and continues to strongly recommend that persons involved in the fishing and dredging industries: \nReview their navigational charts to ensure the areas in which they are trawling or dredging are not near labeled \u201cExplosives Dumping Areas.\u201d Such areas must be given wide berth and seafarers should recognize that surface bottoms change and that objects can move significant distances from their original disposal areas. \nReview and follow recommendations from the Maritime Industry 3Rs Explosive Safety Guide. \nCarefully record the position of any munitions encountered and returned to the sea. \nImmediately report discovery to the National Response Center, at (800) 424-8802 to ensure a proper response and potential recovery. Alternatively, the local U.S. Coast Guard unit may be notified via VHF-FM Channel 16.  This Safety Alert is provided for informational purposes only and does not relieve any domestic or international safety, operational, or material requirement. Developed by the Office of Commercial Vessel Compliance (CG-CVC) and distributed by the Office of Investigations and Casualty Analysis (CG-INV). Questions may be submitted to HQS-SMB-CGINV@uscg.mil.",
+        "END_DATE": 1861919999000,
+        "ESRI_OID": 37972,
+        "MODIFIED_DATE": 1794950379000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 37972,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Mobile MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.06863999999996,
+              30.670930000000055
+            ],
+            [
+              -88.14004999999997,
+              30.372810000000072
+            ],
+            [
+              -88.29934999999995,
+              30.377550000000042
+            ],
+            [
+              -88.50809999999996,
+              30.38703000000004
+            ],
+            [
+              -88.78824999999995,
+              30.458080000000052
+            ],
+            [
+              -89.42819999999995,
+              30.35800000000006
+            ],
+            [
+              -89.53059999999994,
+              30.192180000000064
+            ],
+            [
+              -89.52990999999997,
+              30.155380000000036
+            ],
+            [
+              -89.18383999999998,
+              30.16429000000005
+            ],
+            [
+              -88.82437999999996,
+              29.79735000000005
+            ],
+            [
+              -88.00315999999998,
+              28.970840000000067
+            ],
+            [
+              -87.92856999999998,
+              25.901650000000075
+            ],
+            [
+              -86.52463999999998,
+              26.524320000000046
+            ],
+            [
+              -86.15573999999998,
+              26.28173000000004
+            ],
+            [
+              -84.07570999999996,
+              29.38626000000005
+            ],
+            [
+              -84.07605999999998,
+              30.102460000000065
+            ],
+            [
+              -84.20282999999995,
+              30.13512000000003
+            ],
+            [
+              -84.26942999999994,
+              30.113140000000044
+            ],
+            [
+              -84.34633999999994,
+              30.07988000000006
+            ],
+            [
+              -84.54477999999995,
+              30.012260000000026
+            ],
+            [
+              -85.25751999999994,
+              29.72765000000004
+            ],
+            [
+              -85.63241999999997,
+              30.245070000000055
+            ],
+            [
+              -86.38498999999996,
+              30.566340000000025
+            ],
+            [
+              -87.12656999999996,
+              30.549780000000055
+            ],
+            [
+              -87.76651999999996,
+              30.225790000000075
+            ],
+            [
+              -87.91482999999994,
+              30.64730000000003
+            ],
+            [
+              -88.06863999999996,
+              30.670930000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 38353,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1753401600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.06864,30.67093],[-88.14005,30.37281],[-88.29935,30.37755],[-88.5081,30.38703],[-88.78825,30.45808],[-89.4282,30.358],[-89.5306,30.19218],[-89.52991,30.15538],[-89.18384,30.16429],[-88.82438,29.79735],[-88.00316,28.97084],[-87.92857,25.90165],[-86.52464,26.52432],[-86.15574,26.28173],[-84.07571,29.38626],[-84.07606,30.10246],[-84.20283,30.13512],[-84.26943,30.11314],[-84.34634,30.07988],[-84.54478,30.01226],[-85.25752,29.72765],[-85.63242,30.24507],[-86.38499,30.56634],[-87.12657,30.54978],[-87.76652,30.22579],[-87.91483,30.6473],[-88.06864,30.67093]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1772631258000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "--- Marine Safety Alert 02-24 - Inspections and Compliance Directorate --- DANGEROUS BYCATCH FROM DISCARDED MUNITIONS REMAINS A PRESENT DAY HAZARD --- This Safety Alert is being issued to raise awareness of lurking hazards caused by discarded munitions, which often contain active explosives or chemical agents. Although the practice of dumping munitions into the sea ceased in 1970, a significant amount remains hidden in coastal waters, posing a safety hazard to commercial fisherman, dredge operators, and others who trawl and work the ocean floor. \nRecently, a deckhand on a clamming vessel was severely burned when a canister was dredged up and brought onboard with clams and other debris. The canister likely contained mustard gas or another blistering agent, but did not display any obvious visual, audible, or odor indicators of discharging content. A member of the crew discovered the canister and threw it back overboard. Several hours later he developed a severe rash that required professional medical treatment. \nMustard gas is a chemical weapon developed during World War I. Millions of pounds of this product, other chemical weapons, bombs, torpedoes, artillery shells, and munitions were routinely disposed of and remain in U.S. coastal waters. Although many munition dump areas are well marked on navigation charts, numerous areas where munitions were discarded remain unmarked. There is also evidence suggesting that munitions were frequently \u201cshort dumped,\u201d meaning dumped outside of the designated areas by contractors hired to take them to the intended locations. \nThe Coast Guard previously issued Safety Alert 11-16 and Safety Alert 6-10 on this same topic and continues to strongly recommend that persons involved in the fishing and dredging industries: \nReview their navigational charts to ensure the areas in which they are trawling or dredging are not near labeled \u201cExplosives Dumping Areas.\u201d Such areas must be given wide berth and seafarers should recognize that surface bottoms change and that objects can move significant distances from their original disposal areas. \nReview and follow recommendations from the Maritime Industry 3Rs Explosive Safety Guide. \nCarefully record the position of any munitions encountered and returned to the sea. \nImmediately report discovery to the National Response Center, at (800) 424-8802 to ensure a proper response and potential recovery. Alternatively, the local U.S. Coast Guard unit may be notified via VHF-FM Channel 16.  This Safety Alert is provided for informational purposes only and does not relieve any domestic or international safety, operational, or material requirement. Developed by the Office of Commercial Vessel Compliance (CG-CVC) and distributed by the Office of Investigations and Casualty Analysis (CG-INV). Questions may be submitted to HQS-SMB-CGINV@uscg.mil.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 38353,
+        "MODIFIED_DATE": 1794950355000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 38353,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116384629,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.68642999999997,
+              28.726210000000037
+            ],
+            [
+              -80.67999999999995,
+              28.718300000000056
+            ],
+            [
+              -80.66814999999997,
+              28.704230000000052
+            ],
+            [
+              -80.65827999999993,
+              28.690900000000056
+            ],
+            [
+              -80.64479999999998,
+              28.67366000000004
+            ],
+            [
+              -80.63141999999993,
+              28.655210000000068
+            ],
+            [
+              -80.61879999999996,
+              28.636900000000026
+            ],
+            [
+              -80.60291999999998,
+              28.618370000000027
+            ],
+            [
+              -80.58446999999995,
+              28.597950000000026
+            ],
+            [
+              -80.57707999999997,
+              28.58800000000008
+            ],
+            [
+              -80.57373999999999,
+              28.579480000000046
+            ],
+            [
+              -80.56995999999998,
+              28.56976000000003
+            ],
+            [
+              -80.56858999999997,
+              28.56260000000003
+            ],
+            [
+              -80.56755999999996,
+              28.551820000000077
+            ],
+            [
+              -80.56532999999996,
+              28.542470000000037
+            ],
+            [
+              -80.56283999999994,
+              28.533570000000054
+            ],
+            [
+              -80.55828999999994,
+              28.522790000000043
+            ],
+            [
+              -80.55828999999994,
+              28.521880000000067
+            ],
+            [
+              -80.55270999999993,
+              28.50967000000003
+            ],
+            [
+              -80.55098999999996,
+              28.506350000000054
+            ],
+            [
+              -80.54944999999998,
+              28.504390000000058
+            ],
+            [
+              -80.54180999999994,
+              28.48953000000006
+            ],
+            [
+              -80.53725999999995,
+              28.479640000000074
+            ],
+            [
+              -80.52961999999997,
+              28.466440000000034
+            ],
+            [
+              -80.52849999999995,
+              28.465990000000033
+            ],
+            [
+              -80.52575999999993,
+              28.45972000000006
+            ],
+            [
+              -80.52558999999997,
+              28.457760000000064
+            ],
+            [
+              -80.52540999999997,
+              28.453460000000064
+            ],
+            [
+              -80.52661999999998,
+              28.450370000000078
+            ],
+            [
+              -80.52901999999995,
+              28.449080000000038
+            ],
+            [
+              -80.53630999999996,
+              28.44735000000003
+            ],
+            [
+              -80.53759999999994,
+              28.447880000000055
+            ],
+            [
+              -80.54051999999996,
+              28.447200000000066
+            ],
+            [
+              -80.56223999999997,
+              28.43784000000005
+            ],
+            [
+              -80.56858999999997,
+              28.433610000000044
+            ],
+            [
+              -80.57665999999995,
+              28.42554000000007
+            ],
+            [
+              -80.58274999999998,
+              28.416780000000074
+            ],
+            [
+              -80.58523999999994,
+              28.411950000000047
+            ],
+            [
+              -80.55725999999999,
+              28.40334000000007
+            ],
+            [
+              -80.54978999999997,
+              28.414670000000058
+            ],
+            [
+              -80.54755999999998,
+              28.41587000000004
+            ],
+            [
+              -80.54068999999998,
+              28.41919000000007
+            ],
+            [
+              -80.53081999999995,
+              28.42267000000004
+            ],
+            [
+              -80.52214999999995,
+              28.424550000000067
+            ],
+            [
+              -80.51485999999994,
+              28.426820000000077
+            ],
+            [
+              -80.51167999999996,
+              28.428250000000048
+            ],
+            [
+              -80.50729999999999,
+              28.431050000000027
+            ],
+            [
+              -80.50403999999997,
+              28.434740000000033
+            ],
+            [
+              -80.50120999999996,
+              28.438140000000033
+            ],
+            [
+              -80.49828999999994,
+              28.443730000000073
+            ],
+            [
+              -80.49674999999996,
+              28.449690000000032
+            ],
+            [
+              -80.49648999999994,
+              28.45595000000003
+            ],
+            [
+              -80.49717999999996,
+              28.462210000000027
+            ],
+            [
+              -80.49845999999997,
+              28.468020000000024
+            ],
+            [
+              -80.50232999999997,
+              28.475640000000055
+            ],
+            [
+              -80.51262999999994,
+              28.493900000000053
+            ],
+            [
+              -80.51914999999997,
+              28.506950000000074
+            ],
+            [
+              -80.52798999999999,
+              28.522410000000036
+            ],
+            [
+              -80.53244999999998,
+              28.53335000000004
+            ],
+            [
+              -80.53691999999995,
+              28.549930000000074
+            ],
+            [
+              -80.54274999999996,
+              28.578880000000026
+            ],
+            [
+              -80.54952999999995,
+              28.59591000000006
+            ],
+            [
+              -80.55330999999995,
+              28.60239000000007
+            ],
+            [
+              -80.56068999999997,
+              28.612040000000036
+            ],
+            [
+              -80.57527999999996,
+              28.628390000000024
+            ],
+            [
+              -80.59192999999993,
+              28.646540000000073
+            ],
+            [
+              -80.60437999999994,
+              28.66417000000007
+            ],
+            [
+              -80.62222999999994,
+              28.68947000000003
+            ],
+            [
+              -80.65192999999994,
+              28.72598000000005
+            ],
+            [
+              -80.68642999999997,
+              28.726210000000037
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 40014,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1774483200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.68643,28.72621],[-80.68,28.7183],[-80.66815,28.70423],[-80.65828,28.6909],[-80.6448,28.67366],[-80.63142,28.65521],[-80.6188,28.6369],[-80.60292,28.61837],[-80.58447,28.59795],[-80.57708,28.588],[-80.57374,28.57948],[-80.56996,28.56976],[-80.56859,28.5626],[-80.56756,28.55182],[-80.56533,28.54247],[-80.56284,28.53357],[-80.55829,28.52279],[-80.55829,28.52188],[-80.55271,28.50967],[-80.55099,28.50635],[-80.54945,28.50439],[-80.54181,28.48953],[-80.53726,28.47964],[-80.52962,28.46644],[-80.5285,28.46599],[-80.52576,28.45972],[-80.52559,28.45776],[-80.52541,28.45346],[-80.52662,28.45037],[-80.52902,28.44908],[-80.53631,28.44735],[-80.5376,28.44788],[-80.54052,28.4472],[-80.56224,28.43784],[-80.56859,28.43361],[-80.57666,28.42554],[-80.58275,28.41678],[-80.58524,28.41195],[-80.55726,28.40334],[-80.54979,28.41467],[-80.54756,28.41587],[-80.54069,28.41919],[-80.53082,28.42267],[-80.52215,28.42455],[-80.51486,28.42682],[-80.51168,28.42825],[-80.5073,28.43105],[-80.50404,28.43474],[-80.50121,28.43814],[-80.49829,28.44373],[-80.49675,28.44969],[-80.49649,28.45595],[-80.49718,28.46221],[-80.49846,28.46802],[-80.50233,28.47564],[-80.51263,28.4939],[-80.51915,28.50695],[-80.52799,28.52241],[-80.53245,28.53335],[-80.53692,28.54993],[-80.54275,28.57888],[-80.54953,28.59591],[-80.55331,28.60239],[-80.56069,28.61204],[-80.57528,28.62839],[-80.59193,28.64654],[-80.60438,28.66417],[-80.62223,28.68947],[-80.65193,28.72598],[-80.68643,28.72621]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1774534008000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/MSIB\n\n400014\n\nThe U.S. Space Force and Kennedy Space Center may choose to enforce a restricted area as specified in 33 CFR 334.525 and 33 CFR 334.595. Primarily beginning 2 hours prior to the scheduled launch window of any rocket launches. The restricted area would remain in effect until suspended by Space Launch Delta 45.",
+        "END_DATE": 1830297599000,
+        "ESRI_OID": 40014,
+        "MODIFIED_DATE": 1774534049000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea:secjacsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 40014,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384317,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -87.29419999999999,
+              30.344750000000033
+            ],
+            [
+              -87.29866999999996,
+              30.34316000000007
+            ],
+            [
+              -87.30288999999999,
+              30.34149000000008
+            ],
+            [
+              -87.30756999999994,
+              30.33833000000004
+            ],
+            [
+              -87.31066999999996,
+              30.33516000000003
+            ],
+            [
+              -87.31181999999995,
+              30.331210000000056
+            ],
+            [
+              -87.31199999999995,
+              30.32600000000008
+            ],
+            [
+              -87.30999999999995,
+              30.32000000000005
+            ],
+            [
+              -87.32499999999999,
+              30.313000000000045
+            ],
+            [
+              -87.44299999999998,
+              30.28200000000004
+            ],
+            [
+              -87.43599999999998,
+              30.266000000000076
+            ],
+            [
+              -87.47599999999994,
+              30.250000000000057
+            ],
+            [
+              -87.46699999999998,
+              30.23500000000007
+            ],
+            [
+              -87.44999999999999,
+              30.215000000000032
+            ],
+            [
+              -87.50099999999998,
+              30.177000000000078
+            ],
+            [
+              -87.48599999999999,
+              30.164000000000044
+            ],
+            [
+              -87.48199999999997,
+              30.161000000000058
+            ],
+            [
+              -87.47799999999995,
+              30.15700000000004
+            ],
+            [
+              -87.47499999999997,
+              30.15500000000003
+            ],
+            [
+              -87.46899999999994,
+              30.151000000000067
+            ],
+            [
+              -87.46099999999996,
+              30.14500000000004
+            ],
+            [
+              -87.45399999999995,
+              30.140000000000043
+            ],
+            [
+              -87.44299999999998,
+              30.13400000000007
+            ],
+            [
+              -87.43399999999997,
+              30.129000000000076
+            ],
+            [
+              -87.41899999999998,
+              30.12200000000007
+            ],
+            [
+              -87.40799999999996,
+              30.117000000000075
+            ],
+            [
+              -87.39499999999998,
+              30.113000000000056
+            ],
+            [
+              -87.35799999999995,
+              30.102000000000032
+            ],
+            [
+              -87.34199999999998,
+              30.099000000000046
+            ],
+            [
+              -87.32799999999997,
+              30.097000000000037
+            ],
+            [
+              -87.31499999999994,
+              30.09600000000006
+            ],
+            [
+              -87.28199999999998,
+              30.095000000000027
+            ],
+            [
+              -87.25499999999994,
+              30.097000000000037
+            ],
+            [
+              -87.25099999999998,
+              30.097000000000037
+            ],
+            [
+              -87.24999999999994,
+              30.097000000000037
+            ],
+            [
+              -87.24899999999997,
+              30.097000000000037
+            ],
+            [
+              -87.25999999999999,
+              30.152000000000044
+            ],
+            [
+              -87.25199999999995,
+              30.153000000000077
+            ],
+            [
+              -87.23899999999998,
+              30.156000000000063
+            ],
+            [
+              -87.22199999999998,
+              30.161000000000058
+            ],
+            [
+              -87.20799999999997,
+              30.166000000000054
+            ],
+            [
+              -87.21199999999999,
+              30.174000000000035
+            ],
+            [
+              -87.20299999999997,
+              30.176000000000045
+            ],
+            [
+              -87.17999999999995,
+              30.18500000000006
+            ],
+            [
+              -87.15199999999999,
+              30.202000000000055
+            ],
+            [
+              -87.14999999999998,
+              30.20300000000003
+            ],
+            [
+              -87.16599999999994,
+              30.21900000000005
+            ],
+            [
+              -87.15899999999993,
+              30.224000000000046
+            ],
+            [
+              -87.15799999999996,
+              30.22500000000008
+            ],
+            [
+              -87.15699999999998,
+              30.226000000000056
+            ],
+            [
+              -87.15199999999999,
+              30.230000000000075
+            ],
+            [
+              -87.15199999999999,
+              30.23100000000005
+            ],
+            [
+              -87.14499999999998,
+              30.240000000000066
+            ],
+            [
+              -87.20099999999996,
+              30.277000000000044
+            ],
+            [
+              -87.23599999999999,
+              30.303000000000054
+            ],
+            [
+              -87.25299999999999,
+              30.317000000000064
+            ],
+            [
+              -87.27038999999996,
+              30.316990000000033
+            ],
+            [
+              -87.28811999999994,
+              30.32015000000007
+            ],
+            [
+              -87.29052999999999,
+              30.323410000000024
+            ],
+            [
+              -87.28999999999996,
+              30.32800000000003
+            ],
+            [
+              -87.27099999999996,
+              30.32800000000003
+            ],
+            [
+              -87.27084999999994,
+              30.332200000000057
+            ],
+            [
+              -87.27221999999995,
+              30.336150000000032
+            ],
+            [
+              -87.27530999999999,
+              30.339410000000044
+            ],
+            [
+              -87.27816999999999,
+              30.34188000000006
+            ],
+            [
+              -87.28264999999999,
+              30.34355000000005
+            ],
+            [
+              -87.28824999999995,
+              30.344260000000077
+            ],
+            [
+              -87.29419999999999,
+              30.344750000000033
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 40885,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1775692800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-87.2942,30.34475],[-87.29867,30.34316],[-87.30289,30.34149],[-87.30757,30.33833],[-87.31067,30.33516],[-87.31182,30.33121],[-87.312,30.326],[-87.31,30.32],[-87.325,30.313],[-87.443,30.282],[-87.436,30.266],[-87.476,30.25],[-87.467,30.235],[-87.45,30.215],[-87.501,30.177],[-87.486,30.164],[-87.482,30.161],[-87.478,30.157],[-87.475,30.155],[-87.469,30.151],[-87.461,30.145],[-87.454,30.14],[-87.443,30.134],[-87.434,30.129],[-87.419,30.122],[-87.408,30.117],[-87.395,30.113],[-87.358,30.102],[-87.342,30.099],[-87.328,30.097],[-87.315,30.096],[-87.282,30.095],[-87.255,30.097],[-87.251,30.097],[-87.25,30.097],[-87.249,30.097],[-87.26,30.152],[-87.252,30.153],[-87.239,30.156],[-87.222,30.161],[-87.208,30.166],[-87.212,30.174],[-87.203,30.176],[-87.18,30.185],[-87.152,30.202],[-87.15,30.203],[-87.166,30.219],[-87.159,30.224],[-87.158,30.225],[-87.157,30.226],[-87.152,30.23],[-87.152,30.231],[-87.145,30.24],[-87.201,30.277],[-87.236,30.303],[-87.253,30.317],[-87.27039,30.31699],[-87.28812,30.32015],[-87.29053,30.32341],[-87.29,30.328],[-87.271,30.328],[-87.27085,30.3322],[-87.27222,30.33615],[-87.27531,30.33941],[-87.27817,30.34188],[-87.28265,30.34355],[-87.28825,30.34426],[-87.2942,30.34475]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1775758121000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "--- MSIB 32-26 - Potential Unexploded Ordnance (UXO) Hazard\nGulf of America - Fort Pickens, FL --- The U.S. Army Corps of Engineers (USACE) is conducting feasibility studies under the CERCLA process\nto assess hazards associated with historical munitions to include potential unexploded ordnance (UXO) in the vicinity of Fort Pickens, Pensacola, FL.  Due to historical usage of this area, the U.S. Coast Guard advises mariners of potential UXOs located within the Gulf of America and Pensacola Bay, near Santa Rosa Island, Fort Pickens, FL.  UXOs should be considered extremely dangerous.  If touched, moved, or disturbed, these items may detonate, causing severe injury, death, or property damage.  Mariners are strongly urged not to anchor or conduct any bottom-disturbing activities within High Use Areas (HUA) and should exercise caution when conducting activities in the Low Use Areas (LUA). Reference diagrams, provided in the hard copy version of MSIB 32-26, identify Low Use Areas (LUA) in green and High Use Areas (HUA) in orange.  If a mariner encounters a UXO, please contact 911 to report the location that it was found.  Concerned parties may report any hazardous conditions to the U.S. Coast Guard Sector Mobile Command Center at (251) 266-5888.  Additional information is available at: https://www.saj.usace.army.mil/FortPickens/",
+        "END_DATE": 2091484799000,
+        "ESRI_OID": 40885,
+        "MODIFIED_DATE": 1794950338000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 40885,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Mobile, Territorial Sea - Sector Mobile, Submerged Land Act (SLA)/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Mobile, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384736,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -93.30014999999997,
+              30.094170000000076
+            ],
+            [
+              -93.30182999999994,
+              30.092800000000068
+            ],
+            [
+              -93.29173999999995,
+              30.086150000000032
+            ],
+            [
+              -93.28388999999999,
+              30.08021000000008
+            ],
+            [
+              -93.27667999999994,
+              30.07475000000005
+            ],
+            [
+              -93.26255999999995,
+              30.05592000000007
+            ],
+            [
+              -93.26255999999995,
+              30.054400000000044
+            ],
+            [
+              -93.26504999999997,
+              30.048560000000066
+            ],
+            [
+              -93.26512999999994,
+              30.047520000000077
+            ],
+            [
+              -93.26143999999994,
+              30.040470000000028
+            ],
+            [
+              -93.25830999999994,
+              30.036380000000065
+            ],
+            [
+              -93.24822999999998,
+              30.030580000000043
+            ],
+            [
+              -93.23521999999997,
+              30.024600000000078
+            ],
+            [
+              -93.23225999999994,
+              30.022000000000048
+            ],
+            [
+              -93.23045999999994,
+              30.019070000000056
+            ],
+            [
+              -93.22745999999995,
+              30.003420000000062
+            ],
+            [
+              -93.22599999999994,
+              30.000150000000076
+            ],
+            [
+              -93.21667999999994,
+              29.99171000000007
+            ],
+            [
+              -93.21560999999997,
+              29.993010000000027
+            ],
+            [
+              -93.22315999999995,
+              29.999780000000044
+            ],
+            [
+              -93.22530999999998,
+              30.00242000000003
+            ],
+            [
+              -93.22736999999995,
+              30.010000000000048
+            ],
+            [
+              -93.22920999999997,
+              30.020480000000077
+            ],
+            [
+              -93.23165999999998,
+              30.023900000000026
+            ],
+            [
+              -93.24122999999997,
+              30.029130000000066
+            ],
+            [
+              -93.25680999999997,
+              30.037490000000048
+            ],
+            [
+              -93.25890999999996,
+              30.040730000000053
+            ],
+            [
+              -93.26272999999998,
+              30.047040000000038
+            ],
+            [
+              -93.26289999999995,
+              30.048680000000047
+            ],
+            [
+              -93.26096999999999,
+              30.05161000000004
+            ],
+            [
+              -93.26019999999994,
+              30.054400000000044
+            ],
+            [
+              -93.26096999999999,
+              30.056700000000035
+            ],
+            [
+              -93.27195999999998,
+              30.073010000000068
+            ],
+            [
+              -93.27611999999999,
+              30.07806000000005
+            ],
+            [
+              -93.28542999999996,
+              30.083330000000046
+            ],
+            [
+              -93.28817999999995,
+              30.084850000000074
+            ],
+            [
+              -93.29607999999996,
+              30.090270000000032
+            ],
+            [
+              -93.30014999999997,
+              30.094170000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 48512,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1783641600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.30015,30.09417],[-93.30183,30.0928],[-93.29174,30.08615],[-93.28389,30.08021],[-93.27668,30.07475],[-93.26256,30.05592],[-93.26256,30.0544],[-93.26505,30.04856],[-93.26513,30.04752],[-93.26144,30.04047],[-93.25831,30.03638],[-93.24823,30.03058],[-93.23522,30.0246],[-93.23226,30.022],[-93.23046,30.01907],[-93.22746,30.00342],[-93.226,30.00015],[-93.21668,29.99171],[-93.21561,29.99301],[-93.22316,29.99978],[-93.22531,30.00242],[-93.22737,30.01],[-93.22921,30.02048],[-93.23166,30.0239],[-93.24123,30.02913],[-93.25681,30.03749],[-93.25891,30.04073],[-93.26273,30.04704],[-93.2629,30.04868],[-93.26097,30.05161],[-93.2602,30.0544],[-93.26097,30.0567],[-93.27196,30.07301],[-93.27612,30.07806],[-93.28543,30.08333],[-93.28818,30.08485],[-93.29608,30.09027],[-93.30015,30.09417]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1783691265000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "--- MSIB 19-26: Calcasieu Lock GIWW Navigational Considerations --- Due to a collision with the Black Bayou Bridge causing significant structural damage, and several documented near-miss situations at the Grand Lake Bridge investigated by MSU Lake Charles, this Marine Safety Information Bulletin (MSIB) brings heightened awareness to all commercial vessels with anticipated voyages in the GIWW east of the Calcasieu Locks, specifically between Miles 229.0 and 239.0, WHL.  Mariners are advised that this waterway features a narrow channel, two swing bridges, and the Calcasieu Lock, which is currently undergoing maintenance and is closed to marine traffic from 7:00 a.m. to 7:00 p.m., Monday through Friday, through September 2026.  These characteristics may present navigational challenges for transiting vessels and tows. Furthermore, mariners are advised that contact with the fendering systems of the Grand Lake Bridge should be avoided at all costs.  Damage to these fenders could result in enforcement action by U.S. Coast Guard MSU Lake Charles.  For all commercial vessels transiting this area, consideration should be given to voyage planning, navigational assessments, posting suitable lookouts, and maintaining a safe speed to allow for timely and effective maneuvers.  These considerations are not exhaustive and do not supersede navigation rules, sound mariner judgment, or good seamanship.  Compliance with a vessel\u2019s Towing Safety Management System (TSMS), where applicable, remains essential.  All commercial vessel operators are strongly encouraged to share this MSIB with their vessel crews during voyage planning for transits through this area.  For questions about this MSIB, mariners can contact the U.S. Coast Guard MSU Lake Charles Waterways Department at: msulcwwm@uscg.mil.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 48512,
+        "MODIFIED_DATE": 1785337568000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:sechouexcecozon:secneworltersea:sechoutersea:secneworlsublanact:sechousublanact:neworl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 48512,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "New Orleans Port Arthur/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "New Orleans Port Arthur",
+        "WTRW_UID": 100118285173,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -93.30014999999997,
+              30.094170000000076
+            ],
+            [
+              -93.30182999999994,
+              30.092800000000068
+            ],
+            [
+              -93.29173999999995,
+              30.086150000000032
+            ],
+            [
+              -93.28868999999997,
+              30.084400000000073
+            ],
+            [
+              -93.28817999999995,
+              30.084850000000074
+            ],
+            [
+              -93.29607999999996,
+              30.090270000000032
+            ],
+            [
+              -93.30014999999997,
+              30.094170000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 49438,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1784764800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.30015,30.09417],[-93.30183,30.0928],[-93.29174,30.08615],[-93.28869,30.0844],[-93.28818,30.08485],[-93.29608,30.09027],[-93.30015,30.09417]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1784828567000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "GIWW, Mile 238.5, WHL - Calcasieu Lock - Lock Hazard Advisory --- From: 2026-07-23 To: Until Further Notice --- Surveys have indicated corrosion and degradation of the structural sheetpile skin plate existing below the waterline of the northeast longwall dolphin at the Calcasieu Lock.  Therefore, mariners are to use extreme caution in the vicinity of the lock and avoid contact with the northeast longwall dolphin.  POC: (337) 477-1482 or (504) 862-2060\n",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 49438,
+        "MODIFIED_DATE": 1789059363000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:sechouexcecozon:secneworltersea:sechoutersea:secneworlsublanact:sechousublanact:neworl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 49438,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "New Orleans Port Arthur/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "New Orleans Port Arthur",
+        "WTRW_UID": 100118285173,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -91.66535999999996,
+              30.822020000000066
+            ],
+            [
+              -90.92108999999994,
+              30.904400000000066
+            ],
+            [
+              -90.95128999999997,
+              31.45583000000005
+            ],
+            [
+              -90.57523999999995,
+              31.548590000000047
+            ],
+            [
+              -90.52711999999997,
+              32.28364000000005
+            ],
+            [
+              -89.58138999999994,
+              33.152750000000026
+            ],
+            [
+              -89.69187999999997,
+              33.36127000000005
+            ],
+            [
+              -90.55985999999996,
+              33.41213000000005
+            ],
+            [
+              -90.49525999999997,
+              33.83173000000005
+            ],
+            [
+              -90.07069999999999,
+              34.58309000000003
+            ],
+            [
+              -89.55869999999999,
+              34.70333000000005
+            ],
+            [
+              -88.72635999999994,
+              36.63239000000004
+            ],
+            [
+              -94.42827999999997,
+              36.655610000000024
+            ],
+            [
+              -94.60706999999996,
+              37.15253000000007
+            ],
+            [
+              -103.17773999999997,
+              37.05693000000008
+            ],
+            [
+              -103.04779999999994,
+              36.34563000000003
+            ],
+            [
+              -100.19300999999996,
+              36.34767000000005
+            ],
+            [
+              -100.08464999999995,
+              34.421370000000024
+            ],
+            [
+              -97.16292999999996,
+              33.56669000000005
+            ],
+            [
+              -96.88890999999995,
+              33.80666000000008
+            ],
+            [
+              -96.36116999999996,
+              33.53386000000006
+            ],
+            [
+              -95.23438999999996,
+              33.79896000000008
+            ],
+            [
+              -94.25397999999996,
+              33.479580000000055
+            ],
+            [
+              -94.18480999999997,
+              32.10084000000006
+            ],
+            [
+              -93.52858999999995,
+              32.075500000000034
+            ],
+            [
+              -92.33849999999995,
+              30.99216000000007
+            ],
+            [
+              -91.95805999999999,
+              31.08426000000003
+            ],
+            [
+              -91.66535999999996,
+              30.822020000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 50371,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1785715200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-91.66536,30.82202],[-90.92109,30.9044],[-90.95129,31.45583],[-90.57524,31.54859],[-90.52712,32.28364],[-89.58139,33.15275],[-89.69188,33.36127],[-90.55986,33.41213],[-90.49526,33.83173],[-90.0707,34.58309],[-89.5587,34.70333],[-88.72636,36.63239],[-94.42828,36.65561],[-94.60707,37.15253],[-103.17774,37.05693],[-103.0478,36.34563],[-100.19301,36.34767],[-100.08465,34.42137],[-97.16293,33.56669],[-96.88891,33.80666],[-96.36117,33.53386],[-95.23439,33.79896],[-94.25398,33.47958],[-94.18481,32.10084],[-93.52859,32.0755],[-92.3385,30.99216],[-91.95806,31.08426],[-91.66536,30.82202]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1785773881000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The U.S. Coast Guard COTP Lower Mississippi River has issued a low water Safety Advisory between approximate Miles 869.0 and 303.0.  The Memphis, TN gauge is at 0.0 feet and holding.  The USACE maintained depths and widths, may not be attainable on all buoy lines.  It is recommended that mariners monitor all gauge readings, for safe navigation.  The U.S. Coast Guard COTP Lower Mississippi River, with the concurrence of the Lower Mississippi River Committee, has not imposed any draft or tow restrictions currently.  U.S. Coast Guard Sector Lower Mississippi River reminds all owners, operators and credentialed mariners to review 33 CFR 164.78 and 46 CFR Part 15, which requires mariners to understand the factors affecting towing vessel maneuverability and operator responsibilities.  Officers in charge of the watch shall conduct navigational assessments per 46 CFR 140.635 and maintain situational awareness through proactive planning, risk mitigation, and diligent navigation, which includes due regard for current and forecasted river stages.  Mariners who identify missing or off-station ATON, shoaling, groundings, or hazardous trouble spots shall immediately contact the U.S. Coast Guard Western Rivers Command Center via VHF-FM Channel 16, or at (866) 360-3386.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 50371,
+        "MODIFIED_DATE": 1785781873000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 50371,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Lower Mississippi River MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -79.89631999999995,
+              40.144660000000044
+            ],
+            [
+              -79.89717999999993,
+              40.14419000000004
+            ],
+            [
+              -79.89583999999996,
+              40.143020000000035
+            ],
+            [
+              -79.89497999999998,
+              40.14357000000007
+            ],
+            [
+              -79.89631999999995,
+              40.144660000000044
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53854,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1789516800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-79.89632,40.14466],[-79.89718,40.14419],[-79.89584,40.14302],[-79.89498,40.14357],[-79.89632,40.14466]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1789580977000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The U. S. Coast Guard COTP Pittsburgh has issued the following Safety Advisory due to inaccurate gauge readings on the Monongahela River.  The lower gauge on John P. Murtha L/D, at Mile 42.0, has inaccurate readings and is in the process of being updated.  Mariners are urged to exercise caution when transiting this area.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 53854,
+        "MODIFIED_DATE": 1789647133000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:monriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 53854,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Ohio River - Monongahela River/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Monongahela River",
+        "WTRW_UID": 100116381354,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -110.00120999999996,
+              -5.0902999999999565
+            ],
+            [
+              -98.88006999999999,
+              7.433370000000025
+            ],
+            [
+              -92.23243999999994,
+              14.622280000000046
+            ],
+            [
+              -94.12002999999999,
+              16.318910000000074
+            ],
+            [
+              -94.93216999999999,
+              16.505990000000054
+            ],
+            [
+              -95.20536999999996,
+              16.157820000000072
+            ],
+            [
+              -96.48837999999995,
+              15.745400000000075
+            ],
+            [
+              -97.74860999999999,
+              16.048100000000034
+            ],
+            [
+              -98.73406999999997,
+              16.63011000000006
+            ],
+            [
+              -101.00823999999994,
+              17.349890000000073
+            ],
+            [
+              -101.92218999999994,
+              18.04926000000006
+            ],
+            [
+              -103.41774999999996,
+              18.40014000000002
+            ],
+            [
+              -103.89599999999996,
+              18.92375000000004
+            ],
+            [
+              -104.89079999999996,
+              19.385280000000023
+            ],
+            [
+              -105.51157999999998,
+              20.292880000000025
+            ],
+            [
+              -105.16769,
+              20.54961000000003
+            ],
+            [
+              -105.40215999999998,
+              20.847180000000037
+            ],
+            [
+              -105.09975999999995,
+              21.466890000000035
+            ],
+            [
+              -105.56292999999994,
+              22.03260000000006
+            ],
+            [
+              -105.71510999999998,
+              22.679650000000038
+            ],
+            [
+              -107.37556999999998,
+              24.24115000000006
+            ],
+            [
+              -107.45221999999995,
+              24.565500000000043
+            ],
+            [
+              -107.98712999999998,
+              24.74580000000003
+            ],
+            [
+              -108.00376999999997,
+              25.159430000000043
+            ],
+            [
+              -108.36843999999996,
+              25.19825000000003
+            ],
+            [
+              -108.86014999999998,
+              25.63734000000005
+            ],
+            [
+              -109.24923999999999,
+              25.730530000000044
+            ],
+            [
+              -109.21660999999995,
+              26.038270000000068
+            ],
+            [
+              -108.92139999999995,
+              26.320480000000032
+            ],
+            [
+              -109.18577999999997,
+              26.427200000000028
+            ],
+            [
+              -109.34949999999998,
+              26.798340000000053
+            ],
+            [
+              -109.70730999999995,
+              26.829170000000033
+            ],
+            [
+              -109.89854999999994,
+              27.17213000000004
+            ],
+            [
+              -110.39116999999999,
+              27.358630000000062
+            ],
+            [
+              -110.43316999999996,
+              27.921560000000056
+            ],
+            [
+              -111.04631999999998,
+              28.020660000000078
+            ],
+            [
+              -112.26979999999998,
+              29.146870000000035
+            ],
+            [
+              -112.98138999999998,
+              30.709380000000067
+            ],
+            [
+              -112.95742999999999,
+              31.227940000000046
+            ],
+            [
+              -114.96295999999995,
+              32.00474000000003
+            ],
+            [
+              -115.06210999999996,
+              31.903120000000058
+            ],
+            [
+              -114.66583999999995,
+              29.993220000000065
+            ],
+            [
+              -112.94849999999997,
+              28.407390000000078
+            ],
+            [
+              -112.78729999999996,
+              27.707070000000044
+            ],
+            [
+              -112.04566999999997,
+              27.04893000000004
+            ],
+            [
+              -111.83641999999998,
+              26.49458000000004
+            ],
+            [
+              -111.53738999999996,
+              26.471930000000043
+            ],
+            [
+              -111.39724999999999,
+              25.74971000000005
+            ],
+            [
+              -110.76302999999996,
+              24.790700000000072
+            ],
+            [
+              -110.75738999999999,
+              24.306830000000048
+            ],
+            [
+              -109.90503999999999,
+              23.978060000000028
+            ],
+            [
+              -109.61675999999994,
+              23.23345000000006
+            ],
+            [
+              -109.96728999999999,
+              23.082170000000076
+            ],
+            [
+              -110.25915999999995,
+              23.64569000000006
+            ],
+            [
+              -112.12576999999999,
+              24.91306000000003
+            ],
+            [
+              -112.08082999999999,
+              25.99727000000007
+            ],
+            [
+              -113.18800999999996,
+              26.72733000000005
+            ],
+            [
+              -113.22617999999994,
+              26.98443000000003
+            ],
+            [
+              -113.65065999999996,
+              26.863030000000037
+            ],
+            [
+              -114.73856999999998,
+              27.66076000000004
+            ],
+            [
+              -114.27054999999996,
+              27.805840000000046
+            ],
+            [
+              -113.96901999999994,
+              28.546080000000075
+            ],
+            [
+              -115.60358999999994,
+              29.806190000000072
+            ],
+            [
+              -115.95892999999995,
+              30.824510000000032
+            ],
+            [
+              -116.89166999999998,
+              32.423230000000046
+            ],
+            [
+              -115.96638999999999,
+              32.647020000000055
+            ],
+            [
+              -114.96465999999998,
+              32.62621000000007
+            ],
+            [
+              -114.85288999999995,
+              32.411020000000065
+            ],
+            [
+              -111.10432999999995,
+              31.25401000000005
+            ],
+            [
+              -108.96552999999994,
+              31.287660000000074
+            ],
+            [
+              -108.95024999999998,
+              41.04916000000003
+            ],
+            [
+              -110.84608999999995,
+              41.09633000000008
+            ],
+            [
+              -110.95945999999998,
+              42.063720000000046
+            ],
+            [
+              -112.23291999999998,
+              42.15388000000007
+            ],
+            [
+              -118.23248999999998,
+              42.27856000000003
+            ],
+            [
+              -124.22045999999995,
+              42.09032000000008
+            ],
+            [
+              -131.37577999999996,
+              42.127050000000054
+            ],
+            [
+              -140.84783999999996,
+              41.485960000000034
+            ],
+            [
+              -145.48651999999996,
+              40.877890000000036
+            ],
+            [
+              -150.08885999999998,
+              40.05849000000006
+            ],
+            [
+              -145.06290999999996,
+              36.31583000000006
+            ],
+            [
+              -140.50401999999997,
+              32.50559000000004
+            ],
+            [
+              -136.32210999999995,
+              28.54084000000006
+            ],
+            [
+              -131.82707,
+              23.76272000000006
+            ],
+            [
+              -127.65398999999996,
+              18.85949000000005
+            ],
+            [
+              -123.17314999999996,
+              13.145520000000033
+            ],
+            [
+              -110.00120999999996,
+              -5.0902999999999565
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58345,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1794441600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-110.00121,-5.0903],[-98.88007,7.43337],[-92.23244,14.62228],[-94.12003,16.31891],[-94.93217,16.50599],[-95.20537,16.15782],[-96.48838,15.7454],[-97.74861,16.0481],[-98.73407,16.63011],[-101.00824,17.34989],[-101.92219,18.04926],[-103.41775,18.40014],[-103.896,18.92375],[-104.8908,19.38528],[-105.51158,20.29288],[-105.16769,20.54961],[-105.40216,20.84718],[-105.09976,21.46689],[-105.56293,22.0326],[-105.71511,22.67965],[-107.37557,24.24115],[-107.45222,24.5655],[-107.98713,24.7458],[-108.00377,25.15943],[-108.36844,25.19825],[-108.86015,25.63734],[-109.24924,25.73053],[-109.21661,26.03827],[-108.9214,26.32048],[-109.18578,26.4272],[-109.3495,26.79834],[-109.70731,26.82917],[-109.89855,27.17213],[-110.39117,27.35863],[-110.43317,27.92156],[-111.04632,28.02066],[-112.2698,29.14687],[-112.98139,30.70938],[-112.95743,31.22794],[-114.96296,32.00474],[-115.06211,31.90312],[-114.66584,29.99322],[-112.9485,28.40739],[-112.7873,27.70707],[-112.04567,27.04893],[-111.83642,26.49458],[-111.53739,26.47193],[-111.39725,25.74971],[-110.76303,24.7907],[-110.75739,24.30683],[-109.90504,23.97806],[-109.61676,23.23345],[-109.96729,23.08217],[-110.25916,23.64569],[-112.12577,24.91306],[-112.08083,25.99727],[-113.18801,26.72733],[-113.22618,26.98443],[-113.65066,26.86303],[-114.73857,27.66076],[-114.27055,27.80584],[-113.96902,28.54608],[-115.60359,29.80619],[-115.95893,30.82451],[-116.89167,32.42323],[-115.96639,32.64702],[-114.96466,32.62621],[-114.85289,32.41102],[-111.10433,31.25401],[-108.96553,31.28766],[-108.95025,41.04916],[-110.84609,41.09633],[-110.95946,42.06372],[-112.23292,42.15388],[-118.23249,42.27856],[-124.22046,42.09032],[-131.37578,42.12705],[-140.84784,41.48596],[-145.48652,40.87789],[-150.08886,40.05849],[-145.06291,36.31583],[-140.50402,32.50559],[-136.32211,28.54084],[-131.82707,23.76272],[-127.65399,18.85949],[-123.17315,13.14552],[-110.00121,-5.0903]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794522857000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "NOTICE OF UNMANNED MARITIME SYSTEM OPERATIONS IN USCG SOUTHWEST DISTRICT\n\nAutonomous and Unmanned Maritime System (UMS) operations are increasingly common throughout the Coast Guard's Southwest District Area of Responsibility. These activities may include autonomous or remotely operated surface and underwater vessels conducting testing, research, Survey work, security operations, national defense\nsupport, and other uses.\n\nThis MSIB requests and encourages UMS operators to provide the Coast Guard advance notice of planned operations within the Southwest District. Early notice improves Coast Guard and mariner awareness and supports safe UMS integration into the regional marine transportation system. Operators should become familiar with CG-5P Work Instruction (WI) 5P-WI-002(1) Oversight of Unmanned, Autonomous, and Remote-Control Operations,\ndated 1 June 2026, which outlines information the Coast Guard may request to understand a planned UMS operation, or \"Concept of Operation.\" The WI is available on the U .S. Coast Guard website by searching \"5P-WI-002(1).\"\n\nOperators are asked to provide notification at least 14 days before planned or recurring operations. The\ninformation detailed in the above Work Instruction should be submitted to the applicable Captain Of the Port, and also the Southwest District Local Notice to Mariners by emailing CGDSW-LNM@uscg.mil.\n\nSouthwest District Local Notice to Mariners will, at minimum, need the following information to adequately advise the public of the planned operation:\n\n\u2022 Operator/company and primary and emergency Point of Contact information\n\n\u2022 UMS description, identifiers, communications capabilities, and operating mode\n\n\u2022 Operating dates, times, area, activity, escort status, and number of UMS\n\n\u2022 Recovery procedures and navigation-impacting circumstances\n\nUMS operators remain responsible for complying with all applicable statutes and regulations, including\nInternational and Inland Navigation Rules. Submission of a notification does not constitute Coast Guard approval, authorization, certification, or a Letter of No Objection. This MSIB does not create new regulatory requirements nor relieve any owner or operator of their navigation responsibilities.\n\nQuestions may be directed to the Southwest District Waterways Management Branch at\nCGDSW-DPW@uscg.mil.",
+        "END_DATE": 1952294399000,
+        "ESRI_OID": 58345,
+        "MODIFIED_DATE": 1794523006000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 58345,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "DISTRICT 11 - CGD-SW MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -124.23863999999998,
+              40.76879000000008
+            ],
+            [
+              -124.24181999999996,
+              40.765730000000076
+            ],
+            [
+              -124.25065999999998,
+              40.76827000000003
+            ],
+            [
+              -124.25151999999997,
+              40.765280000000075
+            ],
+            [
+              -124.24318999999997,
+              40.76482000000004
+            ],
+            [
+              -124.23820999999998,
+              40.76034000000004
+            ],
+            [
+              -124.23271999999997,
+              40.76424000000003
+            ],
+            [
+              -124.23863999999998,
+              40.76879000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58612,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1794787200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-124.23864,40.76879],[-124.24182,40.76573],[-124.25066,40.76827],[-124.25152,40.76528],[-124.24319,40.76482],[-124.23821,40.76034],[-124.23272,40.76424],[-124.23864,40.76879]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794866633000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "All mariners Humboldt Bay Lighted Bell Buoy 2 (LLNR 8135) has been reported off station due to the effects of the storm swell. A temporary virtual AIS-ATON has been placed in the buoys assigned position. All mariners are requested to transit the area with caution.",
+        "END_DATE": 1810425599000,
+        "ESRI_OID": 58612,
+        "MODIFIED_DATE": 1794869261000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:sechumbayexcecozon:sechumbaytersea:sechumbaysublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58612,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Humboldt Bay, Submerged Land Act (SLA)/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Humboldt Bay, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385478,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -123.82232999999997,
+              39.43064000000004
+            ],
+            [
+              -123.82234999999997,
+              39.42882000000003
+            ],
+            [
+              -123.81299999999999,
+              39.428210000000036
+            ],
+            [
+              -123.81333999999998,
+              39.43011000000007
+            ],
+            [
+              -123.82232999999997,
+              39.43064000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58613,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1794614400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-123.82233,39.43064],[-123.82235,39.42882],[-123.813,39.42821],[-123.81334,39.43011],[-123.82233,39.43064]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794866652000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Noyo River Entrance Lighted Bell Buoy 2 (LLNR 8085) has been reported off station and beached due to storm surge. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1826236799000,
+        "ESRI_OID": 58613,
+        "MODIFIED_DATE": 1794869264000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:sechumbayexcecozon:sechumbaytersea:sechumbaysublanact:noyriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58613,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Humboldt Bay, Submerged Land Act (SLA) - Noyo River/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Noyo River",
+        "WTRW_UID": 100116385406,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              [
+                -179.99999999999997,
+                25.055330000000026
+              ],
+              [
+                -177.78671999999997,
+                24.481800000000078
+              ],
+              [
+                -175.34893999999997,
+                22.593260000000043
+              ],
+              [
+                -170.12885999999997,
+                21.90886000000006
+              ],
+              [
+                -167.06819999999996,
+                20.072610000000054
+              ],
+              [
+                -164.09274999999997,
+                19.989140000000077
+              ],
+              [
+                -162.24209999999997,
+                18.358570000000043
+              ],
+              [
+                -159.48111999999998,
+                17.85438000000005
+              ],
+              [
+                -158.48619999999997,
+                16.354350000000068
+              ],
+              [
+                -156.47948999999997,
+                15.336060000000032
+              ],
+              [
+                -153.58048999999997,
+                15.84713000000005
+              ],
+              [
+                -151.88303999999997,
+                17.12289000000004
+              ],
+              [
+                -151.03418999999997,
+                18.77082000000007
+              ],
+              [
+                -151.58518999999998,
+                21.572730000000035
+              ],
+              [
+                -154.95051999999998,
+                24.431470000000047
+              ],
+              [
+                -160.71025999999998,
+                26.553150000000073
+              ],
+              [
+                -164.57268999999997,
+                27.222000000000037
+              ],
+              [
+                -166.75609999999998,
+                28.484560000000045
+              ],
+              [
+                -172.00714999999997,
+                29.398000000000025
+              ],
+              [
+                -174.39031999999997,
+                31.415350000000046
+              ],
+              [
+                -179.99999999999997,
+                31.809100000000058
+              ],
+              [
+                -182.11009999999996,
+                30.05409000000003
+              ],
+              [
+                -182.41710999999998,
+                27.737330000000043
+              ],
+              [
+                -181.59454999999997,
+                26.150420000000054
+              ],
+              [
+                -179.99999999999997,
+                25.055330000000026
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -166.64306999999997,
+                -17.87400999999994
+              ],
+              [
+                -164.88134999999997,
+                -15.58179999999993
+              ],
+              [
+                -165.36648999999997,
+                -13.864189999999951
+              ],
+              [
+                -168.15035999999998,
+                -11.573939999999936
+              ],
+              [
+                -168.30061999999998,
+                -9.797519999999963
+              ],
+              [
+                -171.90726999999998,
+                -9.986009999999965
+              ],
+              [
+                -173.97753999999998,
+                -10.825039999999944
+              ],
+              [
+                -173.92248999999998,
+                -11.303629999999941
+              ],
+              [
+                -170.92298999999997,
+                -12.760629999999935
+              ],
+              [
+                -172.17013999999998,
+                -15.800489999999968
+              ],
+              [
+                -171.51400999999998,
+                -17.051849999999945
+              ],
+              [
+                -169.36106999999998,
+                -16.94907999999998
+              ],
+              [
+                -166.64306999999997,
+                -17.87400999999994
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -168.90193999999997,
+                13.102970000000028
+              ],
+              [
+                -166.40784999999997,
+                14.588510000000042
+              ],
+              [
+                -165.67395999999997,
+                17.255220000000065
+              ],
+              [
+                -167.09839999999997,
+                19.666710000000023
+              ],
+              [
+                -170.04303999999996,
+                20.411650000000066
+              ],
+              [
+                -172.60391999999996,
+                18.941050000000075
+              ],
+              [
+                -173.30455999999998,
+                16.11468000000002
+              ],
+              [
+                -171.65048999999996,
+                13.66008000000005
+              ],
+              [
+                -168.90193999999997,
+                13.102970000000028
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -177.48772999999997,
+                -3.321309999999926
+              ],
+              [
+                -173.57118999999997,
+                -0.9854799999999386
+              ],
+              [
+                -172.82289999999998,
+                0.1914400000000569
+              ],
+              [
+                -173.78289999999998,
+                3.1047300000000746
+              ],
+              [
+                -176.24772,
+                4.459430000000054
+              ],
+              [
+                -178.84480999999997,
+                3.7334500000000617
+              ],
+              [
+                -179.99999999999997,
+                1.8510800000000245
+              ],
+              [
+                -179.67004999999997,
+                -1.5901499999999373
+              ],
+              [
+                -177.48772999999997,
+                -3.321309999999926
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -194.75394999999997,
+                15.947940000000074
+              ],
+              [
+                -190.16673999999998,
+                17.572490000000073
+              ],
+              [
+                -189.64512999999997,
+                19.368450000000053
+              ],
+              [
+                -190.11553999999998,
+                21.092440000000067
+              ],
+              [
+                -192.33608999999998,
+                22.86615000000006
+              ],
+              [
+                -194.66445,
+                22.729010000000073
+              ],
+              [
+                -195.82104999999999,
+                22.05932000000007
+              ],
+              [
+                -197.0151,
+                19.531480000000045
+              ],
+              [
+                -196.25333999999998,
+                17.00446000000005
+              ],
+              [
+                -194.75394999999997,
+                15.947940000000074
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -163.08721999999997,
+                2.347370000000069
+              ],
+              [
+                -159.05805999999998,
+                7.896060000000034
+              ],
+              [
+                -160.56718999999998,
+                9.615720000000067
+              ],
+              [
+                -162.65319999999997,
+                10.092520000000036
+              ],
+              [
+                -165.20327999999998,
+                8.810850000000073
+              ],
+              [
+                -166.06162999999998,
+                6.169650000000047
+              ],
+              [
+                -165.35615999999996,
+                4.223070000000064
+              ],
+              [
+                -163.08721999999997,
+                2.347370000000069
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -159.54210999999998,
+                -4.016599999999926
+              ],
+              [
+                -157.92622999999998,
+                -3.3718599999999697
+              ],
+              [
+                -157.12895999999998,
+                -0.838139999999953
+              ],
+              [
+                -159.49402999999998,
+                1.9957200000000626
+              ],
+              [
+                -162.50503999999998,
+                2.3009400000000255
+              ],
+              [
+                -163.61957999999998,
+                0.26077000000003636
+              ],
+              [
+                -163.32467999999997,
+                -1.9606699999999364
+              ],
+              [
+                -161.74997999999997,
+                -3.62194999999997
+              ],
+              [
+                -159.54210999999998,
+                -4.016599999999926
+              ]
+            ]
+          ]
+        ],
+        "type": "MultiPolygon"
+      },
+      "id": 59003,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1795392000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-166.64307,-17.87401],[-164.88135,-15.5818],[-165.36649,-13.86419],[-168.15036,-11.57394],[-168.30062,-9.79752],[-171.90727,-9.98601],[-173.97754,-10.82504],[-173.92249,-11.30363],[-170.92299,-12.76063],[-172.17014,-15.80049],[-171.51401,-17.05185],[-169.36107,-16.94908],[-166.64307,-17.87401]],[[-159.54211,-4.0166],[-157.92623,-3.37186],[-157.12896,-0.83814],[-159.49403,1.99572],[-162.50504,2.30094],[-163.61958,0.26077],[-163.32468,-1.96067],[-161.74998,-3.62195],[-159.54211,-4.0166]],[[-177.48773,-3.32131],[-173.57119,-0.98548],[-172.8229,0.19144],[-173.7829,3.10473],[-176.24772,4.45943],[-178.84481,3.73345],[-180,1.85108],[-179.67005,-1.59015],[-177.48773,-3.32131]],[[-163.08722,2.34737],[-159.05806,7.89606],[-160.56719,9.61572],[-162.6532,10.09252],[-165.20328,8.81085],[-166.06163,6.16965],[-165.35616,4.22307],[-163.08722,2.34737]],[[-168.90194,13.10297],[-166.40785,14.58851],[-165.67396,17.25522],[-167.0984,19.66671],[-170.04304,20.41165],[-172.60392,18.94105],[-173.30456,16.11468],[-171.65049,13.66008],[-168.90194,13.10297]],[[-156.47949,15.33606],[-153.58049,15.84713],[-151.88304,17.12289],[-151.03419,18.77082],[-151.58519,21.57273],[-154.95052,24.43147],[-160.71026,26.55315],[-164.57269,27.222],[-166.7561,28.48456],[-172.00715,29.398],[-174.39032,31.41535],[-180,31.8091],[-180,25.05533],[-177.78672,24.4818],[-175.34894,22.59326],[-170.12886,21.90886],[-167.0682,20.07261],[-164.09275,19.98914],[-162.2421,18.35857],[-159.48112,17.85438],[-158.4862,16.35435],[-156.47949,15.33606]],[[-194.75395,15.94794],[-190.16674,17.57249],[-189.64513,19.36845],[-190.11554,21.09244],[-192.33609,22.86615],[-194.66445,22.72901],[-195.82105,22.05932],[-197.0151,19.53148],[-196.25334,17.00446],[-194.75395,15.94794]],[[-180,25.05533],[-180,31.8091],[-182.1101,30.05409],[-182.41711,27.73733],[-181.59455,26.15042],[-180,25.05533]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795473168000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "This bulletin supersedes MSIB 20-001 and applies to dead ship movements within or transiting through\nthe Sector Honolulu Captain of the Port Zone.\nPurpose. This bulletin provides updated guidance on when the U.S. Coast Guard (USCG) Captain of the\nPort (COTP) Sector Honolulu will generally require the submission of a dead ship tow plan. This guidance\nclarifies that dead ship tow plans are typically for planned dead ship movements and are required as a\nmitigation measure for when a proposed tow may create a hazardous condition.\nDisclaimer. This bulletin is not a substitute for applicable legal requirements, nor is it itself a rule. It is\nintended to provide guidance to the maritime industry and is not intended to, nor does it impose legally\nbinding requirements on any party outside the Coast Guard.\nBackground. Dead ship movements occur for various reasons, from shipyard transits to post-salvage\noperations, and each movement is unique. The COTP is responsible for the safety of all navigable\nwaterways throughout the Sector Honolulu Area of Responsibility. Irregular operations, such as dead ship\nmovements, may inherently carry more safety risks than routine transits, and there are many factors to\nconsider to protect life, property, the environment, and commerce.\nFederal law, specifically the Ports and Waterways Safety Act (PWSA), codified in 46 U.S.C. Chapter 700,\ngrants the Coast Guard authority to ensure the safety and environmental protection of U.S. ports and\nwaterways. This authority allows the COTP to control vessel traffic and direct the movement of any vessel\nthat may pose a \u201chazardous condition.\u201d The PWSA Section 202 defines a hazardous condition as \u201cany\ncondition that may adversely affect the safety of any vessel, bridge, structure, or shore area or the\nenvironmental quality of any port, harbor, or navigable waterway of the United States. It may, but need\nnot, involve collision, allision, fire, explosion, grounding, leaking, damage, injury or illness of a person\naboard, or manning-shortage.\u201d\nWhen a Dead Ship Tow Plan is Required\nThe Sector Honolulu COTP will require a dead ship tow plan when a risk assessment of the proposed dead\nship movement indicates it may create a hazardous condition. This decision is based on the following risk\nfactors with example criteria:\n1. Vessel Characteristics: Vessel size relative to the waterway (e.g. width to beam ratio). Vessel\ncondition (e.g., structural integrity, long period of inactivity).\n2. Pollution Potential: Quantities of fuel, oil, or other hazardous materials onboard and potential for\ndischarge.\nMarine Safety Information Bulletin 26-003\nU.S. DEPARTMENT OF HOMELAND SECURITY",
+        "END_DATE": 1811030399000,
+        "ESRI_OID": 59003,
+        "MODIFIED_DATE": 1795473283000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 59003,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Honolulu MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.18444999999997,
+              37.46266000000003
+            ],
+            [
+              -88.19288999999998,
+              37.46070000000003
+            ],
+            [
+              -88.20044999999999,
+              37.460480000000075
+            ],
+            [
+              -88.21911999999998,
+              37.45754000000005
+            ],
+            [
+              -88.23731999999995,
+              37.456450000000075
+            ],
+            [
+              -88.23697999999996,
+              37.45329000000004
+            ],
+            [
+              -88.21747999999997,
+              37.45443000000006
+            ],
+            [
+              -88.19996999999995,
+              37.45650000000006
+            ],
+            [
+              -88.18306999999999,
+              37.458300000000065
+            ],
+            [
+              -88.18444999999997,
+              37.46266000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59025,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1795478400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.18445,37.46266],[-88.19289,37.4607],[-88.20045,37.46048],[-88.21912,37.45754],[-88.23732,37.45645],[-88.23698,37.45329],[-88.21748,37.45443],[-88.19997,37.4565],[-88.18307,37.4583],[-88.18445,37.46266]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795528213000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Low water pumping operations are in effect at the New Madrid Power Station intake structure.  Mariners are urged to transit at their slowest safe speed to minimize wake from Mile 885.0 to 882.0.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 59025,
+        "MODIFIED_DATE": 1795531065000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59025,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Lower Mississippi River - Ohio River/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.22404999999998,
+              36.34324000000004
+            ],
+            [
+              -89.52239999999995,
+              36.58036000000004
+            ],
+            [
+              -89.75018999999998,
+              37.72375000000005
+            ],
+            [
+              -87.92785999999995,
+              37.75792000000007
+            ],
+            [
+              -87.30174999999997,
+              38.73585000000003
+            ],
+            [
+              -87.36370999999997,
+              41.09089000000006
+            ],
+            [
+              -89.79746999999998,
+              41.15451000000007
+            ],
+            [
+              -89.88245999999998,
+              46.46285000000006
+            ],
+            [
+              -96.41626999999994,
+              46.49099000000007
+            ],
+            [
+              -96.86733999999996,
+              48.72439000000003
+            ],
+            [
+              -97.42903999999999,
+              49.14604000000003
+            ],
+            [
+              -104.09192999999999,
+              49.15216000000004
+            ],
+            [
+              -104.29532999999998,
+              49.00263000000007
+            ],
+            [
+              -104.26002999999997,
+              45.15641000000005
+            ],
+            [
+              -111.26168999999999,
+              45.03549000000004
+            ],
+            [
+              -111.19709999999998,
+              40.89551000000006
+            ],
+            [
+              -109.89036999999996,
+              40.90220000000005
+            ],
+            [
+              -109.84752999999995,
+              42.118340000000046
+            ],
+            [
+              -107.72521999999998,
+              42.11094000000003
+            ],
+            [
+              -107.71770999999995,
+              41.81149000000005
+            ],
+            [
+              -108.12321999999995,
+              41.708470000000034
+            ],
+            [
+              -108.12378999999999,
+              41.154720000000054
+            ],
+            [
+              -109.24800999999997,
+              41.03123000000005
+            ],
+            [
+              -109.13614999999999,
+              36.85985000000005
+            ],
+            [
+              -99.06050999999997,
+              37.03313000000003
+            ],
+            [
+              -94.80936999999994,
+              36.85678000000007
+            ],
+            [
+              -94.63580999999994,
+              36.34585000000004
+            ],
+            [
+              -90.22404999999998,
+              36.34324000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59114,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.22405,36.34324],[-89.5224,36.58036],[-89.75019,37.72375],[-87.92786,37.75792],[-87.30175,38.73585],[-87.36371,41.09089],[-89.79747,41.15451],[-89.88246,46.46285],[-96.41627,46.49099],[-96.86734,48.72439],[-97.42904,49.14604],[-104.09193,49.15216],[-104.29533,49.00263],[-104.26003,45.15641],[-111.26169,45.03549],[-111.1971,40.89551],[-109.89037,40.9022],[-109.84753,42.11834],[-107.72522,42.11094],[-107.71771,41.81149],[-108.12322,41.70847],[-108.12379,41.15472],[-109.24801,41.03123],[-109.13615,36.85985],[-99.06051,37.03313],[-94.80937,36.85678],[-94.63581,36.34585],[-90.22405,36.34324]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795790929000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The following aids to navigation have been withdrawn for the winter season and replaced with unlighted aids to navigation.\nDutchman Island Lighted Buoy (LLNR-15395), Mile 384.8, RDB, \nSunken M/V John Paul Lighted Buoy, (LLNR-15435), Mile 378.4. \nWaggoner PT. Lighted Buoy (LLNR-15475), Mile 367.2, LDB.",
+        "END_DATE": 1811375999000,
+        "ESRI_OID": 59114,
+        "MODIFIED_DATE": 1795791017000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 59114,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Upper Mississippi River MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.22404999999998,
+              36.34324000000004
+            ],
+            [
+              -89.52239999999995,
+              36.58036000000004
+            ],
+            [
+              -89.75018999999998,
+              37.72375000000005
+            ],
+            [
+              -87.92785999999995,
+              37.75792000000007
+            ],
+            [
+              -87.30174999999997,
+              38.73585000000003
+            ],
+            [
+              -87.36370999999997,
+              41.09089000000006
+            ],
+            [
+              -89.79746999999998,
+              41.15451000000007
+            ],
+            [
+              -89.88245999999998,
+              46.46285000000006
+            ],
+            [
+              -96.41626999999994,
+              46.49099000000007
+            ],
+            [
+              -96.86733999999996,
+              48.72439000000003
+            ],
+            [
+              -97.42903999999999,
+              49.14604000000003
+            ],
+            [
+              -104.09192999999999,
+              49.15216000000004
+            ],
+            [
+              -104.29532999999998,
+              49.00263000000007
+            ],
+            [
+              -104.26002999999997,
+              45.15641000000005
+            ],
+            [
+              -111.26168999999999,
+              45.03549000000004
+            ],
+            [
+              -111.19709999999998,
+              40.89551000000006
+            ],
+            [
+              -109.89036999999996,
+              40.90220000000005
+            ],
+            [
+              -109.84752999999995,
+              42.118340000000046
+            ],
+            [
+              -107.72521999999998,
+              42.11094000000003
+            ],
+            [
+              -107.71770999999995,
+              41.81149000000005
+            ],
+            [
+              -108.12321999999995,
+              41.708470000000034
+            ],
+            [
+              -108.12378999999999,
+              41.154720000000054
+            ],
+            [
+              -109.24800999999997,
+              41.03123000000005
+            ],
+            [
+              -109.13614999999999,
+              36.85985000000005
+            ],
+            [
+              -99.06050999999997,
+              37.03313000000003
+            ],
+            [
+              -94.80936999999994,
+              36.85678000000007
+            ],
+            [
+              -94.63580999999994,
+              36.34585000000004
+            ],
+            [
+              -90.22404999999998,
+              36.34324000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59115,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.22405,36.34324],[-89.5224,36.58036],[-89.75019,37.72375],[-87.92786,37.75792],[-87.30175,38.73585],[-87.36371,41.09089],[-89.79747,41.15451],[-89.88246,46.46285],[-96.41627,46.49099],[-96.86734,48.72439],[-97.42904,49.14604],[-104.09193,49.15216],[-104.29533,49.00263],[-104.26003,45.15641],[-111.26169,45.03549],[-111.1971,40.89551],[-109.89037,40.9022],[-109.84753,42.11834],[-107.72522,42.11094],[-107.71771,41.81149],[-108.12322,41.70847],[-108.12379,41.15472],[-109.24801,41.03123],[-109.13615,36.85985],[-99.06051,37.03313],[-94.80937,36.85678],[-94.63581,36.34585],[-90.22405,36.34324]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795791270000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The following aids to navigation have been withdrawn for the winter season and replaced with unlighted aids to navigation.\nPeoria Heights Lighted Buoy (LLNR-7040), Mile 167.9, LDB,\nDrolls Point Upper Lighted Buoy, (LLNR-7030), Mile 169.9, LDB and \nBlue Creek Point Lighted Buoy (LLNR-7015), Mile 172.5, RDB.",
+        "END_DATE": 1797638399000,
+        "ESRI_OID": 59115,
+        "MODIFIED_DATE": 1795791794000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 59115,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Upper Mississippi River MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Safety Information Bulletin Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

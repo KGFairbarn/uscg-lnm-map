@@ -1,0 +1,3133 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -97.05669999999998,
+              28.143490000000043
+            ],
+            [
+              -97.05860999999999,
+              28.142070000000047
+            ],
+            [
+              -97.05840999999998,
+              28.139680000000055
+            ],
+            [
+              -97.05777999999998,
+              28.138580000000047
+            ],
+            [
+              -97.05071999999996,
+              28.14292000000006
+            ],
+            [
+              -97.05669999999998,
+              28.143490000000043
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 10814,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1738627200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-97.0567,28.14349],[-97.05861,28.14207],[-97.05841,28.13968],[-97.05778,28.13858],[-97.05072,28.14292],[-97.0567,28.14349]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1738941321000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Copano Bay - Danger Pile Private Aid to Navigation --- Established: 2025-02-05 --- Four danger piles with reflective markers have been established in Copano Bay marking an oyster reef.  Mariners are urged to transit the area with caution. ",
+        "END_DATE": 1800835199000,
+        "ESRI_OID": 10814,
+        "MODIFIED_DATE": 1738941351000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact:arapastobafbay:arabayaltrou:arabay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 10814,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Aransas Bay Alternate Route - Aransas Bay/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Aransas Bay",
+        "WTRW_UID": 100116384795,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -87.99692999999996,
+              30.78839000000005
+            ],
+            [
+              -87.99865999999997,
+              30.78785000000005
+            ],
+            [
+              -87.99842999999998,
+              30.787460000000067
+            ],
+            [
+              -87.99666999999994,
+              30.788080000000036
+            ],
+            [
+              -87.99692999999996,
+              30.78839000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 11976,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1740355200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-87.99693,30.78839],[-87.99866,30.78785],[-87.99843,30.78746],[-87.99667,30.78808],[-87.99693,30.78839]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1740410957000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mobile River - Twelve Mile Island - Private Aid to Navigation Established --- On: 2025-02-21 --- Four danger marker lights with a flashing white light at night have been established along the LDB of the Mobile River near the Twelve Mile Island split in the vicinity of 30-47-17N 087-59-52W. ",
+        "END_DATE": 1803513599000,
+        "ESRI_OID": 11976,
+        "MODIFIED_DATE": 1796233275000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:mobriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 11976,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Mobile Channel - Mobile River/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Mobile River",
+        "WTRW_UID": 100116385077,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -124.21834999999999,
+              44.58411000000007
+            ],
+            [
+              -124.24166999999994,
+              44.58331000000004
+            ],
+            [
+              -124.23954999999995,
+              44.55000000000007
+            ],
+            [
+              -124.21616999999998,
+              44.550730000000044
+            ],
+            [
+              -124.21834999999999,
+              44.58411000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 33634,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1765324800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-124.21835,44.58411],[-124.24167,44.58331],[-124.23955,44.55],[-124.21617,44.55073],[-124.21835,44.58411]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1765383741000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "PacWave continues to maintain a network of site monitoring equipment, seafloor instrumentation, and subsea cable infrastructure throughout the PacWave South wave energy test site, approximately 7 nautical miles WSW of the Yaquina Bay Entrance. Some of the monitoring buoys are low profile and may be difficult to see in elevated sea states. All buoys have a yellow hull, are lighted with a flashing amber light, and are deployed as single-point moorings. PacWave has also installed four long-term surface marker buoys that visually delineate the corners of the test site: NW (44\u00b034.9988'N, 124\u00b014.4998'W), NE (44\u00b035.0465'N, 124\u00b013.1008'W), SE (44\u00b033.0437'N, 124\u00b012.9700'W), and SW (44\u00b033.0000'N, 124\u00b014.3730'W). These corner markers are approximately 9 feet tall, have a yellow / red hull, a fixed yellow tower structure with integrated radar reflector, green grating on the lower half of the tower, reflective tape on the upper tower, and are lighted. These markers are also single-point moorings and will remain in place as part of PacWave\u2019s maintained offshore infrastructure. Mariners should be aware that subsurface equipment and mooring components may also be present. Mariners are requested to avoid the test site if possible and to use caution when navigating in or near the area. For additional information, contact brett.hembrough@oregonstate.edu or 541-737-9023. If there is an emergency or concerns regarding this equipment, please call our 24 / 7 Watch Desk at 541-819-4096. ",
+        "END_DATE": 1851811199000,
+        "ESRI_OID": 33634,
+        "MODIFIED_DATE": 1779225643000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:seccolrivexcecozon:seccolrivtersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 33634,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Columbia River, Exclusive Economic Zone (EEZ) - Sector Columbia River, Territorial Sea/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Columbia River, Territorial Sea",
+        "WTRW_UID": 100116385748,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -81.37153999999998,
+              38.19464000000005
+            ],
+            [
+              -81.37177999999994,
+              38.194300000000055
+            ],
+            [
+              -81.36684999999994,
+              38.192120000000045
+            ],
+            [
+              -81.36665999999997,
+              38.19249000000008
+            ],
+            [
+              -81.37153999999998,
+              38.19464000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34424,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1767052800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.37154,38.19464],[-81.37178,38.1943],[-81.36685,38.19212],[-81.36666,38.19249],[-81.37154,38.19464]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767098769000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing January 11, 2026, London L/D will decrease hours of operations.  The lock will operate from 7:00 a.m. to 5:00 p.m. and from 7:00 p.m. and 5:00 a.m., 7-days a week.  Mariners may contact the Lockmaster at (304) 442-8422, for further information.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 34424,
+        "MODIFIED_DATE": 1767099179000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:kanriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34424,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Kanawha River",
+        "WTRW_UID": 100116381292,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -124.12279999999998,
+              44.69850000000008
+            ],
+            [
+              -124.14619999999996,
+              44.69780000000003
+            ],
+            [
+              -124.14509999999996,
+              44.68110000000007
+            ],
+            [
+              -124.12179999999995,
+              44.68190000000004
+            ],
+            [
+              -124.12279999999998,
+              44.69850000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34449,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1767052800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-124.1228,44.6985],[-124.1462,44.6978],[-124.1451,44.6811],[-124.1218,44.6819],[-124.1228,44.6985]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767121597000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "PacWave has deployed and continues to maintain site monitoring equipment throughout the PacWave North wave energy test site, located near Newport, Oregon, approximately 2 nautical miles WNW of Yaquina Head. This equipment supports ongoing environmental monitoring, site characterization, and test site operations. Some of the monitoring buoys are low profile and may be difficult to see in elevated sea states. Surface buoys are deployed as a single-point moorings, have yellow hulls, and are lighted. Mariners should be aware that subsurface equipment and mooring components may also be present. Mariners are requested to avoid the PacWave North test site if possible and to use caution when navigating or operating in or near the area.\n\nThe test site corner boundaries are as follows:\nNW (44-41.868 N, 124-08.772 W)\nNE (44-41.910 N, 124-07.368 W)\nSE (44-40.914 N, 124-07.308 W)\nSW (44-40.866 N, 124-08.706 W)\n\nBuoys are located at:\nFLOATr (44-41.832 N, 124-08.722 W)\nSpotter (44-41.832 N, 124-08.722 W)\n\nFor additional information, contact brett.hembrough@oregonstate.edu or 541-737-9023. If there is an emergency or concerns regarding this equipment, please call our 24/7 Watch Desk at 541-819-4096.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 34449,
+        "MODIFIED_DATE": 1767121633000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:seccolrivexcecozon:seccolrivtersea:seccolrivsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34449,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Columbia River, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385741,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.61686999999995,
+              29.199020000000075
+            ],
+            [
+              -90.61814999999996,
+              29.19864000000007
+            ],
+            [
+              -90.61926999999997,
+              29.197650000000067
+            ],
+            [
+              -90.61987999999997,
+              29.196700000000078
+            ],
+            [
+              -90.61856999999998,
+              29.196270000000027
+            ],
+            [
+              -90.61848999999995,
+              29.196650000000034
+            ],
+            [
+              -90.61822999999998,
+              29.197100000000034
+            ],
+            [
+              -90.61756999999994,
+              29.197610000000054
+            ],
+            [
+              -90.61708999999996,
+              29.197850000000074
+            ],
+            [
+              -90.61607999999995,
+              29.197430000000054
+            ],
+            [
+              -90.61528999999996,
+              29.19649000000004
+            ],
+            [
+              -90.61478999999997,
+              29.19622000000004
+            ],
+            [
+              -90.61303999999996,
+              29.196240000000046
+            ],
+            [
+              -90.61466999999999,
+              29.19835000000006
+            ],
+            [
+              -90.61557999999997,
+              29.198870000000056
+            ],
+            [
+              -90.61686999999995,
+              29.199020000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34771,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1767744000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.61687,29.19902],[-90.61815,29.19864],[-90.61927,29.19765],[-90.61988,29.1967],[-90.61857,29.19627],[-90.61849,29.19665],[-90.61823,29.1971],[-90.61757,29.19761],[-90.61709,29.19785],[-90.61608,29.19743],[-90.61529,29.19649],[-90.61479,29.19622],[-90.61304,29.19624],[-90.61467,29.19835],[-90.61558,29.19887],[-90.61687,29.19902]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767819029000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Houma Navigation Canal - Terrebonne Bay - Breakwaters --- Reported: 2025-02-24 --- The Terrebonne Houma Navigation Canal Island Restoration Project is complete.  Rock breakwaters have been constructed along the north and east side of the Houma Navigation Canal Island.  The constructed breakwaters have not been charted.  Permanent lighted danger markers have been established in the area and are charted to mark the breakwaters.  Mariners are urged to transit the area with caution. ",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 34771,
+        "MODIFIED_DATE": 1787153850000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:catislpas:hounavcan:timterbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34771,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Houma Navigation Canal - Timbalier Terrebonne Bay/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Timbalier Terrebonne Bay",
+        "WTRW_UID": 100116384835,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.34376999999995,
+              37.84078000000005
+            ],
+            [
+              -122.36796999999996,
+              37.83400000000006
+            ],
+            [
+              -122.35904999999997,
+              37.817390000000046
+            ],
+            [
+              -122.33457999999996,
+              37.82363000000004
+            ],
+            [
+              -122.34376999999995,
+              37.84078000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 41247,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1776211200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.34377,37.84078],[-122.36797,37.834],[-122.35905,37.81739],[-122.33458,37.82363],[-122.34377,37.84078]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1776280587000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Coast Guard has received a report that all of the moorings in San Francisco Anchorage 6 are off station and unlit. Mariners are requested to transit San Francisco Anchorage 6 with caution.  ",
+        "END_DATE": 2177539199000,
+        "ESRI_OID": 41247,
+        "MODIFIED_DATE": 1776283658000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 41247,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Golden Gate Bridge - San Francisco Bay/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "San Francisco Bay",
+        "WTRW_UID": 100116385418,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.35813999999999,
+              33.34130000000005
+            ],
+            [
+              -119.64720999999997,
+              33.33957000000004
+            ],
+            [
+              -119.64171999999996,
+              33.121890000000064
+            ],
+            [
+              -119.34645999999998,
+              33.128220000000056
+            ],
+            [
+              -119.35813999999999,
+              33.34130000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 41755,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1776729600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.35814,33.3413],[-119.64721,33.33957],[-119.64172,33.12189],[-119.34646,33.12822],[-119.35814,33.3413]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1776789458000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Ventura County Commercial Fishermen's Association member vessels will be operating within a 35 mile radius of San Nicholas Island between May 01, 2026 and February 28, 2027. Vessels can be expected in this area anytime wind and sea state is at Beaufort scale of 4 or less. Gear will be marked with a flagged highflyer, radar reflector, lights and buoys. Vessels can be contacted on VHF Channel 16 and 11. For further information please contact 805 448 4455, all mariners are advised to transit the area with caution.",
+        "END_DATE": 1803945599000,
+        "ESRI_OID": 41755,
+        "MODIFIED_DATE": 1776876974000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:sannicisl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 41755,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Los Angeles, Territorial Sea - San Nicolas Island/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "San Nicolas Island",
+        "WTRW_UID": 100116385465,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.47214999999994,
+              33.29616000000004
+            ],
+            [
+              -117.46694999999994,
+              33.289690000000064
+            ],
+            [
+              -117.46187999999995,
+              33.28499000000005
+            ],
+            [
+              -117.47214999999994,
+              33.29616000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 42755,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1777507200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.47215,33.29616],[-117.46695,33.28969],[-117.46188,33.28499],[-117.47215,33.29616]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1777579147000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Marine Corps Tactical Systems Support Activity (MCTSSA) will conduct oceanographic surveillance operations to support training area safety at Camp Pendleton for the 3rd Amphibious Assault Battalion, 1st Recon Battalion, and Assault Craft Unit 5. Operations will involve the deployment and quarterly maintenance of in-water oceanographic data collection buoys at the following positions: Spotter 1 at 33.2965225, -117.4729195; Spotter 2 at 33.2900481, -117.4677166; and Spotter 3 at 33.2853513, -117.4626498. The operation will occur between May 6, 2026, and May 6, 2027, utilizing up to two boat teams and a maximum of eight personnel. For more information, please contact Capt Keo, Daniel at MCTSSA at 760-725-0533 or 404-509-7690. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1809734399000,
+        "ESRI_OID": 42755,
+        "MODIFIED_DATE": 1777579305000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 42755,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116385453,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.37831999999997,
+              41.666600000000074
+            ],
+            [
+              -71.40967999999998,
+              41.66283000000004
+            ],
+            [
+              -71.40452999999997,
+              41.605180000000075
+            ],
+            [
+              -71.40132999999997,
+              41.59594000000004
+            ],
+            [
+              -71.43611999999996,
+              41.58259000000004
+            ],
+            [
+              -71.43656999999996,
+              41.57848000000007
+            ],
+            [
+              -71.41505999999998,
+              41.53258000000005
+            ],
+            [
+              -71.39262999999994,
+              41.527780000000064
+            ],
+            [
+              -71.38701999999995,
+              41.53875000000005
+            ],
+            [
+              -71.38701999999995,
+              41.55451000000005
+            ],
+            [
+              -71.37831999999997,
+              41.56804000000005
+            ],
+            [
+              -71.37122999999997,
+              41.569060000000036
+            ],
+            [
+              -71.36321999999996,
+              41.566490000000044
+            ],
+            [
+              -71.36229999999995,
+              41.546800000000076
+            ],
+            [
+              -71.36618999999996,
+              41.538580000000024
+            ],
+            [
+              -71.36527999999998,
+              41.527780000000064
+            ],
+            [
+              -71.34490999999997,
+              41.52864000000005
+            ],
+            [
+              -71.32956999999993,
+              41.57574000000005
+            ],
+            [
+              -71.33643999999998,
+              41.581560000000025
+            ],
+            [
+              -71.33986999999996,
+              41.59902000000005
+            ],
+            [
+              -71.32865999999996,
+              41.61905000000007
+            ],
+            [
+              -71.33162999999996,
+              41.62965000000003
+            ],
+            [
+              -71.35359999999997,
+              41.63530000000003
+            ],
+            [
+              -71.36206999999996,
+              41.64984000000004
+            ],
+            [
+              -71.36527999999998,
+              41.65941000000004
+            ],
+            [
+              -71.37831999999997,
+              41.666600000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 43650,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1775088000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.37832,41.6666],[-71.40968,41.66283],[-71.40453,41.60518],[-71.40133,41.59594],[-71.43612,41.58259],[-71.43657,41.57848],[-71.41506,41.53258],[-71.39263,41.52778],[-71.38702,41.53875],[-71.38702,41.55451],[-71.37832,41.56804],[-71.37123,41.56906],[-71.36322,41.56649],[-71.3623,41.5468],[-71.36619,41.53858],[-71.36528,41.52778],[-71.34491,41.52864],[-71.32957,41.57574],[-71.33644,41.58156],[-71.33987,41.59902],[-71.32866,41.61905],[-71.33163,41.62965],[-71.3536,41.6353],[-71.36207,41.64984],[-71.36528,41.65941],[-71.37832,41.6666]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1778687978000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/MISC\n\nFrom: 2026-06-16 To: 2026-06-19 Sunrise to sunset\nAnd further testing dates to be announced.\n\nUnmanned remote controlled vehicles will be conducting surface and aerial ground effect testing in the West Passage, Narragansett Bay, with speeds up to 50 knots. The unmanned vehicles will launch from the Port of Davisville. Mariners are advised to transit the area with extreme caution. \"REGENT support boat Nautaplane will be standing by on Ch 13/16.\n\n",
+        "END_DATE": 1806710399000,
+        "ESRI_OID": 43650,
+        "MODIFIED_DATE": 1781615775000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:wespas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 43650,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - West Passage/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "West Passage",
+        "WTRW_UID": 100116382337,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -91.28310999999997,
+              29.759640000000047
+            ],
+            [
+              -91.28745999999995,
+              29.757180000000062
+            ],
+            [
+              -91.28560999999996,
+              29.75678000000005
+            ],
+            [
+              -91.28442999999999,
+              29.756240000000048
+            ],
+            [
+              -91.28388999999999,
+              29.756120000000067
+            ],
+            [
+              -91.28336999999999,
+              29.755940000000066
+            ],
+            [
+              -91.28216999999995,
+              29.75577000000004
+            ],
+            [
+              -91.28047999999995,
+              29.755460000000028
+            ],
+            [
+              -91.27936999999997,
+              29.755220000000065
+            ],
+            [
+              -91.27770999999996,
+              29.754720000000077
+            ],
+            [
+              -91.27441999999996,
+              29.753930000000025
+            ],
+            [
+              -91.26960999999994,
+              29.753080000000068
+            ],
+            [
+              -91.26872999999995,
+              29.75293000000005
+            ],
+            [
+              -91.26496999999995,
+              29.753330000000062
+            ],
+            [
+              -91.26322999999996,
+              29.753060000000062
+            ],
+            [
+              -91.26265999999998,
+              29.753130000000056
+            ],
+            [
+              -91.26090999999997,
+              29.753130000000056
+            ],
+            [
+              -91.26024999999998,
+              29.753310000000056
+            ],
+            [
+              -91.25939999999997,
+              29.753330000000062
+            ],
+            [
+              -91.25896999999998,
+              29.75311000000005
+            ],
+            [
+              -91.25804999999997,
+              29.752860000000055
+            ],
+            [
+              -91.25129999999996,
+              29.750920000000065
+            ],
+            [
+              -91.24499999999995,
+              29.74881000000005
+            ],
+            [
+              -91.23115999999999,
+              29.74508000000003
+            ],
+            [
+              -91.23092999999994,
+              29.748260000000073
+            ],
+            [
+              -91.24179999999996,
+              29.751550000000066
+            ],
+            [
+              -91.24697999999995,
+              29.752460000000042
+            ],
+            [
+              -91.25057999999996,
+              29.752810000000068
+            ],
+            [
+              -91.25303999999994,
+              29.75326000000007
+            ],
+            [
+              -91.25346999999994,
+              29.753330000000062
+            ],
+            [
+              -91.25770999999997,
+              29.754530000000045
+            ],
+            [
+              -91.25899999999996,
+              29.754800000000046
+            ],
+            [
+              -91.26070999999996,
+              29.75524000000007
+            ],
+            [
+              -91.26162999999997,
+              29.75524000000007
+            ],
+            [
+              -91.26359999999994,
+              29.755040000000065
+            ],
+            [
+              -91.26474999999994,
+              29.754920000000027
+            ],
+            [
+              -91.26576999999997,
+              29.754990000000078
+            ],
+            [
+              -91.26794999999998,
+              29.755100000000027
+            ],
+            [
+              -91.27037999999999,
+              29.75514000000004
+            ],
+            [
+              -91.27120999999994,
+              29.75524000000007
+            ],
+            [
+              -91.27347999999995,
+              29.755960000000073
+            ],
+            [
+              -91.27501999999998,
+              29.756060000000048
+            ],
+            [
+              -91.27767999999998,
+              29.75681000000003
+            ],
+            [
+              -91.28096999999997,
+              29.757820000000038
+            ],
+            [
+              -91.28188999999998,
+              29.75845000000004
+            ],
+            [
+              -91.28253999999998,
+              29.759070000000065
+            ],
+            [
+              -91.28310999999997,
+              29.759640000000047
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 44128,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1779235200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-91.28311,29.75964],[-91.28746,29.75718],[-91.28561,29.75678],[-91.28443,29.75624],[-91.28389,29.75612],[-91.28337,29.75594],[-91.28217,29.75577],[-91.28048,29.75546],[-91.27937,29.75522],[-91.27771,29.75472],[-91.27442,29.75393],[-91.26961,29.75308],[-91.26873,29.75293],[-91.26497,29.75333],[-91.26323,29.75306],[-91.26266,29.75313],[-91.26091,29.75313],[-91.26025,29.75331],[-91.2594,29.75333],[-91.25897,29.75311],[-91.25805,29.75286],[-91.2513,29.75092],[-91.245,29.74881],[-91.23116,29.74508],[-91.23093,29.74826],[-91.2418,29.75155],[-91.24698,29.75246],[-91.25058,29.75281],[-91.25304,29.75326],[-91.25347,29.75333],[-91.25771,29.75453],[-91.259,29.7548],[-91.26071,29.75524],[-91.26163,29.75524],[-91.2636,29.75504],[-91.26475,29.75492],[-91.26577,29.75499],[-91.26795,29.7551],[-91.27038,29.75514],[-91.27121,29.75524],[-91.27348,29.75596],[-91.27502,29.75606],[-91.27768,29.75681],[-91.28097,29.75782],[-91.28189,29.75845],[-91.28254,29.75907],[-91.28311,29.75964]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1779286440000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Atchafalaya River - Little Island Pass - Stouts Pass - Temporary ATON Discontinuation --- Reported: 2026-05-18 --- Little Island Pass has undergone a phased discontinuation as a transitable waterway.  The pass is utilized as a dredged material placement area and has extremely shallow water.  The two temporary white buoys at the north and south entrances to Little Island Pass have been permanently removed from the waterway.  The two virtual AIS aids to navigation previously established in the area have been discontinued.  Mariners are advised that the water depths for Little Island Pass may not be accurately reflected on the NOAA ENCs.  Little Island Pass should not be utilized by any vessel.  Mariners are urged to follow the federally marked channel through the Atchafalaya River/Stouts Pass when transiting the area. ",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 44128,
+        "MODIFIED_DATE": 1785248482000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:lowoldriv:atcriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 44128,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Lower Old River - Atchafalaya River/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Atchafalaya River",
+        "WTRW_UID": 100118247228,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.91243999999995,
+              41.730560000000025
+            ],
+            [
+              -86.91385999999994,
+              41.72986000000003
+            ],
+            [
+              -86.91333999999995,
+              41.728450000000066
+            ],
+            [
+              -86.91277999999994,
+              41.72805000000005
+            ],
+            [
+              -86.91151999999994,
+              41.727460000000065
+            ],
+            [
+              -86.91114999999996,
+              41.728000000000065
+            ],
+            [
+              -86.90994999999998,
+              41.727490000000046
+            ],
+            [
+              -86.90951999999999,
+              41.726590000000044
+            ],
+            [
+              -86.90990999999997,
+              41.726500000000044
+            ],
+            [
+              -86.90902999999997,
+              41.72449000000006
+            ],
+            [
+              -86.90831999999995,
+              41.72470000000004
+            ],
+            [
+              -86.90994999999998,
+              41.72819000000004
+            ],
+            [
+              -86.91196999999994,
+              41.72906000000006
+            ],
+            [
+              -86.91243999999995,
+              41.730560000000025
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 47121,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1782259200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.91244,41.73056],[-86.91386,41.72986],[-86.91334,41.72845],[-86.91278,41.72805],[-86.91152,41.72746],[-86.91115,41.728],[-86.90995,41.72749],[-86.90952,41.72659],[-86.90991,41.7265],[-86.90903,41.72449],[-86.90832,41.7247],[-86.90995,41.72819],[-86.91197,41.72906],[-86.91244,41.73056]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1782326712000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-06-24 To: 2027-01-01\n\nLocation:\nMichigan City Harbor\n\nDescription:\nThe Coast Guard has been notified of significant shoaling on the western side of the Michigan City Harbor Channel in vicinity of Michigan City West Pierhead Light (LLNR 19565). In response, the Coast Guard has temporarily deployed two red buoys, Michigan City Shoal Lighted Buoy 2 and Michigan City Shoal Buoy 4, to mark the furthest encroachment of the shoaling. Michigan City Shoal Lighted Buoy 2 has a QR characteristic and should be used as the primary starboard hand mark when entering the harbor channel. In an effort to prevent confusion, Michigan City West Pierhead Light (LLNR 19565) has been temporarily disestablished until dredging can be completed. Mariners are urged to use caution when transiting the area and are discouraged from transiting inside the temporary buoys and west pierhead. \n\n",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 47121,
+        "MODIFIED_DATE": 1782327018000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:detriv:lakstcla:stclariv:lakhur:lakmic:miccit",
+        "MSI_GROUP": "General",
+        "MSI_UID": 47121,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "LAKE MICHIGAN - Michigan City/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Michigan City",
+        "WTRW_UID": 100116386206,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ],
+            [
+              -76.23782999999997,
+              37.30356000000006
+            ],
+            [
+              -76.35644999999994,
+              37.22911000000005
+            ],
+            [
+              -76.23336999999998,
+              37.096550000000036
+            ],
+            [
+              -76.29412999999994,
+              36.98145000000005
+            ],
+            [
+              -76.09843999999998,
+              36.92877000000004
+            ],
+            [
+              -76.03457999999995,
+              36.940300000000036
+            ],
+            [
+              -75.98616999999996,
+              36.93124000000006
+            ],
+            [
+              -75.94702999999998,
+              36.79528000000005
+            ],
+            [
+              -75.58242999999999,
+              36.793630000000064
+            ],
+            [
+              -75.58756999999997,
+              37.08176000000003
+            ],
+            [
+              -75.99337999999995,
+              37.07847000000004
+            ],
+            [
+              -75.99063999999998,
+              37.141170000000045
+            ],
+            [
+              -75.99990999999994,
+              37.15513000000004
+            ],
+            [
+              -76.06066999999996,
+              37.239630000000034
+            ],
+            [
+              -75.94634999999994,
+              37.62648000000007
+            ],
+            [
+              -76.04727999999994,
+              37.872420000000034
+            ],
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51062,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1786492800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.21105,37.87974],[-76.23783,37.30356],[-76.35645,37.22911],[-76.23337,37.09655],[-76.29413,36.98145],[-76.09844,36.92877],[-76.03458,36.9403],[-75.98617,36.93124],[-75.94703,36.79528],[-75.58243,36.79363],[-75.58757,37.08176],[-75.99338,37.07847],[-75.99064,37.14117],[-75.99991,37.15513],[-76.06067,37.23963],[-75.94635,37.62648],[-76.04728,37.87242],[-76.21105,37.87974]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786556558000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-08-12 To: 2026-12-15\n****VA \u2013 LOWER CHESAPEAKE BAY AND ENTRANCE \u2013 WATERWAYS ANALYSIS AND MANAGEMENT SYSTEM (WAMS) REVIEW**** \n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of the Lower Chesapeake Bay and Entrance. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: South from the VA/MD state line south to the Southern Entrance to Chesapeake Bay Southern Approach Lighted Buoy CB (LLNR 410) and North Chesapeake Entrance Lighted Buoy NCA (LLNR 385). This will include the Thimble Shoals Channel west to Hampton Roads Bridge Tunnel, the Chesapeake Channel, and west to York River Entrance Channel Lighted Buoy 13 (LLNR 13470). Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LTJG Mark Yacone at Mark.E.Yacone@uscg.mil or \n\nBOSN Jason Brisson at Jason.M.Brisson@uscg.mil or Sector Virginia Waterways WAMS at VirginiaWaterways@uscg.mil. Deadline to submit comments is December 15, 2026. MSI # 51062.\n\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 51062,
+        "MODIFIED_DATE": 1786556583000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:thishocha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51062,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Chesapeake Channel - Thimble Shoal Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Thimble Shoal Channel",
+        "WTRW_UID": 100116382624,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ],
+            [
+              -76.23782999999997,
+              37.30356000000006
+            ],
+            [
+              -76.35644999999994,
+              37.22911000000005
+            ],
+            [
+              -76.23336999999998,
+              37.096550000000036
+            ],
+            [
+              -76.29412999999994,
+              36.98145000000005
+            ],
+            [
+              -76.09843999999998,
+              36.92877000000004
+            ],
+            [
+              -76.03457999999995,
+              36.940300000000036
+            ],
+            [
+              -75.98616999999996,
+              36.93124000000006
+            ],
+            [
+              -75.94702999999998,
+              36.79528000000005
+            ],
+            [
+              -75.58242999999999,
+              36.793630000000064
+            ],
+            [
+              -75.58756999999997,
+              37.08176000000003
+            ],
+            [
+              -75.99337999999995,
+              37.07847000000004
+            ],
+            [
+              -75.99063999999998,
+              37.141170000000045
+            ],
+            [
+              -75.99990999999994,
+              37.15513000000004
+            ],
+            [
+              -76.06066999999996,
+              37.239630000000034
+            ],
+            [
+              -75.94634999999994,
+              37.62648000000007
+            ],
+            [
+              -76.04727999999994,
+              37.872420000000034
+            ],
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51063,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1786492800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.21105,37.87974],[-76.23783,37.30356],[-76.35645,37.22911],[-76.23337,37.09655],[-76.29413,36.98145],[-76.09844,36.92877],[-76.03458,36.9403],[-75.98617,36.93124],[-75.94703,36.79528],[-75.58243,36.79363],[-75.58757,37.08176],[-75.99338,37.07847],[-75.99064,37.14117],[-75.99991,37.15513],[-76.06067,37.23963],[-75.94635,37.62648],[-76.04728,37.87242],[-76.21105,37.87974]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786556642000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-08-12 To: 2026-12-15\n****VA \u2013 LOWER CHESAPEAKE BAY AND ENTRANCE \u2013 WATERWAYS ANALYSIS AND MANAGEMENT SYSTEM (WAMS) REVIEW**** \n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of the Lower Chesapeake Bay and Entrance. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: South from the VA/MD state line south to the Southern Entrance to Chesapeake Bay Southern Approach Lighted Buoy CB (LLNR 410) and North Chesapeake Entrance Lighted Buoy NCA (LLNR 385). This will include the Thimble Shoals Channel west to Hampton Roads Bridge Tunnel, the Chesapeake Channel, and west to York River Entrance Channel Lighted Buoy 13 (LLNR 13470). Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LTJG Mark Yacone at Mark.E.Yacone@uscg.mil or \n\nBOSN Jason Brisson at Jason.M.Brisson@uscg.mil or Sector Virginia Waterways WAMS at VirginiaWaterways@uscg.mil. Deadline to submit comments is December 15, 2026. MSI # 51063.\n\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 51063,
+        "MODIFIED_DATE": 1786556665000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:chebay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51063,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Chesapeake Channel - Chesapeake Bay/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Chesapeake Bay",
+        "WTRW_UID": 100116382603,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ],
+            [
+              -76.23782999999997,
+              37.30356000000006
+            ],
+            [
+              -76.35644999999994,
+              37.22911000000005
+            ],
+            [
+              -76.23336999999998,
+              37.096550000000036
+            ],
+            [
+              -76.29412999999994,
+              36.98145000000005
+            ],
+            [
+              -76.09843999999998,
+              36.92877000000004
+            ],
+            [
+              -76.03457999999995,
+              36.940300000000036
+            ],
+            [
+              -75.98616999999996,
+              36.93124000000006
+            ],
+            [
+              -75.94702999999998,
+              36.79528000000005
+            ],
+            [
+              -75.58242999999999,
+              36.793630000000064
+            ],
+            [
+              -75.58756999999997,
+              37.08176000000003
+            ],
+            [
+              -75.99337999999995,
+              37.07847000000004
+            ],
+            [
+              -75.99063999999998,
+              37.141170000000045
+            ],
+            [
+              -75.99990999999994,
+              37.15513000000004
+            ],
+            [
+              -76.06066999999996,
+              37.239630000000034
+            ],
+            [
+              -75.94634999999994,
+              37.62648000000007
+            ],
+            [
+              -76.04727999999994,
+              37.872420000000034
+            ],
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51064,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1786492800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.21105,37.87974],[-76.23783,37.30356],[-76.35645,37.22911],[-76.23337,37.09655],[-76.29413,36.98145],[-76.09844,36.92877],[-76.03458,36.9403],[-75.98617,36.93124],[-75.94703,36.79528],[-75.58243,36.79363],[-75.58757,37.08176],[-75.99338,37.07847],[-75.99064,37.14117],[-75.99991,37.15513],[-76.06067,37.23963],[-75.94635,37.62648],[-76.04728,37.87242],[-76.21105,37.87974]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786556691000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-08-12 To: 2026-12-15\n****VA \u2013 LOWER CHESAPEAKE BAY AND ENTRANCE \u2013 WATERWAYS ANALYSIS AND MANAGEMENT SYSTEM (WAMS) REVIEW**** \n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of the Lower Chesapeake Bay and Entrance. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: South from the VA/MD state line south to the Southern Entrance to Chesapeake Bay Southern Approach Lighted Buoy CB (LLNR 410) and North Chesapeake Entrance Lighted Buoy NCA (LLNR 385). This will include the Thimble Shoals Channel west to Hampton Roads Bridge Tunnel, the Chesapeake Channel, and west to York River Entrance Channel Lighted Buoy 13 (LLNR 13470). Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LTJG Mark Yacone at Mark.E.Yacone@uscg.mil or \n\nBOSN Jason Brisson at Jason.M.Brisson@uscg.mil or Sector Virginia Waterways WAMS at VirginiaWaterways@uscg.mil. Deadline to submit comments is December 15, 2026. MSI # 51064.\n\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 51064,
+        "MODIFIED_DATE": 1786556707000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:virinspas:chebayent",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51064,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Virginia Inside Passage - Chesapeake Bay Entrance/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Chesapeake Bay Entrance",
+        "WTRW_UID": 100116383194,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ],
+            [
+              -76.23782999999997,
+              37.30356000000006
+            ],
+            [
+              -76.35644999999994,
+              37.22911000000005
+            ],
+            [
+              -76.23336999999998,
+              37.096550000000036
+            ],
+            [
+              -76.29412999999994,
+              36.98145000000005
+            ],
+            [
+              -76.09843999999998,
+              36.92877000000004
+            ],
+            [
+              -76.03457999999995,
+              36.940300000000036
+            ],
+            [
+              -75.98616999999996,
+              36.93124000000006
+            ],
+            [
+              -75.94702999999998,
+              36.79528000000005
+            ],
+            [
+              -75.58242999999999,
+              36.793630000000064
+            ],
+            [
+              -75.58756999999997,
+              37.08176000000003
+            ],
+            [
+              -75.99337999999995,
+              37.07847000000004
+            ],
+            [
+              -75.99063999999998,
+              37.141170000000045
+            ],
+            [
+              -75.99990999999994,
+              37.15513000000004
+            ],
+            [
+              -76.06066999999996,
+              37.239630000000034
+            ],
+            [
+              -75.94634999999994,
+              37.62648000000007
+            ],
+            [
+              -76.04727999999994,
+              37.872420000000034
+            ],
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51065,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1786492800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.21105,37.87974],[-76.23783,37.30356],[-76.35645,37.22911],[-76.23337,37.09655],[-76.29413,36.98145],[-76.09844,36.92877],[-76.03458,36.9403],[-75.98617,36.93124],[-75.94703,36.79528],[-75.58243,36.79363],[-75.58757,37.08176],[-75.99338,37.07847],[-75.99064,37.14117],[-75.99991,37.15513],[-76.06067,37.23963],[-75.94635,37.62648],[-76.04728,37.87242],[-76.21105,37.87974]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786556748000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-08-12 To: 2026-12-15\n****VA \u2013 LOWER CHESAPEAKE BAY AND ENTRANCE \u2013 WATERWAYS ANALYSIS AND MANAGEMENT SYSTEM (WAMS) REVIEW**** \n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of the Lower Chesapeake Bay and Entrance. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: South from the VA/MD state line south to the Southern Entrance to Chesapeake Bay Southern Approach Lighted Buoy CB (LLNR 410) and North Chesapeake Entrance Lighted Buoy NCA (LLNR 385). This will include the Thimble Shoals Channel west to Hampton Roads Bridge Tunnel, the Chesapeake Channel, and west to York River Entrance Channel Lighted Buoy 13 (LLNR 13470). Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LTJG Mark Yacone at Mark.E.Yacone@uscg.mil or \n\nBOSN Jason Brisson at Jason.M.Brisson@uscg.mil or Sector Virginia Waterways WAMS at VirginiaWaterways@uscg.mil. Deadline to submit comments is December 15, 2026. MSI # 51065.\n\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 51065,
+        "MODIFIED_DATE": 1786556769000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:chebay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51065,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Chesapeake Channel - Chesapeake Bay/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Chesapeake Bay",
+        "WTRW_UID": 100116382603,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ],
+            [
+              -76.23782999999997,
+              37.30356000000006
+            ],
+            [
+              -76.35644999999994,
+              37.22911000000005
+            ],
+            [
+              -76.23336999999998,
+              37.096550000000036
+            ],
+            [
+              -76.29412999999994,
+              36.98145000000005
+            ],
+            [
+              -76.09843999999998,
+              36.92877000000004
+            ],
+            [
+              -76.03457999999995,
+              36.940300000000036
+            ],
+            [
+              -75.98616999999996,
+              36.93124000000006
+            ],
+            [
+              -75.94702999999998,
+              36.79528000000005
+            ],
+            [
+              -75.58242999999999,
+              36.793630000000064
+            ],
+            [
+              -75.58756999999997,
+              37.08176000000003
+            ],
+            [
+              -75.99337999999995,
+              37.07847000000004
+            ],
+            [
+              -75.99063999999998,
+              37.141170000000045
+            ],
+            [
+              -75.99990999999994,
+              37.15513000000004
+            ],
+            [
+              -76.06066999999996,
+              37.239630000000034
+            ],
+            [
+              -75.94634999999994,
+              37.62648000000007
+            ],
+            [
+              -76.04727999999994,
+              37.872420000000034
+            ],
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51066,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1786492800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.21105,37.87974],[-76.23783,37.30356],[-76.35645,37.22911],[-76.23337,37.09655],[-76.29413,36.98145],[-76.09844,36.92877],[-76.03458,36.9403],[-75.98617,36.93124],[-75.94703,36.79528],[-75.58243,36.79363],[-75.58757,37.08176],[-75.99338,37.07847],[-75.99064,37.14117],[-75.99991,37.15513],[-76.06067,37.23963],[-75.94635,37.62648],[-76.04728,37.87242],[-76.21105,37.87974]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786556796000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-08-12 To: 2026-12-15\n****VA \u2013 LOWER CHESAPEAKE BAY AND ENTRANCE \u2013 WATERWAYS ANALYSIS AND MANAGEMENT SYSTEM (WAMS) REVIEW**** \n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of the Lower Chesapeake Bay and Entrance. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: South from the VA/MD state line south to the Southern Entrance to Chesapeake Bay Southern Approach Lighted Buoy CB (LLNR 410) and North Chesapeake Entrance Lighted Buoy NCA (LLNR 385). This will include the Thimble Shoals Channel west to Hampton Roads Bridge Tunnel, the Chesapeake Channel, and west to York River Entrance Channel Lighted Buoy 13 (LLNR 13470). Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LTJG Mark Yacone at Mark.E.Yacone@uscg.mil or \n\nBOSN Jason Brisson at Jason.M.Brisson@uscg.mil or Sector Virginia Waterways WAMS at VirginiaWaterways@uscg.mil. Deadline to submit comments is December 15, 2026. MSI # 51066.\n\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 51066,
+        "MODIFIED_DATE": 1786556815000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:yorriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51066,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Chesapeake Channel - York River/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "York River",
+        "WTRW_UID": 100116382619,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ],
+            [
+              -76.23782999999997,
+              37.30356000000006
+            ],
+            [
+              -76.35644999999994,
+              37.22911000000005
+            ],
+            [
+              -76.23336999999998,
+              37.096550000000036
+            ],
+            [
+              -76.29412999999994,
+              36.98145000000005
+            ],
+            [
+              -76.09843999999998,
+              36.92877000000004
+            ],
+            [
+              -76.03457999999995,
+              36.940300000000036
+            ],
+            [
+              -75.98616999999996,
+              36.93124000000006
+            ],
+            [
+              -75.94702999999998,
+              36.79528000000005
+            ],
+            [
+              -75.58242999999999,
+              36.793630000000064
+            ],
+            [
+              -75.58756999999997,
+              37.08176000000003
+            ],
+            [
+              -75.99337999999995,
+              37.07847000000004
+            ],
+            [
+              -75.99063999999998,
+              37.141170000000045
+            ],
+            [
+              -75.99990999999994,
+              37.15513000000004
+            ],
+            [
+              -76.06066999999996,
+              37.239630000000034
+            ],
+            [
+              -75.94634999999994,
+              37.62648000000007
+            ],
+            [
+              -76.04727999999994,
+              37.872420000000034
+            ],
+            [
+              -76.21104999999994,
+              37.87974000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51067,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1786492800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.21105,37.87974],[-76.23783,37.30356],[-76.35645,37.22911],[-76.23337,37.09655],[-76.29413,36.98145],[-76.09844,36.92877],[-76.03458,36.9403],[-75.98617,36.93124],[-75.94703,36.79528],[-75.58243,36.79363],[-75.58757,37.08176],[-75.99338,37.07847],[-75.99064,37.14117],[-75.99991,37.15513],[-76.06067,37.23963],[-75.94635,37.62648],[-76.04728,37.87242],[-76.21105,37.87974]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786556837000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-08-12 To: 2026-12-15\n****VA \u2013 LOWER CHESAPEAKE BAY AND ENTRANCE \u2013 WATERWAYS ANALYSIS AND MANAGEMENT SYSTEM (WAMS) REVIEW**** \n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of the Lower Chesapeake Bay and Entrance. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: South from the VA/MD state line south to the Southern Entrance to Chesapeake Bay Southern Approach Lighted Buoy CB (LLNR 410) and North Chesapeake Entrance Lighted Buoy NCA (LLNR 385). This will include the Thimble Shoals Channel west to Hampton Roads Bridge Tunnel, the Chesapeake Channel, and west to York River Entrance Channel Lighted Buoy 13 (LLNR 13470). Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LTJG Mark Yacone at Mark.E.Yacone@uscg.mil or \n\nBOSN Jason Brisson at Jason.M.Brisson@uscg.mil or Sector Virginia Waterways WAMS at VirginiaWaterways@uscg.mil. Deadline to submit comments is December 15, 2026. MSI # 51067.\n\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 51067,
+        "MODIFIED_DATE": 1786556858000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:norcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51067,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Virginia, Submerged Land Act (SLA) - North Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "North Channel",
+        "WTRW_UID": 100116382691,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.16548999999998,
+              39.79481000000004
+            ],
+            [
+              -74.16551999999996,
+              39.79481000000004
+            ],
+            [
+              -74.16906999999998,
+              39.79066000000006
+            ],
+            [
+              -74.13682999999997,
+              39.78995000000003
+            ],
+            [
+              -74.11958999999996,
+              39.78177000000005
+            ],
+            [
+              -74.11777999999998,
+              39.76678000000004
+            ],
+            [
+              -74.06863999999996,
+              39.73714000000007
+            ],
+            [
+              -74.06221999999997,
+              39.74442000000005
+            ],
+            [
+              -74.10817999999995,
+              39.771750000000054
+            ],
+            [
+              -74.12112999999994,
+              39.79319000000004
+            ],
+            [
+              -74.16548999999998,
+              39.79481000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52747,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1788220800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.16549,39.79481],[-74.16552,39.79481],[-74.16907,39.79066],[-74.13683,39.78995],[-74.11959,39.78177],[-74.11778,39.76678],[-74.06864,39.73714],[-74.06222,39.74442],[-74.10818,39.77175],[-74.12113,39.79319],[-74.16549,39.79481]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788275481000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-09-01 To: 2027-01-16\n\nLocation:\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of Barnegat Inlet and Oyster Creek Channel. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following areas: Barnegat Inlet and Oyster Creek Channel to include the entrance to Barnegat Inlet from Barnegat Inlet Outer Lighted Whistle Buoy BI (LLNR 25) to Barnegat Inlet Light BI (LLNR 35135). Any interested organization, company, or individual who wish to provide comments or participate in a user survey should go to https://forms.osi.apps.mil/r/5EmERcMvEJ. Any questions, contact Sector Delaware Bay Waterways WAMS at SecdelbayWWM@uscg.mil. Deadline to submit comments is January 15, 2027. MSI #52747.\n\n",
+        "END_DATE": 1800143999000,
+        "ESRI_OID": 52747,
+        "MODIFIED_DATE": 1790248876000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secdelbayexcecozon:secdelbaytersea:secdelbaysublanact:barinl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52747,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Delaware Bay, Submerged Land Act (SLA) - Barnegat Inlet/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Barnegat Inlet",
+        "WTRW_UID": 100116382918,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.10988999999995,
+              39.02742000000006
+            ],
+            [
+              -76.59564999999998,
+              38.99214000000006
+            ],
+            [
+              -76.60699999999997,
+              38.98508000000004
+            ],
+            [
+              -76.33687999999995,
+              37.897050000000036
+            ],
+            [
+              -75.73762999999997,
+              38.027690000000064
+            ],
+            [
+              -76.10988999999995,
+              39.02742000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52759,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1788220800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.10989,39.02742],[-76.59565,38.99214],[-76.607,38.98508],[-76.33688,37.89705],[-75.73763,38.02769],[-76.10989,39.02742]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788276675000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-09-01 To: 2027-01-16\n\nThe Coast Guard is conducting a Waterways Analysis and Management System (WAMS) review of Middle Chesapeake Bay. This review focuses on the area\u2019s aids to navigation system, waterborne commerce, marine casualty information, port/harbor resources, emergency response plans, routine and emergency communication capabilities, and future development projects. This review will cover the following area: The Chesapeake Bay from the William P Lane Junior Memorial Bridge south to the Maryland/Virginia State Line. Any interested organization, company, or individual wishing to provide comments or participate in a user survey should contact either LT Kurt Caminske at Kurt.M.Caminske@uscg.mil or BOSN Garrett Dailey at Garrett.H.Dailey@uscg.mil or Sector Maryland, National Capitol Region WAMS at D05-DG-SectorMD-NCR-Prevention-WWM@uscg.mil. Deadline to submit comments is January 15, 2027. MSI #52759\n\n",
+        "END_DATE": 1800143999000,
+        "ESRI_OID": 52759,
+        "MODIFIED_DATE": 1788276721000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:patrivandvic",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52759,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Chesapeake Channel - Chesapeake Bay (Maryland) - Fifth District/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Chesapeake Bay (Maryland) - Fifth District",
+        "WTRW_UID": 100116382405,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.65614999999997,
+              48.164540000000045
+            ],
+            [
+              -122.67588999999998,
+              48.15870000000007
+            ],
+            [
+              -122.67829999999998,
+              48.15432000000004
+            ],
+            [
+              -122.74923999999999,
+              48.11723000000006
+            ],
+            [
+              -122.68953999999997,
+              48.101440000000025
+            ],
+            [
+              -122.69984,
+              48.086310000000026
+            ],
+            [
+              -122.68026999999995,
+              48.02940000000007
+            ],
+            [
+              -122.67202999999995,
+              48.01723000000004
+            ],
+            [
+              -122.60490999999996,
+              47.94001000000003
+            ],
+            [
+              -122.60061999999999,
+              47.92494000000005
+            ],
+            [
+              -122.49950999999999,
+              47.81878000000006
+            ],
+            [
+              -122.48150999999996,
+              47.81495000000007
+            ],
+            [
+              -122.39499999999998,
+              47.80290000000008
+            ],
+            [
+              -122.34067999999996,
+              47.84355000000005
+            ],
+            [
+              -122.30840999999998,
+              47.92586000000006
+            ],
+            [
+              -122.30617999999998,
+              47.948750000000075
+            ],
+            [
+              -122.35320999999999,
+              47.98375000000004
+            ],
+            [
+              -122.56087999999994,
+              48.01594000000006
+            ],
+            [
+              -122.59314999999998,
+              48.13820000000004
+            ],
+            [
+              -122.61340999999999,
+              48.16385000000008
+            ],
+            [
+              -122.65614999999997,
+              48.164540000000045
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53038,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1788393600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.65615,48.16454],[-122.67589,48.1587],[-122.6783,48.15432],[-122.74924,48.11723],[-122.68954,48.10144],[-122.69984,48.08631],[-122.68027,48.0294],[-122.67203,48.01723],[-122.60491,47.94001],[-122.60062,47.92494],[-122.49951,47.81878],[-122.48151,47.81495],[-122.395,47.8029],[-122.34068,47.84355],[-122.30841,47.92586],[-122.30618,47.94875],[-122.35321,47.98375],[-122.56088,48.01594],[-122.59315,48.1382],[-122.61341,48.16385],[-122.65615,48.16454]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788461832000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MSIB 004-26 Quiet Sound Voluntary Slowdown\nhttps://www.pacificarea.uscg.mil/Our-Organization/Northwest-District/District-Staff/dp/dpw/notices/\nThe Quiet Sound voluntary commercial vessel slowdown in Admiralty Inlet aims to reduce underwater noise in Southern Resident killer whale critical habitat. The 2025-26 slowdown will be in effect starting at 0001 PST on 3 September 2026 and will remain in effect 24 hours per day until 2359 PST on 31 January 2027, at the latest, depending on orca presence. More information can be found at: https://quietsound.org/admiralty-inlet-slowdown.  \nWhen in effect, the slowdown requests all inbound and outbound commercial vessels transiting through the slowdown zone not exceed the following speeds through water when safe and operationally feasible:  \n11 knots \u2013 General cargo, bulkers and tankers\n14.5 knots \u2013 Vehicle carriers, cruise ships, and container vessels\nThe voluntary vessel slowdown takes place in the inbound and outbound lanes of the shipping lanes within these boundaries:\nNorthwest: a line drawn from Pt Hudson (48-07-02.150N, 122-44-56.065W) to Admiralty Head (48-09-15.181N, 122-40-46.211W)\nNortheast: a line drawn from Randall Pt (47-58-59.653N, 122-21-10.336W) to Mukilteo Light (47-56-53.452N, 122-18-28.955W)\nSouth: a line drawn from Apple Cove Pt (47-48-55.926N, 122-28.51.186W) to Edwards Pt (47-48-12.024N, 122-23-41.726W)\nSpeed transition zones are in place about 5 nautical miles prior to entering the slowdown area.\nAny directions from Puget Sound Vessel Traffic Service take precedence and supersede these measures.\nThe voluntary slowdown is led by the Quiet Sound program at Maritime Blue, in cooperation with government agencies, tribal governments, industry partners and conservation groups. For more detailed information related to this slowdown and the Quiet Sound program, including a graphic of the voluntary slowdown area, refer to the following web address: https://quietsound.org/admiralty-inlet-slowdown.",
+        "END_DATE": 1801526399000,
+        "ESRI_OID": 53038,
+        "MODIFIED_DATE": 1789076819000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 53038,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Strait of Juan De Fuca - Admiralty Inlet/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Admiralty Inlet",
+        "WTRW_UID": 100116385926,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.99999999999994,
+              40.927940000000035
+            ],
+            [
+              -84.45799999999997,
+              41.06143000000003
+            ],
+            [
+              -78.90746999999999,
+              40.92826000000008
+            ],
+            [
+              -78.82117999999997,
+              40.99459000000007
+            ],
+            [
+              -78.82016999999996,
+              41.928330000000074
+            ],
+            [
+              -74.61882999999995,
+              41.93184000000008
+            ],
+            [
+              -74.55648999999994,
+              45.013370000000066
+            ],
+            [
+              -74.82961999999998,
+              45.08780000000007
+            ],
+            [
+              -75.09674999999999,
+              45.00030000000004
+            ],
+            [
+              -76.38556999999997,
+              44.248680000000036
+            ],
+            [
+              -76.85289999999998,
+              43.703820000000064
+            ],
+            [
+              -78.67491999999999,
+              43.708980000000054
+            ],
+            [
+              -79.25033999999994,
+              43.51624000000004
+            ],
+            [
+              -79.05462999999997,
+              42.86706000000004
+            ],
+            [
+              -80.10635999999994,
+              42.460950000000025
+            ],
+            [
+              -81.31472999999994,
+              42.26864000000006
+            ],
+            [
+              -82.42278999999996,
+              41.753480000000025
+            ],
+            [
+              -82.66854999999998,
+              41.755660000000034
+            ],
+            [
+              -82.99360999999999,
+              41.90803000000005
+            ],
+            [
+              -82.99367999999998,
+              42.26556000000005
+            ],
+            [
+              -82.43373999999994,
+              42.578520000000026
+            ],
+            [
+              -82.02334999999994,
+              43.58863000000008
+            ],
+            [
+              -82.41836999999998,
+              45.352490000000046
+            ],
+            [
+              -83.49246999999997,
+              45.79928000000007
+            ],
+            [
+              -83.34131999999994,
+              46.03087000000005
+            ],
+            [
+              -83.62424999999996,
+              46.190690000000075
+            ],
+            [
+              -83.92138999999997,
+              46.16017000000005
+            ],
+            [
+              -84.06502999999998,
+              46.590140000000076
+            ],
+            [
+              -84.50674999999995,
+              46.54872000000006
+            ],
+            [
+              -84.80087999999995,
+              46.94835000000006
+            ],
+            [
+              -88.33793999999995,
+              48.377680000000055
+            ],
+            [
+              -89.37389999999994,
+              48.05284000000006
+            ],
+            [
+              -90.68552999999997,
+              48.15843000000007
+            ],
+            [
+              -90.87919999999997,
+              48.317890000000034
+            ],
+            [
+              -91.54477999999995,
+              48.129290000000026
+            ],
+            [
+              -92.01731999999998,
+              48.426810000000046
+            ],
+            [
+              -92.31961999999999,
+              48.32888000000003
+            ],
+            [
+              -92.56109999999995,
+              48.593800000000044
+            ],
+            [
+              -92.91622999999998,
+              48.69804000000005
+            ],
+            [
+              -93.71418999999997,
+              48.59925000000004
+            ],
+            [
+              -94.49890999999997,
+              48.780020000000036
+            ],
+            [
+              -94.72253999999998,
+              49.35877000000005
+            ],
+            [
+              -95.13306999999998,
+              49.450960000000066
+            ],
+            [
+              -95.25368999999995,
+              49.39550000000003
+            ],
+            [
+              -95.26178999999996,
+              49.071240000000046
+            ],
+            [
+              -97.32150999999999,
+              49.04046000000005
+            ],
+            [
+              -97.20004999999998,
+              48.676090000000045
+            ],
+            [
+              -97.25252999999998,
+              48.13038000000006
+            ],
+            [
+              -96.95592999999997,
+              47.58302000000003
+            ],
+            [
+              -96.82452999999998,
+              46.427670000000035
+            ],
+            [
+              -96.65891999999997,
+              46.27045000000004
+            ],
+            [
+              -90.10376999999994,
+              46.263810000000035
+            ],
+            [
+              -90.09507999999994,
+              40.998860000000036
+            ],
+            [
+              -89.99999999999994,
+              40.927940000000035
+            ]
+          ],
+          [
+            [
+              -75.74753999999996,
+              44.52845000000008
+            ],
+            [
+              -75.73827999999997,
+              44.53519000000006
+            ],
+            [
+              -75.72315999999995,
+              44.54628000000008
+            ],
+            [
+              -75.71340999999995,
+              44.55411000000004
+            ],
+            [
+              -75.72280999999998,
+              44.54649000000006
+            ],
+            [
+              -75.72429999999997,
+              44.54528000000005
+            ],
+            [
+              -75.72573999999997,
+              44.544110000000046
+            ],
+            [
+              -75.72633999999994,
+              44.543510000000026
+            ],
+            [
+              -75.72641999999996,
+              44.54343000000006
+            ],
+            [
+              -75.72657999999996,
+              44.54328000000004
+            ],
+            [
+              -75.72706999999997,
+              44.54280000000006
+            ],
+            [
+              -75.73460999999998,
+              44.537450000000035
+            ],
+            [
+              -75.73991999999998,
+              44.533750000000055
+            ],
+            [
+              -75.74060999999995,
+              44.53327000000007
+            ],
+            [
+              -75.74261999999999,
+              44.53188000000006
+            ],
+            [
+              -75.74753999999996,
+              44.52845000000008
+            ]
+          ],
+          [
+            [
+              -75.03230999999994,
+              44.944720000000075
+            ],
+            [
+              -75.03105999999997,
+              44.94518000000005
+            ],
+            [
+              -75.03092999999996,
+              44.94523000000004
+            ],
+            [
+              -75.02966999999995,
+              44.94568000000004
+            ],
+            [
+              -75.03091999999998,
+              44.94522000000006
+            ],
+            [
+              -75.03104999999994,
+              44.945170000000076
+            ],
+            [
+              -75.03230999999994,
+              44.944720000000075
+            ]
+          ],
+          [
+            [
+              -83.97769999999997,
+              46.09944000000007
+            ],
+            [
+              -83.97786999999994,
+              46.09957000000003
+            ],
+            [
+              -83.97805999999997,
+              46.09971000000007
+            ],
+            [
+              -83.97822999999994,
+              46.099830000000054
+            ],
+            [
+              -83.97807999999998,
+              46.09989000000007
+            ],
+            [
+              -83.97792999999996,
+              46.09988000000004
+            ],
+            [
+              -83.97790999999995,
+              46.09988000000004
+            ],
+            [
+              -83.97768999999994,
+              46.09945000000005
+            ],
+            [
+              -83.97769999999997,
+              46.09944000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53317,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1788912000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90,40.92794],[-84.458,41.06143],[-78.90747,40.92826],[-78.82118,40.99459],[-78.82017,41.92833],[-74.61883,41.93184],[-74.55649,45.01337],[-74.82962,45.0878],[-75.09675,45.0003],[-76.38557,44.24868],[-76.8529,43.70382],[-78.67492,43.70898],[-79.25034,43.51624],[-79.05463,42.86706],[-80.10636,42.46095],[-81.31473,42.26864],[-82.42279,41.75348],[-82.66855,41.75566],[-82.99361,41.90803],[-82.99368,42.26556],[-82.43374,42.57852],[-82.02335,43.58863],[-82.41837,45.35249],[-83.49247,45.79928],[-83.34132,46.03087],[-83.62425,46.19069],[-83.92139,46.16017],[-84.06503,46.59014],[-84.50675,46.54872],[-84.80088,46.94835],[-88.33794,48.37768],[-89.3739,48.05284],[-90.68553,48.15843],[-90.8792,48.31789],[-91.54478,48.12929],[-92.01732,48.42681],[-92.31962,48.32888],[-92.5611,48.5938],[-92.91623,48.69804],[-93.71419,48.59925],[-94.49891,48.78002],[-94.72254,49.35877],[-95.13307,49.45096],[-95.25369,49.3955],[-95.26179,49.07124],[-97.32151,49.04046],[-97.20005,48.67609],[-97.25253,48.13038],[-96.95593,47.58302],[-96.82453,46.42767],[-96.65892,46.27045],[-90.10377,46.26381],[-90.09508,40.99886],[-90,40.92794]],[[-75.74754,44.52845],[-75.73828,44.53519],[-75.72316,44.54628],[-75.71341,44.55411],[-75.72281,44.54649],[-75.7243,44.54528],[-75.72574,44.54411],[-75.72634,44.54351],[-75.72642,44.54343],[-75.72658,44.54328],[-75.72707,44.5428],[-75.73461,44.53745],[-75.73992,44.53375],[-75.74061,44.53327],[-75.74262,44.53188],[-75.74754,44.52845]],[[-75.03231,44.94472],[-75.03106,44.94518],[-75.03093,44.94523],[-75.02967,44.94568],[-75.03092,44.94522],[-75.03105,44.94517],[-75.03231,44.94472]],[[-83.9777,46.09944],[-83.97787,46.09957],[-83.97806,46.09971],[-83.97823,46.09983],[-83.97823,46.09983],[-83.97808,46.09989],[-83.97808,46.09989],[-83.97793,46.09988],[-83.97791,46.09988],[-83.97769,46.09945],[-83.9777,46.09944]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788962744000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "DISTRICT 9 - CGD-GL MSI/General/Miscellaneous\n\nThe Coast Guard has transitioned to a visual Maritime Safety Information Products application for the transmission of relevant information previously contained in the published Local Notice to Mariners and Coast Guard Light List. The application, which is accessible at https://www.navcen.uscg.gov/msi, contains the most up to date maritime information overlayed on nautical charts and plotted using latitude and longitude. While the ability to print Local Notice to Mariners and Light List copies is still temporarily available, these printed products lack the positional accuracy of the electronic application and can therefore lead to relevant information being overlooked. Mariners are strongly encouraged to use the Maritime Safety Information Products application as their primary source for all information previously contained in the Local Notice to Mariners and Light List.\n\n",
+        "END_DATE": 1804550399000,
+        "ESRI_OID": 53317,
+        "MODIFIED_DATE": 1788962858000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 53317,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "DISTRICT 9 - CGD-GL MSI/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -84.25437999999997,
+              46.435910000000035
+            ],
+            [
+              -84.25973999999997,
+              46.433980000000076
+            ],
+            [
+              -84.21600999999998,
+              46.35152000000005
+            ],
+            [
+              -84.19639999999998,
+              46.322100000000034
+            ],
+            [
+              -84.20939999999996,
+              46.353710000000035
+            ],
+            [
+              -84.24999999999994,
+              46.431880000000035
+            ],
+            [
+              -84.25437999999997,
+              46.435910000000035
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 54229,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1790121600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.25438,46.43591],[-84.25974,46.43398],[-84.21601,46.35152],[-84.1964,46.3221],[-84.2094,46.35371],[-84.25,46.43188],[-84.25438,46.43591]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1790168518000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-09-23 To: 2027-03-22\n\nLocation:\n46-19-19.252N / 084-11-47.317W\n\nWest Neebish Channel (Downbound) Upper Range Rear Light (LLNR 13475) is currently being rebuilt and is temporarily disestablished. Significant site work is taking place and the legacy tower has been demolished.  The anticipated project completion date is December 2026. Future updates to this operation will be contained within this notice. Mariners are urged to use caution while transiting the area. \n\n",
+        "END_DATE": 1803945599000,
+        "ESRI_OID": 54229,
+        "MODIFIED_DATE": 1791394181000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:detriv:lakstcla:stclariv:lakhur:saimarriv:munlak:wesneechadow",
+        "MSI_GROUP": "General",
+        "MSI_UID": 54229,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Munuscong Lake - West Neebish Channel Downbound/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "West Neebish Channel Downbound",
+        "WTRW_UID": 100116386471,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -134.51779999999997,
+              58.35200000000003
+            ],
+            [
+              -134.52772,
+              58.34359000000006
+            ],
+            [
+              -134.44035999999994,
+              58.29932000000008
+            ],
+            [
+              -134.42204999999996,
+              58.30413000000004
+            ],
+            [
+              -134.51779999999997,
+              58.35200000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 54449,
+      "properties": {
+        "ATU": 17,
+        "BEGIN_DATE": 1790294400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-134.5178,58.352],[-134.52772,58.34359],[-134.44036,58.29932],[-134.42205,58.30413],[-134.5178,58.352]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1790378710000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "THE FOLLOWING AIDS TO NAVIGATION HAVE BEEN DECOMMISSIONED FOR THE SEASON ON 24SEP26:\n\n A. MENDENHALL BAR BUOY 7A (LLNR 23733) B. MENDENHALL BAR BUOY 8 (LLNR 23735) C. MENDENHALL BAR BUOY 8A (23735.15) D. MENDENHALL BAR BUOY 8B (LLNR 23735.25) E. MENDENHALL BAR BUOY 9 (LLNR 23735.1) F. MENDENHALL BAR BUOY 9A (LLNR 23735.2) G. MENDENHALL BAR BUOY 9B (LLNR 23735.3) H. MENDENHALL BAR BUOY 10 (LLNR 23735.35) I. MENDENHALL BAR BUOY 10A (LLNR 23735.45) J. MENDENHALL BAR BUOY 10B (LLNR 23735.55) K. MENDENHALL BAR BUOY 10C (LLNR 23735.62)\n\nALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION.",
+        "END_DATE": 1805932799000,
+        "ESRI_OID": 54449,
+        "MODIFIED_DATE": 1790378722000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis17:secsoualaexcecozon:secsoualatersea:secsoualasublanact:chastr:fresou:stepas:gascha:menbar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 54449,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Gastineau Channel - Mendenhall Bar/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Mendenhall Bar",
+        "WTRW_UID": 100116385279,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.30633999999998,
+              38.38244000000003
+            ],
+            [
+              -76.33847999999995,
+              38.38094000000007
+            ],
+            [
+              -76.30785999999995,
+              38.132930000000044
+            ],
+            [
+              -76.28913999999997,
+              38.12758000000008
+            ],
+            [
+              -76.28045999999995,
+              38.195530000000076
+            ],
+            [
+              -76.30633999999998,
+              38.38244000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 54862,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1791158400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.30634,38.38244],[-76.33848,38.38094],[-76.30786,38.13293],[-76.28914,38.12758],[-76.28046,38.19553],[-76.30634,38.38244]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1790871332000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-10-05 To: 2027-04-02\n\nLocation:\n38-22-56.784N/076-18-22.824W\n38-11-43.908N/076-16-49.656W\n38-07-39.288N/076-17-20.904W\n38-07-58.548N/076-18-28.296W\n38-22-51.384N/076-20-18.528W\n38-22-56.784N/076-18-22.824W\n\nContract company Jacobs will be conducted an underwater survey in the Chesapeake Bay utilizing one autonomous underwater vehicle (AUV), towing acoustic and geophysical, or a tethered remotely operated vehicle (ROV) with camera equipment from a 21-ft boat. The project will begin on 5 October 2026 and end on 31 March 2027 from 5:00 am to 7:00 pm daily. Vessels requested to maintain a 0.25 nm stand-off from the site.  Vessels approaching the area requested hail \u2018CH2M workboat\u2019 via channel 16 and then shift to operating / working channel 72 to coordinate safe passage as required. CH2M workboat may require 30 minutes to facilitate recovery of ROV or AUV if deployed and to clear the site if necessary for safe passage of marine traffic. MSI #54862.",
+        "END_DATE": 1806710399000,
+        "ESRI_OID": 54862,
+        "MODIFIED_DATE": 1790871614000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 54862,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Virginia, Submerged Land Act (SLA) - Chesapeake Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Chesapeake Channel",
+        "WTRW_UID": 100117224627,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -83.51929999999999,
+              43.759190000000046
+            ],
+            [
+              -83.52710999999994,
+              43.74691000000007
+            ],
+            [
+              -83.47076999999996,
+              43.73141000000004
+            ],
+            [
+              -83.46309999999994,
+              43.736560000000054
+            ],
+            [
+              -83.47603999999995,
+              43.74729000000008
+            ],
+            [
+              -83.51929999999999,
+              43.759190000000046
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 55336,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1791331200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-83.5193,43.75919],[-83.52711,43.74691],[-83.47077,43.73141],[-83.4631,43.73656],[-83.47604,43.74729],[-83.5193,43.75919]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1791389459000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-10-07 To: 2026-12-31\n\nLocation:\nSebewaing Harbor Channel, MI\n\nDescription: \nThe United States Coast Guard, Great Lakes District, is proposing changing the seasonal relief dates of the following floating aids in the Sebewaing Channel and Harbor from November 15th to November 1st:\nSebewaing Harbor Channel Lighted Buoy 1 (LLNR 10390),\nSebewaing Harbor Channel Lighted Buoy 2 (LLNR 10395),\nSebewaing Channel Lighted Buoy 3 (LLNR 10400),\nSebewaing Channel Lighted Buoy 4 (LLNR 10405),\nSebewaing Channel Lighted Buoy 5 (LLNR 10410),\nSebewaing Channel Lighted Buoy 6 (LLNR 10415),\nSebewaing Channel Lighted Buoy 7 (LLNR 10420),\nSebewaing Channel Lighted Buoy 8 (LLNR 10425).\nThe changes are to better align mariner utilization with seasonal weather limitations of the servicing units. Any questions or comments can be sent to the Federal Aids to Navigation Manager at the Coast Guard Great Lakes District via email at D09-DG-District-D9-LocalNoticetoMariners@uscg.mil.\n",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 55336,
+        "MODIFIED_DATE": 1791549124000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:detriv:lakstcla:stclariv:lakhur:sagbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 55336,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "LAKE HURON - SAGINAW BAY/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "SAGINAW BAY",
+        "WTRW_UID": 100116386126,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -81.54536999999993,
+              44.546610000000044
+            ],
+            [
+              -81.72435999999999,
+              44.26308000000006
+            ],
+            [
+              -81.61998999999997,
+              44.24013000000008
+            ],
+            [
+              -81.60533999999996,
+              44.299450000000036
+            ],
+            [
+              -81.60624999999999,
+              44.33483000000007
+            ],
+            [
+              -81.56504999999999,
+              44.34432000000004
+            ],
+            [
+              -81.40940999999998,
+              44.48721000000006
+            ],
+            [
+              -81.54536999999993,
+              44.546610000000044
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 55341,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1791331200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.54537,44.54661],[-81.72436,44.26308],[-81.61999,44.24013],[-81.60534,44.29945],[-81.60625,44.33483],[-81.56505,44.34432],[-81.40941,44.48721],[-81.54537,44.54661]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1791390582000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nMariners are advised that Bruce Power has completed the removal of the seasonal surface spar buoys previously described in NAVWARN NW-C-2590-26 along the Lake Huron shoreline near Bruce Power.\n\nThe spar buoys have been replaced with a series of 15 sub-surface moorings consisting of thermal loggers secured to heavy bottom anchors resting directly on the lakebed at the following locations:\n   STA 39: 44-25.53N 081-30.15W\n   STA 01: 44-25.98N 081-30.87W\n   STA 51: 44-24.55N 081-31.01W\n   STA 52: 44-22.80N 081-32.90W\n   STA 07: 44-22.87N 081-34.03W\n   STA 08: 44-22.06N 081-35.05W\n   STA 12: 44-21.69N 081-34.54W\n   STA 41: 44-15.79N 081-37.10W\n   STA 29: 44-15.86N 081-37.45W\n   STA 53: 44-17.51N 081-36.39W\n   STA B:  44-13.87N 081-37.40W\n   STA F:  44-34.02N 081-34.02W\n   STA 43: 44-19.79N 081-36.66W\n   STA 49: 44-20.24N 081-36.58W\n   STA 50: 44-20.07N 081-37.15W\nThese sub-surface moorings will remain in position until Spring 2027, when they are scheduled to be replaced by the summertime surface spar buoy configuration.\n\nMariners and commercial fishermen are advised to exercise caution and avoid anchoring, trawling, or bottom dragging in the vicinity of the coordinates listed below. For further information, contact Kristen Coleman, Technical Officer, Environment &amp;amp; Sustainability, Bruce Power, at (226) 930-5627 or via email at kristen.coleman@brucepower.com.\n\n",
+        "END_DATE": 1806969599000,
+        "ESRI_OID": 55341,
+        "MODIFIED_DATE": 1791390650000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:detriv:lakstcla:stclariv:lakhur",
+        "MSI_GROUP": "General",
+        "MSI_UID": 55341,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "PORT HURON TO PTE AUX BARQUES - LAKE HURON/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "LAKE HURON",
+        "WTRW_UID": 100117873287,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.34375999999997,
+              41.44377000000003
+            ],
+            [
+              -71.41585999999995,
+              41.442990000000066
+            ],
+            [
+              -71.45739999999995,
+              41.37862000000007
+            ],
+            [
+              -71.31354999999996,
+              41.37733000000003
+            ],
+            [
+              -71.34375999999997,
+              41.44377000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 55900,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1791849600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.34376,41.44377],[-71.41586,41.44299],[-71.4574,41.37862],[-71.31355,41.37733],[-71.34376,41.44377]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1791891919000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-10-13 To: 2026-12-31\n\nLocation:\n41-26-37.572N/071-20-37.536W\n41-22-38.388N/071-18-48.780W\n41-22-43.032N/071-27-26.640W\n41-26-34.764N/071-24-57.096W\n41-26-37.572N/071-20-37.536W\n\n\n\n\n\nAnduril Industries will conduct autonomous underwater vehicle testing in Rhode Island Sound from October 1, 2026, through December 31, 2026, daily from 0600 to 1800. Operations will involve a 19-foot autonomous underwater vehicle and support vessel F/V VOYAGER. The operating area is bounded by the approximate positions listed above.  Mariners are requested to use caution when transiting the area. F/V VOYAGER may be contacted on VHF-FM channels 16 and 13. Once submerged and on mission, the AUV will be restricted in its ability to maneuver until it reaches its preset destination. the underwater vehicle will not operate in marked channels of separation schemes.\n\n",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 55900,
+        "MODIFIED_DATE": 1791891943000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:wespas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 55900,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - West Passage/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "West Passage",
+        "WTRW_UID": 100116382337,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -135.35053999999997,
+              57.05402000000004
+            ],
+            [
+              -135.35272999999995,
+              57.05322000000007
+            ],
+            [
+              -135.34780999999998,
+              57.05031000000008
+            ],
+            [
+              -135.34580999999997,
+              57.05099000000007
+            ],
+            [
+              -135.35053999999997,
+              57.05402000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56273,
+      "properties": {
+        "ATU": 17,
+        "BEGIN_DATE": 1791763200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-135.35054,57.05402],[-135.35273,57.05322],[-135.34781,57.05031],[-135.34581,57.05099],[-135.35054,57.05402]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792016172000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-10-12 To: 2027-10-12\n\nLocation:\n57-03-14.472N/135-21-01.944W\n57-03-03.564N/135-20-44.916W\n57-03-01.116N/135-20-52.116W\n57-03-16.592N/135-21-09.828W\n57-03-14.472N/135-21-01.944W\n\n\n\nA Permanently moored unlit barge outside of Mt. Edgecome High School on Japonski Island. Mariners use extreme caution when transiting the shoreline of West Channel, especially during the hours of darkness and reduced visibility. \n\n",
+        "END_DATE": 1823385599000,
+        "ESRI_OID": 56273,
+        "MODIFIED_DATE": 1792016310000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis17:secsoualaexcecozon:secsoualatersea:secsoualasublanact:sitsou:wescha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56273,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sitka Sound - Western Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Western Channel",
+        "WTRW_UID": 100116385341,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -87.57752999999997,
+              37.87805000000003
+            ],
+            [
+              -87.57829999999996,
+              37.87805000000003
+            ],
+            [
+              -87.57795999999996,
+              37.87626000000006
+            ],
+            [
+              -87.57708999999994,
+              37.876310000000046
+            ],
+            [
+              -87.57752999999997,
+              37.87805000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57303,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1793145600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-87.57753,37.87805],[-87.5783,37.87805],[-87.57796,37.87626],[-87.57709,37.87631],[-87.57753,37.87805]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793211480000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Floating Dock and Lights associated with (LLNR-27622) Transmontaigne Dock Lights have been temporarily discontinued to facilitate dredging operations.  Mariners are urged to transit this area with caution.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57303,
+        "MODIFIED_DATE": 1793211635000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57303,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.40445999999997,
+              37.81489000000005
+            ],
+            [
+              -122.40544999999997,
+              37.81489000000005
+            ],
+            [
+              -122.40537999999998,
+              37.814140000000066
+            ],
+            [
+              -122.40439999999995,
+              37.814140000000066
+            ],
+            [
+              -122.40445999999997,
+              37.81489000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58196,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1794268800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.40446,37.81489],[-122.40545,37.81489],[-122.40538,37.81414],[-122.4044,37.81414],[-122.40446,37.81489]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794337668000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Due to technical issues, a electronic digital AIS (Automated Information System) aid named \"FLEET WEEK SE LIGHT BUOY\" is being displayed in this position. Mariners are reminded that this aid is NOT active and there is NO buoy in this position 37-48-53.280N 122-24-16.320W. For any questions or concerns, contact US Coast Guard Sector San Francisco. ",
+        "END_DATE": 1803772799000,
+        "ESRI_OID": 58196,
+        "MODIFIED_DATE": 1794349543000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanfraoakbaybriwescro:sanfrabaynorcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58196,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "San Francisco Oakland Bay Bridge West Crossing - San Francisco Bay North Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "San Francisco Bay North Channel",
+        "WTRW_UID": 100116385434,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -121.85589999999996,
+              38.06385000000006
+            ],
+            [
+              -121.85803999999996,
+              38.06365000000005
+            ],
+            [
+              -121.85794999999996,
+              38.06135000000006
+            ],
+            [
+              -121.85511999999994,
+              38.06162000000006
+            ],
+            [
+              -121.85589999999996,
+              38.06385000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58207,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1794268800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.8559,38.06385],[-121.85804,38.06365],[-121.85795,38.06135],[-121.85512,38.06162],[-121.8559,38.06385]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794342323000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Due to technical issues, a electronic digital AIS (Automated Information System) aid named \"TEMP AIS - Sacramento River Deep Water Ship Channel\" is being displayed in this position. Mariners are reminded that this aid is NOT active and there is NO buoy in this position 38-03-46.980N 121-51-20.940W. For any questions or concerns, contact US Coast Guard Sector San Francisco.",
+        "END_DATE": 1803772799000,
+        "ESRI_OID": 58207,
+        "MODIFIED_DATE": 1794349842000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay:sacrivdeewatshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58207,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Suisun Bay - Sacramento River Deep Water Ship Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sacramento River Deep Water Ship Channel",
+        "WTRW_UID": 100116385448,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.97389999999996,
+              39.58847000000003
+            ],
+            [
+              -80.97535999999997,
+              39.58731000000006
+            ],
+            [
+              -80.97514999999999,
+              39.58714000000003
+            ],
+            [
+              -80.97351999999995,
+              39.58824000000004
+            ],
+            [
+              -80.97389999999996,
+              39.58847000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58381,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1794528000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.9739,39.58847],[-80.97536,39.58731],[-80.97515,39.58714],[-80.97352,39.58824],[-80.9739,39.58847]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794582583000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing November 17, 2026, and continuing until March 15, 2027, AEM Operating LLC., will deploy two temporary T-style water withdrawal floats (each with a pump), along the RDB, near Miles 135.5, in approximate positions 39-35-09.66N 080-58-36.81W and 39-34-50.64N 080-59-00.07W.  Mariners are urged to exercise caution in the area.",
+        "END_DATE": 1805241599000,
+        "ESRI_OID": 58381,
+        "MODIFIED_DATE": 1794602567000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58381,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.25598999999994,
+              42.23818000000006
+            ],
+            [
+              -70.29993999999994,
+              42.234120000000075
+            ],
+            [
+              -70.30725999999999,
+              42.20293000000004
+            ],
+            [
+              -70.25781999999998,
+              42.198860000000025
+            ],
+            [
+              -70.25598999999994,
+              42.23818000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58858,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795132800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.25599,42.23818],[-70.29994,42.23412],[-70.30726,42.20293],[-70.25782,42.19886],[-70.25599,42.23818]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795186812000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-11-20 To: 2026-12-01\n\nLocation:\n42-14-17.448N/070-15-21.564W\n42-11-55.896N/070-15-28.152W\n42-12-10.548N/070-18-26.136W\n42-14-02.832N/070-17-59.784W\n42-14-17.448N/070-15-21.564W\nMASSACHUSETTS \u2013 MASS BAY \u2013\nAutonomous Underwater Vehicle Operations\no\tMariners are advised that Anduril Maritime intends to deploy an a temporary lighted research buoy in position approximate 42\u00b0 19' 13.728\"N/ 070\u00b0 45' 50.3994\"W from November 20, 2026, through December 11, 2026, Mariners are requested to maintain a safe distance from the research buoy while deployed. Mariners may contact the on-scene support vessels via VHF-FM CH 13/16. For more information, mariners may contact Mr. Steve Torpey at (949) 486-1263 or Ms. Kami Bucholz at (949) 392-9216. Mariners are advised to use caution when transiting the area.\n\n",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 58858,
+        "MODIFIED_DATE": 1796122525000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58858,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100117260294,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.49999999999994,
+              37.50000000000006
+            ],
+            [
+              -74.49999999999994,
+              37.00000000000006
+            ],
+            [
+              -73.99999999999994,
+              37.00000000000006
+            ],
+            [
+              -73.99999999999994,
+              37.50000000000006
+            ],
+            [
+              -74.49999999999994,
+              37.50000000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59014,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796083200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.5,37.5],[-74.5,37],[-74,37],[-74,37.5],[-74.5,37.5]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795523767000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-12-01 To: 2026-12-07\n\nLocation:\n37-30-00.000N/074-30-00.000W\n37-30-00.000N/074-00-00.000W\n37-00-00.000N/074-00-00.000W\n37-00-00.000N/074-30-00.000W\n37-30-00.000N/074-30-00.000W\n\nThe US Navy will be conducting underwater surveys onboard the HOS ROSEBUD from December 01, 2026 to December 04, 2026 in the area involving restrictions to maneuverability. HOS ROSEBUD will be monitoring VHF-FM channel 16.  All mariners are requested to use caution when transiting in the area. MSI #59014.",
+        "END_DATE": 1796687999000,
+        "ESRI_OID": 59014,
+        "MODIFIED_DATE": 1795524018000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59014,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
+        "WTRW_UID": 100116383169,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.59022999999996,
+              33.381260000000054
+            ],
+            [
+              -117.61828999999994,
+              33.31889000000007
+            ],
+            [
+              -117.60711999999995,
+              33.25648000000007
+            ],
+            [
+              -117.59021999999999,
+              33.13495000000006
+            ],
+            [
+              -117.53953999999999,
+              33.04158000000007
+            ],
+            [
+              -117.45397999999994,
+              33.00183000000004
+            ],
+            [
+              -117.36298,
+              33.009600000000034
+            ],
+            [
+              -117.28831999999994,
+              33.02559000000008
+            ],
+            [
+              -117.32809999999995,
+              33.12354000000005
+            ],
+            [
+              -117.40711999999996,
+              33.21956000000006
+            ],
+            [
+              -117.51610999999997,
+              33.34462000000008
+            ],
+            [
+              -117.59022999999996,
+              33.381260000000054
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59100,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1795996800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.59023,33.38126],[-117.61829,33.31889],[-117.60712,33.25648],[-117.59022,33.13495],[-117.53954,33.04158],[-117.45398,33.00183],[-117.36298,33.0096],[-117.28832,33.02559],[-117.3281,33.12354],[-117.40712,33.21956],[-117.51611,33.34462],[-117.59023,33.38126]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795635239000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mariners should be aware of possible short-term degradation to Global Positioning System (GPS) information. This degradation may occur while operating near Yuma, AZ. The testing will be centered at approximately 32.96389, -113.82056, with potential impacts extending out to 172 nautical miles at 50 feet Above Ground Level (AGL).\nThe testing is scheduled for the following dates and times:\n\nDecember 7 \u2013 11, 2026 (MST - Arizona Local): 12:01 a.m. \u2013 6:59 a.m. daily\n\nDecember 6 \u2013 11, 2026 (PST - California Local): 11:01 p.m. (previous day) \u2013 5:59 a.m. daily\n\nIn the unlikely event that mariners experience an anomaly with GPS or AIS, mariners are advised to notify their local Coast Guard Sector Command Center immediately.\nFor more details or comments, contact the NAVCEN NIS Watch at (866) 944-5748 or NAVCENwatch@uscg.mil. All mariners are advised to maintain an increased awareness in the area.",
+        "END_DATE": 1797119999000,
+        "ESRI_OID": 59100,
+        "MODIFIED_DATE": 1795635704000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59100,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116385453,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.33657,
+              48.011810000000025
+            ],
+            [
+              -122.36468999999994,
+              48.00966000000005
+            ],
+            [
+              -122.32857999999999,
+              47.97213000000005
+            ],
+            [
+              -122.23766999999998,
+              47.97183000000007
+            ],
+            [
+              -122.25844999999998,
+              47.99184000000008
+            ],
+            [
+              -122.31714,
+              47.992440000000045
+            ],
+            [
+              -122.33657,
+              48.011810000000025
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59423,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1796083200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.33657,48.01181],[-122.36469,48.00966],[-122.32858,47.97213],[-122.23767,47.97183],[-122.25845,47.99184],[-122.31714,47.99244],[-122.33657,48.01181]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796147016000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Foss Maritime Co. will conduct special operations towing of a wave energy system for testing from 04 Dec \u2013 10 Dec 2026. The tug Denise Foss (WDI7810), supported by one or two additional vessels, will be towing the system from the Port of Everett (US5SEAKM) to areas south and west of Gedney Island (US5SEAKL). The testing includes recovery operations, and as such a 0.3 nm closest point of approach is requested at all times around the system and vessels participating in the operation. \n\nThe towing operation will proceed at a slow speed with the system approximately 400-800 feet astern of the Denise Foss during the operation. The system is yellow and white in color, displaying an all-around white navigation light on top of the system flashing the Morse code for Romeo at night. The system has a draft of approximately 160 feet during operations. Due to the system\u2019s deep draft, the tug and towed system may be restricted in ability to maneuver.\n\nThe Denise Foss will monitor VHF-FM Channels 05, 13, and 16. Mariners are requested to keep a safe distance when in the vicinity with a minimum 0.3 nm CPA and contact the \u201cDenise Foss\u201d on channel 13 for passing arrangements or other general concerns. For additional information, contact Foss Maritime at (206) 281-3810 or oceanops@foss.com",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 59423,
+        "MODIFIED_DATE": 1796147026000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:possou",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59423,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Puget Sound - Possession Sound/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Possession Sound",
+        "WTRW_UID": 100116385853,
+        "uscg_layer": "Miscellaneous Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

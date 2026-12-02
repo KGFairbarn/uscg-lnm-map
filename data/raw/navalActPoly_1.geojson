@@ -1,0 +1,1911 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -157.76152999999996,
+              21.466980000000035
+            ],
+            [
+              -157.78847999999996,
+              21.457230000000038
+            ],
+            [
+              -157.78899999999996,
+              21.44333000000006
+            ],
+            [
+              -157.76496999999998,
+              21.43255000000005
+            ],
+            [
+              -157.76109999999997,
+              21.42879000000005
+            ],
+            [
+              -157.73389999999998,
+              21.42879000000005
+            ],
+            [
+              -157.71500999999998,
+              21.461070000000063
+            ],
+            [
+              -157.76152999999996,
+              21.466980000000035
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 3943,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-157.76153,21.46698],[-157.78848,21.45723],[-157.789,21.44333],[-157.76497,21.43255],[-157.7611,21.42879],[-157.7339,21.42879],[-157.71501,21.46107],[-157.76153,21.46698]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1730319979000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Pyramid Rock / Fort Hase / Kaneohe Bay Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone surrounding Mokapu Peninsula at various coordinates:\n\nKBay: 21.4398 / -157.7844 to 21.4354 / -157.7730\nHale Koa / Pyramid Rock: 21.4459 / -157.7824 to 21.4664 / -157.7689 to 21.46229 / -157.7569\nFort Hase: 21.4402 / -157.7332 to 21.4396 / -157.7332\n\nThe following are hazardous operations to mariners for November 23rd, 2026 through December 5th, 2026:\n\nMon, Nov 23-N/A\nTue, Nov 24-N/A\nWed, Nov 25-N/A \nThu, Nov 26-\tN/A\nFri, Nov 27-\tN/A\nSat, Nov 28-\tN/A\nSun, Nov 29-\tN/A\nMon, Nov 30-\tN/A\nTue, Dec 1-\tN/A\nWed, Dec 2-\tN/A\nThu, Dec 3-\tN/A\nFri, Dec 4-\tN/A\nSat, Dec 5-\tN/A",
+        "END_DATE": 1845849599000,
+        "ESRI_OID": 3943,
+        "MODIFIED_DATE": 1795473732000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:kanbay:samcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 3943,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Kaneohe Bay - Sampan Channel/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sampan Channel",
+        "WTRW_UID": 100116385686,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -157.73492999999996,
+              21.51634000000007
+            ],
+            [
+              -157.73080999999996,
+              21.453400000000045
+            ],
+            [
+              -157.67586999999997,
+              21.41697000000005
+            ],
+            [
+              -157.66951999999998,
+              21.426720000000046
+            ],
+            [
+              -157.66488999999996,
+              21.438860000000034
+            ],
+            [
+              -157.66350999999997,
+              21.454840000000047
+            ],
+            [
+              -157.66574999999997,
+              21.468740000000025
+            ],
+            [
+              -157.67071999999996,
+              21.481840000000034
+            ],
+            [
+              -157.67947999999998,
+              21.493820000000028
+            ],
+            [
+              -157.69028999999998,
+              21.50356000000005
+            ],
+            [
+              -157.70299999999997,
+              21.510910000000024
+            ],
+            [
+              -157.71758999999997,
+              21.515220000000056
+            ],
+            [
+              -157.73492999999996,
+              21.51634000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 3944,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-157.73493,21.51634],[-157.73081,21.4534],[-157.67587,21.41697],[-157.66952,21.42672],[-157.66489,21.43886],[-157.66351,21.45484],[-157.66575,21.46874],[-157.67072,21.48184],[-157.67948,21.49382],[-157.69029,21.50356],[-157.703,21.51091],[-157.71759,21.51522],[-157.73493,21.51634]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1730320134000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "All vessels/watercraft operating within the Mokapu Peninsula near the Ulupau Crater located on Marine Corps Base Hawaii shall vacate the danger zone at the best speed and by the most direct route.\n\nDanger zone will include areas from (Zone 1 NE) 21\u00b030\u201959.66\u201dN /157\u00b044\u201905.97\u201dW to 21\u00b029\u201916.58\u201dN /157\u00b040\u201930.19\u201dW to (Zone 2 SE) 21\u00b025\u201901.79\u201dN/157\u00b040\u201933.70\u201dW to 21\u00b027\u201911.84\u201dN/157\u00b043\u201953.83\u201dW, forming a triangular figure.\n\nThe following are hazardous operations to mariners for November 23rd, 2026 through December 5th, 2026:\n\nZone 1:  \nMon, Nov 23- 0600-2300 \nTue, Nov 24- 0600-2300 \nWed, Nov 25- 0600-1700 \nThu, Nov 26-\tN/A\nFri, Nov 27-\tN/A\nSat, Nov 28-\tN/A\nSun, Nov 29-\tN/A\nMon, Nov 30-\t0600-2200\nTue, Dec 1-\t0600-2200\nWed, Dec 2-\t0600-2359\nThu, Dec 3-\t0600-2359\nFri, Dec 4-\t0600-1700\nSat, Dec 5-\tN/A\n\nZone 2:\nMon, Nov 23- 0600-2300 \nTue, Nov 24- 0600-2300 \nWed, Nov 25- 0600-1700 \nThu, Nov 26-\tN/A\nFri, Nov 27-\tN/A\nSat, Nov 28-\tN/A\nSun, Nov 29-\tN/A\nMon, Nov 30-\t0600-2200\nTue, Dec 1-\t0600-2200\nWed, Dec 2-\t0600-2359\nThu, Dec 3-\t0600-2359\nFri, Dec 4-\t0600-1700\nSat, Dec 5-\tN/A",
+        "END_DATE": 1848700799000,
+        "ESRI_OID": 3944,
+        "MODIFIED_DATE": 1795473377000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 3944,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ)  - Sector Honolulu, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Honolulu, Territorial Sea",
+        "WTRW_UID": 100116385690,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -157.67775999999998,
+              21.374610000000075
+            ],
+            [
+              -157.70041999999998,
+              21.36358000000007
+            ],
+            [
+              -157.69183999999998,
+              21.341680000000053
+            ],
+            [
+              -157.66677999999996,
+              21.350790000000075
+            ],
+            [
+              -157.67775999999998,
+              21.374610000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 3945,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-157.67776,21.37461],[-157.70042,21.36358],[-157.69184,21.34168],[-157.66678,21.35079],[-157.67776,21.37461]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1730320724000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Waimanalo Bay Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone is bounded by the following coordinates:\n\n21.3680N / -157.6954W\n21.3559N / -157.6921W\n\nThe following are hazardous operations to mariners for November 23rd, 2026 through December 5th, 2026:\n\nMon, Nov 23- N/A \nTue, Nov 24- N/A \nWed, Nov 25- N/A \nThu, Nov 26-\tN/A\nFri, Nov 27-\tN/A\nSat, Nov 28-\tN/A\nSun, Nov 29-\tN/A\nMon, Nov 30-\tN/A\nTue, Dec 1-\tN/A\nWed, Dec 2-\tN/A\nThu, Dec 3-\tN/A\nFri, Dec 4-\tN/A\nSat, Dec 5-\tN/A",
+        "END_DATE": 1848700799000,
+        "ESRI_OID": 3945,
+        "MODIFIED_DATE": 1795473620000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 3945,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ)  - Sector Honolulu, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Honolulu, Territorial Sea",
+        "WTRW_UID": 100116385690,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -157.98224999999996,
+              21.31534000000005
+            ],
+            [
+              -157.99082999999996,
+              21.313420000000065
+            ],
+            [
+              -157.98687999999999,
+              21.261430000000075
+            ],
+            [
+              -157.95323999999997,
+              21.27535000000006
+            ],
+            [
+              -157.98224999999996,
+              21.31534000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 3947,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-157.98225,21.31534],[-157.99083,21.31342],[-157.98688,21.26143],[-157.95324,21.27535],[-157.98225,21.31534]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1730322599000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Puuloa Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone is bound by the following coordinates from Keahi Point to: \n\n21.2622N / -157.9832W\n21.2727N / -157.9526W\n\nThe following are hazardous operations to mariners for November 23rd, 2026 through December 5th, 2026:\n\nMon, Nov 23- 0700-1700 \nTue, Nov 24- 0700-1700 \nWed, Nov 25- 0700-1700\nThu, Nov 26-\tN/A\nFri, Nov 27-\tN/A\nSat, Nov 28-\tN/A\nSun, Nov 29-\tN/A\nMon, Nov 30-\t0700-1700\nTue, Dec 1-\t0700-1700\nWed, Dec 2-\t0700-1700\nThu, Dec 3-\t0700-1700\nFri, Dec 4-\t0700-1700\nSat, Dec 5-\tN/A",
+        "END_DATE": 1848700799000,
+        "ESRI_OID": 3947,
+        "MODIFIED_DATE": 1795473460000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:peahar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 3947,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Territorial Sea - Pearl Harbor/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Pearl Harbor",
+        "WTRW_UID": 100116385699,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -159.74999999999997,
+              22.105000000000075
+            ],
+            [
+              -159.84499999999997,
+              22.105000000000075
+            ],
+            [
+              -159.84499999999997,
+              22.02000000000004
+            ],
+            [
+              -159.78999999999996,
+              22.02000000000004
+            ],
+            [
+              -159.74999999999997,
+              22.105000000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 3950,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-159.75,22.105],[-159.845,22.105],[-159.845,22.02],[-159.79,22.02],[-159.75,22.105]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1730323541000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The following area is established as a safety zone during launch operations at PMRF, Kauai, Hawaii: The waters bounded by the following coordinates: (22\u00b001.2\u2032 N, 159\u00b047.3\u2032 W), (22\u00b001.2\u2032 N, 159\u00b050.7\u2032 W), (22\u00b006.3\u2032 N, 159\u00b050.7\u2032 W), (22\u00b006.3\u2032 N, 159\u00b044.8\u2032 W). (Datum: OHD) The above safety zone will be activated during launch operations at PMRF, Kauai, Hawaii. The Coast Guard will provide notice that the safety zone will be activated through published and broadcast local notice to mariners prior to scheduled launch dates.The area described of this section will be closed to all vessels and persons, except those vessels and persons authorized by the Commander, Fourteenth Coast Guard District, or the Captain of the Port (COTP) Honolulu, Hawaii, whenever Strategic Target System (STARS) vehicles are to be launched by the United States Government from the PMRF, Barking Sands, Kauai, Hawaii.The general regulations governing safety zones contained in 33 CFR 165.23 apply.\nNomenclature changes to part 165 appear by USCG\u20132006\u201325556, 72 FR 36328, 36329preview citation details, July 2, 2007 and by USCG\u20132018\u20131049, 84 FR 7813, Mar. 5, 2019.",
+        "END_DATE": 1848700799000,
+        "ESRI_OID": 3950,
+        "MODIFIED_DATE": 1733863807000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:kauisl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 3950,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Territorial Sea - Kauai Island/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Kauai Island",
+        "WTRW_UID": 100116385718,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -159.74669999999998,
+              22.105000000000075
+            ],
+            [
+              -159.84499999999997,
+              22.105000000000075
+            ],
+            [
+              -159.84499999999997,
+              22.02000000000004
+            ],
+            [
+              -159.78799999999998,
+              22.02000000000004
+            ],
+            [
+              -159.74669999999998,
+              22.105000000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 3951,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-159.7467,22.105],[-159.845,22.105],[-159.845,22.02],[-159.788,22.02],[-159.7467,22.105]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1730323637000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Intermittent missile firing operations are conducted by the Pacific Missile Range Facility (PMRF), Barking Sands, Kauai, in the Whiskey 188 (W-188) operating area. Operations are conducted periodically throughout each week in an area bound by the following coordinates:\n\n22:00N/159:51W, 22:00N/160:00W, 22:04N/160:06W, 21:59.5N/160:21W, 22:05N/161:35W, 22:45N/161:25W, 22:56N/161:49W,\n23:34N/161:18.6W, 23:57N/160:41W, 25:41N/161:36W, 26:00N/159:58W, 25:47N/158:15W, 23:54N/158:15W, 22:20N/159:09W,\n22:21N/159:30W, 22:13N/159:42W, 22:00N/159:51W\n\nIntermittent high power radar operations are conducted by PMRF at the following position: 22:03N/159:47W\n\nRequest all mariners remain at least one mile off the coastline between Kokole Point and Nohili Point.\n\nVessels may be requested to alter course due to firing operations and are requested to contact \"Pacific Missile Range Facility\" on VHF-Ch 16 prior to entering the above boundaries. If unable to contact the PMRF prior to entering or while in the warning area, relay messages through U.S. Coast Guard Honolulu. Vessels inbound and outbound for Hawaiian ports will create the least interference to firing operations as well as enhance vessel's safety by passing South of the Islands of Kauai and Niihau during the specified times. Federal law provides for civil penalties of $40,000 and/or criminal penalties of 6 years in prison for each violation of the PMRF safety zone during the schedule of designated activity (33CFR 165.1406).\n\nThe following are hazardous operations to mariners for November 30th, 2026 through December 9th, 2026:\n\n30 NOV       NO HAZARDOUS OPERATIONS SCHEDULED.\n01 DEC       NO HAZARDOUS OPERATIONS SCHEDULED.\n02 DEC       NO HAZARDOUS OPERATIONS SCHEDULED.\n03 DEC      NO HAZARDOUS OPERATIONS SCHEDULED.\n04DEC      NO HAZARDOUS OPERATIONS SCHEDULED.\n05 DEC       NO HAZARDOUS OPERATIONS SCHEDULED.\n06 DEC       NO HAZARDOUS OPERATIONS SCHEDULED.\n07DEC 0800-1600 KAULAKAHI CHEANNEL AND NOHILI POINT OUT TO 60NM WEST THROUGH NORTH.\n08DEC 0630-1800 KAULAKAHI CHEANNEL AND NOHILI POINT OUT TO 60NM WEST THROUGH NORTH.\n09DEC 0630-1800 KAULAKAHI CHEANNEL AND NOHILI POINT OUT TO 60NM WEST THROUGH NORTH.",
+        "END_DATE": 2194905599000,
+        "ESRI_OID": 3951,
+        "MODIFIED_DATE": 1796064341000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:kauisl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 3951,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Territorial Sea - Kauai Island/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Kauai Island",
+        "WTRW_UID": 100116385718,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -158.26699999999997,
+              20.77000000000004
+            ],
+            [
+              -158.59999999999997,
+              20.216000000000065
+            ],
+            [
+              -158.18299999999996,
+              20.067000000000064
+            ],
+            [
+              -158.06699999999998,
+              20.700000000000045
+            ],
+            [
+              -158.26699999999997,
+              20.77000000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 17928,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1730246400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-158.267,20.77],[-158.6,20.216],[-158.183,20.067],[-158.067,20.7],[-158.267,20.77]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1746579832000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "FACSFAC Pearl Harbor established Special Operating Areas Four (SOA-4) as a permanent \"HOT AREA\" named \"KAPU\" on April 15, 1995.  FACSFAC effective hours are 0700W to 2300W (Monday - Saturday from 1700Z - 0900Z) Monday - Friday, and on weekend's 0800W - 1600W (Weekends from 1800Z - 0200Z) or by request. Activities include intermittent naval gunnery exercises and airborne ordnance drops. \"KAPU\" is also designated as the emergency jettison area for aircraft with hung stores, etc. Hot area \"KAPU\" is bounded by the following coordinates 20-46N/158-16W, 20-42 N/158-04W, 20-13N/158-36W and 20-04N/158-11W. Scheduling authority is FACSFAC Pearl Harbor call-sign \"HULA DANCER\". \"HULA DANCER\" can be reached on primary 266.4/127.0 MHz, or secondary 336.8/132.4 MHZ or telephone (808) 472-7333/7337 and may authorize transits through these areas on a case by-case basis.\n\nHAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED on 12AUG26 in an area bounded by the following coordinates:\n\nLAT/LONG\n20.68537, -158.05843\n20.08421, -158.18066\n20.05970, -157.91286\n20.09581, -157.61211\n20.69179, -157.76592\n20.68537, -158.05843\n\nThe following are hazardous operations to mariners August 12, 2026:\n12 AUG 1000-140 HAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED IN THE ABOVE AREA. IN THE INTEREST OF SAFETY, ALL VESSELS NOT INVOLVED REMAIN CLEAR OF THIS AREA.\n\nHAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED on 13AUG26 in an area bounded by the following coordinates:\nLAT/LONG\n20.68131, -158.05532\n18.84360, -158.43709\n18.81241, -157.86031\n18.86180, -157.29177\n20.68902, -157.76692\n20.68131, -158.05532\n\nThe following are hazardous operations to mariners August 13, 2026:\n13 AUG 0800-1430 HAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED IN THE ABOVE AREA. IN THE INTEREST OF SAFETY, ALL VESSELS NOT INVOLVED REMAIN CLEAR OF THIS AREA.",
+        "END_DATE": 1862006399000,
+        "ESRI_OID": 17928,
+        "MODIFIED_DATE": 1786393036000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 17928,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Honolulu, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116385701,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.93332999999996,
+              30.750000000000057
+            ],
+            [
+              -80.94999999999999,
+              30.60000000000008
+            ],
+            [
+              -80.94999999999999,
+              30.566670000000045
+            ],
+            [
+              -80.49999999999994,
+              30.566670000000045
+            ],
+            [
+              -80.49999999999994,
+              30.750000000000057
+            ],
+            [
+              -80.93332999999996,
+              30.750000000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31954,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.93333,30.75],[-80.95,30.6],[-80.95,30.56667],[-80.5,30.56667],[-80.5,30.75],[-80.93333,30.75]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763052568000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31954\n\nLocation:\n30-45-00.000N/080-55-59.988W\n30-45-00.000N/080-30-00.000W\n30-34-00.012N/080-30-00.000W\n30-34-00.012N/080-57-00.000W\n30-36-00.000N/080-57-00.000W\n30-45-00.000N/080-55-59.988W\n\nA. GUNEX AREA W-137L\nThe following area will contain US Navy exercises hazardous to surface vessels until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31954,
+        "MODIFIED_DATE": 1768235506000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31954,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Jacksonville, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
+        "WTRW_UID": 100116383746,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.49999999999994,
+              30.750000000000057
+            ],
+            [
+              -80.49999999999994,
+              30.566670000000045
+            ],
+            [
+              -79.68332999999996,
+              30.566670000000045
+            ],
+            [
+              -79.63332999999994,
+              30.750000000000057
+            ],
+            [
+              -80.49999999999994,
+              30.750000000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31955,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.5,30.75],[-80.5,30.56667],[-79.68333,30.56667],[-79.63333,30.75],[-80.5,30.75]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763052901000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31955\n\nLocation:\n30-45-00.000N/080-30-00.000W\n30-45-00.000N/079-37-59.988W\n30-34-00.012N/079-40-59.988W\n30-34-00.012N/080-30-00.000W\n30-45-00.000N/080-30-00.000W\n\nB. GUNEX AREA W-138L\nThe following areas will contain US Navy exercises hazardous to surface vessels until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31955,
+        "MODIFIED_DATE": 1768235443000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31955,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Jacksonville, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
+        "WTRW_UID": 100116383746,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -79.83332999999999,
+              29.333330000000046
+            ],
+            [
+              -79.83332999999999,
+              29.166670000000067
+            ],
+            [
+              -79.66666999999995,
+              29.166670000000067
+            ],
+            [
+              -79.66666999999995,
+              29.333330000000046
+            ],
+            [
+              -79.83332999999999,
+              29.333330000000046
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31956,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-79.83333,29.33333],[-79.83333,29.16667],[-79.66667,29.16667],[-79.66667,29.33333],[-79.83333,29.33333]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763053150000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13\n31956\n\nLocation:\n29-19-59.988N/079-49-59.988W\n29-19-59.988N/079-40-00.012W\n29-10-00.012N/079-40-00.012W\n29-10-00.012N/079-49-59.988W\n29-19-59.988N/079-49-59.988W\n\nC. GUNEX AREA 31J\nThe following area will contain US Navy exercises hazardous to surface vessels in the areas until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31956,
+        "MODIFIED_DATE": 1768235433000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea:secjacsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31956,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384317,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.36666999999994,
+              30.46667000000008
+            ],
+            [
+              -80.48332999999997,
+              30.050000000000068
+            ],
+            [
+              -80.09999999999997,
+              30.050000000000068
+            ],
+            [
+              -79.99999999999994,
+              30.46667000000008
+            ],
+            [
+              -80.36666999999994,
+              30.46667000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31960,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.36667,30.46667],[-80.48333,30.05],[-80.1,30.05],[-80,30.46667],[-80.36667,30.46667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763053599000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31960\n\nLocation:\n30-28-00.012N/080-22-00.012W\n30-28-00.012N/080-00-00.000W\n30-03-00.000N/080-05-60.000W\n30-03-00.000N/080-28-59.988W\n30-28-00.012N/080-22-00.012W\n\nE. JSWTR (underwater shallow water training range with hydrophones)\nThe following area will contain US Navy exercises hazardous to surface vessels in the areas until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31960,
+        "MODIFIED_DATE": 1768235409000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea:secjacsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31960,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384317,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.16666999999995,
+              30.166670000000067
+            ],
+            [
+              -80.33332999999999,
+              30.166670000000067
+            ],
+            [
+              -80.33332999999999,
+              30.066670000000045
+            ],
+            [
+              -80.16666999999995,
+              30.000000000000057
+            ],
+            [
+              -80.09999999999997,
+              30.000000000000057
+            ],
+            [
+              -80.16666999999995,
+              30.166670000000067
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31968,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.16667,30.16667],[-80.33333,30.16667],[-80.33333,30.06667],[-80.16667,30],[-80.1,30],[-80.16667,30.16667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763055238000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31968\n\nLocation:\n30-10-00.012N/080-10-00.012W\n30-00-00.000N/080-05-60.000W\n30-00-00.000N/080-10-00.012W\n30-04-00.012N/080-19-59.988W\n30-10-00.012N/080-19-59.988W\n30-10-00.012N/080-10-00.012W\n\nF. DIPPING AREA 26G\nThe following area will contain US Navy exercises hazardous to surface vessels in the areas until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31968,
+        "MODIFIED_DATE": 1768235400000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31968,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Jacksonville, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
+        "WTRW_UID": 100116383746,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.83332999999999,
+              30.000000000000057
+            ],
+            [
+              -80.83332999999999,
+              29.833330000000046
+            ],
+            [
+              -80.66666999999995,
+              29.833330000000046
+            ],
+            [
+              -80.66666999999995,
+              30.000000000000057
+            ],
+            [
+              -80.83332999999999,
+              30.000000000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31970,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.83333,30],[-80.83333,29.83333],[-80.66667,29.83333],[-80.66667,30],[-80.83333,30]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763055518000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13\n31970\n\nLocation:\n30-00-00.000N/080-49-59.988W\n30-00-00.000N/080-40-00.012W\n29-49-59.988N/080-40-00.012W\n29-49-59.988N/080-49-59.988W\n30-00-00.000N/080-49-59.988W\n\nG. DIPPING AREA 27D\nThe following area will contain US Navy exercises hazardous to surface vessels in the area until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31970,
+        "MODIFIED_DATE": 1768235353000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31970,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
+        "WTRW_UID": 100116383746,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -81.81666999999999,
+              24.250000000000057
+            ],
+            [
+              -81.91666999999995,
+              24.250000000000057
+            ],
+            [
+              -82.24999999999994,
+              24.100000000000023
+            ],
+            [
+              -82.24999999999994,
+              24.000000000000057
+            ],
+            [
+              -81.81666999999999,
+              24.000000000000057
+            ],
+            [
+              -81.81666999999999,
+              24.250000000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31980,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.81667,24.25],[-81.91667,24.25],[-82.25,24.1],[-82.25,24],[-81.81667,24],[-81.81667,24.25]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763056935000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13\n31980\n\nLocation:\n24-06-00.000N/082-15-00.000W\n24-00-00.000N/082-15-00.000W\n24-00-00.000N/081-49-00.000W\n24-15-00.000N/081-49-00.000W\n24-15-00.000N/081-55-00.000W\n\nH. GUNEX AREA W-174C\nThe following area will contain US Navy exercises hazardous to surface vessels until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31980,
+        "MODIFIED_DATE": 1768235310000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31980,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116384410,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -81.78332999999998,
+              24.250000000000057
+            ],
+            [
+              -81.78332999999998,
+              24.000000000000057
+            ],
+            [
+              -81.31666999999999,
+              24.000000000000057
+            ],
+            [
+              -81.28332999999998,
+              24.250000000000057
+            ],
+            [
+              -81.78332999999998,
+              24.250000000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31981,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.78333,24.25],[-81.78333,24],[-81.31667,24],[-81.28333,24.25],[-81.78333,24.25]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763057587000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31981\n\nLocation:\n24-15-00.000N/081-46-59.988W\n24-15-00.000N/081-16-59.988W\n24-00-00.000N/081-19-00.012W\n24-00-00.000N/081-46-59.988W\n24-15-00.000N/081-46-59.988W\n\nI. GUNEX AREA W-174C\nThe following area will contain US Navy exercises hazardous to surface vessels until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31981,
+        "MODIFIED_DATE": 1768235289000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31981,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116384410,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.93332999999996,
+              24.416670000000067
+            ],
+            [
+              -80.93332999999996,
+              24.21667000000008
+            ],
+            [
+              -80.41666999999995,
+              24.21667000000008
+            ],
+            [
+              -80.41666999999995,
+              24.416670000000067
+            ],
+            [
+              -80.93332999999996,
+              24.416670000000067
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31982,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.93333,24.41667],[-80.93333,24.21667],[-80.41667,24.21667],[-80.41667,24.41667],[-80.93333,24.41667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763058353000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31982\n\nLocation:\n24-25-00.012N/080-55-59.988W\n24-25-00.012N/080-25-00.012W\n24-13-00.012N/080-25-00.012W\n24-13-00.012N/080-55-59.988W\n24-25-00.012N/080-55-59.988W\n\nJ. GUNEX AREA W-465A/B\nThe following area will contain US Navy exercises hazardous to surface vessels until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31982,
+        "MODIFIED_DATE": 1768235281000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31982,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116384410,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.93332999999996,
+              24.21667000000008
+            ],
+            [
+              -80.93332999999996,
+              24.000000000000057
+            ],
+            [
+              -80.41666999999995,
+              24.000000000000057
+            ],
+            [
+              -80.41666999999995,
+              24.21667000000008
+            ],
+            [
+              -80.93332999999996,
+              24.21667000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 31983,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1762992000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.93333,24.21667],[-80.93333,24],[-80.41667,24],[-80.41667,24.21667],[-80.93333,24.21667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1763058582000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2025-11-13 \n31983\n\nLocation:\n24-13-00.012N/080-55-59.988W\n24-13-00.012N/080-25-00.012W\n24-00-00.000N/080-25-00.012W\n24-00-00.000N/080-55-59.988W\n24-13-00.012N/080-55-59.988W\n\nK. GUNEX AREA W-465A/B\nThe following area will contain US Navy exercises hazardous to surface vessels until further notice.\n\nFACSFAC POC: (904)542-2113",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 31983,
+        "MODIFIED_DATE": 1768235273000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 31983,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "District 7, Oceanic boundary to EEZ - Sector Key West, Exclusive Economic Zone (EEZ) /General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Key West, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116384410,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.62054999999998,
+              47.70722000000006
+            ],
+            [
+              -122.61943999999994,
+              47.704720000000066
+            ],
+            [
+              -122.61931999999996,
+              47.70483000000007
+            ],
+            [
+              -122.61750999999998,
+              47.70223000000004
+            ],
+            [
+              -122.61459999999994,
+              47.70252000000005
+            ],
+            [
+              -122.61347999999998,
+              47.701140000000066
+            ],
+            [
+              -122.61416999999994,
+              47.69900000000007
+            ],
+            [
+              -122.61570999999998,
+              47.69877000000008
+            ],
+            [
+              -122.61853999999994,
+              47.69807000000003
+            ],
+            [
+              -122.61674,
+              47.69438000000008
+            ],
+            [
+              -122.61879999999996,
+              47.69282000000004
+            ],
+            [
+              -122.61742999999996,
+              47.68819000000008
+            ],
+            [
+              -122.61544999999995,
+              47.68363000000005
+            ],
+            [
+              -122.61459999999994,
+              47.67253000000005
+            ],
+            [
+              -122.61416999999994,
+              47.66820000000007
+            ],
+            [
+              -122.61227999999994,
+              47.66352000000006
+            ],
+            [
+              -122.61416999999994,
+              47.65409000000005
+            ],
+            [
+              -122.61499999999995,
+              47.65250000000003
+            ],
+            [
+              -122.61221999999998,
+              47.65222000000006
+            ],
+            [
+              -122.60055999999997,
+              47.64722000000006
+            ],
+            [
+              -122.59805999999998,
+              47.64472000000006
+            ],
+            [
+              -122.58805999999998,
+              47.63861000000003
+            ],
+            [
+              -122.58332999999999,
+              47.63861000000003
+            ],
+            [
+              -122.58443999999997,
+              47.64333000000005
+            ],
+            [
+              -122.59777999999994,
+              47.66333000000003
+            ],
+            [
+              -122.57999999999998,
+              47.67500000000007
+            ],
+            [
+              -122.57999999999998,
+              47.68333000000007
+            ],
+            [
+              -122.58721999999995,
+              47.68750000000006
+            ],
+            [
+              -122.59027999999995,
+              47.68667000000005
+            ],
+            [
+              -122.59749999999997,
+              47.68830000000003
+            ],
+            [
+              -122.60499999999996,
+              47.691670000000045
+            ],
+            [
+              -122.60832999999997,
+              47.69694000000004
+            ],
+            [
+              -122.60971999999998,
+              47.70111000000003
+            ],
+            [
+              -122.61138999999997,
+              47.703610000000026
+            ],
+            [
+              -122.61388999999997,
+              47.70556000000005
+            ],
+            [
+              -122.62054999999998,
+              47.70722000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 33965,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1765756800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.62055,47.70722],[-122.61944,47.70472],[-122.61932,47.70483],[-122.61751,47.70223],[-122.6146,47.70252],[-122.61348,47.70114],[-122.61417,47.699],[-122.61571,47.69877],[-122.61854,47.69807],[-122.61674,47.69438],[-122.6188,47.69282],[-122.61743,47.68819],[-122.61545,47.68363],[-122.6146,47.67253],[-122.61417,47.6682],[-122.61228,47.66352],[-122.61417,47.65409],[-122.615,47.6525],[-122.61222,47.65222],[-122.60056,47.64722],[-122.59806,47.64472],[-122.58806,47.63861],[-122.58333,47.63861],[-122.58444,47.64333],[-122.59778,47.66333],[-122.58,47.675],[-122.58,47.68333],[-122.58722,47.6875],[-122.59028,47.68667],[-122.5975,47.6883],[-122.605,47.69167],[-122.60833,47.69694],[-122.60972,47.70111],[-122.61139,47.70361],[-122.61389,47.70556],[-122.62055,47.70722]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1765829297000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Naval Undersea Warfare Center (NUWC) at Keyport, WA is continuing operations in vicinity of NUWC between University Point, the Brownsville Marina and Keyport through 23 Dec 2026. Operations will normally be conducted Monday through Friday during daylight hours. Operations will involve semisubmersible and submersible vehicles escorted by a small naval craft with a flashing red light. The small craft will monitor VHF-FM channels 12 and 16. The call sign for the small craft will be \u201cKeyport Range Control\u201d. All craft transiting the area are requested to exercise caution and maintain a sharp lookout for possible semi-submerged vehicles while the range is in operation. Questions can be directed to Keyport Range Control on VHF-FM channels 12 and 16 or by contacting the Pacific Northwest Range Management and Ops Division, Range Control Branch, at (360) 396-2313.",
+        "END_DATE": 1798156799000,
+        "ESRI_OID": 33965,
+        "MODIFIED_DATE": 1765829309000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:pormadandpororc",
+        "MSI_GROUP": "General",
+        "MSI_UID": 33965,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "General/Naval Activity/Naval Testing (Surface/Underwater)",
+        "TYPE": "Naval Testing (Surface/Underwater)",
+        "WATERWAY_NAME": "Port Madison And Port Orchard",
+        "WTRW_UID": 100116385843,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -85.84520999999995,
+              30.13295000000005
+            ],
+            [
+              -85.92209999999994,
+              30.132940000000076
+            ],
+            [
+              -85.92206999999996,
+              30.065630000000056
+            ],
+            [
+              -85.84520999999995,
+              30.06564000000003
+            ],
+            [
+              -85.84520999999995,
+              30.13295000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34543,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1756771200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-85.84521,30.13295],[-85.9221,30.13294],[-85.92207,30.06563],[-85.84521,30.06564],[-85.84521,30.13295]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767621413000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - U.S. Navy Operation --- From: 2025-09-03 To: 2027-01-31 --- The U.S. Navy will operate an unmanned surface vehicle (USV) towing underwater equipment in the Gulf of America, in the offshore waters of Panama City Beach, FL.  The operating area will be bound by approximate positions:  30-07-58.59N 085-55-19.54W, 30-07-58.63N 085-50-42.76W, 30-03-56.30N 085-50-42.75W and 30-03-56.27N 085-55-19.44W.  Two U.S. Naval support vessels will be on-scene during the USV operation.  Mariners should maintain a wide berth from all U.S. Naval craft and are requested to avoid the area.  VHF-FM Channel: 16 ",
+        "END_DATE": 1801526399000,
+        "ESRI_OID": 34543,
+        "MODIFIED_DATE": 1793297533000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34543,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Mobile, Territorial Sea - Sector Mobile, Submerged Land Act (SLA)/General/Naval Activity/Naval Testing (Surface/Underwater)",
+        "TYPE": "Naval Testing (Surface/Underwater)",
+        "WATERWAY_NAME": "Sector Mobile, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384736,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.76721999999995,
+              33.13444000000004
+            ],
+            [
+              -118.86805999999996,
+              33.13444000000004
+            ],
+            [
+              -119.19943999999998,
+              32.87833000000006
+            ],
+            [
+              -118.94916999999998,
+              32.61528000000004
+            ],
+            [
+              -118.74999999999994,
+              32.61528000000004
+            ],
+            [
+              -118.53916999999996,
+              32.794440000000066
+            ],
+            [
+              -118.72527999999994,
+              32.98139000000003
+            ],
+            [
+              -118.72582999999997,
+              33.04222000000004
+            ],
+            [
+              -118.69666999999998,
+              33.06444000000005
+            ],
+            [
+              -118.76721999999995,
+              33.13444000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 36799,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1767225600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.76722,33.13444],[-118.86806,33.13444],[-119.19944,32.87833],[-118.94917,32.61528],[-118.75,32.61528],[-118.53917,32.79444],[-118.72528,32.98139],[-118.72583,33.04222],[-118.69667,33.06444],[-118.76722,33.13444]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1770672904000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The United States Navy will conduct hazardous operations, including live fire, in the Fleet Training Areas (FLETA HOT, SOAR, and SHOBA with both extensions) until January 1, 2027. Mariners are advised to transit the area with caution. The hazardous operations for live fire in FLETA HOT will occur within the area bounded by the following coordinates:\n\nA. HAZARDOUS OPERATIONS REQUEST (FLETA HOT FOR LIVE FIRE):\n    (1)     IN AREA BOUNDED BY:\n              32.55 N              118.416667 W\n              32.583333 N    118.266667 W\n              32.583333 N    117.666667 W\n              31.916667 N    117.666667 W\n              31.916667 N    118.416667 W\n              32.55 N               118.416667 W\n              TO POINT OF ORIGIN.\n\nB. HAZARDOUS OPERATIONS REQUEST (SOAR FOR LIVE FIRE):\n    (1)     IN AREA BOUNDED BY:\n              32.878333 N    119.199444 W\n              33.134444 N    118.868056 W\n              33.134444 N    118.767222 W\n              33.064444 N    118.696667 W\n              33.042222 N    118.725833 W\n              32.981389 N    118.725278 W\n              32.794444 N    118.539167 W\n              32.615278 N    118.75 W\n              32.615278 N    118.949167 W\n              TO POINT OF ORIGIN.\n\nC. HAZARDOUS OPS REQUEST (SHOBA WITH BOTH EXTENSIONS FOR LIVE FIRE):\n    (1)     AREA BOUNDED BY FOLLOWING COORDS:\n              32.916667 N     118.416667 W\n              32.916667 N     118.25 W\n              32.666667 N     118.25 W\n              32.666667 N     118.583333 W\n              32.75 N                118.583333 W\n              TO POINT OF ORIGIN.\n\nD. HAZARDOUS OPS REQUEST (PYRAMID COVE FOR MOORED BUOYS)\n    (1)    AREA BOUNDED BY FOLLOWING COORDS:\n\nANCHOR 1:   \n15FT, 32.7925 N          118.426389 W\n \nANCHOR 2:   \n27FT, 32.79 N               118.418056 W\n\nANCHOR 3:   \n18FT, 32.794167 N     118.414722 W\n\nANCHOR 4:   \n23FT, 32.787222 N     118.423056 W\n\nANCHOR 5:  \n 25FT, 32.786389 N     118.416667 W\n\nANCHOR 6:   \n42FT, 32.785 N             118.412778 W\n\nANCHOR 7:\n179FT, 32.791111 N   118.4075 W\n\nANCHOR 8:\n202FT, 32.79 N              118.433056 W\n\nFor more details or comments, contact Darrel Rumsey at (619) 545-1744 or Henry Rogel at (619) 545-1757. Mariners are strongly encouraged to exercise caution while transiting the area.\n",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 36799,
+        "MODIFIED_DATE": 1770678000000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 36799,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector San Diego, Exclusive Economic Zone (EEZ) - Sector San Diego, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector San Diego, Territorial Sea",
+        "WTRW_UID": 100116385450,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.34617999999995,
+              41.62220000000008
+            ],
+            [
+              -71.36540999999994,
+              41.62196000000006
+            ],
+            [
+              -71.36328999999995,
+              41.58979000000005
+            ],
+            [
+              -71.36213999999995,
+              41.57975000000005
+            ],
+            [
+              -71.36195999999995,
+              41.578310000000045
+            ],
+            [
+              -71.36211999999995,
+              41.56752000000006
+            ],
+            [
+              -71.36038999999994,
+              41.555180000000064
+            ],
+            [
+              -71.35327999999998,
+              41.54249000000004
+            ],
+            [
+              -71.35198999999994,
+              41.532610000000034
+            ],
+            [
+              -71.34187999999995,
+              41.52457000000004
+            ],
+            [
+              -71.33472999999998,
+              41.524820000000034
+            ],
+            [
+              -71.33421999999996,
+              41.53971000000007
+            ],
+            [
+              -71.33409999999998,
+              41.554940000000045
+            ],
+            [
+              -71.33385999999996,
+              41.583650000000034
+            ],
+            [
+              -71.33657999999997,
+              41.58958000000007
+            ],
+            [
+              -71.33798999999993,
+              41.59597000000008
+            ],
+            [
+              -71.34617999999995,
+              41.62220000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 38441,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1772668800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.34618,41.6222],[-71.36541,41.62196],[-71.36329,41.58979],[-71.36214,41.57975],[-71.36196,41.57831],[-71.36212,41.56752],[-71.36039,41.55518],[-71.35328,41.54249],[-71.35199,41.53261],[-71.34188,41.52457],[-71.33473,41.52482],[-71.33422,41.53971],[-71.3341,41.55494],[-71.33386,41.58365],[-71.33658,41.58958],[-71.33799,41.59597],[-71.34618,41.6222]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1772726897000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Testing (Surface/Underwater)\n\nFrom: 2026-03-05 To: 2027-03-06\n\nRI-NARRAGANSETT BAY - NAVAL UNDERSEA WARFARE CENTER WILL BE CONDUCTING TESTING USING SURFACE AND SUBSURFACE DEVICES NORTH AND EAST OF GOULD ISLAND IN THE NAVY TEST RANGE RESTRICTED AREA MARKED ON NOAA CHART 13223 NORTH OF THE NEWPORT BRIDGE. OPERATIONS WILL BE CONDUCTED MONDAY THRU FRIDAY 0700-1700. MARINERS ARE REQUESTED TO COOPERATE WITH PARTICIPATING VESSELS FOR THE SAFETY OF ALL. ANY CONCERNED TRAFFIC CAN CONTACT NAVY SUPPORT CRAFT ON VHF CHANNELS 13,16. FOR MORE INFORMATION PLEASE CONTACT 401-832-6140.\n\n",
+        "END_DATE": 1804377599000,
+        "ESRI_OID": 38441,
+        "MODIFIED_DATE": 1781612419000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:easapp:easpas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 38441,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Eastern Approach - East Passage/General/Naval Activity/Naval Testing (Surface/Underwater)",
+        "TYPE": "Naval Testing (Surface/Underwater)",
+        "WATERWAY_NAME": "East Passage",
+        "WTRW_UID": 100117255477,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -158.63239999999996,
+              22.35352000000006
+            ],
+            [
+              -158.84333999999998,
+              22.21933000000007
+            ],
+            [
+              -158.92243999999997,
+              22.036140000000046
+            ],
+            [
+              -159.05427999999998,
+              21.497430000000065
+            ],
+            [
+              -158.79939999999996,
+              21.41972000000004
+            ],
+            [
+              -158.59724999999997,
+              21.37471000000005
+            ],
+            [
+              -158.50495999999998,
+              21.513780000000054
+            ],
+            [
+              -158.44782999999998,
+              21.72622000000007
+            ],
+            [
+              -158.40388999999996,
+              21.979100000000074
+            ],
+            [
+              -158.37312999999997,
+              22.17864000000003
+            ],
+            [
+              -158.50495999999998,
+              22.329130000000077
+            ],
+            [
+              -158.63239999999996,
+              22.35352000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 47723,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1782864000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-158.6324,22.35352],[-158.84334,22.21933],[-158.92244,22.03614],[-159.05428,21.49743],[-158.7994,21.41972],[-158.59725,21.37471],[-158.50496,21.51378],[-158.44783,21.72622],[-158.40389,21.9791],[-158.37313,22.17864],[-158.50496,22.32913],[-158.6324,22.35352]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1782936877000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "HAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED on 01JUL26\nTIMEFRAME: 012000W-012200WJUL26\nLAT/LONG\n21.74739, -158.33835\n21.68418, -158.38641\n21.62210, -158.29715\n21.63371, -158.19602\n21.62965, -158.14796\n21.73000, -158.06369\n21.77986, -157.99627\n21.74681, -157.88141\n21.93686, -157.91762\n21.74739, -158.33835\nEXERCISE-HAZARDOUS OPS          \nHAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED IN THE ABOVE AREA. IN THE INTEREST OF SAFETY, ALL VESSELS NOT INVOLVED REMAIN CLEAR OF THIS AREA.\nRequest the following LNM be published 01JUL26 through 012200WJUL26\n",
+        "END_DATE": 1798502399000,
+        "ESRI_OID": 47723,
+        "MODIFIED_DATE": 1782936884000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 47723,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ) /General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Sector Honolulu, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116385701,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -157.91761999999997,
+              21.936860000000024
+            ],
+            [
+              -158.33799999999997,
+              21.747390000000053
+            ],
+            [
+              -158.33834999999996,
+              21.747390000000053
+            ],
+            [
+              -158.38640999999998,
+              21.684180000000026
+            ],
+            [
+              -158.29714999999996,
+              21.622100000000046
+            ],
+            [
+              -158.19601999999998,
+              21.633710000000065
+            ],
+            [
+              -158.14795999999998,
+              21.629650000000026
+            ],
+            [
+              -158.06368999999998,
+              21.730000000000075
+            ],
+            [
+              -157.99626999999998,
+              21.779860000000042
+            ],
+            [
+              -157.88140999999996,
+              21.74681000000004
+            ],
+            [
+              -157.91761999999997,
+              21.936860000000024
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53942,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1790208000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-157.91762,21.93686],[-158.338,21.74739],[-158.33835,21.74739],[-158.38641,21.68418],[-158.29715,21.6221],[-158.19602,21.63371],[-158.14796,21.62965],[-158.06369,21.73],[-157.99627,21.77986],[-157.88141,21.74681],[-157.91762,21.93686]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1789672499000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "HAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED on October 26th, 2026 from 1900-2100, October 27th, 2026 from 1900-2200 and November 3rd, 2026 from 1830-2200 in an area bounded by the following coordinates:\n\nLAT/LONG\n21.74739, -158.33835\n21.68418, -158.38641\n21.62210, -158.29715\n21.63371, -158.19602\n21.62965, -158.14796\n21.73000, -158.06369\n21.77986, -157.99627\n21.74681, -157.88141\n21.93686, -157.91762\n21.74739, -158.33835\n\nHAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED AT THE ABOVE TIMES AND IN THE AREA. IN THE INTEREST OF SAFETY, ALL VESSELS NOT INVOLVED REMAIN CLEAR OF THIS AREA.",
+        "END_DATE": 1821225599000,
+        "ESRI_OID": 53942,
+        "MODIFIED_DATE": 1793045546000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 53942,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ)  - Sector Honolulu, Territorial Sea/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Sector Honolulu, Territorial Sea",
+        "WTRW_UID": 100116385690,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -78.96600999999998,
+              26.50747000000007
+            ],
+            [
+              -80.03450999999995,
+              26.480540000000076
+            ],
+            [
+              -80.07795999999996,
+              25.90536000000003
+            ],
+            [
+              -78.97277999999994,
+              26.213370000000054
+            ],
+            [
+              -78.96600999999998,
+              26.50747000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57418,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1793232000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-78.96601,26.50747],[-80.03451,26.48054],[-80.07796,25.90536],[-78.97278,26.21337],[-78.96601,26.50747]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793290103000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Military Operations\n\nThe US Navy will be conducting underwater surveys onboard the HOS ROSEBUD from December 8, 2026 to December 19, 2026 in the area involving restrictions to maneuverability. HOS ROSEBUD will be monitoring VHF-FM channel 16.",
+        "END_DATE": 1797811199000,
+        "ESRI_OID": 57418,
+        "MODIFIED_DATE": 1795624387000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secmiaexcecozon:secmiatersea:secmiasublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57418,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Miami, Territorial Sea - Sector Miami, Submerged Land Act (SLA)/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Sector Miami, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383813,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.75279999999998,
+              48.082550000000026
+            ],
+            [
+              -122.75999999999999,
+              48.07207000000005
+            ],
+            [
+              -122.74752999999998,
+              48.04860000000008
+            ],
+            [
+              -122.74219999999997,
+              48.04890000000006
+            ],
+            [
+              -122.74717999999996,
+              48.07199000000003
+            ],
+            [
+              -122.74566999999996,
+              48.08006000000006
+            ],
+            [
+              -122.75279999999998,
+              48.082550000000026
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58745,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1794960000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.7528,48.08255],[-122.76,48.07207],[-122.74753,48.0486],[-122.7422,48.0489],[-122.74718,48.07199],[-122.74567,48.08006],[-122.7528,48.08255]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795043195000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Navy will conduct tactical boat operations on the 20th of November 2026 on the water along the western side of US Naval Magazine Indian Island, during the hours of 0900-1500.  The exercise area is located from the southern portion of Crane Point at 48-02-55.352N, 122-44-31.121W extending westward to 48-02-55.352N, 122-44-52.674W, extending NNW to 48-04-19.272N, 122-45-36.436W, and extending to the N and NE encompassing 500 meters standoff from the Portable Security Barrier (PSB) system to Walan Point.  Potential hazards will include two 33-foot Police boats, grey in color with blue lights flashing conducting high-speed maneuvers intercepting surface vessels performing simulated attacks on the waterfront of Indian Island.  Military Police personnel will be using machine guns with blank fire to repel simulated hostile forces. This training area is restricted to U.S. Navy, Coast Guard and Jefferson County Sheriff vessels during the above-mentioned times.  It is required that all vessels maintain a safe distance in all directions from the northern edge of the Ammunition Pier extending from Walan Point extending westward to the identified coordinates and south of Crane Point area as well as 500 yards from the vessels engaged in exercises. Vessels involved in the exercise can be contacted on VHF-FM channels 69, 71 and 16.  For more information, contact Naval Magazine Indian Island, MA1 Logan Brown at (407) 408-3813, Email: logan.h.brown4.mil@us.navy.mil",
+        "END_DATE": 1810598399000,
+        "ESRI_OID": 58745,
+        "MODIFIED_DATE": 1795043204000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:portow",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58745,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Admiralty Inlet - PortTownsend/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "PortTownsend",
+        "WTRW_UID": 100116385847,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.75001999999995,
+              30.39170000000007
+            ],
+            [
+              -86.83825999999993,
+              30.381750000000068
+            ],
+            [
+              -86.82999999999998,
+              30.33319000000006
+            ],
+            [
+              -86.81862999999998,
+              30.12346000000008
+            ],
+            [
+              -86.77525999999995,
+              30.123420000000067
+            ],
+            [
+              -86.77533999999997,
+              30.10137000000003
+            ],
+            [
+              -86.50412999999998,
+              30.10373000000004
+            ],
+            [
+              -86.50653999999997,
+              30.189670000000035
+            ],
+            [
+              -86.58026999999998,
+              30.28349000000003
+            ],
+            [
+              -86.75001999999995,
+              30.39170000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58857,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1795132800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.75002,30.3917],[-86.83826,30.38175],[-86.83,30.33319],[-86.81863,30.12346],[-86.77526,30.12342],[-86.77534,30.10137],[-86.50413,30.10373],[-86.50654,30.18967],[-86.58027,30.28349],[-86.75002,30.3917]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795185232000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - U.S. Air Force Operation --- From: 2026-11-30 To: 2026-12-14 --- The U.S. Air Force will conduct testing operations from Santa Rosa Island, FL, into the Gulf of America.  The hazard area will be active from 6:00 a.m. to 4:00 p.m., daily.  The hazard area will be bound by the following approximate positions: \n30-19-59.51N 086-49-48.18W,\n30-22-54.31N 086-50-17.76W,\n30-23-30.14N 086-45-00.09W,\n30-17-00.58N 086-34-48.98W,\n30-11-22.82N 086-30-23.54W,\n30-06-13.44N 086-30-14.89W,\n30-06-04.96N 086-46-31.25W,\n30-07-24.32N 086-46-30.96W and\n30-07-24.48N 086-49-07.08W.\nAll vessels are required to remain clear of the operation/hazard area during the mission periods.  Hot range advisories and broadcast notice to mariners will be transmitted via VHF-FM Channel 16 and on HF Upper Sideband 2182 KHZ, by the Eglin Joint Test and Training Operations Control Center (call sign: Wolfcall).",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 58857,
+        "MODIFIED_DATE": 1795186201000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58857,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116384629,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.25249999999994,
+              33.76707000000005
+            ],
+            [
+              -118.28515999999996,
+              33.75810000000007
+            ],
+            [
+              -118.26720999999998,
+              33.70342000000005
+            ],
+            [
+              -118.23180999999994,
+              33.71457000000004
+            ],
+            [
+              -118.25249999999994,
+              33.76707000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59453,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796428800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.2525,33.76707],[-118.28516,33.7581],[-118.26721,33.70342],[-118.23181,33.71457],[-118.2525,33.76707]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796163122000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The U.S. Navy will conduct a maritime exercise within the Port of Los Angeles and Long Beach from 5 - 12 December, 2026. Exercise activities may include shore-based training serials, diving operations, small-craft and towing operations, remotely operated vehicle operations, unmanned underwater vehicle operations, and unmanned aerial vehicle operations. The exercise area is bounded by the following coordinates: \n33.758103, -118.285160; 33.703425, -118.267212; 33.714567, -118.231813; and 33.767073, -118.252505. Mariners and airmen operating in or near the exercise area are advised to maintain a safe distance from participating personnel, vessels, equipment, and aircraft; remain alert for exercise-related activity; and comply with all applicable directions issued by port authorities, the U.S. Coast Guard, and on-scene safety personnel. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1797206399000,
+        "ESRI_OID": 59453,
+        "MODIFIED_DATE": 1796163758000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:losangappcha:losangmaicha:losangeasbascha:cercha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59453,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Los Angeles East Basin Channel - Cerritos Channel/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Cerritos Channel",
+        "WTRW_UID": 100116385492,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -69.56743999999998,
+              42.68369000000007
+            ],
+            [
+              -70.06814999999995,
+              42.56583000000006
+            ],
+            [
+              -70.06185999999997,
+              42.49431000000004
+            ],
+            [
+              -70.06666999999999,
+              42.43333000000007
+            ],
+            [
+              -69.78332999999998,
+              42.41667000000007
+            ],
+            [
+              -69.49999999999994,
+              42.366670000000056
+            ],
+            [
+              -69.43332999999996,
+              42.367180000000076
+            ],
+            [
+              -69.50342999999998,
+              42.66818000000006
+            ],
+            [
+              -69.56743999999998,
+              42.68369000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59495,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-69.56744,42.68369],[-70.06815,42.56583],[-70.06186,42.49431],[-70.06667,42.43333],[-69.78333,42.41667],[-69.5,42.36667],[-69.43333,42.36718],[-69.50343,42.66818],[-69.56744,42.68369]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796229816000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Naval Gunnery Exercises\n\nFrom: 2026-12-07 To: 2026-12-11\n\nFIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE BSOA\nDURING THE SUBJECT TIME PERIOD:\nDECEMBER 10, 2026 BETWWEN 0700-1300 LOCAL TIME, IN THE BSOA SURFACE GRID 7A, BOUNDED BY: 42-34N, 070-04W, 42-41N, 069-34W; 42-40N, 069-30W; 42-22N, 069-26w; 42-22N, 069-30W, 42-25N, 069-47W, AND 42-26N, 070-04W. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH EXTREME CAUTION AND SHOULD AVOID THE AREA WHILE FIRING EXERCISES ARE BEING CONDUCTED.\n",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 59495,
+        "MODIFIED_DATE": 1796231191000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59495,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100117260294,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.46119999999996,
+              34.20440000000008
+            ],
+            [
+              -119.95589999999999,
+              33.669800000000066
+            ],
+            [
+              -119.19219999999996,
+              33.620400000000075
+            ],
+            [
+              -119.46119999999996,
+              34.20440000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59501,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796256000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.4612,34.2044],[-119.9559,33.6698],[-119.1922,33.6204],[-119.4612,34.2044]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796233425000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Motor Vessel INDEPENDENCE will conduct submerged gear operations off the coast of California from December 3 through December 17, 2026. The specific operating location each day will be selected based on weather and sea-state conditions. On December 3, operations will occur within 3 nautical miles of 34.2044, -119.4612. From December 4 through December 17, operations will occur within 3 nautical miles of either 33.6698, -119.9559, or 33.6204, -119.1922, depending on weather conditions. M/V INDEPENDENCE will monitor VHF-FM Channels 16 and 13. For further information or comments, contact LCDR Pete Schmillen at 805-982-1185. All mariners are advised to transit the area with caution. ENC: US3CA69M. Chart: 18720.",
+        "END_DATE": 1797638399000,
+        "ESRI_OID": 59501,
+        "MODIFIED_DATE": 1796235778000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59501,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Naval Activity/Naval Testing (Surface/Underwater)",
+        "TYPE": "Naval Testing (Surface/Underwater)",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490,
+        "uscg_layer": "Naval Activity Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

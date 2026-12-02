@@ -1,0 +1,415 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.02793999999994,
+              35.91372000000007
+            ],
+            [
+              -76.03366999999997,
+              35.904450000000054
+            ],
+            [
+              -75.98124999999999,
+              35.89296000000007
+            ],
+            [
+              -75.96614999999997,
+              35.90056000000004
+            ],
+            [
+              -76.02793999999994,
+              35.91372000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 13519,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1741910400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.02794,35.91372],[-76.03367,35.90445],[-75.98125,35.89296],[-75.96615,35.90056],[-76.02794,35.91372]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1741959614000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Bridges/Construction\n\nFrom: 2025-03-14 To: 2029-11-30\n\nLocation:\n35.91372\u00b0 N / 76.02794\u00b0 W\n35.90056\u00b0 N / 75.96615\u00b0 W\n35.89296\u00b0 N / 75.98125\u00b0 W\n35.90445\u00b0 N / 76.03367\u00b0 W\n35.91372\u00b0 N / 76.02794\u00b0 W\n\nBridge construction area. \nMariners are advised that an engineering firm, on behalf of North Carolina Department of Transportation, will be performing construction on the US 64 (Alligator River Bridge) Bridge over AICW (Alligator River), mile 83.5, between Dare and Tyrrell County, NC. Construction began on February 14, 2025, and will continue through November 30, 2029, Monday through Sunday, 24 hours per day.  Detailed project information and information concerning waterway closures will be provided via updated local notice to mariners, broadcast notice to mariners and/or marine safety information bulletins. \n\nTo facilitate bridge construction, two temporary crane work trestles will be constructed alongside the location of replacement bridge, one to the south on the west side approach and one to the north on the east side approach. One temporary material/load out trestle will be constructed off the western shoreline to the south of the location of the replacement bridge. All temporary trestles will remain in place for the duration of construction and will not affect the horizontal and vertical clearances of the existing bridge. \n\nMooring piles (19) will be constructed outside the navigational channel to secure material barges during daily operations and inclement weather and three mooring anchoring locations will be temporally used for barges and will be outside the navigational channel.\n\nWork vessels barges may be reached on VHF-FM channel 13 and 16. The project foreman may be reached at (850) 461-6116.  Mariners should use extreme caution when navigating through the area.\n",
+        "END_DATE": 1890777599000,
+        "ESRI_OID": 13519,
+        "MODIFIED_DATE": 1742224478000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:oreinl:pamsou:crosou:albsou:allriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 13519,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "Alligator River/General/Bridges/Construction",
+        "TYPE": "Construction",
+        "WATERWAY_NAME": "Alligator River",
+        "WTRW_UID": 100116382857,
+        "uscg_layer": "Bridges Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.28392999999994,
+              40.50112000000007
+            ],
+            [
+              -74.29458999999997,
+              40.49980000000005
+            ],
+            [
+              -74.28944999999999,
+              40.49445000000003
+            ],
+            [
+              -74.28571999999997,
+              40.49288000000007
+            ],
+            [
+              -74.28267999999997,
+              40.49327000000005
+            ],
+            [
+              -74.27971999999994,
+              40.49154000000004
+            ],
+            [
+              -74.27484999999996,
+              40.499690000000044
+            ],
+            [
+              -74.28392999999994,
+              40.50112000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 42091,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1776988800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.28393,40.50112],[-74.29459,40.4998],[-74.28945,40.49445],[-74.28572,40.49288],[-74.28268,40.49327],[-74.27972,40.49154],[-74.27485,40.49969],[-74.28393,40.50112]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1777046282000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The TIR published in the Federal Register at https://www.govinfo.gov/content/pkg/FR-2026-05-05/pdf/2026-08733.pdf. Comments and related material must be received by the Coast Guard on or before August 3, 2026. This establishes a RNA from 12:01 a.m. on April 15, 2026, until 11:59 p.m. on June 30, 2030. ADDRESSES: You may submit comments at https://www.regulations.gov. See the \u2018\u2018Public Participation and Request for Comments\u2019\u2019 portion of the SUPPLEMENTARY INFORMATION section for further instructions on submitting comments. To view available documents go to https://www.regulations.gov and search for USCG\u20132026\u20130149.\n--165.T01-0149 Regulated Navigation Area (RNA); (a)Location. See MSI LNM Layer. (c) In addition to the general RNA regs in \u00a7 165.13, the following regs apply to the RNA. (1) Nothing in this regulation relieves any vessel, owner, operator, charterer, master, or person directing the movement of a vessel, from the consequences of any neglect to comply with this part or any other applicable law or regulation (i.e. the International Regulations for Prevention of Collisions at Sea, 1972 (72 COLREGS) or 33 CFR part 84-Subchapter E, Inland Navigation Rules) or of the neglect of any precaution which may be required by the ordinary practice of seamen, or by the special circumstances of the case. (2) Entry and movement within the RNA is subject to a \u201cSlow-No Wake\u201d speed limit. All vessels may not produce a wake and may not attain speeds greater than five (5) knots unless a higher minimum speed is necessary to maintain bare steerageway. (3) No vessel is permitted to transit through the south span navigational channel of the bridge(s) at any given time. (4) Any vessel transiting through the RNA must make a direct passage. No vessel may stop, fish, moor, anchor, or loiter within the RNA at any time. (5) Vessels may not pass (overtake) another vessel within the RNA. (6) Only one vessel is permitted to pass through the north span navigational channel of the bridge(s) at any given time. (7) Except when transiting through the north span navigation channel, no vessel or craft may operate within 20 feet of the bridge(s). (8) The operator of any vessel transiting in the RNA must comply with all lawful directions given to them by the COTP or the COTP's on-scene representative. (9) When a full enforcement period of the regulated area is activated, only vessel authorized by COTP may enter or remain within the RNA. (d) Enforcement. The following enforcement periods and requirements apply to this RNA. (1) This section enforced from 12:01 a.m. on 15Apr2026, to 11:59 p.m. on 30Jun2030. (2) The \u201cSlow-No Wake\u201d speed limit, south channel closure, and other restrictions-except for the limited full enforcement period prohibiting vessels from entering the regulated area-will be enforced throughout the entire enforcement period. (3) Full enforcement periods of the regulated area, prohibiting all vessel entry, will be enforced only during hazardous construction operations involving multiple tugs and large barges maneuvering in and obstructing the navigable channel for heavy lift, construction, or demolition activities. The USCG will issue information on full enforcement periods through LNMs, the CG Navigation Center at https://www.navcen.uscg.gov/msi, and BNMs via VHF CH 16 as soon as practicable. (4) Persons or vessels seeking to deviate from the restrictions described in section (c) of this section or to enter the regulated area during a full enforcement period must request authorization from the COTP or COTP\u2019s on-scene designated representative on VHF-16 or via (718) 354-4353. Enforcement periods prohibiting vessels from entering the RNA planned during the following approx. dates (subject to change): Jul-Aug2026, two separate 1-day full-chnl closures Jul2027-Jun2028, three, 7-day full chnl closures Jan-Sep2028, one 30-day full chnl closure Jul-Sep2029, one 14-day full chnl closure Dates/times provided when available.\n\n\n\n",
+        "END_DATE": 1885593599000,
+        "ESRI_OID": 42091,
+        "MODIFIED_DATE": 1778063647000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:swacha:rarbay:rarrivcutcha:rarriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 42091,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "Raritan River Cutoff Channel - Raritan River/General/Bridges/Public Notice",
+        "TYPE": "Public Notice",
+        "WATERWAY_NAME": "Raritan River",
+        "WTRW_UID": 100116382111,
+        "uscg_layer": "Bridges Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -87.64334999999994,
+              41.89718000000005
+            ],
+            [
+              -87.64540999999997,
+              41.897050000000036
+            ],
+            [
+              -87.64497999999998,
+              41.89331000000004
+            ],
+            [
+              -87.63935999999995,
+              41.88427000000007
+            ],
+            [
+              -87.63944999999995,
+              41.88107000000008
+            ],
+            [
+              -87.63806999999997,
+              41.87417000000005
+            ],
+            [
+              -87.63673999999997,
+              41.871650000000045
+            ],
+            [
+              -87.63622999999995,
+              41.86954000000003
+            ],
+            [
+              -87.63631999999996,
+              41.86423000000008
+            ],
+            [
+              -87.63652999999994,
+              41.85832000000005
+            ],
+            [
+              -87.63940999999994,
+              41.855800000000045
+            ],
+            [
+              -87.64197999999999,
+              41.85254000000003
+            ],
+            [
+              -87.64373999999998,
+              41.850520000000074
+            ],
+            [
+              -87.65042999999997,
+              41.849050000000034
+            ],
+            [
+              -87.66107999999997,
+              41.84876000000003
+            ],
+            [
+              -87.67360999999994,
+              41.84394000000003
+            ],
+            [
+              -87.67991999999998,
+              41.84083000000004
+            ],
+            [
+              -87.69819999999999,
+              41.83502000000004
+            ],
+            [
+              -87.72123999999997,
+              41.82737000000003
+            ],
+            [
+              -87.71922999999998,
+              41.824370000000044
+            ],
+            [
+              -87.70102999999995,
+              41.83092000000005
+            ],
+            [
+              -87.68386999999996,
+              41.83607000000006
+            ],
+            [
+              -87.66750999999994,
+              41.84173000000004
+            ],
+            [
+              -87.66519999999997,
+              41.83716000000004
+            ],
+            [
+              -87.66171999999995,
+              41.83776000000006
+            ],
+            [
+              -87.66124999999994,
+              41.844220000000064
+            ],
+            [
+              -87.64123999999998,
+              41.849000000000046
+            ],
+            [
+              -87.63466999999997,
+              41.85498000000007
+            ],
+            [
+              -87.63138999999995,
+              41.85976000000005
+            ],
+            [
+              -87.63219999999995,
+              41.86612000000008
+            ],
+            [
+              -87.63425999999998,
+              41.875710000000026
+            ],
+            [
+              -87.63610999999997,
+              41.88552000000004
+            ],
+            [
+              -87.61450999999994,
+              41.88913000000008
+            ],
+            [
+              -87.62609999999995,
+              41.88999000000007
+            ],
+            [
+              -87.63759999999996,
+              41.88807000000003
+            ],
+            [
+              -87.64334999999994,
+              41.89718000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 46700,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1781740800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-87.64335,41.89718],[-87.64541,41.89705],[-87.64498,41.89331],[-87.63936,41.88427],[-87.63945,41.88107],[-87.63807,41.87417],[-87.63674,41.87165],[-87.63623,41.86954],[-87.63632,41.86423],[-87.63653,41.85832],[-87.63941,41.8558],[-87.64198,41.85254],[-87.64374,41.85052],[-87.65043,41.84905],[-87.66108,41.84876],[-87.67361,41.84394],[-87.67992,41.84083],[-87.6982,41.83502],[-87.72124,41.82737],[-87.71923,41.82437],[-87.70103,41.83092],[-87.68387,41.83607],[-87.66751,41.84173],[-87.6652,41.83716],[-87.66172,41.83776],[-87.66125,41.84422],[-87.64124,41.849],[-87.63467,41.85498],[-87.63139,41.85976],[-87.6322,41.86612],[-87.63426,41.87571],[-87.63611,41.88552],[-87.61451,41.88913],[-87.6261,41.88999],[-87.6376,41.88807],[-87.64335,41.89718]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1781791981000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "IL - LAKE MICHIGAN \u2013 Chicago Harbor \nFrom July 20 through October 2, 2026, between the hours of 0600 and 1800, Monday through Saturday, a 30-foot Harcon will be inspecting all highway bridges over all branches of the Chicago River.  The Harcon will monitor VHF-FM Marine Channel 16 and will move with a 30-minute advance notice.\n[18JUN26] \n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 46700,
+        "MODIFIED_DATE": 1781791993000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:illriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 46700,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "Lower Mississippi River - Illinois River/General/Bridges/Inspection",
+        "TYPE": "Inspection",
+        "WATERWAY_NAME": "Illinois River",
+        "WTRW_UID": 100116381277,
+        "uscg_layer": "Bridges Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.50725999999997,
+              37.24336000000005
+            ],
+            [
+              -76.50791999999996,
+              37.24210000000005
+            ],
+            [
+              -76.50657999999999,
+              37.241580000000056
+            ],
+            [
+              -76.50581999999997,
+              37.242980000000045
+            ],
+            [
+              -76.50640999999996,
+              37.24314000000004
+            ],
+            [
+              -76.50725999999997,
+              37.24336000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 49122,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1784505600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.50726,37.24336],[-76.50792,37.2421],[-76.50658,37.24158],[-76.50582,37.24298],[-76.50641,37.24314],[-76.50726,37.24336]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1784562104000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "George P. Coleman Memorial Bridge - Maintenance Deviation\nMariners are advised that the George P. Coleman Memorial Bridge across the York River, mile 7.0, between Gloucester Point and Yorktown, VA is being upgraded, requiring a phased construction and bidding process.  For a minimum of 6 months and until further notice, vessels requiring passage must provide four-hour notice. Vessels that can safely transit the vertical clearance of 60 feet available under the bridge in closed position may do so at any time.",
+        "END_DATE": 1800143999000,
+        "ESRI_OID": 49122,
+        "MODIFIED_DATE": 1784562119000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:yorriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 49122,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "Chesapeake Channel - York River/General/Bridges/Maintenance",
+        "TYPE": "Maintenance",
+        "WATERWAY_NAME": "York River",
+        "WTRW_UID": 100116382619,
+        "uscg_layer": "Bridges Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.35862999999995,
+              41.42247000000003
+            ],
+            [
+              -82.35890999999998,
+              41.42240000000004
+            ],
+            [
+              -82.35832999999997,
+              41.42187000000007
+            ],
+            [
+              -82.35800999999998,
+              41.422000000000025
+            ],
+            [
+              -82.35862999999995,
+              41.42247000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51674,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1787097600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.35863,41.42247],[-82.35891,41.4224],[-82.35833,41.42187],[-82.35801,41.422],[-82.35863,41.42247]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1787145396000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "OH - LAKE ERIE \u2013 Vermilion Harbor\nOn September 1, 2026, between the hours of 0900 and 1600, inspectors will be using a 25-foot inspection vessel under the Liberty Avenue Bridge (ROUTE 6) at Mile 0.7 over the Vermilion River.  The vessel will monitor VHF-FM marine Channel 16 and move to accommodate other vessels with a 15-minute advance notice of arrival.\n[19AUG26]\n",
+        "END_DATE": 1802735999000,
+        "ESRI_OID": 51674,
+        "MODIFIED_DATE": 1787145409000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:ver",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51674,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "WEST END OF LAKE ERIE - Vermilion/General/Bridges/Inspection",
+        "TYPE": "Inspection",
+        "WATERWAY_NAME": "Vermilion",
+        "WTRW_UID": 100116386066,
+        "uscg_layer": "Bridges Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

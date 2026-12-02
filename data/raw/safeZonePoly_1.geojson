@@ -1,0 +1,1219 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.78254999999996,
+              40.890010000000075
+            ],
+            [
+              -73.78276999999997,
+              40.88984000000005
+            ],
+            [
+              -73.78282999999993,
+              40.88964000000004
+            ],
+            [
+              -73.78270999999995,
+              40.88952000000006
+            ],
+            [
+              -73.78273999999993,
+              40.88945000000007
+            ],
+            [
+              -73.78287999999998,
+              40.889380000000074
+            ],
+            [
+              -73.78311999999994,
+              40.889530000000036
+            ],
+            [
+              -73.78247999999996,
+              40.88841000000008
+            ],
+            [
+              -73.78220999999996,
+              40.888640000000066
+            ],
+            [
+              -73.78206999999998,
+              40.888720000000035
+            ],
+            [
+              -73.78191999999996,
+              40.888720000000035
+            ],
+            [
+              -73.78171999999995,
+              40.88853000000006
+            ],
+            [
+              -73.78139999999996,
+              40.88853000000006
+            ],
+            [
+              -73.78103999999996,
+              40.88875000000007
+            ],
+            [
+              -73.78254999999996,
+              40.890010000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 6236,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1732665600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.78255,40.89001],[-73.78277,40.88984],[-73.78283,40.88964],[-73.78271,40.88952],[-73.78274,40.88945],[-73.78288,40.88938],[-73.78312,40.88953],[-73.78248,40.88841],[-73.78221,40.88864],[-73.78207,40.88872],[-73.78192,40.88872],[-73.78172,40.88853],[-73.7814,40.88853],[-73.78104,40.88875],[-73.78255,40.89001]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1732732702000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "New Rochelle, NY - Long Island Sound \u2013 Safety Zone \u2013 Bridge Construction\nMariners are advised that a safety zone will be enforced for construction work on the Glen Island Approach Bridge. The safety zone will be enforced from 7 a.m. until 5 p.m. each day starting on midnight December 2, 2024, through May 27, 2027.  The safety zone will only be enforced during periods when construction operations at the Glen Island Bridge rehabilitation project are in progress. The Safety Zone encompasses all waters within a line beginning at 40\u00b0 53' 18.58\"N 73\u00b0 46' 56.26\"W; thence to 40\u00b0 53' 22.08\"N 73\u00b0 46' 59.39\"W; thence north along the shore to 40\u00b0 53' 23.8\"N 73\u00b046' 57.51\"W; thence to 40\u00b0 53' 19.15\"N 73\u00b0 46' 52.54\"W and thence south along the shore back to the point of origin (WGS 84). You may not enter, remain in, or transit through the Safety Zone during the enforcement period unless authorized by the Coast Guard Captain of the Port. Other Federal, State and local agencies may assist these personnel in the enforcement of the Safety Zone. Mariners are urged to exercise caution while in the area. The anticipated dates for the windows of full channel closures: Date December 2, 2024, through December 20, 2024 February 3, 2025, through May 22, 2025 October 2, 2025 through 12 p.m. on May 22, 2026; from 7 a.m. on May 26, 2026, through 5 p.m. on May 29, 2026; and from 7 a.m. on June 22, 2026, through 5 p.m. on June 26, 2026.\n\n",
+        "END_DATE": 1811462399000,
+        "ESRI_OID": 6236,
+        "MODIFIED_DATE": 1773769396000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:seclonislsouexcecozon:seclonislsoutersea:seclonislsousublanact:newrocharnorapp:bloislsouandgarbay:lonislsoueaspar:lonislsouwespar:newrocharnorapp:midcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 6236,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "New Rochelle Harbor North Approach - Middle Channel/General/LAA/RNA/Temporary Regulated Navigation Zone",
+        "TYPE": "Temporary Regulated Navigation Zone",
+        "WATERWAY_NAME": "Middle Channel",
+        "WTRW_UID": 100116381667,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.78250999999995,
+              40.88972000000007
+            ],
+            [
+              -73.78322999999995,
+              40.889230000000055
+            ],
+            [
+              -73.78256999999996,
+              40.88853000000006
+            ],
+            [
+              -73.78177999999997,
+              40.88895000000008
+            ],
+            [
+              -73.78250999999995,
+              40.88972000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 7532,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1734307200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.78251,40.88972],[-73.78323,40.88923],[-73.78257,40.88853],[-73.78178,40.88895],[-73.78251,40.88972]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1734396944000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/COTP Restriction\n\nFrom: 2024-12-16 To: 2027-05-31\n\nThe Coast Guard is establishing a temporary safety zone for certain waters of Long Island Sound in the vicinity of the Glen Island Approach Bridge, New Rochelle, NY, for construction vessels and machinery involved in the rehabilitation project of the bridge. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with the bridge construction between December 2, 2024, through May 27, 2027. When enforced, this regulation prohibits persons and vessels from being in the safety zone unless authorized by the Captain of the Port New York or a designated representative.\n\nDATES:\nThis rule is effective without notice from December 3, 2024, through 5 p.m. on May 27, 2027. For the purposes of enforcement, actual notice will be used from midnight on December 2, 2024, until December 3, 2024. This rule will only be enforced during periods when construction operations at the bridge are in progress.\nComments and related material must be received by the Coast Guard on or before March 3, 2025.\n\nADDRESSES:\nTo view documents mentioned in this preamble as being available in the docket, go to https://www.regulations.gov, type USCG-2024-0956 in the search box and click \u201cSearch.\u201d Next, in the Document Type column, select \u201cSupporting &amp;amp; Related Material.\u201d\n\nFOR FURTHER INFORMATION CONTACT:\nIf you have questions about this rule, call or email Jeffrey Yunker, Waterways Management Division, U.S. Coast Guard Sector New York; telephone 718-354-4195, email Jeffrey.M.Yunker@uscg.mil.\n\nIV. Discussion of the Rule\nThis rule establishes a safety zone from 7 a.m. until 5 p.m. each day starting on midnight December 2, 2024, through May 27, 2027. The safety zone will only be enforced during periods when construction operations at the Glen Island Bridge rehabilitation project are in progress. The anticipated dates for the windows of full channel closures are from 7 a.m. on December 2, 2024, through 5 p.m. on December 20, 2024; from 7 a.m. on February 3, 2025, through 5 p.m. on May 22, 2025; and from 7 a.m. on October 2, 2025, through 5 p.m. on April 29, 2026. The Coast Guard will make notice of the safety zone via the Local Notice to Mariners and issue a Broadcast Notice to Mariners via marine channel 16 (VHF-FM) as soon as practicable in advance of these scheduled closures. All these dates are tentative and subject to change due to weather, supply chain delays, or other unforeseen circumstances. This rule remains effective through May 27, 2027, in case the project is delayed due to unforeseen circumstances. The area regulated by the safety zone will encompass the waters around the Glen Island Bridge and will cover all navigable waters, from surface to bottom, within the area formed by connecting the following latitude and longitude points in the following order:\n\n40\u00b053\u203218.58\u2033 N 73\u00b046\u203256.26\u2033 W; thence to 40\u00b053\u203222.08\u2033 N 73\u00b046\u203259.39\u2033 W; thence north along the shore to 40\u00b053\u203223.8\u2033 N 73\u00b046\u203257.51\u2033 W; thence to 40\u00b053\u203219.15\u2033 N 73\u00b046\u203252.54\u2033 W and thence south along the shore back to the point of origin. This area is intended for the vessels and machinery being used by personnel for the Glen Island Bridge rehabilitation project. The duration of the zone is intended to ensure the safety of personnel, vessels, and these navigable waters during the bridge construction. No vessel or person will be permitted to enter the safety zone without obtaining permission from the COTP or a designated representative.\n\nThe Coast Guard will make notice of the safety zone via the Local Notice to Mariners and issue a Broadcast Notice to Mariners via marine channel 16 (VHF-FM) as soon as practicable in response to an emergency or hazardous condition. \n\n",
+        "END_DATE": 1811807999000,
+        "ESRI_OID": 7532,
+        "MODIFIED_DATE": 1760468924000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:seclonislsouexcecozon:seclonislsoutersea:seclonislsousublanact:newrocharnorapp:bloislsouandgarbay:lonislsoueaspar:lonislsouwespar:newrocharnorapp:midcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 7532,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "New Rochelle Harbor North Approach - Middle Channel/General/LAA/RNA/COTP Restriction",
+        "TYPE": "COTP Restriction",
+        "WATERWAY_NAME": "Middle Channel",
+        "WTRW_UID": 100116381667,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.81840999999997,
+              42.900010000000066
+            ],
+            [
+              -70.82044999999994,
+              42.899020000000064
+            ],
+            [
+              -70.82049999999998,
+              42.894760000000076
+            ],
+            [
+              -70.81679999999994,
+              42.89578000000006
+            ],
+            [
+              -70.81034999999997,
+              42.892580000000066
+            ],
+            [
+              -70.80802999999997,
+              42.894780000000026
+            ],
+            [
+              -70.81064999999995,
+              42.89673000000005
+            ],
+            [
+              -70.81641999999994,
+              42.89745000000005
+            ],
+            [
+              -70.81840999999997,
+              42.900010000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 23123,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1751932800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.81841,42.90001],[-70.82045,42.89902],[-70.8205,42.89476],[-70.8168,42.89578],[-70.81035,42.89258],[-70.80803,42.89478],[-70.81065,42.89673],[-70.81642,42.89745],[-70.81841,42.90001]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1751971831000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Temporary Regulated Navigation Zone\n\nFrom: 2025-07-08 To: 2030-12-31\nThe Coast Guard is establishing a temporary regulated navigation area (RNA) and a safety zone on the Hampton River at the inlet to Hampton Harbor, Hampton, NH, in response to hazardous conditions created by construction activities for the Neil R. Underwood Seabrook-Hampton Harbor Bridge replacement project. This rule is necessary to provide for the safety of life in the areas undergoing demolition and construction.\nThe RNA will be enforced from July 1, 2025, through December 31, 2030, and will establish the following operating restrictions on vessels:\nNothing in this regulation relieves any vessel, owner, operator, charterer, master, or person directing the movement of a vessel, from the consequences of any neglect to comply with this part or any other applicable law or regulation (i.e. the International Regulations for Prevention of Collisions at Sea, 1972 (72 COLREGS) or 33 CFR part 84\u2014Subchapter E, Inland Navigation Rules) or of the neglect of any precaution which may be required by the ordinary practice of seamen, or by the special circumstances of the case.\nEntry and movement within the RNA is subject to a \u201cSlow-No Wake\u201d speed limit. All vessels may not produce a wake and may not attain speeds greater than five (5) knots unless a higher minimum speed is necessary to maintain bare steerageway.\nAny vessel transiting through the RNA must make a direct passage. No vessel may stop, fish, moor, anchor, or loiter within the RNA at any time.\nVessels may not pass (overtake) another vessel within the RNA.\nOnly one vessel is permitted to pass through the center span navigational channel at any given time.\nExcept when transiting through the center span navigation channel, no vessel or craft may operate within 20 feet of the bridge(s).\nThe operator of any vessel transiting in the RNA must comply with all lawful directions given to them by the COTP or the COTP's on-scene representative.\nviii)\nOne-way traffic will flow northbound between the eastern side of the shallow waters and the Seabrook-Hampton Harbor Bridge. The northern side of the shallow area will accommodate one-way traffic moving west.\nThe Safety Zone, includes all navigable waters within a 50-yard radius of the center point of the bridge, will be effective from July 1, 2025, through Decmember 31, 2030, but will only be enforced during active construction within the main span navigational channel or other instances which may cause a hazard to navigation as determined by the COTP. The COTP will make notification of the exact dates and times in advance of each closure period of the safety zone to the local maritime community through the Local Notice to Mariners and will issue a Broadcast Notice to Mariners via marine channel 16 (VHF-FM) as soon as practicable in response to an emergency.\nThe complete rulemaking is available under Federal Register docket number USCG-2025-0389 and can be accessed through the federal portal at https://www.regulations.gov/document/USCG-2025-0389-0001\nWe invite your comments on this rulemaking. To submit your comment online, go to https://www.regulations.gov, and insert \u201cUSCG-2025-0389\u201d in the \u201csearch box\u201d. Click \u201cSearch\u201d and then click \u201cComment.\u201d We will consider all comments received on or before October 6, 2025.\nIf the project is completed before December 31, 2030, enforcement of the safety zones will be suspended, and notice given via Local Notice to Mariners. The First Coast Guard District Local Notice to Mariners can be found at: https://www.navcen.uscg.gov/msi.\nFor questions regarding this Marine Safety Information Bulletin contact Mr. Craig Lapiejko, Waterways Management at First Coast Guard District, telephone (571) 607-6314, e-mail: craig.d.lapiejko@uscg.mil.\nMatthew B. Stuck, First Coast Guard District Chief of Waterways Management, sends\n\n",
+        "END_DATE": 1924991999000,
+        "ESRI_OID": 23123,
+        "MODIFIED_DATE": 1760468925000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:hamhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 23123,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Hampton Harbor/General/LAA/RNA/Temporary Regulated Navigation Zone",
+        "TYPE": "Temporary Regulated Navigation Zone",
+        "WATERWAY_NAME": "Hampton Harbor",
+        "WTRW_UID": 100116382107,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.32159999999999,
+              37.011880000000076
+            ],
+            [
+              -76.32382999999999,
+              37.011270000000025
+            ],
+            [
+              -76.32073999999994,
+              37.00195000000008
+            ],
+            [
+              -76.31747999999999,
+              36.99866000000003
+            ],
+            [
+              -76.31584999999995,
+              36.99989000000005
+            ],
+            [
+              -76.31781999999998,
+              37.00249000000008
+            ],
+            [
+              -76.32013999999998,
+              37.008120000000076
+            ],
+            [
+              -76.32082999999994,
+              37.01051000000007
+            ],
+            [
+              -76.32159999999999,
+              37.011880000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34479,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1766620800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.3216,37.01188],[-76.32383,37.01127],[-76.32074,37.00195],[-76.31748,36.99866],[-76.31585,36.99989],[-76.31782,37.00249],[-76.32014,37.00812],[-76.32083,37.01051],[-76.3216,37.01188]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767213250000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The COTP Sector Virginia has determined that the HRBT Expansion Project will continue to be protected by six Safety Zones identical to those formerly charted as established in 33cfr165.519. The new temporary regulation will be found at 33cfr165.T05-1069 and has been signed. The new temporary regulation is identical to the previous and is scheduled to be published in January. The zones will be enforceable until 20 December 2030 or potentially earlier if deemed no longer necessary by the COTP. ",
+        "END_DATE": 1924041599000,
+        "ESRI_OID": 34479,
+        "MODIFIED_DATE": 1767213855000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34479,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "James River",
+        "WTRW_UID": 100116382605,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.30305999999996,
+              36.987340000000074
+            ],
+            [
+              -76.30580999999995,
+              36.98584000000005
+            ],
+            [
+              -76.30597999999998,
+              36.98323000000005
+            ],
+            [
+              -76.30374999999998,
+              36.98049000000003
+            ],
+            [
+              -76.30202999999995,
+              36.96924000000007
+            ],
+            [
+              -76.29859999999996,
+              36.96664000000004
+            ],
+            [
+              -76.29756999999995,
+              36.96691000000004
+            ],
+            [
+              -76.29206999999997,
+              36.96472000000006
+            ],
+            [
+              -76.28829999999994,
+              36.96485000000007
+            ],
+            [
+              -76.28262999999998,
+              36.95923000000005
+            ],
+            [
+              -76.27181999999993,
+              36.96156000000008
+            ],
+            [
+              -76.27146999999997,
+              36.96266000000003
+            ],
+            [
+              -76.28485999999998,
+              36.965130000000045
+            ],
+            [
+              -76.29189999999994,
+              36.965130000000045
+            ],
+            [
+              -76.29738999999995,
+              36.967730000000074
+            ],
+            [
+              -76.29687999999999,
+              36.96911000000006
+            ],
+            [
+              -76.29567999999995,
+              36.970480000000066
+            ],
+            [
+              -76.29635999999994,
+              36.97541000000007
+            ],
+            [
+              -76.29824999999994,
+              36.98255000000006
+            ],
+            [
+              -76.30305999999996,
+              36.987340000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34480,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1766620800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.30306,36.98734],[-76.30581,36.98584],[-76.30598,36.98323],[-76.30375,36.98049],[-76.30203,36.96924],[-76.2986,36.96664],[-76.29757,36.96691],[-76.29207,36.96472],[-76.2883,36.96485],[-76.28263,36.95923],[-76.27182,36.96156],[-76.27147,36.96266],[-76.28486,36.96513],[-76.2919,36.96513],[-76.29739,36.96773],[-76.29688,36.96911],[-76.29568,36.97048],[-76.29636,36.97541],[-76.29825,36.98255],[-76.30306,36.98734]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767213414000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The COTP Sector Virginia has determined that the HRBT Expansion Project will continue to be protected by six Safety Zones identical to those formerly charted as established in 33cfr165.519. The new temporary regulation will be found at 33cfr165.T05-1069 and has been signed. The new temporary regulation is identical to the previous and is scheduled to be published in January. The zones will be enforceable until 20 December 2030 or potentially earlier if deemed no longer necessary by the COTP. ",
+        "END_DATE": 1924041599000,
+        "ESRI_OID": 34480,
+        "MODIFIED_DATE": 1767213818000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv:wilbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34480,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "James River - Willoughby Bay/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Willoughby Bay",
+        "WTRW_UID": 100116382764,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.35017999999997,
+              37.00051000000008
+            ],
+            [
+              -76.36948999999998,
+              36.994470000000035
+            ],
+            [
+              -76.36910999999998,
+              36.99327000000005
+            ],
+            [
+              -76.36820999999998,
+              36.99197000000004
+            ],
+            [
+              -76.34897999999998,
+              36.99804000000006
+            ],
+            [
+              -76.35017999999997,
+              37.00051000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 34481,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1766620800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.35018,37.00051],[-76.36949,36.99447],[-76.36911,36.99327],[-76.36821,36.99197],[-76.34898,36.99804],[-76.35018,37.00051]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1767213786000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The COTP Sector Virginia has determined that the HRBT Expansion Project will continue to be protected by six Safety Zones identical to those formerly charted as established in 33cfr165.519. The new temporary regulation will be found at 33cfr165.T05-1069 and has been signed. The new temporary regulation is identical to the previous and is scheduled to be published in January. The zones will be enforceable until 20 December 2030 or potentially earlier if deemed no longer necessary by the COTP. ",
+        "END_DATE": 1924041599000,
+        "ESRI_OID": 34481,
+        "MODIFIED_DATE": 1767213797000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 34481,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "James River",
+        "WTRW_UID": 100116382605,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.01338999999996,
+              40.75692000000004
+            ],
+            [
+              -74.01495999999997,
+              40.755670000000066
+            ],
+            [
+              -74.01461999999998,
+              40.753460000000075
+            ],
+            [
+              -74.01348999999993,
+              40.75147000000004
+            ],
+            [
+              -74.01054999999997,
+              40.75171000000006
+            ],
+            [
+              -74.01007999999996,
+              40.75255000000004
+            ],
+            [
+              -74.00860999999998,
+              40.751820000000066
+            ],
+            [
+              -74.00665999999995,
+              40.75563000000005
+            ],
+            [
+              -74.00923999999998,
+              40.756890000000055
+            ],
+            [
+              -74.01338999999996,
+              40.75692000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 42857,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1777593600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.01339,40.75692],[-74.01496,40.75567],[-74.01462,40.75346],[-74.01349,40.75147],[-74.01055,40.75171],[-74.01008,40.75255],[-74.00861,40.75182],[-74.00666,40.75563],[-74.00924,40.75689],[-74.01339,40.75692]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1777658127000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\n\u00a7 165.T01-0336 Safety Zone; Hudson River, Manhattan, NY\n\n(a) Location. The following area is a safety zone: All waters of the Hudson River from surface to bottom, encompassed by a line connecting the following points beginning at 40\u00b045\u203220.32\u2033 N, 074\u00b000\u203223.84\u2033 W; thence to 40\u00b045\u203223.34\u2033 N, 074\u00b000\u203230.60\u2033 W; thence to 40\u00b045\u203224.03\u2033 N, 074\u00b000\u203240.85\u2033 W; thence to 40\u00b045\u203218.89\u2033 N, 074\u00b000\u203248.18\u2033 W; thence to 40\u00b045\u203213.80\u2033 N, 074\u00b000\u203248.64\" W; thence to 40\u00b045\u203208.03\u2033 N, 074\u00b000\u203246.44\u2033 W; thence to 40\u00b045\u203207.51\u2033 N, 074\u00b000\u203237.61\u2033W; thence to 40\u00b045\u203209.18\u2033 N, 074\u00b000\u203236.37\u2033 W; thence to 40\u00b045\u203206.70\u2033 N, 074\u00b000\u203230.78\u2033W; thence returning along the Manhattan shoreline to the beginning point.  These coordinates are based on the World Geodetic System (WGS 84) / North American Datum 83 (NAD 83). \n\n(b)  Definitions.  As used in this section, designated representative means a Coast Guard Patrol Commander, including a Coast Guard coxswain, petty officer, or other officer operating a Coast Guard vessel and a Federal, State, and local officer with law enforcement authority designated by or assisting the Captain of the Port New York (COTP) in the enforcement of the safety zone.\n(c)  Regulations.  (1) Under the general safety zone regulations in subpart C of this part, you may not enter the safety zone described in paragraph (a) of this section unless authorized by the COTP or the COTP's designated representative. \n\n(2)  To seek permission to enter, contact the COTP or the COTP\u2019s representative on VHF-FM channel 16 or by telephone at (718) 354-4353.  Those in the safety zone must comply with all lawful orders or directions given to them by the COTP or the COTP\u2019s designated representative. \n\n(3)  Hudson River Community Sailing Vessels and Human Powered Vessels transiting directly to or from the Pier 66 area may transit through the southern area of the safety zone to the east of the Hudson River Cofferdam Lighted Hazard Buoy D (LLNR 37663.3) unless otherwise directed by the COTP or the COTPs designated representative. \n\n(d)  Enforcement period.  This section will be subject to enforcement from 12:01 a.m. on May 1, 2026, to 11:59 p.m. on January 20, 2029. If the project is completed before January 20, 2029, enforcement of the safety zone will be suspended, and notice given via Local Notice to Mariners.  The Coast Guard Northeast District Local Notice to Mariners can be found at: https://www.navcen.uscg.gov/maritime-safety-information.\n",
+        "END_DATE": 1863647999000,
+        "ESRI_OID": 42857,
+        "MODIFIED_DATE": 1777658135000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:maicha:hudriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 42857,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Main Channel - Hudson River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Hudson River",
+        "WTRW_UID": 100116382131,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.74213999999995,
+              40.92486000000008
+            ],
+            [
+              -73.74267999999995,
+              40.924750000000074
+            ],
+            [
+              -73.74313999999998,
+              40.92459000000008
+            ],
+            [
+              -73.74342999999999,
+              40.92440000000005
+            ],
+            [
+              -73.74370999999996,
+              40.92395000000005
+            ],
+            [
+              -73.74370999999996,
+              40.92393000000004
+            ],
+            [
+              -73.74383999999998,
+              40.92368000000005
+            ],
+            [
+              -73.74387999999993,
+              40.92336000000006
+            ],
+            [
+              -73.74383999999998,
+              40.923110000000065
+            ],
+            [
+              -73.74370999999996,
+              40.92294000000004
+            ],
+            [
+              -73.74350999999996,
+              40.92274000000003
+            ],
+            [
+              -73.74310999999994,
+              40.92256000000003
+            ],
+            [
+              -73.74259999999998,
+              40.922420000000045
+            ],
+            [
+              -73.74193999999994,
+              40.922450000000026
+            ],
+            [
+              -73.74122999999997,
+              40.92259000000007
+            ],
+            [
+              -73.74083999999993,
+              40.92294000000004
+            ],
+            [
+              -73.74059999999997,
+              40.92344000000003
+            ],
+            [
+              -73.74059999999997,
+              40.92408000000006
+            ],
+            [
+              -73.74092999999993,
+              40.92444000000006
+            ],
+            [
+              -73.74143999999995,
+              40.92474000000004
+            ],
+            [
+              -73.74213999999995,
+              40.92486000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 46759,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1782432000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.74214,40.92486],[-73.74268,40.92475],[-73.74314,40.92459],[-73.74343,40.9244],[-73.74371,40.92395],[-73.74371,40.92393],[-73.74384,40.92368],[-73.74388,40.92336],[-73.74384,40.92311],[-73.74371,40.92294],[-73.74351,40.92274],[-73.74311,40.92256],[-73.7426,40.92242],[-73.74194,40.92245],[-73.74123,40.92259],[-73.74084,40.92294],[-73.7406,40.92344],[-73.7406,40.92408],[-73.74093,40.92444],[-73.74144,40.92474],[-73.74214,40.92486]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1781883647000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Fireworks\n\nFrom: 2026-06-26 To: 2026-07-04\n\nLocation:\nLARCHMONT, NY \u2013 LARCHMONT HARBOR \u2013 LONG ISLAND SOUND - FIREWORKS SAFETY ZONE\n\nDetails: Mariners are advised that a safety zone will be enforced for a barge-based fireworks display, scheduled to be held on Larchmont Harbor, July 3, 2026, from 9:00 p.m. until 10:30 p.m. The fireworks barge will be in approximate position 40\u00b055\u201925.47\"N\n73\u00b044\u201932.23\"W (WGS84) and the Safety Zone encompasses all waters within a 400-foot radius from the barge. Vessels may not enter, remain in, or transit through the Safety Zone during the enforcement period unless authorized by the Coast Guard Captain of the Port. Other Federal, State and local agencies may assist these personnel in the enforcement of the Safety Zone.",
+        "END_DATE": 1797983999000,
+        "ESRI_OID": 46759,
+        "MODIFIED_DATE": 1782824014000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:seclonislsouexcecozon:seclonislsoutersea:seclonislsousublanact:bloislsouandgarbay:lonislsoueaspar:lonislsouwespar:larhareasent",
+        "MSI_GROUP": "General",
+        "MSI_UID": 46759,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Long Island Sound Western Part - Larchmont Harbor East Entrance/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Larchmont Harbor East Entrance",
+        "WTRW_UID": 100116381643,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.93699999999995,
+              41.74512000000004
+            ],
+            [
+              -73.94042999999994,
+              41.745100000000036
+            ],
+            [
+              -73.94053999999994,
+              41.744260000000054
+            ],
+            [
+              -73.94059999999996,
+              41.74330000000003
+            ],
+            [
+              -73.93863999999996,
+              41.74332000000004
+            ],
+            [
+              -73.93709999999999,
+              41.743340000000046
+            ],
+            [
+              -73.93699999999995,
+              41.74512000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52797,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1788220800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.937,41.74512],[-73.94043,41.7451],[-73.94054,41.74426],[-73.9406,41.7433],[-73.93864,41.74332],[-73.9371,41.74334],[-73.937,41.74512]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788285466000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-09-07 To: 2026-09-07\n\nLocation:\nHYDE PARK, NY - HUDSON RIVER \u2013 FIREWORKS SAFETY ZONE \n\nMariners are advised that a safety zone will be enforced for a barge-based fireworks display, scheduled to be held on the Hudson River near the Culinary Institute of America in Hyde Park, NY on September 7, 2026 from 8:00p.m. until 10:00p.m with a rain date of September 9, 2026. The fireworks barge will be in approximate position 41\u00b0 44\u2019 39.49\u201d N, 73\u00b0 56\u2019 17.09\u201d W and the Safety Zone encompass all waters within a 450-foot radius from the barge. Vessels may not enter, remain in, or transit through the Safety Zone during the enforcement period unless authorized by the Coast Guard Captain of the Port. Other Federal, State and local agencies may assist these personnel in the enforcement of the Safety Zone.   ",
+        "END_DATE": 1803772799000,
+        "ESRI_OID": 52797,
+        "MODIFIED_DATE": 1788285722000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:maicha:hudriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52797,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Main Channel - Hudson River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Hudson River",
+        "WTRW_UID": 100116382131,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.42451999999997,
+              37.15006000000005
+            ],
+            [
+              -88.42468999999994,
+              37.14831000000004
+            ],
+            [
+              -88.42527999999999,
+              37.14601000000005
+            ],
+            [
+              -88.42654999999996,
+              37.14147000000003
+            ],
+            [
+              -88.42757999999998,
+              37.13903000000005
+            ],
+            [
+              -88.42956999999996,
+              37.132160000000056
+            ],
+            [
+              -88.42777999999998,
+              37.13211000000007
+            ],
+            [
+              -88.42571999999996,
+              37.13870000000003
+            ],
+            [
+              -88.42348999999996,
+              37.14533000000006
+            ],
+            [
+              -88.42283999999995,
+              37.14995000000005
+            ],
+            [
+              -88.42451999999997,
+              37.15006000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57247,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1793145600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.42452,37.15006],[-88.42469,37.14831],[-88.42528,37.14601],[-88.42655,37.14147],[-88.42758,37.13903],[-88.42957,37.13216],[-88.42778,37.13211],[-88.42572,37.1387],[-88.42349,37.14533],[-88.42284,37.14995],[-88.42452,37.15006]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793190086000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The navigation channel width has been reduced to 470 feet, between approximate Miles 921.5 and 920.0.  Mariners are advised to implement a one-way traffic pattern.  Southbound traffic is restricted to 5 barges wide.  Northbound tows should be no more than 6 barges wide.  Mariners are advised to transit the area with extreme caution and report any areas of shoaling or groundings to the U.S. Coast Guard Ohio Valley Command Center, at (800) 253-7465.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57247,
+        "MODIFIED_DATE": 1793193008000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57247,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Lower Mississippi River - Ohio River/General/LAA/RNA/Temporary Regulated Navigation Zone",
+        "TYPE": "Temporary Regulated Navigation Zone",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.03776999999997,
+              30.67611000000005
+            ],
+            [
+              -88.03750999999994,
+              30.676040000000057
+            ],
+            [
+              -88.03739999999999,
+              30.67572000000007
+            ],
+            [
+              -88.03754999999995,
+              30.67527000000007
+            ],
+            [
+              -88.03782999999999,
+              30.67530000000005
+            ],
+            [
+              -88.03794999999997,
+              30.67435000000006
+            ],
+            [
+              -88.03800999999999,
+              30.674330000000054
+            ],
+            [
+              -88.03804999999994,
+              30.674030000000073
+            ],
+            [
+              -88.03808999999995,
+              30.673680000000047
+            ],
+            [
+              -88.03783999999996,
+              30.67360000000008
+            ],
+            [
+              -88.03785999999997,
+              30.67351000000008
+            ],
+            [
+              -88.03781999999995,
+              30.67339000000004
+            ],
+            [
+              -88.03793999999994,
+              30.67330000000004
+            ],
+            [
+              -88.03813999999994,
+              30.67232000000007
+            ],
+            [
+              -88.03782999999999,
+              30.67222000000004
+            ],
+            [
+              -88.03776999999997,
+              30.671940000000063
+            ],
+            [
+              -88.03471999999994,
+              30.67166000000003
+            ],
+            [
+              -88.03693999999996,
+              30.67611000000005
+            ],
+            [
+              -88.03776999999997,
+              30.67611000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58040,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1794182400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.03777,30.67611],[-88.03751,30.67604],[-88.0374,30.67572],[-88.03755,30.67527],[-88.03783,30.6753],[-88.03795,30.67435],[-88.03801,30.67433],[-88.03805,30.67403],[-88.03809,30.67368],[-88.03784,30.6736],[-88.03786,30.67351],[-88.03782,30.67339],[-88.03794,30.6733],[-88.03814,30.67232],[-88.03783,30.67222],[-88.03777,30.67194],[-88.03472,30.67166],[-88.03694,30.67611],[-88.03777,30.67611]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794236861000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mobile River Channel - Safety Zone --- From: 2026-11-09 To: May 2030 --- The Captain of the Port (COTP) Mobile is enforcing a fixed Safety Zone in accordance with 33 CFR 165.T08-1214 surrounding the M/V EX ENTERPRISE as the vessel is moored at a receiving facility located on the Mobile River at 701 South Royal Street, Mobile, AL.  This Safety Zone is necessary to protect personnel, vessels, and the marine environment from hazards associated with a dismantling operation, including removal of hazardous and regulated materials, and continuous work activity on and around the hull.  All navigable waters of the Mobile River  along the RDB will be designated as a fixed moored Safety Zone and will be bound by the following coordinates: \n30-40-34N 088-02-16W,\n30-40-34N 088-02-13W,\n30-40-18N 088-02-05W,\n30-40-19N 088-02-16W and north along the shoreline to the point of origin. \nThe Safety Zone does not include waters within the Mobile River Federal Channel; therefore, no impact to commercial vessel traffic is anticipated. This zone will be enforced for the duration of dismantling operations, and remain in effect until the COTP determines the area no longer presents safety concerns.  The dismantlement project is expected to progress to a safe stage approximately May 2030.  In the event this fixed moored Safety Zone is no longer needed before May 2030, mariners will be notified through a Marine Safety Information Bulletin (MSIB) or other appropriate means.  No person may enter or remain in the zone unless authorized by the COTP or a designated representative.  Those in the Safety Zone must comply with all lawful orders or directions given to them by the COTP or the COTP\u2019s designated representative.  To seek permission to enter, mariners can contact the COTP or the COTP\u2019s representative on VHF-FM Channel 16.  \n",
+        "END_DATE": 1903910399000,
+        "ESRI_OID": 58040,
+        "MODIFIED_DATE": 1794237040000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:mobriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58040,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Mobile Channel - Mobile River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Mobile River",
+        "WTRW_UID": 100116385077,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ],
+            [
+              -73.56928999999997,
+              40.358940000000075
+            ],
+            [
+              -73.34773999999999,
+              40.261900000000026
+            ],
+            [
+              -73.26991999999996,
+              40.301360000000045
+            ],
+            [
+              -73.26899999999995,
+              40.320910000000026
+            ],
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59017,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795564800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.56563,40.37952],[-73.56929,40.35894],[-73.34774,40.2619],[-73.26992,40.30136],[-73.269,40.32091],[-73.56563,40.37952]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795525274000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-11-25 To: 2026-12-03\n\nA 500-meter Safety Zone will be enforced around Empire Wind operations from 8:00am, November 25, A 500-meter Safety Zone will be enforced around Empire Wind operations from 8:00am, November 25, 2026, to 8:00am, December 02, 2026, Mariners are to avoid transiting within 500 meters of the following positions:\nC09: 40\u00b020\u203225.307N, 073\u00b026\u203250.160W; E08: 40\u00b018\u203257.671N, 73\u00b027\u203243.888W; \nD10: 40\u00b019\u203234.629N, 73\u00b025\u203259.594W; B05: 40\u00b021\u203245.973N, 73\u00b030\u203215.333W; \nC10: 40\u00b020\u203215.2898N, 73\u00b025\u203258.653W; D11: 40\u00b019\u203224.606N, 73\u00b025\u203208.100W; \nB06: 40\u00b021\u203235.981N, 73\u00b029\u203223.800W; B19: 40\u00b019\u203225.511N, 73\u00b018\u203214.273W;\nD02: 40\u00b021\u203212.870N, 73\u00b032\u203251.312W; D14: 40\u00b018\u203254.499N, 73\u00b022\u203233.644W;\nB03: 40\u00b022\u203205.938N, 73\u00b031\u203258.412W; B04: 40\u00b021\u203255.959N, 73\u00b031\u203206.870W; \nB02: 40\u00b022\u203215.912N, 73\u00b032\u203249.958W; D03: 40\u00b020\u203250.352N, 73\u00b032\u203200.051W; \nC01: 40\u00b021\u203235.382N, 73\u00b033\u203242.583W; B01: 40\u00b022\u203225.878N, 73\u00b033\u203241.509W;\nE07: 40\u00b019\u203220.220N, 73\u00b028\u203235.102W; E06: 40\u00b019\u203242.762N, 73\u00b029\u203226.325W; \nD05: 40\u00b020\u203205.299N, 73\u00b030\u203217.557W; D04: 40\u00b020\u203227.828N, 73\u00b031\u203208.799W. \n\nOffshore vessels include: ECO LIBERTY, C PIONEER, CROSSWAY EAGLE, PERSISTENCE LAB, ACADIA and PATRIOT LEADER. Local fishing vessels will also support this work to promote communication and safety on the waterway. Potential vessels include: PAMELA ANN, GABRIELLE ELIZABETH, TRIUNFO, BARBARA ANN, ITALIAN PRINCESS, REDEMPTION, ENFORCER, FLEET KING, FLEET QUEEN, OCEAN QUEEN, NEW HORIZON, OCEAN PRIDE, MISTER MARCO, MADISON KATE and JO ANN V.\n\n\n",
+        "END_DATE": 1796342399000,
+        "ESRI_OID": 59017,
+        "MODIFIED_DATE": 1795525282000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59017,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ],
+            [
+              -71.17839999999995,
+              41.22912000000008
+            ],
+            [
+              -71.26582999999994,
+              41.16092000000003
+            ],
+            [
+              -71.26536999999996,
+              41.15265000000005
+            ],
+            [
+              -71.12025999999997,
+              41.15575000000007
+            ],
+            [
+              -71.11064999999996,
+              41.14541000000003
+            ],
+            [
+              -71.08729999999997,
+              41.13713000000007
+            ],
+            [
+              -71.08775999999995,
+              41.12403000000006
+            ],
+            [
+              -71.06944999999996,
+              41.12300000000005
+            ],
+            [
+              -71.06623999999994,
+              41.07298000000003
+            ],
+            [
+              -70.94126999999997,
+              41.07436000000007
+            ],
+            [
+              -70.94126999999997,
+              41.09678000000008
+            ],
+            [
+              -70.92845999999997,
+              41.10713000000004
+            ],
+            [
+              -70.83277999999996,
+              41.10955000000007
+            ],
+            [
+              -70.83460999999994,
+              41.135410000000036
+            ],
+            [
+              -70.91334999999998,
+              41.136790000000076
+            ],
+            [
+              -70.92524999999995,
+              41.132310000000075
+            ],
+            [
+              -70.94996999999995,
+              41.11507000000006
+            ],
+            [
+              -70.94950999999998,
+              41.10230000000007
+            ],
+            [
+              -70.98612999999995,
+              41.10161000000005
+            ],
+            [
+              -70.98704999999995,
+              41.11713000000003
+            ],
+            [
+              -71.03099999999995,
+              41.11782000000005
+            ],
+            [
+              -71.03236999999996,
+              41.156780000000026
+            ],
+            [
+              -70.96690999999998,
+              41.15644000000003
+            ],
+            [
+              -70.96736999999996,
+              41.16747000000004
+            ],
+            [
+              -71.05799999999994,
+              41.16781000000003
+            ],
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59055,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795564800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.058,41.23325],[-71.1784,41.22912],[-71.26583,41.16092],[-71.26537,41.15265],[-71.12026,41.15575],[-71.11065,41.14541],[-71.0873,41.13713],[-71.08776,41.12403],[-71.06945,41.123],[-71.06624,41.07298],[-70.94127,41.07436],[-70.94127,41.09678],[-70.92846,41.10713],[-70.83278,41.10955],[-70.83461,41.13541],[-70.91335,41.13679],[-70.92525,41.13231],[-70.94997,41.11507],[-70.94951,41.1023],[-70.98613,41.10161],[-70.98705,41.11713],[-71.031,41.11782],[-71.03237,41.15678],[-70.96691,41.15644],[-70.96737,41.16747],[-71.058,41.16781],[-71.058,41.23325]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795608927000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-11-25 To: 2026-12-03\n\nA 500-meter Safety Zone may be enforced around \u00d8rsted Northeast Program operations from 8:00am, November 25, 2026, to 8:00am, December 02, 2026, Mariners are to avoid transiting within 500-meters of the following positions:\n\nRevolution Wind Lease Area 486 Offshore Substations (OSS):\nAF08: 41-12-36.00N, 071-07-42.120W, AL11: 41-07-41.15N, 071-03-32.6W.\n\nSunrise Wind Lease Area 487 Offshore Converter Station (OCS):\nAU08: 40-59-36.262N, 071-07-16.954W.\n\nSunrise Wind Lease Area 487 Wind Turbine Generator (WTG)\nAV11: 40-58-40.445N, 071-03-17.397W, AW12: 40-57-38.911N, 071-01-55.773W, AW11: 40-57-40.262N\t, 071-03-15.036W, AW10: 40-57-38.607N, 071-04-34.497W\n\n\nNortheast Program\nSCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip.\n\nLEVIATHAN is stationed at AU08 for offshore converter station commissioning.\n\nNDEAVOR is trenching inter-array cables and installing cable protection. There may be areas of exposed cable. Please contact Safety Vessels on scene before conducting bottom-contacting activities.\n\nARCADIA is installing scour protections at SRW foundation locations. ARIES RAM XII is conducting maintenance at Block Island Wind Farm\n\n\n",
+        "END_DATE": 1796342399000,
+        "ESRI_OID": 59055,
+        "MODIFIED_DATE": 1795608933000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59055,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116382374,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -120.86939999999998,
+              35.36528000000004
+            ],
+            [
+              -120.87689999999998,
+              35.36139000000003
+            ],
+            [
+              -120.86999999999995,
+              35.355830000000026
+            ],
+            [
+              -120.86409999999995,
+              35.36056000000008
+            ],
+            [
+              -120.86939999999998,
+              35.36528000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59122,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-120.8694,35.36528],[-120.8769,35.36139],[-120.87,35.35583],[-120.8641,35.36056],[-120.8694,35.36528]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795795116000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Captain of the Port is enforcing a Regulated Navigation Area for the closure of the Morro Bay Harbor Entrance due to hazardous breaking seas, rough sea conditions, or shoaling. The closure includes all navigable waters from the surface to the seafloor of the Morro Bay Harbor Entrance Channel, bounded by the following coordinates: \n\n35.35583, -120.87000; \n35.36139, -120.87694; \n35.36528, -120.86944; \n35.36056, -120.86417; \n\nand returning to the point of origin (NAD 83). No vessels may enter, transit through, or remain within the regulated area unless authorized by the U.S. Coast Guard or assisting agencies. Vessels seeking permission to transit through the regulated area should contact the Coast Guard on VHF-FM Channel 16.",
+        "END_DATE": 1796428799000,
+        "ESRI_OID": 59122,
+        "MODIFIED_DATE": 1795796571000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:morbaycha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59122,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Morro Bay Channel/General/LAA/RNA/Temporary Regulated Navigation Zone",
+        "TYPE": "Temporary Regulated Navigation Zone",
+        "WATERWAY_NAME": "Morro Bay Channel",
+        "WTRW_UID": 100116385411,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.23584999999997,
+              38.07562000000007
+            ],
+            [
+              -76.11825999999996,
+              38.03114000000005
+            ],
+            [
+              -77.22134999999997,
+              37.67598000000004
+            ],
+            [
+              -77.27938999999998,
+              36.53588000000008
+            ],
+            [
+              -74.43904999999995,
+              36.466530000000034
+            ],
+            [
+              -74.23584999999997,
+              38.07562000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59130,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.23585,38.07562],[-76.11826,38.03114],[-77.22135,37.67598],[-77.27939,36.53588],[-74.43905,36.46653],[-74.23585,38.07562]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795805688000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Marine Safety Information Bulletin 106 - 26\nNovember 27, 2026\nUPDATE to Port Condition RECOVERY \nSUMMARY: Coast Guard Sector Virginia Captain of the Port (COTP) will update Port Condition RECOVERY at 1:00 p.m. on November 27th for waters of Sector Virginia. Hazardous marine conditions persist. Port condition RECOVERY suspended all vessel movements in the waters of Sector Virginia in accordance with 33 CFR 165.520. This notice lifts restrictions from Port Condition RECOVERY except those provided below, which will remain in place until risks to life and property can be understood and mitigated. Mariners should exercise caution as ATON may be unreliable.\nUpdated RESTRICTIONS\nVessel movement throughout waters of Sector Virginia may resume with the following restrictions: Thimble Shoals Channel has a reduced controlling depth of 37\u2019 on the North/Inbound side of the channel in vicinity of Thimble Shoal Lighted Buoy #6.\u202fWaterway assessments continue, and marine debris has been confirmed in most waterways throughout the Sector Virginia Area of Responsibility. All vessels are advised to keep a sharp lookout for and avoid marine debris.\nCOTP may update these restrictions to permit vessel traffic or impose specific waterway closures or navigational restrictions in accordance with 33CFR165.520 for the waters of Sector Virginia. Any such conditions will be broadcast on VHF Radio Channel 16 and supplemental broadcast notice to mariners and/or other bulletins.\nVessels assisting the COTP with waterways assessments or Search and Rescue are excepted from these restrictions only with direct authorization from the COTP. Port and waterway assessments continue to confirm patches of hazardous marine conditions, particularly debris, discovery of vessels adrift, and discrepancies to aids to navigation that cannot be corrected immediately. All vessel masters and facility operators shall continuously evaluate the risks of any operation and seek waivers as appropriate when conditions support safe operations.\nCOMMUNICATIONS:\u202fReport any vessel casualties, marine debris, shoaling, waterway obstructions, labor impacts, or facility degradations to the Marine Transportation System Recovery Unit at (757) 483-8567 or (757) 374-3408. Vessel masters, subject to restriction, must request waivers to operate from the COTP via the same. Report all aids to navigation discrepancies to the Sector Virginia Command Center.\nDirect any emergencies to the 24 / 7 Sector Virginia Command Center\u202fvia VHF Radio Channel 16 or\u202f(877) 722-5727.\n",
+        "END_DATE": 1796428799000,
+        "ESRI_OID": 59130,
+        "MODIFIED_DATE": 1796056402000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59130,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/LAA/RNA/COTP Restriction",
+        "TYPE": "COTP Restriction",
+        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383173,
+        "uscg_layer": "Safety Zones Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

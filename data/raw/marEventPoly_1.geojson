@@ -1,0 +1,1701 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.07711999999998,
+              40.55812000000003
+            ],
+            [
+              -74.12689999999998,
+              40.52498000000003
+            ],
+            [
+              -74.25942999999995,
+              40.48739000000006
+            ],
+            [
+              -74.16397999999998,
+              40.457880000000046
+            ],
+            [
+              -73.97446999999994,
+              40.508020000000045
+            ],
+            [
+              -74.07711999999998,
+              40.55812000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 43191,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1778025600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.07712,40.55812],[-74.1269,40.52498],[-74.25943,40.48739],[-74.16398,40.45788],[-73.97447,40.50802],[-74.07712,40.55812]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1778081796000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Regatta (Race)\n\nFrom: 2026-05-06 To: 2026-11-02\n\nNY/NJ\u2013 LOWER NY BAY \u2013 RARITAN BAY \u2013 Sailing Regatta\nMariners are advised that regattas are scheduled to be held on Raritan Bay. Races will take place every Wednesday, Friday, most Saturdays, some Sundays and Holidays from May 5, 2026 through January 7, 2027 at various times stipulated in the table below. Approximately 30 sailboats 12-45 feet in length will participate in short-distance courses. Interested mariners may contact the Principal Race Officer on marine band radio channel 9 or 71 VHF-FM or via telephone at 203-509-1469. \n\n\n",
+        "END_DATE": 1799366399000,
+        "ESRI_OID": 43191,
+        "MODIFIED_DATE": 1778083721000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:swacha:rarbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 43191,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Swash Channel - Raritan Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Raritan Bay",
+        "WTRW_UID": 100116382318,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.76260999999994,
+              7.783620000000042
+            ],
+            [
+              -76.77582999999998,
+              8.523760000000038
+            ],
+            [
+              -76.02298999999994,
+              9.212560000000053
+            ],
+            [
+              -75.52467999999999,
+              9.367330000000038
+            ],
+            [
+              -75.41403999999994,
+              10.368090000000052
+            ],
+            [
+              -75.16385999999994,
+              10.70491000000004
+            ],
+            [
+              -74.82561999999996,
+              10.978660000000048
+            ],
+            [
+              -74.33551999999997,
+              10.619970000000023
+            ],
+            [
+              -74.06376999999998,
+              11.191910000000064
+            ],
+            [
+              -73.22485999999998,
+              11.173380000000066
+            ],
+            [
+              -71.66092999999995,
+              12.296590000000037
+            ],
+            [
+              -71.36469999999997,
+              12.087740000000053
+            ],
+            [
+              -72.09167999999994,
+              11.592350000000067
+            ],
+            [
+              -71.63505999999995,
+              10.596330000000023
+            ],
+            [
+              -70.04673999999994,
+              11.372690000000034
+            ],
+            [
+              -68.88534999999996,
+              11.312520000000063
+            ],
+            [
+              -68.53120999999999,
+              11.090180000000032
+            ],
+            [
+              -68.20702999999997,
+              10.369770000000074
+            ],
+            [
+              -66.28261999999995,
+              10.50084000000004
+            ],
+            [
+              -65.87382999999994,
+              10.106140000000039
+            ],
+            [
+              -65.09552999999994,
+              9.925670000000025
+            ],
+            [
+              -63.045529999999985,
+              10.560200000000066
+            ],
+            [
+              -62.89754999999997,
+              10.26090000000005
+            ],
+            [
+              -63.083699999999965,
+              9.977850000000046
+            ],
+            [
+              -62.56525999999997,
+              9.988090000000057
+            ],
+            [
+              -62.219569999999976,
+              9.508070000000032
+            ],
+            [
+              -62.01189999999997,
+              9.66005000000007
+            ],
+            [
+              -61.694079999999985,
+              9.471810000000062
+            ],
+            [
+              -61.55370999999997,
+              9.695400000000063
+            ],
+            [
+              -60.783529999999985,
+              9.19771000000003
+            ],
+            [
+              -56.995289999999954,
+              9.197790000000055
+            ],
+            [
+              -47.97649999999993,
+              9.952400000000068
+            ],
+            [
+              -42.86325999999997,
+              12.016310000000033
+            ],
+            [
+              -50.81239999999997,
+              18.027490000000057
+            ],
+            [
+              -58.44563999999997,
+              23.116070000000036
+            ],
+            [
+              -64.95750999999996,
+              26.906970000000058
+            ],
+            [
+              -78.29987999999997,
+              33.87179000000003
+            ],
+            [
+              -79.58916999999997,
+              34.91981000000004
+            ],
+            [
+              -82.36809999999997,
+              35.33412000000004
+            ],
+            [
+              -85.66703999999999,
+              35.11950000000007
+            ],
+            [
+              -85.33578999999997,
+              32.82390000000004
+            ],
+            [
+              -84.16443999999996,
+              32.23767000000004
+            ],
+            [
+              -84.06936999999994,
+              31.97938000000005
+            ],
+            [
+              -84.90660999999994,
+              30.773180000000025
+            ],
+            [
+              -84.86831999999998,
+              30.161980000000028
+            ],
+            [
+              -84.23151999999999,
+              30.114690000000053
+            ],
+            [
+              -84.23065999999994,
+              29.409550000000024
+            ],
+            [
+              -87.23481999999996,
+              21.650270000000035
+            ],
+            [
+              -86.94645999999995,
+              21.149800000000027
+            ],
+            [
+              -87.87205999999998,
+              19.72117000000003
+            ],
+            [
+              -87.67284999999998,
+              19.51678000000004
+            ],
+            [
+              -87.83825999999999,
+              18.677270000000078
+            ],
+            [
+              -88.08793999999995,
+              18.995700000000056
+            ],
+            [
+              -88.44778999999994,
+              18.468050000000062
+            ],
+            [
+              -88.22827999999998,
+              18.164120000000025
+            ],
+            [
+              -88.43626999999998,
+              16.702650000000062
+            ],
+            [
+              -89.05945999999994,
+              15.924050000000022
+            ],
+            [
+              -88.14177999999998,
+              15.547370000000058
+            ],
+            [
+              -87.67835999999994,
+              15.781330000000025
+            ],
+            [
+              -86.37943999999999,
+              15.634030000000052
+            ],
+            [
+              -85.97089999999997,
+              15.884840000000054
+            ],
+            [
+              -84.32827999999995,
+              15.702110000000062
+            ],
+            [
+              -84.15961999999996,
+              15.241730000000075
+            ],
+            [
+              -83.37411999999995,
+              15.00040000000007
+            ],
+            [
+              -83.55596999999995,
+              14.83498000000003
+            ],
+            [
+              -83.34137999999996,
+              14.325990000000047
+            ],
+            [
+              -83.63009999999997,
+              13.752210000000048
+            ],
+            [
+              -84.00290999999999,
+              11.274920000000066
+            ],
+            [
+              -83.52078999999998,
+              10.316080000000056
+            ],
+            [
+              -82.48419999999999,
+              9.334020000000066
+            ],
+            [
+              -82.34003999999999,
+              8.907280000000071
+            ],
+            [
+              -81.12964999999997,
+              8.653890000000047
+            ],
+            [
+              -79.59680999999995,
+              9.455940000000055
+            ],
+            [
+              -78.98717999999997,
+              9.409460000000024
+            ],
+            [
+              -78.10951999999997,
+              9.111050000000034
+            ],
+            [
+              -76.76260999999994,
+              7.783620000000042
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 45243,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1780444800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.76261,7.78362],[-76.77583,8.52376],[-76.02299,9.21256],[-75.52468,9.36733],[-75.41404,10.36809],[-75.16386,10.70491],[-74.82562,10.97866],[-74.33552,10.61997],[-74.06377,11.19191],[-73.22486,11.17338],[-71.66093,12.29659],[-71.3647,12.08774],[-72.09168,11.59235],[-71.63506,10.59633],[-70.04674,11.37269],[-68.88535,11.31252],[-68.53121,11.09018],[-68.20703,10.36977],[-66.28262,10.50084],[-65.87383,10.10614],[-65.09553,9.92567],[-63.04553,10.5602],[-62.89755,10.2609],[-63.0837,9.97785],[-62.56526,9.98809],[-62.21957,9.50807],[-62.0119,9.66005],[-61.69408,9.47181],[-61.55371,9.6954],[-60.78353,9.19771],[-56.99529,9.19779],[-47.9765,9.9524],[-42.86326,12.01631],[-50.8124,18.02749],[-58.44564,23.11607],[-64.95751,26.90697],[-78.29988,33.87179],[-79.58917,34.91981],[-82.3681,35.33412],[-85.66704,35.1195],[-85.33579,32.8239],[-84.16444,32.23767],[-84.06937,31.97938],[-84.90661,30.77318],[-84.86832,30.16198],[-84.23152,30.11469],[-84.23066,29.40955],[-87.23482,21.65027],[-86.94646,21.1498],[-87.87206,19.72117],[-87.67285,19.51678],[-87.83826,18.67727],[-88.08794,18.9957],[-88.44779,18.46805],[-88.22828,18.16412],[-88.43627,16.70265],[-89.05946,15.92405],[-88.14178,15.54737],[-87.67836,15.78133],[-86.37944,15.63403],[-85.9709,15.88484],[-84.32828,15.70211],[-84.15962,15.24173],[-83.37412,15.0004],[-83.55597,14.83498],[-83.34138,14.32599],[-83.6301,13.75221],[-84.00291,11.27492],[-83.52079,10.31608],[-82.4842,9.33402],[-82.34004,8.90728],[-81.12965,8.65389],[-79.59681,9.45594],[-78.98718,9.40946],[-78.10952,9.11105],[-76.76261,7.78362]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1780500817000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "DISTRICT 7 - CGD-SE MSI/General/Marine Events/Other\n\nFrom: 2026-06-03 \n45243\n\nMARINE EVENT PERMIT APPLICATION PROCESS MODERNIZATION\nThe U.S. Coast Guard Navigation Center has launched a new online Marine Event Permit application process effective June 3rd. Marine event sponsors conducting regattas, marine parades, fireworks displays, swim events, or similar activities on navigable waters of the United States are encouraged to utilize the updated online submission capability. Applications should be submitted to the appropriate Captain of the Port at least 135 days prior to the scheduled event.  Marine Event Permit Application and additional information are available at: https://navcen.uscg.gov/contact/Application-For-Marine-Event-Permit\n\n",
+        "END_DATE": 1842739199000,
+        "ESRI_OID": 45243,
+        "MODIFIED_DATE": 1780500834000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 45243,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "DISTRICT 7 - CGD-SE MSI/General/Marine Events/Other",
+        "TYPE": "Other",
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.23554999999999,
+              40.49414000000007
+            ],
+            [
+              -74.25614999999993,
+              40.47821000000005
+            ],
+            [
+              -74.19606999999996,
+              40.45183000000003
+            ],
+            [
+              -74.16070999999994,
+              40.469340000000045
+            ],
+            [
+              -74.23554999999999,
+              40.49414000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 46069,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1781049600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.23555,40.49414],[-74.25615,40.47821],[-74.19607,40.45183],[-74.16071,40.46934],[-74.23555,40.49414]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1781117521000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Regatta (Race)\n\n1. NARRATIVE: THE RARITAN YACHT CLUB WILL HOLD REGATTAS IN THE RARITAN BAY\nFROM MAY 6, 2026 AND CONTINUING UNTIL JANUARY 7, 2026. THESE REGATTAS WILL\nINCLUDE APPROXIMATELY 30 SAILBOATS 15-45 FEET IN LENGTH.\n2. NEW JERSEY - RARITAN BAY - A REGATTA WILL TAKE PLACE EVERY WEDNESDAY,\nFRIDAY, MOST SATURDAYS, SOME SUNDAYS AND HOLIDAYS FROM JUNE 10, 2026 THROUGH\nDECEMBER 26, 2026 APPROXIMATELY 30 SAILING VESSELS 15-45 FEET IN LENGTH WILL\nPARTICIPATE IN RACES THROUGHOUT THE RARITAN BAY. VARIOUS MOTORIZED VESSELS\nWILL BE ASSISTING WITH THE EVENT. INTERESTED MARINERS MAY CONTACT THE\nPRINCIPAL RACE OFFICER ON CHANNEL 9 OR 71 VHF-FM OR VIA TELEPHONE AT\n203-509-1469.\n3. SECNY BROADCAST WITH REGULARLY SCHEDULE BROADCAST DURING THE DATES OF\nEVENT:\nA. 10 - JUNE - 26 FROM 6:15 P.M. TO 7:30 P.M.\nB. 12 - JUNE - 26 FROM 6:00 P.M. TO SUNSET\nC. 14 - JUNE - 26 FROM 6:15 P.M. TO 7:30 P.M.\n D. 17 - JUNE - 26 FROM 6:00 P.M. TO SUNSET\n E. 19 - JUNE - 26 FROM 2:30 P.M. TO 4:30 P.M.\nF. 20 - JUNE - 26 FROM 6:15 P.M. TO 7:30 P.M.\nG. 20 - JUNE - 26 FROM 6:00 P.M. TO SUNSET\nH. 24 - JUNE - 26 FROM 3:00 P.M. TO 5:00 P.M.\nI. 26 - JUNE - 26 FROM 3:00 P.M. TO 5:00 P.M.\nJ. 28 - JUNE - 26 FROM 6:15 P.M. TO 7:30 P.M.\nK. 01 - JULY - 26 FROM 6:00 P.M. TO SUNSET\nL. 03 - JULY - 26 FROM 2:00 P.M. TO 4:00 P.M.\nM. 04 - JULY - 26 FROM 1:00 P.M. TO 3:00 P.M.\nN. 08 - JULY - 26 FROM 6:00 P.M. TO SUNSET\nO. 10 - JULY - 26 FROM 6:15 P.M. TO 7:30 P.M.\nP. 11 - JULY - 26 FROM 10:00 A.M. TO 12:00 P.M.\nQ. 12 - JULY - 26 FROM 6:00 P.M. TO SUNSET\nR. 15 - JULY - 26 FROM 11:00 A.M. TO 5:00 P.M.\nT. 17 - JULY - 26 FROM 11:00 A.M. TO 5:00 P.M.\nU. 18 - JULY - 26 FROM 6:15 P.M. TO 7:30 P.M.\nV. 19 - JULY - 26 FROM 6:00 P.M. TO SUNSET\nW. 19 - JULY - 26 FROM 3:00 P.M. TO 5:00 P.M.\nX. 22 - JULY - 26 FROM 3:00 P.M. TO 5:00 P.M.\nY. 24 - JULY - 26 FROM 6:15 P.M. TO 7:30 P.M.\nZ. 25 - JULY - 26 FROM 6:00 P.M. TO SUNSET\nAA. 29 - JULY - 26 FROM 2:00 P.M. TO 4:00 P.M.\nBB. 31 - JULY - 26 FROM 6:15 P.M. TO 7:30 P.M.\nCC. 01 - AUGUST - 26 FROM 6:00 P.M. TO SUNSET\nDD. 02 - AUGUST - 26 FROM 6:15 P.M. TO 7:30 P.M.\nEE. 05 - AUGUST - 26 FROM 6:00 P.M. TO SUNSET\nFF. 07 - AUGUST - 26 FROM 6:15 P.M. TO 7:30 P.M.\nGG. 12 - AUGUST - 26 FROM 6:00 P.M. TO SUNSET\nHH. 14 - AUGUST - 26 FROM 6:15 P.M. TO 7:30 P.M.\nII. 19 - AUGUST - 26 FROM 6:00 P.M. TO SUNSET\nJJ. 21 - AUGUST - 26 FROM 3:00 P.M. TO 5:00 P.M.\nKK. 22 - AUGUST - 26 FROM 3:00 P.M. TO 5:00 P.M\nLL. 22 - AUGUST - 26 FROM 6:15 P.M. TO 7:30 P.M.\nMM. 26 - AUGUST - 26 FROM 6:00 P.M. TO SUNSET\nNN. 28 - AUGUST - 26 FROM 10:00 A.M. TO 12:00 P.M.\nOO. 29 - AUGUST - 26 FROM 1:00 P.M. TO 3:00 P.M.\nPP. 30 - AUGUST - 26 FROM 6:15 P.M. TO 7:30 P.M.\nQQ. 02 - SEPTEMBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nRR. 07 - SEPTEMBER - 26 FROM 11:00 A.M. TO 5:00 P.M.\nSS. 09 - SEPTEMBER - 26 FROM 11:00 P.M. TO 5:00 P.M.\nTT. 16 - SEPTEMBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nUU. 19 - SEPTEMBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nVV. 20 - SEPTEMBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nWW. 23 - SEPTEMBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nXX. 27 - SEPTEMBER - 26 FROM 10:00 A.M. TO 12:00 P.M.\nYY. 30 - SEPTEMBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nZZ. 03 - OCTOBER - 26 FROM 6:15 P.M. TO 7:30 P.M.\nAAA. 07 - NOVEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nBBB. 14 - NOVEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nCCC. 21 - NOVEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nDDD. 28 - NOVEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nEEE. 05 - DECEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nFFF. 12 - DECEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nGGG. 19 - DECEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\nHHH. 26 - DECEMBER - 26 FROM 11:00 A.M. TO 1:00 P.M.\n\n",
+        "END_DATE": 1798329599000,
+        "ESRI_OID": 46069,
+        "MODIFIED_DATE": 1781117532000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:swacha:rarbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 46069,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Swash Channel - Raritan Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Raritan Bay",
+        "WTRW_UID": 100116382318,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.47618999999997,
+              41.41253000000006
+            ],
+            [
+              -70.49369999999993,
+              41.41125000000005
+            ],
+            [
+              -70.50181999999995,
+              41.395970000000034
+            ],
+            [
+              -70.49277999999998,
+              41.38515000000007
+            ],
+            [
+              -70.47583999999995,
+              41.40352000000007
+            ],
+            [
+              -70.47618999999997,
+              41.41253000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 48119,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1783900800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.47619,41.41253],[-70.4937,41.41125],[-70.50182,41.39597],[-70.49278,41.38515],[-70.47584,41.40352],[-70.47619,41.41253]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1783434518000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013 EDGARTOWN OUTER HARBOR \u2013 103rd ANNUAL JUNIOR ONE-DESIGN \u2013 RACE/REGATTA \n\nMariners are advised that the 103rd Annual Regatta Junior One-Design is scheduled to be held in the vicinity of Edgartown Outer Harbor. The event will take place from Tuesday July 14 through Wednesday July 15, 2026, from 8:00 a.m. to 3:30 p.m. each day. Expect up to 96 sailing vessels, 8-14 ft in length. Mariners are advised to transit the area with extreme caution. Mariners may contact the person in charge by phone at (732) 245-3443 or by Channel 72 VHF.  ",
+        "END_DATE": 1800143999000,
+        "ESRI_OID": 48119,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:nansoumaicha:edghar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 48119,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Edgartown Harbor/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Edgartown Harbor",
+        "WTRW_UID": 100116381965,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.47745999999995,
+              42.840340000000026
+            ],
+            [
+              -82.48177999999996,
+              42.83444000000003
+            ],
+            [
+              -82.48471999999998,
+              42.82994000000008
+            ],
+            [
+              -82.48569999999995,
+              42.82530000000003
+            ],
+            [
+              -82.48593999999997,
+              42.82232000000005
+            ],
+            [
+              -82.48593999999997,
+              42.82056000000006
+            ],
+            [
+              -82.48672999999997,
+              42.81171000000006
+            ],
+            [
+              -82.48299999999995,
+              42.81135000000006
+            ],
+            [
+              -82.47456999999997,
+              42.836130000000026
+            ],
+            [
+              -82.47303999999997,
+              42.83940000000007
+            ],
+            [
+              -82.47745999999995,
+              42.840340000000026
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 49443,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1784764800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.47746,42.84034],[-82.48178,42.83444],[-82.48472,42.82994],[-82.4857,42.8253],[-82.48594,42.82232],[-82.48594,42.82056],[-82.48673,42.81171],[-82.483,42.81135],[-82.47457,42.83613],[-82.47304,42.8394],[-82.47746,42.84034]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1784834471000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The U.S. Coast Guard is establishing a special local regulation area on the St. Clair River, St. Clair, MI, for powerboat races on Saturday July 25, 2026 from 11 a.m. until 5 p.m. and on Sunday, July 26, 2026, from 10:00 a.m. to 7:00 p.m.  all U.S. waters of the St. Clair River bounded by latitude 42-50\u2019n to the north and latitude 42-48\u2019n to the south; the shoreline of the St. Clair River on the west; and the international boundary line on the east, will be restricted to all recreational vessel traffic. Temporary race buoys will be in place. No recreational vessel may enter, transit through, or anchor within the regulated area without the permission of the coast guard patrol commander, Coast Guard Station Port Huron, which may be contacted on channel 16 VHF_FM commercial traffic will not be impeded. ",
+        "END_DATE": 1800921599000,
+        "ESRI_OID": 49443,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:detriv:lakstcla:stclariv:stclariv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 49443,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "PORT HURON TO PTE AUX BARQUES - St. Clair River/General/Marine Events/Other",
+        "TYPE": "Other",
+        "WATERWAY_NAME": "St. Clair River",
+        "WTRW_UID": 100116386302,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.90590999999995,
+              24.78108000000003
+            ],
+            [
+              -80.91122999999999,
+              24.778890000000047
+            ],
+            [
+              -80.90806999999995,
+              24.776400000000024
+            ],
+            [
+              -80.90408999999994,
+              24.77792000000005
+            ],
+            [
+              -80.90590999999995,
+              24.78108000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52626,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1788134400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.90591,24.78108],[-80.91123,24.77889],[-80.90807,24.7764],[-80.90409,24.77792],[-80.90591,24.78108]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788187208000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Fireworks\n\nFrom: 2026-08-31 To: 2027-02-27\n\nLocation:\n24-46-51.888N/080-54-21.276W\n24-46-40.512N/080-54-14.724W\n24-46-35.040N/080-54-29.052W\n24-46-44.004N/080-54-40.428W\n24-46-51.888N/080-54-21.276W\n\n The Labor Day Fireworks at Hawks Cay Resort event is taking place on September 5, 2026, in the waters of the Atlantic Ocean off Duck Key, FL between 10 p.m. and 10:15 p.m. The Captain of the Port, Key West is not establishing a safety zone, but all mariners shall exercise extreme caution while transiting this area and heed direction from the event staff to ensure vessel safety. Sector Key West Waterways Management may be contacted for additional information: (305) 340-7992. ",
+        "END_DATE": 1803772799000,
+        "ESRI_OID": 52626,
+        "MODIFIED_DATE": 1788187214000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon:seckeywestersea:seckeywessublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52626,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Key West, Territorial Sea - Sector Key West, Submerged Land Act (SLA)/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Sector Key West, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384388,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.83804999999995,
+              42.51350000000008
+            ],
+            [
+              -70.85486999999995,
+              42.495780000000025
+            ],
+            [
+              -70.85555999999997,
+              42.49160000000006
+            ],
+            [
+              -70.84662999999995,
+              42.491730000000075
+            ],
+            [
+              -70.82791999999995,
+              42.508560000000045
+            ],
+            [
+              -70.83804999999995,
+              42.51350000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52676,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1791417600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.83805,42.5135],[-70.85487,42.49578],[-70.85556,42.4916],[-70.84663,42.49173],[-70.82792,42.50856],[-70.83805,42.5135]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788257050000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013 MARBLEHEAD \u2013 MARBLEHEAD HARBOR \u2013 BYC TECH DINGHY FROSTBITING SERIES \u2013 REGATTA \u2013 The Boston Yacht Club is hosting the BYC MIT Tech Dinghy Frostbiting Series every Sunday, from November 08, 2026, to April 4, 2027, from 12:00 PM to 2:00 PM in Marblehead Harbor.  The event will consist of approximately 15 sailing vessels varying all 14\u2019 in length.  The person responsible for on-scene safety can be reached at 617-548-9333.  For more information, please contact Karen Tenenbaum at 617-548-9333.\nChart 13275\n",
+        "END_DATE": 1806969599000,
+        "ESRI_OID": 52676,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:marcha:marhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52676,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Marblehead Channel - Marblehead Harbor/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Marblehead Harbor",
+        "WTRW_UID": 100116382030,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.04051999999996,
+              42.36369000000008
+            ],
+            [
+              -71.04515999999995,
+              42.35805000000005
+            ],
+            [
+              -71.01966999999996,
+              42.34657000000004
+            ],
+            [
+              -71.01536999999996,
+              42.35215000000005
+            ],
+            [
+              -71.04051999999996,
+              42.36369000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 54347,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1790294400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.04052,42.36369],[-71.04516,42.35805],[-71.01967,42.34657],[-71.01537,42.35215],[-71.04052,42.36369]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1790329465000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013 BOSTON \u2013 BOSTON INNER HARBOR \u2013 BOSTON SAILING CENTER SATURDAY FROSTBITE RACING SERIES \u2013 REGATTA \u2013 The Boston Sailing Center is hosting the Boston Sailing Center Saturday Frostbite Racing Series every Saturday, from 12:00 PM to 3:00 PM from November 7, 2026, to March 20, 2027, in and around the vicinity of Fan Pier, Boston Inner Harbor.  The event will consist of approximately 14 sailing vessels 24\u2019 in length with 1 support craft.  The person responsible for on-scene safety can be reached on VHF CH 13 by hailing the BSC Race Committee Boat.  Races will not run on the following Saturdays; November 28, 2026, December 26, 2026, January 2, 2027 and February 13, 2027.  For more information, please contact Dave Bryan at 617-227-4198.\nChart 13272\n",
+        "END_DATE": 1805673599000,
+        "ESRI_OID": 54347,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:bossoucha:bosnorcha:preroa",
+        "MSI_GROUP": "General",
+        "MSI_UID": 54347,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Boston North Channel - President Roads/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "President Roads",
+        "WTRW_UID": 100119363597,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -158.05154999999996,
+              21.300500000000056
+            ],
+            [
+              -158.06399999999996,
+              21.29898000000003
+            ],
+            [
+              -158.07772999999997,
+              21.297380000000032
+            ],
+            [
+              -158.07789999999997,
+              21.281790000000058
+            ],
+            [
+              -158.07369999999997,
+              21.275870000000054
+            ],
+            [
+              -158.06184999999996,
+              21.275310000000047
+            ],
+            [
+              -158.05644999999998,
+              21.276270000000068
+            ],
+            [
+              -158.05240999999998,
+              21.28123000000005
+            ],
+            [
+              -158.05069999999998,
+              21.287950000000023
+            ],
+            [
+              -158.05026999999998,
+              21.29251000000005
+            ],
+            [
+              -158.05154999999996,
+              21.300500000000056
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56471,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1793059200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-158.05155,21.3005],[-158.064,21.29898],[-158.07773,21.29738],[-158.0779,21.28179],[-158.0737,21.27587],[-158.06185,21.27531],[-158.05645,21.27627],[-158.05241,21.28123],[-158.0507,21.28795],[-158.05027,21.29251],[-158.05155,21.3005]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792094816000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "In support of the R3D reef restoration project, dive vessel Kupa\u2019a, a grey vessel 84ft in length overall, will be conducting diving operations on a 4-point mooring off Kalaeloa, O\u02bbahu, in approximate position 21\u00b018'24\"N, 158\u00b006'59\"W. Operations will occur during daylight hours, starting on or about October 28th through November 20th 2026. Mariners are requested to stay well clear of the vessel and its mooring spread, transit at minimum safe speed and wake, and keep a sharp lookout for divers in the water. The vessel will monitor VHF Channel 72 and listen on Channel 16.",
+        "END_DATE": 1826755199000,
+        "ESRI_OID": 56471,
+        "MODIFIED_DATE": 1792094869000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:barpoi",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56471,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Honolulu, Territorial Sea - Barbers Point/General/Marine Events/Other",
+        "TYPE": "Other",
+        "WATERWAY_NAME": "Barbers Point",
+        "WTRW_UID": 100116385682,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.39516999999995,
+              47.76276000000007
+            ],
+            [
+              -122.46829999999994,
+              47.748680000000036
+            ],
+            [
+              -122.49026999999995,
+              47.739910000000066
+            ],
+            [
+              -122.50331999999997,
+              47.70446000000004
+            ],
+            [
+              -122.49678999999998,
+              47.66135000000003
+            ],
+            [
+              -122.44013999999999,
+              47.65846000000005
+            ],
+            [
+              -122.43979999999999,
+              47.661470000000065
+            ],
+            [
+              -122.41816999999998,
+              47.67742000000004
+            ],
+            [
+              -122.40666999999996,
+              47.68828000000008
+            ],
+            [
+              -122.41112999999996,
+              47.69625000000008
+            ],
+            [
+              -122.38949999999994,
+              47.71324000000004
+            ],
+            [
+              -122.38606999999996,
+              47.74303000000003
+            ],
+            [
+              -122.39516999999995,
+              47.76276000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56477,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1792540800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.39517,47.76276],[-122.4683,47.74868],[-122.49027,47.73991],[-122.50332,47.70446],[-122.49679,47.66135],[-122.44014,47.65846],[-122.4398,47.66147],[-122.41817,47.67742],[-122.40667,47.68828],[-122.41113,47.69625],[-122.3895,47.71324],[-122.38607,47.74303],[-122.39517,47.76276]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792102695000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "14 NOV 2026 - 20 MAR 2027, 1100-1700 each day. Sailing regatta conducted in Shilshole Bay on the second Saturday of NOV-JAN and third Saturday of FEB and MAR. Participants will race between preestablished marks throughout Shilshole Bay.",
+        "END_DATE": 1805673599000,
+        "ESRI_OID": 56477,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:shibay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56477,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Puget Sound - Shilshole Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Shilshole Bay",
+        "WTRW_UID": 100116385918,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -69.62603999999993,
+              43.84701000000007
+            ],
+            [
+              -69.62916999999999,
+              43.84671000000003
+            ],
+            [
+              -69.63037999999995,
+              43.84599000000003
+            ],
+            [
+              -69.62764999999996,
+              43.84396000000004
+            ],
+            [
+              -69.62638999999996,
+              43.84500000000003
+            ],
+            [
+              -69.62603999999993,
+              43.84701000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56814,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795651200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-69.62604,43.84701],[-69.62917,43.84671],[-69.63038,43.84599],[-69.62765,43.84396],[-69.62639,43.845],[-69.62604,43.84701]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792607172000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Fireworks\n\nFrom: 2026-11-26 To: 2026-12-06\n\nME \u2013Boothbay Harbor\u2013 Boothbay \u2013 FIREWORKS\nMariners are advised that the Boothbay Harbor Winter Fireworks are scheduled to be held around the Town of Boothbay Harbor near the vicinity of Boothbay, ME.  The event will be held from 07:00 p.m. to 07:30 p.m. on December 5, 2026. For event information contact: Steve Marson, (207) 242-9013.\n\n",
+        "END_DATE": 1796601599000,
+        "ESRI_OID": 56814,
+        "MODIFIED_DATE": 1792607187000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:boobay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56814,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Booth Bay/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Booth Bay",
+        "WTRW_UID": 100116381688,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.04113999999998,
+              42.36241000000007
+            ],
+            [
+              -71.04570999999999,
+              42.36239000000006
+            ],
+            [
+              -71.04562999999996,
+              42.359570000000076
+            ],
+            [
+              -71.04092999999995,
+              42.359590000000026
+            ],
+            [
+              -71.04113999999998,
+              42.36241000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57159,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795996800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.04114,42.36241],[-71.04571,42.36239],[-71.04563,42.35957],[-71.04093,42.35959],[-71.04114,42.36241]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793114381000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA - BOSTON \u2013 BOSTON INNER HARBOR - BOSTON CELEBRATION NEW YEARS EVE FIREWORKS \u2013 FIREWORKS \u2013     Pyrotecnico is hosting the Boston Celebration New Years Eve Fireworks on December 31, 2026, from 11:55 PM to 00:15 AM on January 01, 2027.  There is a 350\u2019 yard safety around a fireworks barge off Long Wharf in approximate position 420 21.7.\u2019N 0710 02.6\u2019W.  The person responsible for on scene safety can be reached at 603-494-2318.  For more information, please contact Tara Hughgill at 603-235-4656.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57159,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:bossoucha:bosnorcha:preroa",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57159,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Boston North Channel - President Roads/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "President Roads",
+        "WTRW_UID": 100116381901,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.27606999999995,
+              33.71257000000003
+            ],
+            [
+              -118.28687999999994,
+              33.69722000000007
+            ],
+            [
+              -118.25898999999998,
+              33.695790000000045
+            ],
+            [
+              -118.25915999999995,
+              33.71221000000003
+            ],
+            [
+              -118.27606999999995,
+              33.71257000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57205,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1793059200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.27607,33.71257],[-118.28688,33.69722],[-118.25899,33.69579],[-118.25916,33.71221],[-118.27607,33.71257]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793132170000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Cabrillo Beach Yacht Club will sponsor the Holiday (Opti) Regatta Carrie #3 on December 5\u20136, 2026, from noon to 6 p.m. each day. Approximately 35 sailing dinghies will race on a course in the Los Angeles Harbor Shallow Water Habitat between Angel\u2019s Gate and the Cabrillo Marina Entrance, centered at 33.708, -118.267. Mariners are requested to use caution when transiting in the vicinity of event participants. For more details or comments, contact Jonathan Mitsumori at (310) 831-4757. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1796687999000,
+        "ESRI_OID": 57205,
+        "MODIFIED_DATE": 1793135408000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57205,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -77.59390999999994,
+              43.27018000000004
+            ],
+            [
+              -77.59665999999999,
+              43.26568000000003
+            ],
+            [
+              -77.60832999999997,
+              43.254180000000076
+            ],
+            [
+              -77.60686999999996,
+              43.253930000000025
+            ],
+            [
+              -77.59811999999994,
+              43.26193000000006
+            ],
+            [
+              -77.58806999999996,
+              43.25618000000003
+            ],
+            [
+              -77.58017999999998,
+              43.26393000000007
+            ],
+            [
+              -77.59390999999994,
+              43.27018000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57377,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1793491200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.59391,43.27018],[-77.59666,43.26568],[-77.60833,43.25418],[-77.60687,43.25393],[-77.59812,43.26193],[-77.58807,43.25618],[-77.58018,43.26393],[-77.59391,43.27018]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793277610000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "There will be a sailing regatta consisting of up to 12 sailing vessels, 4 safety vessels and up to 4 temporary buoys from November 1, 2026 until May 1, 2026, occurring every Sunday from 1 p.m. until 3:30 p.m. at the entrance to Genesee River. Mariners are advised to used caution when transiting the area.",
+        "END_DATE": 1809215999000,
+        "ESRI_OID": 57377,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:rochar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57377,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "LAKE AMERICA - Rochester Harbor/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Rochester Harbor",
+        "WTRW_UID": 100116386300,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.18445999999994,
+              32.72595000000007
+            ],
+            [
+              -117.18943999999999,
+              32.724140000000034
+            ],
+            [
+              -117.21337999999997,
+              32.72385000000003
+            ],
+            [
+              -117.22015999999996,
+              32.718290000000025
+            ],
+            [
+              -117.23286999999999,
+              32.70796000000007
+            ],
+            [
+              -117.23879,
+              32.69923000000006
+            ],
+            [
+              -117.23809999999997,
+              32.68752000000006
+            ],
+            [
+              -117.22702999999996,
+              32.68853000000007
+            ],
+            [
+              -117.22745999999995,
+              32.68947000000003
+            ],
+            [
+              -117.22874999999999,
+              32.69829000000004
+            ],
+            [
+              -117.22170999999997,
+              32.706810000000075
+            ],
+            [
+              -117.20942999999994,
+              32.71439000000004
+            ],
+            [
+              -117.19501999999994,
+              32.71511000000004
+            ],
+            [
+              -117.18917999999996,
+              32.71237000000008
+            ],
+            [
+              -117.18934999999999,
+              32.70695000000006
+            ],
+            [
+              -117.16677999999996,
+              32.69930000000005
+            ],
+            [
+              -117.1642,
+              32.69634000000008
+            ],
+            [
+              -117.16351999999995,
+              32.69049000000007
+            ],
+            [
+              -117.15750999999995,
+              32.686950000000024
+            ],
+            [
+              -117.15029999999996,
+              32.69294000000008
+            ],
+            [
+              -117.16153999999995,
+              32.70016000000004
+            ],
+            [
+              -117.17140999999998,
+              32.706380000000024
+            ],
+            [
+              -117.17861999999997,
+              32.71244000000007
+            ],
+            [
+              -117.17861999999997,
+              32.71497000000005
+            ],
+            [
+              -117.17724999999996,
+              32.716270000000065
+            ],
+            [
+              -117.17724999999996,
+              32.71822000000003
+            ],
+            [
+              -117.17406999999997,
+              32.718800000000044
+            ],
+            [
+              -117.17423999999994,
+              32.72270000000003
+            ],
+            [
+              -117.17887999999999,
+              32.725580000000036
+            ],
+            [
+              -117.18445999999994,
+              32.72595000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57435,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1793232000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.18446,32.72595],[-117.18944,32.72414],[-117.21338,32.72385],[-117.22016,32.71829],[-117.23287,32.70796],[-117.23879,32.69923],[-117.2381,32.68752],[-117.22703,32.68853],[-117.22746,32.68947],[-117.22875,32.69829],[-117.22171,32.70681],[-117.20943,32.71439],[-117.19502,32.71511],[-117.18918,32.71237],[-117.18935,32.70695],[-117.16678,32.6993],[-117.1642,32.69634],[-117.16352,32.69049],[-117.15751,32.68695],[-117.1503,32.69294],[-117.16154,32.70016],[-117.17141,32.70638],[-117.17862,32.71244],[-117.17862,32.71497],[-117.17725,32.71627],[-117.17725,32.71822],[-117.17407,32.7188],[-117.17424,32.7227],[-117.17888,32.72558],[-117.18446,32.72595]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793294299000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "San Diego Yacht Club is sponsoring the Hot Rum Regatta Series, involving approximately 50 sailing vessels racing primarily within San Diego Bay between Ballast Point and the Coronado Bridge. Operations will take place from 0800 to 1900 on November 7, November 21, and December 5, 2026. Latitude/longitude coordinates and VHF-FM channels monitored were not provided. For more information or to submit comments, contact Jeff Johnson at 619-758-6310. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1796601599000,
+        "ESRI_OID": 57435,
+        "MODIFIED_DATE": 1793307288000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact:apptosandiebay:sandiebay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57435,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Approaches To San Diego Bay - San Diego Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "San Diego Bay",
+        "WTRW_UID": 100116385494,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.97880999999995,
+              42.37143000000003
+            ],
+            [
+              -70.98704999999995,
+              42.36829000000006
+            ],
+            [
+              -70.99622999999997,
+              42.37136000000004
+            ],
+            [
+              -70.99721999999997,
+              42.36696000000006
+            ],
+            [
+              -70.99292999999994,
+              42.364040000000045
+            ],
+            [
+              -70.98790999999994,
+              42.36280000000005
+            ],
+            [
+              -70.98653999999993,
+              42.35976000000005
+            ],
+            [
+              -70.97524999999996,
+              42.36074000000008
+            ],
+            [
+              -70.97198999999995,
+              42.36861000000005
+            ],
+            [
+              -70.97880999999995,
+              42.37143000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57834,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1793836800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.97881,42.37143],[-70.98705,42.36829],[-70.99623,42.37136],[-70.99722,42.36696],[-70.99293,42.36404],[-70.98791,42.3628],[-70.98654,42.35976],[-70.97525,42.36074],[-70.97199,42.36861],[-70.97881,42.37143]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793878526000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013 WINTHROP \u2013 WINTHROP HARBOR \u2013 WINTHROP FROSTBITE SUNDAY SAILING SERIES \u2013 REGATTA \u2013 The Cottage Park Yacht Club is hosting the Winthrop Frostbite Sailing Series every Sunday, from 1:00 PM to 3:00 PM from November 8, 2026, to April 1, 2027, in and around the vicinity of Winthrop Harbor.  The event will consist of approximately 15 sailing vessels 12\u2019- 14\u2019 in length with 2 support craft.  The person responsible for on-scene safety can be reached on VHF CH 72 or by calling 617-784-7404.  For more information, please contact Jonathan Bassett at 857-636-8144.\nChart 13272\n",
+        "END_DATE": 1806969599000,
+        "ESRI_OID": 57834,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:bossoucha:bosnorcha:preroa:winharapp:wincha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57834,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Winthrop Harbor Approach - Winthrop Channel/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Winthrop Channel",
+        "WTRW_UID": 100116381903,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.42125999999996,
+              47.76334000000003
+            ],
+            [
+              -122.44820999999996,
+              47.66135000000003
+            ],
+            [
+              -122.44048999999995,
+              47.65846000000005
+            ],
+            [
+              -122.43962999999997,
+              47.66181000000006
+            ],
+            [
+              -122.43189999999998,
+              47.66424000000006
+            ],
+            [
+              -122.41902999999996,
+              47.67106000000007
+            ],
+            [
+              -122.41713999999996,
+              47.67765000000003
+            ],
+            [
+              -122.40786999999995,
+              47.68840000000006
+            ],
+            [
+              -122.41095999999999,
+              47.69706000000008
+            ],
+            [
+              -122.38881999999995,
+              47.70700000000005
+            ],
+            [
+              -122.38125999999994,
+              47.72178000000008
+            ],
+            [
+              -122.39464999999996,
+              47.76242000000008
+            ],
+            [
+              -122.42125999999996,
+              47.76334000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59126,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.42126,47.76334],[-122.44821,47.66135],[-122.44049,47.65846],[-122.43963,47.66181],[-122.4319,47.66424],[-122.41903,47.67106],[-122.41714,47.67765],[-122.40787,47.6884],[-122.41096,47.69706],[-122.38882,47.707],[-122.38126,47.72178],[-122.39465,47.76242],[-122.42126,47.76334]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795800516000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "26 DEC 2026, 1300-1700. Annual Boxing Day sailing regatta. Approximately 20 participants will be in Shilshole Bay between West Point and Richmond Beach, and East of the traffic separation scheme.",
+        "END_DATE": 1798415999000,
+        "ESRI_OID": 59126,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:shibay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59126,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Puget Sound - Shilshole Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Shilshole Bay",
+        "WTRW_UID": 100116385918,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -69.99108999999999,
+              41.72218000000004
+            ],
+            [
+              -69.99194999999997,
+              41.72181000000006
+            ],
+            [
+              -69.99224999999996,
+              41.72127000000006
+            ],
+            [
+              -69.99213999999995,
+              41.72079000000008
+            ],
+            [
+              -69.99134999999995,
+              41.72042000000005
+            ],
+            [
+              -69.99050999999997,
+              41.720660000000066
+            ],
+            [
+              -69.99003999999996,
+              41.72138000000007
+            ],
+            [
+              -69.99029999999993,
+              41.721970000000056
+            ],
+            [
+              -69.99108999999999,
+              41.72218000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59396,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795996800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-69.99109,41.72218],[-69.99195,41.72181],[-69.99225,41.72127],[-69.99214,41.72079],[-69.99135,41.72042],[-69.99051,41.72066],[-69.99004,41.72138],[-69.9903,41.72197],[-69.99109,41.72218]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796132126000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013 PLEASANT BAY\u2013 WEQUASSETT RESORT FIREWORKS \u2013 FIREWORKS  \n\nMariners are advised that the Wequassett Resort Fireworks is scheduled to be held from a barge in the vicinity of Pleasant Bay, East Harwich, MA. The event will take place on Saturday, December 5, 2026 from 5:15 p.m. to 6:15 p.m. Mariners are requested to maintain a minimum distance of 120 yards from the fireworks launching platform fireworks launch site. Mariners may contact the person in charge by phone at (603) 340-0943. (Rain Date: December 6, 2026) ",
+        "END_DATE": 1796601599000,
+        "ESRI_OID": 59396,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:plebay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59396,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Pleasant Bay/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Pleasant Bay",
+        "WTRW_UID": 100116381915,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.02271999999994,
+              40.72269000000006
+            ],
+            [
+              -74.02327999999994,
+              40.72261000000003
+            ],
+            [
+              -74.02355999999997,
+              40.722230000000025
+            ],
+            [
+              -74.02386999999999,
+              40.72199000000006
+            ],
+            [
+              -74.02413999999999,
+              40.721430000000055
+            ],
+            [
+              -74.02368999999999,
+              40.72090000000003
+            ],
+            [
+              -74.02331999999996,
+              40.72068000000007
+            ],
+            [
+              -74.02207999999996,
+              40.720560000000035
+            ],
+            [
+              -74.02170999999998,
+              40.720800000000054
+            ],
+            [
+              -74.02131999999995,
+              40.72120000000007
+            ],
+            [
+              -74.02114999999998,
+              40.72171000000003
+            ],
+            [
+              -74.02112999999997,
+              40.722290000000044
+            ],
+            [
+              -74.02178999999995,
+              40.722660000000076
+            ],
+            [
+              -74.02271999999994,
+              40.72269000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59428,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796083200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.02272,40.72269],[-74.02328,40.72261],[-74.02356,40.72223],[-74.02387,40.72199],[-74.02414,40.72143],[-74.02369,40.7209],[-74.02332,40.72068],[-74.02208,40.72056],[-74.02171,40.7208],[-74.02132,40.7212],[-74.02115,40.72171],[-74.02113,40.72229],[-74.02179,40.72266],[-74.02272,40.72269]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796148929000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Fireworks\n\nFrom: 2026-12-01 To: 2026-12-06\n\nJERSEY CITY, NJ \u2013 HUDSON RIVER \u2013 FIREWORKS SAFETY ZONE\n\nMariners are advised that a safety zone will be enforced for a barge-based fireworks display scheduled to be held on the Hudson River in the vicinity of 2nd Street, Jersey City, NJ on December 5, 2026, from 8:45 p.m. until 10:00 p.m. The fireworks barge will be in approximate position 40\u00b0 43\u2019 19\u201dN, 74\u00b0 01\u2019 24\u201dW and the Safety Zone encompasses all waters within a 540-foot radius of the barge. Vessels may not enter, remain in, or transit through the Safety Zone during the enforcement period unless authorized by the Coast Guard Captain of the Port. Other Federal, State and local agencies may assist these personnel in the enforcement of the Safety Zone.  \n\n",
+        "END_DATE": 1796601599000,
+        "ESRI_OID": 59428,
+        "MODIFIED_DATE": 1796148941000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:maicha:hudriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59428,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Main Channel - Hudson River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Hudson River",
+        "WTRW_UID": 100116382131,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.14022999999997,
+              38.85495000000003
+            ],
+            [
+              -82.14131999999995,
+              38.85184000000004
+            ],
+            [
+              -82.14211999999998,
+              38.84850000000006
+            ],
+            [
+              -82.14327999999995,
+              38.84515000000005
+            ],
+            [
+              -82.14519999999999,
+              38.840310000000045
+            ],
+            [
+              -82.14216999999996,
+              38.83910000000003
+            ],
+            [
+              -82.14098999999999,
+              38.84221000000008
+            ],
+            [
+              -82.13963999999999,
+              38.84564000000006
+            ],
+            [
+              -82.13760999999994,
+              38.85457000000008
+            ],
+            [
+              -82.14022999999997,
+              38.85495000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59514,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796169600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.14023,38.85495],[-82.14132,38.85184],[-82.14212,38.8485],[-82.14328,38.84515],[-82.1452,38.84031],[-82.14217,38.8391],[-82.14099,38.84221],[-82.13964,38.84564],[-82.13761,38.85457],[-82.14023,38.85495]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796238202000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 4, 2026, from 7:00 p.m. until 9:00 p.m., the Point Pleasant Christmas Celebration Fireworks Display will be held between approximate Miles 264.5 and 265.5.  The U.S. Coast Guard COTP Ohio Valley has established a Safety Zone closing the river for this event.  Entry into this zone is prohibited to all vessels unless otherwise authorized by the U.S. Coast Guard.  The Point Pleasant Fire Department and the West Virginia Department of Natural Resources will monitor VHF-FM Channels 13 and 16.  The U.S. Coast Guard Sector Ohio Valley can be contacted on VHF-FM Channel 16.  Mariners may contact the event manager, at (330) 650-1776, for additional information. ",
+        "END_DATE": 1796515199000,
+        "ESRI_OID": 59514,
+        "MODIFIED_DATE": 1796238351000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59514,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306,
+        "uscg_layer": "Marine Events Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

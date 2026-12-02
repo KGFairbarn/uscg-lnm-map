@@ -1,0 +1,1197 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -79.81811999999996,
+              32.76848000000007
+            ],
+            [
+              -79.86425999999994,
+              32.75555000000003
+            ],
+            [
+              -79.09960999999998,
+              32.50388000000004
+            ],
+            [
+              -79.81811999999996,
+              32.76848000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 50735,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1785974400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-79.81812,32.76848],[-79.86426,32.75555],[-79.09961,32.50388],[-79.81812,32.76848]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786063043000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations\n\nFrom: 2026-08-06 To: 2027-02-02\n\nLocation:\n32-46-06.528N/079-49-05.232W\n32-30-13.968N/079-05-58.596W\n32-45-19.980N/079-51-51.336W\n32-46-06.528N/079-49-05.232W\n\nUnmanned Service Vessel operations from Sullivan's Island Fire Department dock to the open ocean where it will loiter around NOAA Buoy 41004, will occur from August 10th to the 11th for 24 hours a day. The vessel broadcasts and receives AIS and will make autonomous attempts to move as per COLREGs. The vessel peak speed is 3.5 miles per hour. Mariners are urged to utilize caution while transiting in the vicinity.  \n \nThe Unmanned Service Team will be operating the low-profile vessel. Mariners may contact the 24-hour watch stander:  Command Duty Officer, (843) 345-7760 if needed during operations. ",
+        "END_DATE": 1801612799000,
+        "ESRI_OID": 50735,
+        "MODIFIED_DATE": 1786063048000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secchaexcecozon:secchatersea:secchasublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 50735,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Charleston, Territorial Sea - Sector Charleston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Charleston, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384376,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.62830999999994,
+              27.761270000000025
+            ],
+            [
+              -82.63085999999998,
+              27.761270000000025
+            ],
+            [
+              -82.60104999999999,
+              27.649560000000065
+            ],
+            [
+              -82.63332999999994,
+              27.61244000000005
+            ],
+            [
+              -82.61013999999994,
+              27.596610000000055
+            ],
+            [
+              -82.57949999999994,
+              27.63486000000006
+            ],
+            [
+              -82.60076999999995,
+              27.64975000000004
+            ],
+            [
+              -82.63036999999997,
+              27.759960000000035
+            ],
+            [
+              -82.62830999999994,
+              27.75992000000008
+            ],
+            [
+              -82.62830999999994,
+              27.761270000000025
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51410,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1786924800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.62831,27.76127],[-82.63086,27.76127],[-82.60105,27.64956],[-82.63333,27.61244],[-82.61014,27.59661],[-82.5795,27.63486],[-82.60077,27.64975],[-82.63037,27.75996],[-82.62831,27.75992],[-82.62831,27.76127]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1786984111000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations\n\nFrom: 2026-08-17 To: 2027-02-13\n\nLocation:\n27-45-40.572N/082-37-41.916W\n27-45-35.712N/082-37-41.916W\n27-45-35.856N/082-37-49.332W\n27-38-59.100N/082-36-02.772W\n27-38-05.496N/082-34-46.200W\n27-35-47.796N/082-36-36.504W\n27-36-44.784N/082-37-59.988W\n27-38-58.416N/082-36-03.780W\n27-45-40.572N/082-37-51.096W\n27-45-40.572N/082-37-41.916W\n\nLaVanta Tech will be conducting a flight of their unmanned system from August 18, 2026 and conclude August 19, 2026.The HALIA team will utilize the two areas to conduct testing and demonstrations for the unmanned vessel. There will be support vessels in the area. ",
+        "END_DATE": 1802563199000,
+        "ESRI_OID": 51410,
+        "MODIFIED_DATE": 1786984118000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipetsublanact:soucha:parbayestcha:tambay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51410,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Paradise Bay Estates Channel - Tampa Bay/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Tampa Bay",
+        "WTRW_UID": 100116383309,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.40191999999996,
+              29.498970000000043
+            ],
+            [
+              -94.48869999999994,
+              29.46407000000005
+            ],
+            [
+              -94.44512999999995,
+              29.389800000000037
+            ],
+            [
+              -94.35841999999997,
+              29.42488000000003
+            ],
+            [
+              -94.40191999999996,
+              29.498970000000043
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52511,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1781568000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.40192,29.49897],[-94.4887,29.46407],[-94.44513,29.3898],[-94.35842,29.42488],[-94.40192,29.49897]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1787927112000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Unmanned Surface Vessel Testing --- From: 2026-06-16 To: Until Further Notice --- Unmanned surface vessel (USV) tests will be conducted in the Gulf of America, in an area bound by approximate positions: \n29-25-29.58N 094-21-30.30W,\n29-23-23.28N 094-26-42.48W,\n29-27-50.64N 094-29-19.32W and\n29-29-56.28N 094-24-06.90W.\nUSV operations will take place Monday through Friday, from 8:00 a.m. to 6:00 p.m.  Mariners are requested to contact the on-scene support vessel SARONIC RANGER to coordinate transits in the USV operating area.  VHF-FM Channel: 16",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 52511,
+        "MODIFIED_DATE": 1787927826000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52511,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384754,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.75499999999994,
+              29.24500000000006
+            ],
+            [
+              -94.82499999999999,
+              29.19667000000004
+            ],
+            [
+              -94.78499999999997,
+              29.136670000000038
+            ],
+            [
+              -94.71666999999997,
+              29.170000000000073
+            ],
+            [
+              -94.75499999999994,
+              29.24500000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52512,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1781568000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.755,29.245],[-94.825,29.19667],[-94.785,29.13667],[-94.71667,29.17],[-94.755,29.245]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1787927211000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Unmanned Surface Vessel Testing --- From: 2026-06-16 To: Until Further Notice --- Unmanned surface vessel (USV) tests will be conducted in the Gulf of America, in an area bound by approximate positions: \n29-25-21.12N 094-36-09.42W,\n29-25-20.04N 094-31-35.52W,\n29-22-15.06N 094-33-00.24W and\n29-22-13.98N 094-37-32.94W.  \nUSV operations will take place Monday through Friday, from 8:00 a.m. to 6:00 p.m.  Mariners are requested to contact the on-scene support vessel SARONIC RANGER to coordinate transits in the USV operating area.  VHF-FM Channel: 16",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 52512,
+        "MODIFIED_DATE": 1787927858000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52512,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384754,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.60261999999994,
+              29.42253000000005
+            ],
+            [
+              -94.62581999999998,
+              29.370550000000037
+            ],
+            [
+              -94.55006999999995,
+              29.370850000000075
+            ],
+            [
+              -94.52652999999998,
+              29.42223000000007
+            ],
+            [
+              -94.60261999999994,
+              29.42253000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 52514,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1770163200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.60262,29.42253],[-94.62582,29.37055],[-94.55007,29.37085],[-94.52653,29.42223],[-94.60262,29.42253]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1787927404000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Unmanned Surface Vessel Testing --- From: 2026-02-04 To: Until Further Notice --- Unmanned surface vessel (USV) tests will be conducted in the Gulf of America, in an area bound by approximate positions: \n29-25-21.12N 094-36-09.42W, \n29-25-20.04N 094-31-35.52W, \n29-22-15.06N 094-33-00.24W and \n29-22-13.98N 094-37-32.94W.  \nUSV operations will take place Monday through Friday, from 8:00 a.m. to 6:00 p.m.  Mariners are requested to contact the on-scene support vessel SARONIC RANGER to coordinate transits in the USV operating area.  VHF-FM Channel: 16",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 52514,
+        "MODIFIED_DATE": 1787927958000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 52514,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384754,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.31763999999998,
+              32.80147000000005
+            ],
+            [
+              -117.56612999999999,
+              32.80001000000004
+            ],
+            [
+              -117.55174999999997,
+              32.76634000000007
+            ],
+            [
+              -117.39900999999998,
+              32.75039000000004
+            ],
+            [
+              -117.29104999999998,
+              32.740530000000035
+            ],
+            [
+              -117.29501999999997,
+              32.801120000000026
+            ],
+            [
+              -117.31763999999998,
+              32.80147000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53112,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1769126400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.31764,32.80147],[-117.56613,32.80001],[-117.55175,32.76634],[-117.39901,32.75039],[-117.29105,32.74053],[-117.29502,32.80112],[-117.31764,32.80147]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788532543000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Anduril Industries will be conducting Autonomous Underwater Vehicle (AUV) operations in the vicinity of Dana Point, California. The scope of operations includes deployment and recovery activities supported by the research vessel RV Zephyr (IMO 8992845, MMSI 338142000).\n\nOperations are scheduled to take place from January 23, 2026, through December 31, 2026.\n\nThe operational area is defined by the following coordinates:\n\nTop Left: 32.79972\u00b0 N, -117.56750\u00b0 W\nBottom Left: 32.75306\u00b0 N, -117.55861\u00b0 W\nTop Right: 32.80083\u00b0 N, -117.29639\u00b0 W\nBottom Right: 32.76250\u00b0 N, -117.28639\u00b0 W\nThis operation is referenced on NOAA Chart 18740. The RV Zephyr will be on scene and monitoring VHF Channel 16.\n\nAll mariners are advised to transit the area with caution when near the RV Zephyr. For further information or details, please contact Josh Knaak at +1-949-512-1312 or +1-949-841-9239.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 53112,
+        "MODIFIED_DATE": 1788538171000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 53112,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116385453,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.62135999999998,
+              34.41809000000006
+            ],
+            [
+              -119.68307999999996,
+              34.41202000000004
+            ],
+            [
+              -119.72041999999999,
+              34.39358000000004
+            ],
+            [
+              -119.79292999999996,
+              34.41516000000007
+            ],
+            [
+              -119.83985999999999,
+              34.40977000000004
+            ],
+            [
+              -119.86262999999997,
+              34.09536000000003
+            ],
+            [
+              -119.52856999999995,
+              34.08408000000003
+            ],
+            [
+              -119.52965999999998,
+              34.394930000000045
+            ],
+            [
+              -119.62135999999998,
+              34.41809000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53759,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1789430400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.62136,34.41809],[-119.68308,34.41202],[-119.72042,34.39358],[-119.79293,34.41516],[-119.83986,34.40977],[-119.86263,34.09536],[-119.52857,34.08408],[-119.52966,34.39493],[-119.62136,34.41809]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1789505391000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Theory Marine Services will be conducting Autonomous Underwater Vehicle (AUV) support operations in the Santa Barbara Channel from September 7 to December 31, 2026, during daylight hours.\n\nThe M/V June Point will be on scene to support the operations and will be restricted in its ability to maneuver. The vessel will monitor VHF-FM Channel 16.\n\nFor more details or comments, contact Brayton Pointner at 805-746-4242. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 53759,
+        "MODIFIED_DATE": 1789506470000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:sanbarhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 53759,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Santa Barbara Harbor/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Santa Barbara Harbor",
+        "WTRW_UID": 100116385576,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.27811999999994,
+              32.67595000000006
+            ],
+            [
+              -117.27776999999998,
+              32.57677000000007
+            ],
+            [
+              -117.18748,
+              32.576190000000054
+            ],
+            [
+              -117.21905999999996,
+              32.66468000000003
+            ],
+            [
+              -117.24377999999996,
+              32.65861000000007
+            ],
+            [
+              -117.25510999999995,
+              32.67566000000005
+            ],
+            [
+              -117.27811999999994,
+              32.67595000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 55596,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1779926400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.27812,32.67595],[-117.27777,32.57677],[-117.18748,32.57619],[-117.21906,32.66468],[-117.24378,32.65861],[-117.25511,32.67566],[-117.27812,32.67595]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1791563356000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Saronic Technologies will be conducting Autonomous Service Vehicle (AUV) operations from 1 June, 2026 until 31 December, 2026 in the vicinity of Buoy 1 SD at coordinates: Area 1: 32.64657N -117.21516W, 32.64660N -117.17565W, 32.57351N -117.17418W, 32.57344N -117.21378W Area 2: 32.68592N -117.31755W, 32.61269N -117.31595W, 32.61325N -117.27634W, 32.68648N -117.27800W. Support vessel will be on scene and monitoring VHF-FM Chan. 16. Mariners are requested to transit the area with caution. For more details or comments, contact Oran Feiner at 512-784-4059",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 55596,
+        "MODIFIED_DATE": 1791925315000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 55596,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116385453,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.88579999999996,
+              30.379300000000057
+            ],
+            [
+              -89.07609999999994,
+              30.349200000000053
+            ],
+            [
+              -89.00219999999996,
+              30.266800000000046
+            ],
+            [
+              -88.98599999999999,
+              30.235200000000077
+            ],
+            [
+              -88.80119999999994,
+              30.267700000000048
+            ],
+            [
+              -88.80369999999994,
+              30.316200000000038
+            ],
+            [
+              -88.88579999999996,
+              30.379300000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57674,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1793577600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.8858,30.3793],[-89.0761,30.3492],[-89.0022,30.2668],[-88.986,30.2352],[-88.8012,30.2677],[-88.8037,30.3162],[-88.8858,30.3793]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793651144000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mississippi Sound - Autonomous Vessel Testing --- From: 2026-11-01 To: 2026-12-31 --- The Autonomous Surface Vessel (ASV) SEA ARCHER will conduct daily tests with the escort vessel GUNSLINGER in the Mississippi Sound.  Operations will be conducted from sunrise to sunset, daily.  The ASV will operate in one of three testing areas.  The inshore testing area will be bound by approximate positions: \n30-20-57.12N 089-04-33.96W,\n30-22-45.48N 088-53-08.88W,\n30-18-58.32N 088-48-13.32W,\n30-16-03.72N 088-48-04.32W,\n30-14-06.72N 088-59-09.60W and\n30-16-00.48N 089-00-07.92W.\nThe escort vessel will remain within 500 meters of the ASV at all times.  Mariners are requested to maintain a 0.5 nautical mile closest point of approach from the ASV SEA ARCHER and can contact M/V GUNSLINGER for questions regarding the operation. VHF-FM Channels: 13 and 16, POC: (619) 871-8825",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57674,
+        "MODIFIED_DATE": 1793707892000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:missou",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57674,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Mississippi Sound/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Mississippi Sound",
+        "WTRW_UID": 100116384544,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.69554999999997,
+              30.22861000000006
+            ],
+            [
+              -88.86915999999997,
+              30.22861000000006
+            ],
+            [
+              -88.95971999999995,
+              30.200000000000045
+            ],
+            [
+              -88.79582999999997,
+              30.03027000000003
+            ],
+            [
+              -88.58526999999998,
+              30.03027000000003
+            ],
+            [
+              -88.58526999999998,
+              30.206380000000024
+            ],
+            [
+              -88.69554999999997,
+              30.22861000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57676,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1793577600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.69555,30.22861],[-88.86916,30.22861],[-88.95972,30.2],[-88.79583,30.03027],[-88.58527,30.03027],[-88.58527,30.20638],[-88.69555,30.22861]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793651321000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Autonomous Vessel Testing --- From: 2026-11-01 To: 2026-12-31 --- The Autonomous Surface Vessel (ASV) SEA ARCHER will conduct daily tests with the escort vessel GUNSLINGER in the Gulf of America.  Operations will be conducted from sunrise to sunset, daily.  The ASV will operate in one of three testing areas.  The offshore testing area south of the Mississippi barrier islands will be bound by approximate positions: \n30-12-00N 088-57-35W, \n30-13-43N 088-52-09W, \n30-13-43N 088-41-44W, \n30-12-23N 088-35-07W, \n30-01-49N 088-35-07W and \n30-01-49N 088-47-45W.\nThe escort vessel will remain within 500 meters of the ASV at all times.  Mariners are requested to maintain a 0.5 nautical mile closest point of approach from the ASV SEA ARCHER and can contact M/V GUNSLINGER for questions regarding the operation. VHF-FM Channels: 13 and 16, POC: (619) 871-8825",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57676,
+        "MODIFIED_DATE": 1793707853000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57676,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ) - Sector Mobile, Territorial Sea/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Mobile, Territorial Sea",
+        "WTRW_UID": 100116384645,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.74332999999996,
+              30.03027000000003
+            ],
+            [
+              -88.74110999999994,
+              29.58027000000004
+            ],
+            [
+              -88.22360999999995,
+              29.58027000000004
+            ],
+            [
+              -88.22360999999995,
+              30.03027000000003
+            ],
+            [
+              -88.74332999999996,
+              30.03027000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57677,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1793577600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.74333,30.03027],[-88.74111,29.58027],[-88.22361,29.58027],[-88.22361,30.03027],[-88.74333,30.03027]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793651446000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Autonomous Vessel Testing --- From: 2026-11-01 To: 2026-12-31 --- The Autonomous Surface Vessel (ASV) SEA ARCHER will conduct daily tests with the escort vessel GUNSLINGER in the Gulf of America.  Operations will be conducted from sunrise to sunset, daily.  The ASV will operate in one of three testing areas.  The offshore testing area east of the Chandeleur Islands will be bound by approximate positions: \n30-01-49N 088-44-36W, \n30-01-49N 088-13-25W, \n29-34-49N 088-13-25W and \n29-34-49N 088-44-28W.\nThe escort vessel will remain within 500 meters of the ASV at all times.  Mariners are requested to maintain a 0.5 nautical mile closest point of approach from the ASV SEA ARCHER and can contact M/V GUNSLINGER for questions regarding the operation. VHF-FM Channels: 13 and 16, POC: (619) 871-8825",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57677,
+        "MODIFIED_DATE": 1793707812000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57677,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116384629,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.47771999999998,
+              38.988410000000044
+            ],
+            [
+              -76.48223999999993,
+              38.98585000000003
+            ],
+            [
+              -76.46684999999997,
+              38.97338000000008
+            ],
+            [
+              -76.43375999999995,
+              38.93526000000003
+            ],
+            [
+              -76.42419999999998,
+              38.94164000000006
+            ],
+            [
+              -76.45877999999993,
+              38.97539000000006
+            ],
+            [
+              -76.47771999999998,
+              38.988410000000044
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57683,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1794268800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.47772,38.98841],[-76.48224,38.98585],[-76.46685,38.97338],[-76.43376,38.93526],[-76.4242,38.94164],[-76.45878,38.97539],[-76.47772,38.98841]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793706506000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations\n\nFrom: 2026-11-10 To: 2027-07-07\n\nScanning and surveying will be conducted in the vicinity of Annapolis Harbor Channel Buoy 14 and Annapolis Harbor Lighted Buoy 2. The project will begin 10 November to 30 June 2027 daily from 6:00 am to 7:00 pm. The work will be completed utilizing one 21-ft white vessel operating one autonomous underwater vehicle (AUV), towing acoustic and geophysical, or tethered remotely operated vehicle (ROV) with camera equipment. Mariners are requested to maintain a 0.25 nm distance from the site. Vessels approaching the area are requested to hail \u201cOrcinus II\u201d via channel 16 and then shift to channel 13 to coordinate safe passage as required. Orcinus II may require 30 minutes to facilitate recovery of ROV or AUV if deployed and to clear the site if necessary for safe passage of marine traffic. Project POC is Nelson Figeac (757) 288-0374. MSI #57683.\n",
+        "END_DATE": 1815004799000,
+        "ESRI_OID": 57683,
+        "MODIFIED_DATE": 1793706531000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:annharcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57683,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Chesapeake Channel - Annapolis Harbor Channel/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Annapolis Harbor Channel",
+        "WTRW_UID": 100116382470,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -85.74332999999996,
+              29.27000000000004
+            ],
+            [
+              -85.89332999999993,
+              29.16166000000004
+            ],
+            [
+              -85.46832999999998,
+              28.883330000000058
+            ],
+            [
+              -85.36999999999995,
+              28.998330000000067
+            ],
+            [
+              -85.62832999999995,
+              29.200000000000045
+            ],
+            [
+              -85.64332999999993,
+              29.180000000000064
+            ],
+            [
+              -85.74332999999996,
+              29.27000000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57724,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1793664000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-85.74333,29.27],[-85.89333,29.16166],[-85.46833,28.88333],[-85.37,28.99833],[-85.62833,29.2],[-85.64333,29.18],[-85.74333,29.27]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793728484000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Unmanned Surface Vessel Operation --- From: 2026-11-03 To: 2027-04-15 --- Unmanned surface vessels will conduct surveys in the Gulf of America in an area bound by approximate positions: \n29-09-42N 085-53-36W,\n29-16-12N 085-44-36W,\n29-10-48N 085-38-36W,\n29-12-00N 085-37-42W,\n28-59-54N 085-22-12W and\n28-53-00N 085-28-06W.\nTwo 10 meter Saildrone USVs (SD-2056 and SD-2065) will launch on or near November 3, 2026, approximately 5 nm seaward of St Andrew Bay Entrance Lighted Buoy 1 (LLNR-3350) and transit south, remaining outside charted fairways and only crossing when vessel traffic is clear.  A third Saildrone USV (SD-2022) will launch from the same area on or near November 10, 2026.  Pre-survey testing will be conducted in areas along the route to the designated survey areas.  The USVs will be equipped with AIS, radar, cameras, and sensors tied into an onboard collision avoidance system.  The USVs will be monitored 24-hours a day, 7-days a week, by qualified Remote Vessel Pilots.  The USV systems will operate on pre-planned routes but allow for immediate manual intervention by a remote operator for course or speed changes to ensure safe navigation.  Mariners are urged to maintain a wide berth from the operating USVs and can contact the Saildrone Remote Operations Center at (510) 722-6070 for additional information. ",
+        "END_DATE": 1807919999000,
+        "ESRI_OID": 57724,
+        "MODIFIED_DATE": 1793729045000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57724,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116384629,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -84.43165999999997,
+              28.98666000000003
+            ],
+            [
+              -84.60165999999998,
+              28.98666000000003
+            ],
+            [
+              -84.75832999999994,
+              28.946660000000065
+            ],
+            [
+              -84.44332999999995,
+              28.613330000000076
+            ],
+            [
+              -84.44332999999995,
+              28.733330000000024
+            ],
+            [
+              -84.15665999999999,
+              28.730000000000075
+            ],
+            [
+              -84.07499999999999,
+              28.69166000000007
+            ],
+            [
+              -83.94332999999995,
+              28.763330000000053
+            ],
+            [
+              -84.00165999999996,
+              28.83833000000004
+            ],
+            [
+              -84.37832999999995,
+              28.845000000000027
+            ],
+            [
+              -84.43165999999997,
+              28.98666000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57725,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1793664000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.43166,28.98666],[-84.60166,28.98666],[-84.75833,28.94666],[-84.44333,28.61333],[-84.44333,28.73333],[-84.15666,28.73],[-84.075,28.69166],[-83.94333,28.76333],[-84.00166,28.83833],[-84.37833,28.845],[-84.43166,28.98666]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793728905000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - Unmanned Surface Vessel Operation --- From: 2026-11-03 To: 2027-04-15 --- Unmanned surface vessels will conduct surveys in the Gulf of America in an area bound by approximate positions: \n28-56-48N 084-45-30W,\n28-59-12N 084-36-06W,\n28-59-12N 084-25-54W,\n28-50-42N 084-22-42W,\n28-50-18N 084-00-06W,\n28-45-48N 083-56-36W,\n28-41-30N 084-04-30W,\n28-43-48N 084-09-24W,\n28-44-00N 084-26-36W and\n28-36-48N 084-26-36W.\nTwo 10 meter Saildrone USVs (SD-2056 and SD-2065) will launch on or near November 3, 2026, approximately 5 nm seaward of St Andrew Bay Entrance Lighted Buoy 1 (LLNR-3350) and transit south, remaining outside charted fairways and only crossing when vessel traffic is clear.  A third Saildrone USV (SD-2022) will launch from the same area on or near November 10, 2026.  Pre-survey testing will be conducted in areas along the route to the designated survey areas.  The USVs will be equipped with AIS, radar, cameras, and sensors tied into an onboard collision avoidance system.  The USVs will be monitored 24-hours a day, 7-days a week, by qualified Remote Vessel Pilots.  The USV systems will operate on pre-planned routes but allow for immediate manual intervention by a remote operator for course or speed changes to ensure safe navigation.  Mariners are urged to maintain a wide berth from the operating USVs and can contact the Saildrone Remote Operations Center at (510) 722-6070 for additional information. ",
+        "END_DATE": 1807919999000,
+        "ESRI_OID": 57725,
+        "MODIFIED_DATE": 1793729058000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57725,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116384629,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.76817999999997,
+              36.632760000000076
+            ],
+            [
+              -123.23509999999999,
+              36.43856000000005
+            ],
+            [
+              -123.05381999999997,
+              36.18626000000006
+            ],
+            [
+              -122.58140999999995,
+              36.38993000000005
+            ],
+            [
+              -122.76817999999997,
+              36.632760000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57831,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1768262400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.76818,36.63276],[-123.2351,36.43856],[-123.05382,36.18626],[-122.58141,36.38993],[-122.76818,36.63276]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793826910000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Monterey Bay Aquarium Research Institute (MBARI) will be conducting autonomous, unmanned maritime vehicle operations using two Liquid Robotics, Inc. Wave Gliders in Monterey Bay. The scope of operations includes continuous scientific ocean data collection utilizing Wave Gliders remotely attended from MBARI.\n\nOperations are scheduled to take place 24 hours a day, seven days a week, from January 12, 2026, through December 31, 2026.\n\nWave Glider vehicles will be deployed in the vicinity of Moss Landing and will operate continuously between latitudes 36.30000\u00b0 N and 37.20000\u00b0 N, extending shoreward from as far west as -122.97650\u00b0 W. Each Wave Glider is approximately 8 feet by 2 feet (surfboard size), yellow/copper in color, with a contact plaque and a mast extending 1 meter above the water surface supporting a flag. The vehicles are wave-powered, carry no fuel, lubricants, or hydrocarbons, move at speeds of approximately 1 knot, and are designed to give way or part if encountered by a vessel.\n\nAll mariners are advised to transit the area with caution. For further information, please contact MBARI at 831-775-1700 or waveglider@listserver.mbari.org, or Liquid Robotics 24/7 WGOC Operations at 888-574-4574 or +1 408-636-4205.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 57831,
+        "MODIFIED_DATE": 1793826930000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57831,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector San Francisco, Territorial Sea - Sector San Francisco, Submerged Land Act (SLA)/General/Autonomous Vessel Operations",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector San Francisco, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385466,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.63548999999995,
+              42.30729000000008
+            ],
+            [
+              -70.60355999999996,
+              42.26182000000006
+            ],
+            [
+              -70.50158999999996,
+              42.24784000000005
+            ],
+            [
+              -70.50913999999995,
+              42.298910000000035
+            ],
+            [
+              -70.63548999999995,
+              42.30729000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58391,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1794528000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.63549,42.30729],[-70.60356,42.26182],[-70.50159,42.24784],[-70.50914,42.29891],[-70.63549,42.30729]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1794586511000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations\n\nFrom: 2026-11-13 To: 2026-12-13\n\nLocation:\n42-18-26.244N/070-38-07.764W\n42-17-56.076N/070-30-32.904W\n42-14-52.224N/070-30-05.724W\n42-15-42.552N/070-36-12.816W\n42-18-26.244N/070-38-07.764W\nMASSACHUSETTS \u2013 MASS BAY \u2013\nAutonomous Underwater Vehicle Operations\no\tMariners are advised that Anduril Maritime intends to deploy an Autonomous Underwater Vehicle (UAV) for sensor testing in a grid pattern five NM East of Minots Ledge Light bound by the following positions. 42\u00b0.304335N / 070\u00b0.616692W 42.304335N 070 .551359W/ 42 .252982N / 070 .551359W / 42 .269020N /070 .616692W. The vehicle will be deployed daily from November 13, 2026, through December 23, 2026. The UAV will be deployed, recovered daily, and monitored via the on-scene support vessels M/V Encourager, and Quincy Harbor Master. Mariners are requested to maintain a safe distance from the vehicle while on the surface. Mariners may contact the on-scene support vessels via VHF-FM CH 13/16. For more information, mariners may contact Mr. Steve Torpey at (949) 486-1263 or Ms. Kami Bucholz at (949) 392-9216. Mariners are advised to use caution when transiting the area.\n\n",
+        "END_DATE": 1798070399000,
+        "ESRI_OID": 58391,
+        "MODIFIED_DATE": 1795616804000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58391,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100117260294,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.99999999999994,
+              24.000000000000057
+            ],
+            [
+              -119.99999999999994,
+              17.500000000000057
+            ],
+            [
+              -117.99999999999994,
+              17.500000000000057
+            ],
+            [
+              -113.49999999999994,
+              21.500000000000057
+            ],
+            [
+              -115.99999999999994,
+              24.000000000000057
+            ],
+            [
+              -119.99999999999994,
+              24.000000000000057
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59099,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796515200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-120,24],[-120,17.5],[-118,17.5],[-113.5,21.5],[-116,24],[-120,24]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795634968000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Saildrone Inc. will operate the Surveyor-class uncrewed surface vehicle SD-3900 to conduct hydrographic survey activities from December 6, 2026, through April 30, 2027. SD-3900 will depart San Francisco, transit south to international waters off Baja California, conduct survey operations within the Azure Operations Area, and return to San Francisco. The primary operating area is bounded by the following coordinates: 24.000000, -120.000000\n 24.000000, -116.000000\n 21.500000, -113.500000\n 17.500000, -118.000000\n 17.500000, -120.000000. \nThe 65-foot uncrewed surface vehicle has a white hull, orange wing sail, and is marked \u201cSAILDRONE SURVEYOR\u201d and hull identification number 3900. The vessel will broadcast AIS identification \u201cSD-3900 UNCREWED\u201d and MMSI 338506324. SD-3900 will depart and recover through San Francisco Bay via Alameda Seaplane Lagoon, the Bay Bridge C-D span, Golden Gate Bridge South Tower, and Mile Rock. Inshore transits within San Francisco Bay will be continuously escorted by a dedicated support vessel monitoring VHF-FM Channels 13, 14, and 16. Offshore transits will proceed seaward of the Traffic Separation Scheme and well offshore of the California coast and Channel Islands. Mission Bay, San Diego, may be used as a contingency refueling and maintenance port. For further information, contact Saildrone Mission Control at 510-722-6070. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1809215999000,
+        "ESRI_OID": 59099,
+        "MODIFIED_DATE": 1795635709000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59099,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "NAVAREA XII/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "NAVAREA XII",
+        "WTRW_UID": 100117271030,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.76560999999998,
+              30.40578000000005
+            ],
+            [
+              -86.78135999999995,
+              30.40453000000008
+            ],
+            [
+              -86.78421999999995,
+              30.399280000000033
+            ],
+            [
+              -86.76530999999994,
+              30.399940000000072
+            ],
+            [
+              -86.76560999999998,
+              30.40578000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59331,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1795996800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.76561,30.40578],[-86.78136,30.40453],[-86.78422,30.39928],[-86.76531,30.39994],[-86.76561,30.40578]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796062613000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Santa Rosa Sound - GIWW - USAF Unmanned Surface Vessel Tests --- From: 2026-12-01 To: 2026-12-03 --- The U.S. Air Force will conduct unmanned surface vessel testing operations in the Santa Rosa Sound, north of GIWW Mile 210.0, EHL.  Testing operations will be conducted from 8:00 a.m. to 4:00 p.m., daily.  On-scene vessels will include the USV K3 SCOUT and a 31 ft safety boat.  Mariners should maintain a 200 yd closest point of approach and transit the area with caution.  VHF-FM Channel: 16,  POC: (850) 881-5284 or (313) 384-8556",
+        "END_DATE": 1796428799000,
+        "ESRI_OID": 59331,
+        "MODIFIED_DATE": 1796064534000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:chobay:wesbaytosanrossou:sanrossouent:sanrossou",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59331,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Santa Rosa Sound Entrance - Santa Rosa Sound/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "Santa Rosa Sound",
+        "WTRW_UID": 100118425650,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.87460999999996,
+              42.45881000000003
+            ],
+            [
+              -70.89589999999998,
+              42.44969000000003
+            ],
+            [
+              -70.89881999999994,
+              42.43652000000003
+            ],
+            [
+              -70.88627999999994,
+              42.428660000000036
+            ],
+            [
+              -70.84748999999994,
+              42.44906000000003
+            ],
+            [
+              -70.87460999999996,
+              42.45881000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59399,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796515200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.87461,42.45881],[-70.8959,42.44969],[-70.89882,42.43652],[-70.88628,42.42866],[-70.84749,42.44906],[-70.87461,42.45881]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796136970000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations/Safety Zone (AVO)\n\nFrom: 2026-12-06 To: 2026-12-23\n\nLocation:\n42-27-31.716N/070-52-28.596W\n42-26-56.616N/070-50-50.964W\n42-25-43.176N/070-53-10.608W\n42-26-11.472N/070-53-55.752W\n42-26-58.884N/070-53-45.240W\n42-27-31.716N/070-52-28.596W\nMASSACHUSETTS \u2013 MASS BAY \u2013NAHANT BAY\nAutonomous Underwater Vehicle Operations\no\tMariners are advised that Anduril Maritime intends to deploy an Autonomous Underwater Vehicle (UAV) for sensor testing in a grid pattern East of Nahant Harbor bound by the following positions. 42\u00b0.4584610N / 070\u00b0.8768030W 42. 4490038N 070.8484082W/ 42 4261935N / 070.8770559W / 42.4379460N /070.8988883W / 42.4505989N / 70.8934581W The vehicle will be deployed daily weather pending from December 7, 2026, through December 23, 2026. The testing will be from 8:00 a.m. to 5:00 p.m. The UAV will be deployed, recovered, and monitored via the on-scene support vessels Warren Jr, M/V Encourager. Mariners may contact the on-scene support vessels via VHF-FM CH 13/16. For more information, mariners may contact Mr. Steve Torpey at (949) 486-1263 or Ms. Kami Bucholz at (949) 392-9216. Mariners are advised to use caution when transiting the area.\n\n",
+        "END_DATE": 1798070399000,
+        "ESRI_OID": 59399,
+        "MODIFIED_DATE": 1796136982000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:nahbayapp",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59399,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Boston, Submerged Land Act (SLA) - Nahant Bay Approach/General/Autonomous Vessel Operations/Safety Zone (AVO)",
+        "TYPE": "Safety Zone (AVO)",
+        "WATERWAY_NAME": "Nahant Bay Approach",
+        "WTRW_UID": 100116382025,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.41680999999994,
+              34.31478000000004
+            ],
+            [
+              -119.48812999999996,
+              34.234060000000056
+            ],
+            [
+              -119.39083999999997,
+              34.17480000000006
+            ],
+            [
+              -119.31967999999995,
+              34.25559000000004
+            ],
+            [
+              -119.41680999999994,
+              34.31478000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59414,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.41681,34.31478],[-119.48813,34.23406],[-119.39084,34.1748],[-119.31968,34.25559],[-119.41681,34.31478]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796143561000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Fathomwerx Proving Ground will conduct unmanned vessel operations in the Santa Barbara Channel from December 7 through December 11, December 14 through December 18, December 21 through December 23, and December 28 through December 31, 2026, from 0700 to 1900 daily. Approximately eight vessels will participate in the exercises. Operations will be confined to a 5-nautical-mile by 5-nautical-mile area bounded by the following coordinates: 34.31478, -119.41681; 34.25559, -119.31968; 34.17480, -119.39084; and 34.23406, -119.48813. Mariners are requested to maintain a safe distance from the testing area and the FPG Support perimeter security vessel. The FPG Support Vessel Water Lead will monitor VHF-FM Channel 16. For further information or comments, contact Fathomwerx Proving Ground at 805-837-7468. All mariners are advised to transit the area with caution. Chart: US3CA69M.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 59414,
+        "MODIFIED_DATE": 1796163128000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59414,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490,
+        "uscg_layer": "Autonomous Vessel Operations Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

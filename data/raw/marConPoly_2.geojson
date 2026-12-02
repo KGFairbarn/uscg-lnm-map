@@ -1,0 +1,281 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -84.97364999999996,
+              38.775510000000054
+            ],
+            [
+              -84.97371999999996,
+              38.77469000000008
+            ],
+            [
+              -84.95885999999996,
+              38.77331000000004
+            ],
+            [
+              -84.95873999999998,
+              38.77410000000003
+            ],
+            [
+              -84.97364999999996,
+              38.775510000000054
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56929,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1792627200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.97365,38.77551],[-84.97372,38.77469],[-84.95886,38.77331],[-84.95874,38.7741],[-84.97365,38.77551]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792690004000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Continuing until further notice, the Markland L/D Auxiliary Lock will be closed for repairs.  The Main Chamber will remain open for lockage.  Mariners should take all directions from the Markland L/D operators for current lockage procedures.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 56929,
+        "MODIFIED_DATE": 1792696399000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56929,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306,
+        "uscg_layer": "Marine Construction Polygon_2"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.72806999999995,
+              40.553780000000074
+            ],
+            [
+              -89.73225999999994,
+              40.55324000000007
+            ],
+            [
+              -89.73561999999998,
+              40.55264000000005
+            ],
+            [
+              -89.73805999999996,
+              40.552040000000034
+            ],
+            [
+              -89.74124999999998,
+              40.551180000000045
+            ],
+            [
+              -89.74375999999995,
+              40.55084000000005
+            ],
+            [
+              -89.74619999999999,
+              40.55078000000003
+            ],
+            [
+              -89.74969999999996,
+              40.551100000000076
+            ],
+            [
+              -89.75364999999994,
+              40.551510000000064
+            ],
+            [
+              -89.75886999999994,
+              40.55209000000008
+            ],
+            [
+              -89.75892999999996,
+              40.551780000000065
+            ],
+            [
+              -89.75381999999996,
+              40.551180000000045
+            ],
+            [
+              -89.75003999999996,
+              40.550730000000044
+            ],
+            [
+              -89.74660999999998,
+              40.550290000000075
+            ],
+            [
+              -89.74396999999999,
+              40.55037000000004
+            ],
+            [
+              -89.74087999999995,
+              40.55089000000004
+            ],
+            [
+              -89.73812999999996,
+              40.55159000000003
+            ],
+            [
+              -89.73321999999996,
+              40.55271000000005
+            ],
+            [
+              -89.72782999999998,
+              40.55316000000005
+            ],
+            [
+              -89.72806999999995,
+              40.553780000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56930,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1792627200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.72807,40.55378],[-89.73226,40.55324],[-89.73562,40.55264],[-89.73806,40.55204],[-89.74125,40.55118],[-89.74376,40.55084],[-89.7462,40.55078],[-89.7497,40.5511],[-89.75365,40.55151],[-89.75887,40.55209],[-89.75893,40.55178],[-89.75382,40.55118],[-89.75004,40.55073],[-89.74661,40.55029],[-89.74397,40.55037],[-89.74088,40.55089],[-89.73813,40.55159],[-89.73322,40.55271],[-89.72783,40.55316],[-89.72807,40.55378]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792690837000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Continuing until further notice, M/V HOUSTON T., is conducting dredging operations between Miles 148.0 and 146.3, LaGrange Pool at the Mackinaw River.  Work will be conducted 24-hours a day, 7-days a week.  The M/V HOUSTON T., will monitor VHF-FM Channel 13, and requests 45-minutes advance notice of passage.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution after passing arrangements have been made.",
+        "END_DATE": 1795132799000,
+        "ESRI_OID": 56930,
+        "MODIFIED_DATE": 1792696435000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:illriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56930,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Illinois River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Illinois River",
+        "WTRW_UID": 100116381277,
+        "uscg_layer": "Marine Construction Polygon_2"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.05475999999999,
+              38.15330000000006
+            ],
+            [
+              -122.08643999999998,
+              38.13771000000003
+            ],
+            [
+              -122.08574999999996,
+              38.128660000000025
+            ],
+            [
+              -122.05613999999997,
+              38.14594000000005
+            ],
+            [
+              -122.05475999999999,
+              38.15330000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56941,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1792627200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.05476,38.1533],[-122.08644,38.13771],[-122.08575,38.12866],[-122.05614,38.14594],[-122.05476,38.1533]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792694989000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "CS Marine Constructors, Inc. will conduct monitoring pile operations from October 29 through October 30, 2026, welding one 18-inch pile at two locations in Suisun Bay: Suisun Slough at approximately 38.13277, -122.08236, and Montezuma Slough at approximately 38.15079, -122.05678. Pile operations will be conducted by derrick barge DB Steadfast. All vessels and equipment will monitor VHF-FM channels 8, 13, and 14. Mariners are requested to transit the area with caution. For questions or comments, contact Calvin Tyler at 707-246-9770. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1793491199000,
+        "ESRI_OID": 56941,
+        "MODIFIED_DATE": 1792701424000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56941,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Carquinez Strait - Suisun Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Suisun Bay",
+        "WTRW_UID": 100116385511,
+        "uscg_layer": "Marine Construction Polygon_2"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.96833999999996,
+              28.685740000000067
+            ],
+            [
+              -95.98428999999999,
+              28.678350000000023
+            ],
+            [
+              -95.98419999999999,
+              28.67811000000006
+            ],
+            [
+              -95.96831999999995,
+              28.68542000000008
+            ],
+            [
+              -95.96833999999996,
+              28.685740000000067
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 56943,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1792627200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.96834,28.68574],[-95.98429,28.67835],[-95.9842,28.67811],[-95.96832,28.68542],[-95.96834,28.68574]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1792695613000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Colorado River - GIWW - Lock Closure --- From: 2026-08-18 To: 2026-11-20 --- The Colorado River Locks on the GIWW, Miles 441.0 and 442.0, WHL, will be closed to marine traffic for repairs to the west lock south riverside sector gate.  The closure will take place from 8:00 a.m. to 6:00 p.m., Monday through Friday, excluding federal holidays.  Mariners should confirm closure times prior to transiting the area to avoid delays.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  POC: Lockmaster (979) 482-7321",
+        "END_DATE": 1795305599000,
+        "ESRI_OID": 56943,
+        "MODIFIED_DATE": 1792752807000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 56943,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Corpus Christi, Territorial Sea - Sector Corpus Christi, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384647,
+        "uscg_layer": "Marine Construction Polygon_2"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

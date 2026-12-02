@@ -1,0 +1,275 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -68.91666999999995,
+              44.116670000000056
+            ],
+            [
+              -68.91666999999995,
+              43.61666000000008
+            ],
+            [
+              -67.91666999999995,
+              43.61666000000008
+            ],
+            [
+              -67.91666999999995,
+              44.116670000000056
+            ],
+            [
+              -68.91666999999995,
+              44.116670000000056
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58834,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795132800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-68.91667,44.11667],[-68.91667,43.61666],[-67.91667,43.61666],[-67.91667,44.11667],[-68.91667,44.11667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795176215000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-11-20 To: 2026-12-04\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT SOUTH OF BAR HARBOR, MAINE TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 3, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE SOUTH OF BAR HARBOR SLOW ZONE AREA IS BOUNDED BY: 44 DEGREES 07 MINUTES NORTH, 43 DEGREES 37 MINUTES NORTH, 067 DEGREES 55 MINUTES WEST, 068 DEGREES 37 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n\n\n\n",
+        "END_DATE": 1796428799000,
+        "ESRI_OID": 58834,
+        "MODIFIED_DATE": 1795176219000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:islauhaubay:easpenbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58834,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Isle Au Haut Bay - East Penobscot Bay/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "East Penobscot Bay",
+        "WTRW_UID": 100116381718,
+        "uscg_layer": "TESS Advisory Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.66669999999993,
+              42.16670000000005
+            ],
+            [
+              -70.66669999999993,
+              41.66670000000005
+            ],
+            [
+              -69.98329999999999,
+              41.66670000000005
+            ],
+            [
+              -69.98329999999999,
+              42.16670000000005
+            ],
+            [
+              -70.66669999999993,
+              42.16670000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59111,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.6667,42.1667],[-70.6667,41.6667],[-69.9833,41.6667],[-69.9833,42.1667],[-70.6667,42.1667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795787484000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-11-27 To: 2026-12-10\n\nLocation:\n42-10-00.120N/070-40-00.120W\n42-10-00.120N/069-58-59.880W\n41-40-00.120N/069-58-59.880W\n41-40-00.120N/070-40-00.120W\n42-10-00.120N/070-40-00.120W\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT IN CAPE COD BAY, MASSACHUSETTS TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 9, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE CAPE COD BAY SLOW ZONE AREA IS BOUNDED BY: 42 DEGREES 10 MINUTES NORTH, 41 DEGREES 40 MINUTES NORTH, 069 DEGREES 59 MINUTES WEST, 070 DEGREES 40 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n",
+        "END_DATE": 1796947199000,
+        "ESRI_OID": 59111,
+        "MODIFIED_DATE": 1795787491000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:buzbaymaicha:hogislcha:capcodcaneasent",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59111,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Hog Island Channel - Cape Cod Canal Eastern Entrance/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Cape Cod Canal Eastern Entrance",
+        "WTRW_UID": 100116381922,
+        "uscg_layer": "TESS Advisory Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -68.81665999999996,
+              44.11666000000008
+            ],
+            [
+              -68.78165999999999,
+              43.23333000000008
+            ],
+            [
+              -67.91666999999995,
+              43.23333000000008
+            ],
+            [
+              -67.91666999999995,
+              44.11666000000008
+            ],
+            [
+              -68.81665999999996,
+              44.11666000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59127,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795737600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-68.81666,44.11666],[-68.78166,43.23333],[-67.91667,43.23333],[-67.91667,44.11666],[-68.81666,44.11666]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795800679000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-11-27 To: 2026-12-11\n\nLocation:\n44-06-59.976N/068-48-59.976W\n44-06-59.976N/067-55-00.012W\n43-13-59.988N/067-55-00.012W\n43-13-59.988N/068-46-53.976W\n44-06-59.976N/068-48-59.976W\n\nNOAA FISHERIES ANNOUNCES THAT TWO VOLUNTARY VESSEL SPEED RESTRICTION ZONES UNDER THE RIGHT WHALE SLOW ZONE PROGRAM ARE CURRENTLY IN EFFECT IN SOUTH OF BAR HARBOR, MAINE TO PROTECT RIGHT WHALES. THE RIGHT WHALE SLOW ZONES ARE IN EFFECT THROUGH DECEMBER 010, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE SOUTH OF BAR HARBOR SLOW ZONE AREAS ARE BOUNDED BY: 44 DEGREES 07 MINUTES NORTH, 43 DEGREES 14 MINUTES NORTH, 067 DEGREES 55 MINUTES WEST, 068 DEGREES 49 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 59127,
+        "MODIFIED_DATE": 1795800686000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:islauhaubay:easpenbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59127,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Isle Au Haut Bay - East Penobscot Bay/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "East Penobscot Bay",
+        "WTRW_UID": 100116381718,
+        "uscg_layer": "TESS Advisory Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.94999999999999,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              39.833330000000046
+            ],
+            [
+              -73.26666999999998,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              40.35000000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59376,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1795996800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.95,40.35],[-73.95,39.83333],[-73.26667,39.83333],[-73.28333,40.35],[-73.95,40.35]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796077679000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-11-30 To: 2026-12-13\n\nLocation:\n40-21-00.000N/073-57-00.000W\n40-21-00.000N/073-16-59.988W\n39-49-59.988N/073-16-00.012W\n39-49-59.988N/073-57-00.000W\n40-21-00.000N/073-57-00.000W\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT SOUTH OF NEW YORK, NEW YORK TO PROTECT RIGHT WHALES. THE RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 12, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE SOUTH OF NEW YORK SLOW ZONE AREAS ARE BOUNDED BY: 40 DEGREES 21 MINUTES NORTH, 39 DEGREES 50 MINUTES NORTH, 073 DEGREES 17 MINUTES WEST, 073 DEGREES 57 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES. \n",
+        "END_DATE": 1797206399000,
+        "ESRI_OID": 59376,
+        "MODIFIED_DATE": 1796122426000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59376,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294,
+        "uscg_layer": "TESS Advisory Polygon_1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59413,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796083200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.28333,40.35],[-73.95,40.35],[-73.95,39.83333],[-73.28333,39.83333],[-73.28333,40.35]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796143358000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-01 To: 2026-12-13\n\nLocation:\n40-21-00.000N/073-16-59.988W\n39-49-59.988N/073-16-59.988W\n39-49-59.988N/073-57-00.000W\n40-21-00.000N/073-57-00.000W\n40-21-00.000N/073-16-59.988W\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT SOUTH OF NEW YORK, NEW YORK TO PROTECT RIGHT WHALES. THE RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 12, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\nMSI #59413\n\n",
+        "END_DATE": 1797206399000,
+        "ESRI_OID": 59413,
+        "MODIFIED_DATE": 1796143397000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59413,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294,
+        "uscg_layer": "TESS Advisory Polygon_1"
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}
