@@ -75,7 +75,7 @@
   <div id="toolbar">
     <button id="btn-rings" class="btn" title="Click map to place 1/3/5/10 NM range rings">Range Rings</button>
     <button id="btn-clear-rings" class="btn">Clear Rings</button>
-    <button id="btn-ais" class="btn" title="Connect live AISStream.io WebSocket">AIS: Off</button>
+    <button id="btn-ais" class="btn" title="Connect live Open Waters AIS WebSocket">AIS: Off</button>
     <button id="btn-sidebar" class="btn">BNM &amp; Alerts</button>
   </div>
 
@@ -240,7 +240,6 @@
         status.textContent = `Waiting for USCG data (${err.message})`;
       }
 
-      // Optional Points & Lines
       try {
         const resPts = await fetch(`./data/lnm_points_lines.geojson?t=${Date.now()}`);
         if (resPts.ok) {
@@ -374,7 +373,6 @@
       layer.addTo(missionLayer);
       if (layer.getBounds?.().isValid()) map.fitBounds(layer.getBounds(), { padding: [30, 30] });
 
-      // Turf.js intersection check against active USCG polygons
       const missionGJ = layer.toGeoJSON();
       const hits = [];
       for (const mFeat of missionGJ.features || [missionGJ]) {
@@ -397,10 +395,11 @@
       }
     });
 
-    // --- Optional Live AIS (AISStream.io WebSocket) ---
+    // --- Optional Live AIS (Open Waters AIS — No API Key Required) ---
     let aisSocket = null;
     const aisMarkers = {};
     const btnAis = document.getElementById("btn-ais");
+
     btnAis.onclick = () => {
       if (aisSocket) {
         aisSocket.close();
@@ -410,38 +409,42 @@
         btnAis.classList.remove("active");
         return;
       }
-      let key = localStorage.getItem("aisstream_api_key");
-      if (!key) {
-        key = prompt("Enter your free AISStream.io API key (stored locally in your browser):");
-        if (!key) return;
-        localStorage.setItem("aisstream_api_key", key.trim());
-      }
+
       const b = map.getBounds();
-      aisSocket = new WebSocket("wss://stream.aisstream.io/v0/stream");
+      aisSocket = new WebSocket("wss://ais.openwaters.io/v1/stream");
+
       aisSocket.onopen = () => {
         btnAis.textContent = "AIS: Live";
         btnAis.classList.add("active");
         aisSocket.send(JSON.stringify({
-          APIKey: key,
           BoundingBoxes: [[[b.getSouth(), b.getWest()], [b.getNorth(), b.getEast()]]]
         }));
       };
+
       aisSocket.onmessage = (ev) => {
         const msg = JSON.parse(ev.data);
-        const pos = msg.Message?.PositionReport;
-        if (!pos) return;
-        const mmsi = msg.MetaData?.MMSI;
-        const name = (msg.MetaData?.ShipName || mmsi || "Vessel").trim();
-        const ll = [pos.Latitude, pos.Longitude];
+        const pos = msg.Message?.PositionReport || msg.position || msg;
+        const lat = pos.Latitude ?? pos.lat;
+        const lon = pos.Longitude ?? pos.lon;
+        if (lat == null || lon == null) return;
+
+        const mmsi = msg.MetaData?.MMSI ?? msg.mmsi ?? "Unknown";
+        const name = String(msg.MetaData?.ShipName ?? msg.name ?? mmsi).trim();
+        const sog = pos.Sog ?? pos.sog ?? "?";
+        const cog = pos.Cog ?? pos.cog ?? "?";
+
         if (!aisMarkers[mmsi]) {
-          aisMarkers[mmsi] = L.circleMarker(ll, {
+          aisMarkers[mmsi] = L.circleMarker([lat, lon], {
             radius: 4, fillColor: "#38bdf8", color: "#fff", weight: 1, fillOpacity: 0.9
           }).addTo(aisLayer);
         } else {
-          aisMarkers[mmsi].setLatLng(ll);
+          aisMarkers[mmsi].setLatLng([lat, lon]);
         }
-        aisMarkers[mmsi].bindPopup(`<strong>${escapeHtml(name)}</strong><br/>MMSI: ${mmsi}<br/>SOG: ${pos.Sog} kt | COG: ${pos.Cog}°`);
+        aisMarkers[mmsi].bindPopup(
+          `<strong>${escapeHtml(name)}</strong><br/>MMSI: ${escapeHtml(mmsi)}<br/>SOG: ${sog} kt | COG: ${cog}°`
+        );
       };
+
       aisSocket.onerror = () => { btnAis.textContent = "AIS: Error"; };
     };
 
