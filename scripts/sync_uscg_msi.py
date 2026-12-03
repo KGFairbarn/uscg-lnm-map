@@ -11,15 +11,13 @@ from bs4 import BeautifulSoup
 
 MSI_URL = "https://navcen.uscg.gov/msi"
 NDBC_URL = "https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt"
-BNM_INDEX_URL = "https://navcen.uscg.gov/subscribe-email-rss-feeds"
 
-# Match any Sector or District names listed on navcen.uscg.gov/subscribe-email-rss-feeds
-TARGET_SECTORS = [
-    "Sector Northern New England",
-    "Sector Boston",
-    "Sector Southeastern New England",
-    "Sector New Orleans",
-]
+# Add any GovDelivery RSS URLs copied from https://navcen.uscg.gov/subscribe-email-rss-feeds
+BNM_RSS_FEEDS = {
+    "Sector Boston": "https://public.govdelivery.com/topics/USDHSCG_377/feed.rss",
+    # "Sector Northern New England": "https://public.govdelivery.com/topics/USDHSCG_XXX/feed.rss",
+    # "Sector New Orleans": "https://public.govdelivery.com/topics/USDHSCG_XXX/feed.rss",
+}
 
 DATA_DIR = Path("data")
 RAW_DIR = DATA_DIR / "raw"
@@ -30,7 +28,7 @@ BNM_PATH = DATA_DIR / "bnm_alerts.json"
 BNM_GEO_PATH = DATA_DIR / "bnm_geo.geojson"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.1; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.2; +https://github.com)"
 }
 
 # Matches USCG BNM coordinate formats (DMS, DDM, and degree symbols)
@@ -281,48 +279,25 @@ def sync_ndbc_buoys():
         )
 
 
-def discover_bnm_rss_feeds() -> dict[str, str]:
-    feeds = {}
-    try:
-        r = requests.get(BNM_INDEX_URL, headers=HEADERS, timeout=30)
-        r.raise_for_status()
-        soup = BeautifulSoup(r.text, "html.parser")
-    except Exception as exc:
-        print(f"Failed to load BNM RSS index: {exc}")
-        return feeds
-
-    targets_low = {t.lower(): t for t in TARGET_SECTORS}
-    for row in soup.find_all("tr"):
-        row_text = row.get_text(" ", strip=True).lower()
-        matched_sector = next((orig for low, orig in targets_low.items() if low in row_text), None)
-        if not matched_sector:
-            continue
-        for a in row.find_all("a", href=True):
-            href = a["href"].strip()
-            if "rss" in href.lower() or "xml" in href.lower() or "feed" in href.lower():
-                feeds[matched_sector] = urljoin(BNM_INDEX_URL, href)
-                break
-
-    print(f"Discovered {len(feeds)} BNM RSS feeds: {list(feeds.keys())}")
-    return feeds
-
-
 def sync_bnm_rss():
-    feeds = discover_bnm_rss_feeds()
     alerts = []
     geo_features = []
 
-    for sector, url in feeds.items():
+    for sector, url in BNM_RSS_FEEDS.items():
         try:
             r = requests.get(url, headers=HEADERS, timeout=20)
             if not r.ok:
+                print(f"Skipping BNM RSS {sector}: HTTP {r.status_code}")
                 continue
             root = ET.fromstring(r.content)
         except Exception as exc:
             print(f"Skipping BNM RSS {sector}: {exc}")
             continue
 
-        for item in root.findall(".//item")[:25]:
+        items = root.findall(".//item")
+        print(f"Fetched {len(items)} BNM items from {sector}")
+
+        for item in items[:25]:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             pub_date = (item.findtext("pubDate") or "").strip()
