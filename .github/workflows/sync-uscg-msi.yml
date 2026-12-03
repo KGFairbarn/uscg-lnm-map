@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: sync-uscg-msi
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -36,4 +40,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update USCG MSI polygon GeoJSON [skip ci]"
+          git pull --rebase origin main
           git push

@@ -7842,10 +7842,10 @@
         "CREATE_DATE": 1789137924000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Baptiste Collette Bayou \u2013 Dredge Operation --- From: 2026-09-14 To: 2026-12-21 --- The Dredge CAPTAIN FRANK and attendant plant will conduct non-continuous dredging in Baptiste Collette Channel between Mile 5.0 and Mile 12.0 through December 2, 2026.  Demobilization will commence upon completion of dredging.  Work limits will be bound by the following approximate positions:\n29-22-28.31N 089-18-16.20W,\n29-24-54.71N 089-18-37.74W,\n29-26-31.08N 089-17-51.60W, \n29-26-50.76N 089-18-45.78W,\n29-25-24.85N 089-19-33.08W and\n29-22-17.73N 089-19-22.05W.\nOperations will be conducted 24-hours a day, 7-days a week.  Dredged material will be transported to the left descending bank of the channel using a combination of floating and submerged pipeline.  Mariners are urged to use extreme caution and transit the area at their slowest safe speed to create minimum wake after passing arrangements have been made.  VHF-FM Channels: 13, 16 and 67, POC: (337) 852-4066 or (224) 221-3753",
+        "DESCRIPTION": "Baptiste Collette Bayou \u2013 Dredge Operation --- From: 2026-09-14 To: 2026-12-21 --- The Dredge CAPTAIN FRANK and attendant plant will be demobilizing dredge equipment and pipeline from the project area in Baptiste Collette Channel between Mile 5.0 and Mile 12.0.  Demobilization will take place in an area bound by approximate positions:\n29-22-28.31N 089-18-16.20W,\n29-24-54.71N 089-18-37.74W,\n29-26-31.08N 089-17-51.60W, \n29-26-50.76N 089-18-45.78W,\n29-25-24.85N 089-19-33.08W and\n29-22-17.73N 089-19-22.05W.\nOperations will be conducted 24-hours a day, 7-days a week.  Mariners are urged to use extreme caution and transit the area at their slowest safe speed to create minimum wake after passing arrangements have been made.  VHF-FM Channels: 13, 16 and 67, POC: (337) 852-4066 or (224) 221-3753",
         "END_DATE": 1797983999000,
         "ESRI_OID": 53525,
-        "MODIFIED_DATE": 1796151159000,
+        "MODIFIED_DATE": 1796305479000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:breicwaltrou:bapcolbay",
         "MSI_GROUP": "General",
         "MSI_UID": 53525,
@@ -11701,63 +11701,6 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Bayou Perot",
         "WTRW_UID": 100119174377
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -90.34716999999995,
-              41.648780000000045
-            ],
-            [
-              -90.34912999999995,
-              41.64632000000006
-            ],
-            [
-              -90.34936999999996,
-              41.64470000000006
-            ],
-            [
-              -90.33827999999994,
-              41.64444000000003
-            ],
-            [
-              -90.33851999999996,
-              41.64850000000007
-            ],
-            [
-              -90.34716999999995,
-              41.648780000000045
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 57021,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1792972800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.34717,41.64878],[-90.34913,41.64632],[-90.34937,41.6447],[-90.33828,41.64444],[-90.33852,41.6485],[-90.34717,41.64878]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1793019114000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Continuing until December 4, 2026, the M/V LAURA K., will be installing concrete mats and riprap over a pipeline in the vicinity of Mile 500.5.  Work will be conducted from 7:00 a.m. until 5:00 p.m., Monday through Saturday.  The work extends about 600 ft from the left descending bank, into the navigation channel and across the sailing line.  Work barges will occupy the left descending side of the channel during work hours.  Commercial divers will be in the water daily.  We are asking vessels to pass on the right descending (Iowa) side after passing arrangements have been made.  The M/V LAURA K., will monitor VHF-FM Channel 13 or 16.  After work hours, the boat and all barges will be removed from the navigation channel and moored along the left descending bank, outside the channel, and will be lighted appropriately.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution.",
-        "END_DATE": 1796515199000,
-        "ESRI_OID": 57021,
-        "MODIFIED_DATE": 1793019278000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 57021,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438
       },
       "type": "Feature"
     },
@@ -17982,6 +17925,184 @@
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
         "WTRW_UID": 100116385490
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.01753999999994,
+              41.67114000000004
+            ],
+            [
+              -70.01779999999997,
+              41.67112000000003
+            ],
+            [
+              -70.01751999999993,
+              41.670750000000055
+            ],
+            [
+              -70.01726999999994,
+              41.67055000000005
+            ],
+            [
+              -70.01698999999996,
+              41.670540000000074
+            ],
+            [
+              -70.01648999999998,
+              41.67062000000004
+            ],
+            [
+              -70.01621999999998,
+              41.670660000000055
+            ],
+            [
+              -70.01603999999998,
+              41.67058000000003
+            ],
+            [
+              -70.01583999999997,
+              41.670690000000036
+            ],
+            [
+              -70.01620999999994,
+              41.670720000000074
+            ],
+            [
+              -70.01698999999996,
+              41.67062000000004
+            ],
+            [
+              -70.01738999999998,
+              41.670750000000055
+            ],
+            [
+              -70.01753999999994,
+              41.67114000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59504,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.01754,41.67114],[-70.0178,41.67112],[-70.01752,41.67075],[-70.01727,41.67055],[-70.01699,41.67054],[-70.01649,41.67062],[-70.01622,41.67066],[-70.01604,41.67058],[-70.01584,41.67069],[-70.01621,41.67072],[-70.01699,41.67062],[-70.01739,41.67075],[-70.01754,41.67114]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796235142000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-07 To: 2027-01-10\n\nBarnstable County Dredge Department will be conducting dredging operations in Buck\u2019s Creek Channel, Chatham from December 7, 2026, to January 9, 2027, Monday through Saturday, between 7:00am to 4:30pm. Dredging will take place within the channel area with the dredge pipe running from the dredge to the discharge location on the adjacent shoreline.  The dredge SAND SHIFTER, one pushboat The Sandman, and two small skiffs and approximately 1,500 feet of pipeline.  Mariners are advised to use extreme caution when navigating in this area and to give adequate clearance to the equipment at all times.  Contact the dredge on VHF Channel 18 or Channel 16 for passing arrangements as needed. The dredge Sand Shifter is stationary and has limited maneuverability. The discharge pipe will be floating at times during dredging operations. There may be cables extending on both the port and starboard side of the forward part of the dredge leading to anchors with floats marking their locations. \nMariners are requested to always give adequate clearance to the equipment and to contact the dredge to arrange for passing arrangements when operating in the area.\nWhen the dredge is not on station, a large yellow floating pontoon will be anchored supporting the dredge pipe near the channel and it may be mistaken as an overturned boat. The dredge pipe will be marked with yellow/orange poly balls.",
+        "END_DATE": 1799625599000,
+        "ESRI_OID": 59504,
+        "MODIFIED_DATE": 1796306126000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59504,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Southeastern New England, Territorial Sea - Sector Southeastern New England, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector Southeastern New England, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116987495
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.56700999999998,
+              30.35471000000007
+            ],
+            [
+              -88.56748999999996,
+              30.35397000000006
+            ],
+            [
+              -88.56850999999995,
+              30.35337000000004
+            ],
+            [
+              -88.56968999999998,
+              30.353000000000065
+            ],
+            [
+              -88.56962999999996,
+              30.345410000000072
+            ],
+            [
+              -88.56968999999998,
+              30.34397000000007
+            ],
+            [
+              -88.56534999999997,
+              30.343930000000057
+            ],
+            [
+              -88.56437999999997,
+              30.344620000000077
+            ],
+            [
+              -88.56469999999996,
+              30.35152000000005
+            ],
+            [
+              -88.56440999999995,
+              30.352630000000033
+            ],
+            [
+              -88.56397999999996,
+              30.35352000000006
+            ],
+            [
+              -88.56406999999996,
+              30.354070000000036
+            ],
+            [
+              -88.56489999999997,
+              30.354390000000024
+            ],
+            [
+              -88.56572999999997,
+              30.354580000000055
+            ],
+            [
+              -88.56700999999998,
+              30.35471000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59515,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796169600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.56701,30.35471],[-88.56749,30.35397],[-88.56851,30.35337],[-88.56969,30.353],[-88.56963,30.34541],[-88.56969,30.34397],[-88.56535,30.34393],[-88.56438,30.34462],[-88.5647,30.35152],[-88.56441,30.35263],[-88.56398,30.35352],[-88.56407,30.35407],[-88.5649,30.35439],[-88.56573,30.35458],[-88.56701,30.35471]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796239126000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Pascagoula Channel - Dredge Operation --- From: 2026-12-03 To: 2026-12-06 --- Dredging operations will be conducted near Pier 4 on the east side of Ingalls Shipyard, adjacent to the Pascagoula Channel.  Work will be conducted 24-hours a day, 7-days a week.  On-scene vessels and equipment will include the Dredge GENERAL BRADLEY, T/V DOUGLAS B., T/V CAPT. BRENNAN, and Crew Boat YELLOWEDGE.  A temporary floating rubber hose and pipeline system will cross the Pascagoula Channel from east to west, blocking the channel.  The pipeline will be marked and lighted during operations, with a tug available to assist with traffic coordination, as needed.  Vessels should contact the project vessels one hour in advance to coordinate passing arrangements.  Mariners transiting the area are urged to transit with caution and at their slowest safe speed to minimize wake.  VHF-FM Channel: 13 and 72,  POC: (419) 541-0153",
+        "END_DATE": 1796687999000,
+        "ESRI_OID": 59515,
+        "MODIFIED_DATE": 1796305469000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:pascha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59515,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Mobile, Submerged Land Act (SLA) - Pascagoula Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Pascagoula Channel",
+        "WTRW_UID": 100116385017
       },
       "type": "Feature"
     }

@@ -2,21 +2,88 @@ import json
 import math
 import re
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urljoin
 
 import requests
+from requests.adapters import HTTPAdapter
 from bs4 import BeautifulSoup
 
 MSI_URL = "https://navcen.uscg.gov/msi"
 NDBC_URL = "https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt"
 BNM_INDEX_URL = "https://navcen.uscg.gov/subscribe-email-rss-feeds"
 
-# Fallback if NAVCEN index page is temporarily unreachable
+# Complete official USCG NAVCEN RSS feed catalog (used as fallback if NAVCEN index page is unreachable)
 FALLBACK_BNM_FEEDS = {
+    "Northeast Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_376/feed.rss",
     "Sector Boston": "https://public.govdelivery.com/topics/USDHSCG_377/feed.rss",
+    "Sector Long Island Sound": "https://public.govdelivery.com/topics/USDHSCG_378/feed.rss",
+    "Sector New York": "https://public.govdelivery.com/topics/USDHSCG_379/feed.rss",
+    "Sector Northern New England": "https://public.govdelivery.com/topics/USDHSCG_380/feed.rss",
+    "Sector Southeastern New England": "https://public.govdelivery.com/topics/USDHSCG_381/feed.rss",
+    "East Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_250/feed.rss",
+    "Sector Maryland-National Capital Region": "https://public.govdelivery.com/topics/USDHSCG_246/feed.rss",
+    "Sector North Carolina": "https://public.govdelivery.com/topics/USDHSCG_249/feed.rss",
+    "Sector Virginia": "https://public.govdelivery.com/topics/USDHSCG_247/feed.rss",
+    "Sector Delaware Bay": "https://public.govdelivery.com/topics/USDHSCG_248/feed.rss",
+    "Southeast Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_422/feed.rss",
+    "Sector Charleston": "https://public.govdelivery.com/topics/USDHSCG_423/feed.rss",
+    "Sector Jacksonville": "https://public.govdelivery.com/topics/USDHSCG_424/feed.rss",
+    "Sector Miami": "https://public.govdelivery.com/topics/USDHSCG_425/feed.rss",
+    "Sector San Juan": "https://public.govdelivery.com/topics/USDHSCG_426/feed.rss",
+    "Sector Key West": "https://public.govdelivery.com/topics/USDHSCG_427/feed.rss",
+    "Sector St. Petersburg": "https://public.govdelivery.com/topics/USDHSCG_428/feed.rss",
+    "Heartland Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_414/feed.rss",
+    "Sector Upper Mississippi River": "https://public.govdelivery.com/topics/USDHSCG_415/feed.rss",
+    "Sector Lower Mississippi": "https://public.govdelivery.com/topics/USDHSCG_416/feed.rss",
+    "Sector Ohio Valley": "https://public.govdelivery.com/topics/USDHSCG_417/feed.rss",
+    "Sector Mobile": "https://public.govdelivery.com/topics/USDHSCG_418/feed.rss",
+    "Sector New Orleans": "https://public.govdelivery.com/topics/USDHSCG_419/feed.rss",
+    "Sector Houston/Galveston": "https://public.govdelivery.com/topics/USDHSCG_420/feed.rss",
+    "Sector Corpus Christi": "https://public.govdelivery.com/topics/USDHSCG_421/feed.rss",
+    "Great Lakes Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_430/feed.rss",
+    "Sector Eastern Great Lakes": "https://public.govdelivery.com/topics/USDHSCG_431/feed.rss",
+    "Sector Detroit": "https://public.govdelivery.com/topics/USDHSCG_432/feed.rss",
+    "Sector Northern Great Lakes": "https://public.govdelivery.com/topics/USDHSCG_433/feed.rss",
+    "Sector Lake Michigan": "https://public.govdelivery.com/topics/USDHSCG_523/feed.rss",
+    "Southwest Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_435/feed.rss",
+    "Sector San Diego": "https://public.govdelivery.com/topics/USDHSCG_436/feed.rss",
+    "Sector LA/LB": "https://public.govdelivery.com/topics/USDHSCG_437/feed.rss",
+    "Sector San Francisco": "https://public.govdelivery.com/topics/USDHSCG_438/feed.rss",
+    "Sector Humboldt Bay": "https://public.govdelivery.com/topics/USDHSCG_439/feed.rss",
+    "Northwest Coast Guard District (dpw)": "https://public.govdelivery.com/topics/USDHSCG_393/feed.rss",
+    "Sector Columbia River": "https://public.govdelivery.com/topics/USDHSCG_394/feed.rss",
+    "Sector Puget Sound": "https://public.govdelivery.com/topics/USDHSCG_396/feed.rss",
+    "Sector Honolulu": "https://public.govdelivery.com/topics/USDHSCG_441/feed.rss",
+    "Forces Micronesia/Sector Guam": "https://public.govdelivery.com/topics/USDHSCG_442/feed.rss",
+    "Sector Southeast Alaska": "https://public.govdelivery.com/topics/USDHSCG_444/feed.rss",
+    "Sector Western Alaska and U.S. Arctic": "https://public.govdelivery.com/topics/USDHSCG_445/feed.rss",
+    "GPS Operational Advisories": "https://public.govdelivery.com/topics/USDHSCG_68/feed.rss",
+    "GPS Notice Advisories to Navstar Users (NANUs)": "https://public.govdelivery.com/topics/USDHSCG_93/feed.rss",
+    "Civil GPS Service Interface Committee": "https://public.govdelivery.com/topics/USDHSCG_57/feed.rss",
+    "Atlantic Hazardous Weather Outlook": "https://public.govdelivery.com/topics/USDHSCG_279/feed.rss",
+    "Pacific Hazardous Weather Outlook": "https://public.govdelivery.com/topics/USDHSCG_506/feed.rss",
 }
+
+NON_BNM_KEYWORDS = ("gps", "nanu", "weather outlook", "cgsic")
+
+
+def feed_category(name: str) -> str:
+    low = name.lower()
+    if any(k in low for k in NON_BNM_KEYWORDS):
+        return "GPS & Weather"
+    return "USCG BNM"
+
+
+def make_session(pool_size: int = 16) -> requests.Session:
+    session = requests.Session()
+    session.headers.update(HEADERS)
+    adapter = HTTPAdapter(pool_connections=pool_size, pool_maxsize=pool_size)
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    return session
 
 DATA_DIR = Path("data")
 RAW_DIR = DATA_DIR / "raw"
@@ -42,25 +109,30 @@ COORD_RE = re.compile(
 
 # Matches spelled-out coordinates (e.g. "42 DEGREES 10 MINUTES NORTH")
 WORD_LAT_RE = re.compile(
-    r"\b(?P<d>\d{1,2})\s*(?:degrees?|deg|°)\s*(?P<m>\d{1,2}(?:\.\d+)?)\s*(?:minutes?|min|')?"
+    r"\b(?P<d>\d{1,2})\s*(?:degrees?|deg|°)"
+    r"(?:\s*(?P<m>\d{1,2}(?:\.\d+)?)\s*(?:minutes?|min|')?)?"
     r"(?:\s*(?P<s>\d{1,2}(?:\.\d+)?)\s*(?:seconds?|sec|\")?)?\s*(?P<h>north|south|n|s)\b",
     re.IGNORECASE,
 )
 
 WORD_LON_RE = re.compile(
-    r"\b(?P<d>0?\d{1,3})\s*(?:degrees?|deg|°)\s*(?P<m>\d{1,2}(?:\.\d+)?)\s*(?:minutes?|min|')?"
+    r"\b(?P<d>0?\d{1,3})\s*(?:degrees?|deg|°)"
+    r"(?:\s*(?P<m>\d{1,2}(?:\.\d+)?)\s*(?:minutes?|min|')?)?"
     r"(?:\s*(?P<s>\d{1,2}(?:\.\d+)?)\s*(?:seconds?|sec|\")?)?\s*(?P<h>east|west|e|w)\b",
     re.IGNORECASE,
 )
 
-# Matches phrases like "500-yard radius", "2 NM radius", "within 1,000 yards"
+# Matches phrases like "500-yard radius", "2 NM radius", "within 1,000 yards", "radius of 500 yards"
 RADIUS_RE = re.compile(
     r"(?:within\s+(?:a\s+|an\s+)?"
     r"(?P<val1>\d[\d,]*(?:\.\d+)?)\s*[-]?\s*"
     r"(?P<unit1>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\b)"
     r"|"
     r"(?:(?P<val2>\d[\d,]*(?:\.\d+)?)\s*[-]?\s*"
-    r"(?P<unit2>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\s+radius\b)",
+    r"(?P<unit2>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\s+radius\b)"
+    r"|"
+    r"(?:radius\s+of\s+(?P<val3>\d[\d,]*(?:\.\d+)?)\s*[-]?\s*"
+    r"(?P<unit3>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\b)",
     re.IGNORECASE,
 )
 
@@ -107,8 +179,8 @@ def write_if_features_changed(path: Path, features: list, metadata: dict):
     print(f"Wrote {path.name} ({len(features)} features).")
 
 
-def _to_dd(d: str, m: str, s: str | None, hemi: str) -> float:
-    val = float(d) + float(m) / 60.0 + (float(s) / 3600.0 if s else 0.0)
+def _to_dd(d: str, m: str | None, s: str | None, hemi: str) -> float:
+    val = float(d) + (float(m) / 60.0 if m else 0.0) + (float(s) / 3600.0 if s else 0.0)
     return -val if hemi.upper()[0] in ("S", "W") else val
 
 
@@ -127,12 +199,14 @@ def extract_coords(text: str) -> list[list[float]]:
 
     # 2. Spelled-out coordinates (e.g. "42 DEGREES 10 MINUTES NORTH, 41 DEGREES 40 MINUTES NORTH...")
     lats = [
-        round(_to_dd(m.group("d"), m.group("m"), m.group("s"), m.group("h")), 6)
+        round(val, 6)
         for m in WORD_LAT_RE.finditer(text)
+        if -90 <= (val := _to_dd(m.group("d"), m.group("m"), m.group("s"), m.group("h"))) <= 90
     ]
     lons = [
-        round(_to_dd(m.group("d"), m.group("m"), m.group("s"), m.group("h")), 6)
+        round(val, 6)
         for m in WORD_LON_RE.finditer(text)
+        if -180 <= (val := _to_dd(m.group("d"), m.group("m"), m.group("s"), m.group("h"))) <= 180
     ]
 
     # 2 latitudes + 2 longitudes = bounding box rectangle (e.g. Right Whale Slow Zones)
@@ -157,8 +231,10 @@ def extract_radius_meters(text: str) -> float | None:
     m = RADIUS_RE.search(text)
     if not m:
         return None
-    raw_val = (m.group("val1") or m.group("val2")).replace(",", "")
-    raw_unit = re.sub(r"\s+", " ", (m.group("unit1") or m.group("unit2")).lower()).strip()
+    raw_val = (m.group("val1") or m.group("val2") or m.group("val3")).replace(",", "")
+    raw_unit = re.sub(
+        r"\s+", " ", (m.group("unit1") or m.group("unit2") or m.group("unit3")).lower()
+    ).strip()
     factor = UNIT_TO_METERS.get(raw_unit)
     if not factor:
         return None
@@ -190,7 +266,6 @@ def circle_polygon(lon: float, lat: float, radius_m: float, steps: int = 36) -> 
 
 def discover_all_bnm_feeds() -> dict[str, str]:
     feeds = {}
-    skip_words = ("gps", "nanu", "weather outlook", "cgsic", "subscribe to")
     try:
         r = requests.get(BNM_INDEX_URL, headers=HEADERS, timeout=30)
         r.raise_for_status()
@@ -201,7 +276,7 @@ def discover_all_bnm_feeds() -> dict[str, str]:
             if not cells:
                 continue
             name = cells[0].get_text(" ", strip=True)
-            if not name or any(s in name.lower() for s in skip_words):
+            if not name or "subscribe to" in name.lower():
                 continue
 
             rss_url = None
@@ -217,14 +292,19 @@ def discover_all_bnm_feeds() -> dict[str, str]:
             if rss_url:
                 feeds[name] = rss_url
     except Exception as exc:
-        print(f"BNM feed discovery failed: {exc}")
+        print(f"USCG RSS feed discovery failed: {exc}")
 
-    print(f"Discovered {len(feeds)} BNM RSS feeds: {sorted(feeds.keys())}")
-    return feeds or FALLBACK_BNM_FEEDS
+    if not feeds:
+        feeds = dict(FALLBACK_BNM_FEEDS)
+        print(f"Using fallback catalog ({len(feeds)} USCG RSS feeds).")
+    else:
+        print(f"Discovered {len(feeds)} USCG RSS feeds: {sorted(feeds.keys())}")
+    return feeds
 
 
 def sync_uscg_msi():
-    resp = requests.get(MSI_URL, headers=HEADERS, timeout=30)
+    session = make_session(pool_size=12)
+    resp = session.get(MSI_URL, timeout=30)
     resp.raise_for_status()
     soup = BeautifulSoup(resp.text, "html.parser")
 
@@ -260,18 +340,26 @@ def sync_uscg_msi():
     poly_features, pt_features = [], []
     poly_sources, pt_sources = [], []
 
-    for label, url_filename, url, is_polygon in sorted(links, key=lambda x: x[0]):
+    def fetch_geojson(item):
+        label, url_filename, url, is_polygon = item
         try:
-            r = requests.get(url, headers=HEADERS, timeout=30)
+            r = session.get(url, timeout=30)
             if r.status_code == 404:
-                continue
+                return label, url_filename, is_polygon, None
             r.raise_for_status()
-            data = r.json()
+            return label, url_filename, is_polygon, r.json()
         except Exception as exc:
             print(f"Skipping {label}: {exc}")
-            continue
+            return label, url_filename, is_polygon, None
 
-        if data.get("type") != "FeatureCollection":
+    fetched = []
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futures = [ex.submit(fetch_geojson, item) for item in links]
+        for fut in as_completed(futures):
+            fetched.append(fut.result())
+
+    for label, url_filename, is_polygon, data in sorted(fetched, key=lambda x: x[0]):
+        if not data or data.get("type") != "FeatureCollection":
             continue
 
         layer_name = re.sub(r"\.geojson$", "", label, flags=re.IGNORECASE)
@@ -357,17 +445,33 @@ def sync_bnm_rss():
     alerts = []
     geo_features = []
 
-    for sector, url in sorted(feeds.items()):
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=20)
-            if not r.ok:
-                print(f"Skipping BNM RSS {sector}: HTTP {r.status_code}")
-                continue
-            root = ET.fromstring(r.content)
-        except Exception as exc:
-            print(f"Skipping BNM RSS {sector}: {exc}")
-            continue
+    session = make_session(pool_size=16)
 
+    def fetch_feed(sector_url):
+        sector, url = sector_url
+        try:
+            r = session.get(url, timeout=30)
+            if not r.ok:
+                print(f"Skipping RSS {sector}: HTTP {r.status_code}")
+                return sector, None
+            return sector, ET.fromstring(r.content)
+        except Exception as exc:
+            print(f"Skipping RSS {sector}: {exc}")
+            return sector, None
+
+    fetched_roots = {}
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        futures = [ex.submit(fetch_feed, item) for item in feeds.items()]
+        for fut in as_completed(futures):
+            sector, root = fut.result()
+            if root is not None:
+                fetched_roots[sector] = root
+
+    for sector in sorted(feeds.keys()):
+        root = fetched_roots.get(sector)
+        if root is None:
+            continue
+        category = feed_category(sector)
         items = root.findall(".//item")
         for item in items[:25]:
             title = (item.findtext("title") or "").strip()
@@ -378,6 +482,7 @@ def sync_bnm_rss():
             coords = extract_coords(f"{title} {desc}")
             alerts.append({
                 "sector": sector,
+                "category": category,
                 "title": title,
                 "link": link,
                 "pubDate": pub_date,
@@ -403,6 +508,7 @@ def sync_bnm_rss():
 
             props = {
                 "sector": sector,
+                "category": category,
                 "title": title,
                 "pubDate": pub_date,
                 "description": desc[:600],
@@ -418,15 +524,37 @@ def sync_bnm_rss():
             })
 
     now = datetime.now(timezone.utc).isoformat()
+    sorted_sectors = sorted(feeds.keys())
+    feed_categories = {s: feed_category(s) for s in sorted_sectors}
     if alerts:
-        BNM_PATH.write_text(
-            json.dumps(
-                {"updated_utc": now, "sectors": sorted(feeds.keys()), "alerts": alerts},
-                indent=2,
-            ),
-            encoding="utf-8",
-        )
-        print(f"Wrote {BNM_PATH.name} ({len(alerts)} BNM items across {len(feeds)} sectors).")
+        changed = True
+        if BNM_PATH.exists():
+            try:
+                old = json.loads(BNM_PATH.read_text(encoding="utf-8"))
+                if (
+                    old.get("sectors") == sorted_sectors
+                    and old.get("feed_categories") == feed_categories
+                    and old.get("alerts") == alerts
+                ):
+                    changed = False
+            except Exception:
+                pass
+        if changed:
+            BNM_PATH.write_text(
+                json.dumps(
+                    {
+                        "updated_utc": now,
+                        "sectors": sorted_sectors,
+                        "feed_categories": feed_categories,
+                        "alerts": alerts,
+                    },
+                    indent=2,
+                ),
+                encoding="utf-8",
+            )
+            print(f"Wrote {BNM_PATH.name} ({len(alerts)} items across {len(feeds)} feeds).")
+        else:
+            print(f"No changes for {BNM_PATH.name}; skipping.")
     if geo_features:
         write_if_features_changed(BNM_GEO_PATH, geo_features, {"updated_utc": now})
 

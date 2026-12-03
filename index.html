@@ -54,18 +54,62 @@
       color: var(--text); border-bottom-color: var(--accent);
       background: rgba(56, 189, 248, 0.08);
     }
-    #bnm-filter-bar { padding: 8px 12px; border-bottom: 1px solid var(--border); }
-    #sector-select {
-      width: 100%; background: #1e293b; color: var(--text);
-      border: 1px solid var(--border); border-radius: 4px; padding: 6px; font-size: 12px;
+    #bnm-filter-bar { padding: 8px 12px; border-bottom: 1px solid var(--border); position: relative; }
+    .dropdown-wrap { position: relative; }
+    .dropdown-trigger {
+      width: 100%; background: #1e293b; color: var(--text); text-align: left;
+      border: 1px solid var(--border); border-radius: 4px; padding: 6px 8px; font-size: 12px;
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 6px;
     }
+    .dropdown-trigger:hover { border-color: var(--accent); color: var(--accent); }
+    .dropdown-panel {
+      display: none; position: absolute; top: calc(100% + 4px); left: 0; z-index: 1200;
+      width: 100%; min-width: 270px; max-height: 360px; overflow-y: auto;
+      background: rgba(15, 23, 42, 0.98); color: var(--text);
+      border: 1px solid var(--border); border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55); font-size: 12px;
+    }
+    .dropdown-panel.open { display: block; }
+    .dropdown-actions {
+      position: sticky; top: 0; z-index: 2; background: #0f172a;
+      padding: 8px 10px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px;
+    }
+    .dropdown-actions label {
+      display: flex; align-items: center; gap: 6px; cursor: pointer; font-weight: 600; color: #f87171;
+    }
+    .mini-btn {
+      background: #1e293b; color: var(--text); border: 1px solid var(--border);
+      border-radius: 4px; padding: 2px 7px; font-size: 11px; cursor: pointer;
+    }
+    .mini-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .dropdown-search {
+      width: 100%; box-sizing: border-box; background: #1e293b; color: var(--text);
+      border: 1px solid var(--border); border-radius: 4px; padding: 5px 7px; font-size: 12px;
+      margin-top: 6px;
+    }
+    .dropdown-group-title {
+      padding: 6px 10px 3px; font-size: 10px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--muted); background: rgba(30, 41, 59, 0.45);
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+    }
+    .dropdown-item {
+      display: flex; align-items: center; gap: 7px; padding: 5px 10px; cursor: pointer;
+      user-select: none;
+    }
+    .dropdown-item:hover { background: rgba(56, 189, 248, 0.12); }
+    .dropdown-item input { margin: 0; accent-color: var(--accent); cursor: pointer; }
+    .dropdown-item .count { margin-left: auto; color: var(--muted); font-size: 11px; }
     #sidebar-body { padding: 10px 12px; overflow-y: auto; flex: 1; font-size: 12px; }
     .alert-card {
       border: 1px solid var(--border); border-left: 3px solid #ec4899;
       border-radius: 4px; padding: 8px; margin-bottom: 8px; background: rgba(30, 41, 59, 0.7);
     }
+    .alert-card.gps-wx { border-left-color: #f59e0b; }
     .alert-card.nws { border-left-color: #ef4444; }
     .alert-card h4 { margin: 0 0 4px; font-size: 12px; color: #f8fafc; }
+    .alert-card h4 a { color: #f8fafc; text-decoration: none; }
+    .alert-card h4 a:hover { color: var(--accent); text-decoration: underline; }
     .alert-card .meta { color: var(--muted); font-size: 11px; margin-bottom: 4px; }
     #drop-overlay {
       display: none; position: fixed; inset: 0; z-index: 2000;
@@ -88,6 +132,16 @@
   <div id="drop-overlay">Drop .geojson, .gpx, or .kml mission file to check USCG hazards</div>
 
   <div id="toolbar">
+    <div id="layers-dropdown-wrap" class="dropdown-wrap">
+      <button id="btn-data-layers" class="btn" type="button" title="Select which map data layers to display">Data Layers ▾</button>
+      <div id="layers-dropdown" class="dropdown-panel" style="width: 290px;">
+        <div class="dropdown-actions">
+          <label><input type="checkbox" id="chk-uncheck-all-layers" /> Uncheck everything</label>
+          <button id="btn-check-all-layers" class="mini-btn" type="button">Check all</button>
+        </div>
+        <div id="layers-dropdown-list"></div>
+      </div>
+    </div>
     <button id="btn-rings" class="btn" title="Click map to place 1/3/5/10 NM range rings">Range Rings</button>
     <button id="btn-clear-rings" class="btn">Clear Rings</button>
     <button id="btn-ais" class="btn" title="Connect live Open Waters AIS WebSocket">AIS: Off</button>
@@ -108,9 +162,23 @@
       <button id="tab-nws" class="tab-btn">NWS Marine (0)</button>
     </div>
     <div id="bnm-filter-bar">
-      <select id="sector-select">
-        <option value="ALL">All USCG Sectors</option>
-      </select>
+      <div id="sector-select" class="dropdown-wrap">
+        <button id="btn-sector-dropdown" class="dropdown-trigger" type="button">
+          <span id="sector-dropdown-label">USCG RSS Feeds: Loading...</span>
+          <span>▾</span>
+        </button>
+        <div id="sector-dropdown-panel" class="dropdown-panel">
+          <div class="dropdown-actions">
+            <label><input type="checkbox" id="chk-uncheck-all-feeds" /> Uncheck everything</label>
+            <div style="display:flex; gap:4px;">
+              <button id="btn-feeds-bnm" class="mini-btn" type="button">BNMs only</button>
+              <button id="btn-feeds-all" class="mini-btn" type="button">All</button>
+            </div>
+            <input id="feed-search" class="dropdown-search" type="text" placeholder="Filter USCG feeds..." />
+          </div>
+          <div id="sector-checkbox-list"></div>
+        </div>
+      </div>
     </div>
     <div id="sidebar-body">Loading alerts...</div>
   </aside>
@@ -161,6 +229,24 @@
     const missionLayer = L.layerGroup().addTo(map);
     const ringsLayer = L.layerGroup().addTo(map);
 
+    const baseMapEntries = [
+      { id: "osm", label: "OpenStreetMap", layer: osm },
+      { id: "dark", label: "Night / Dark", layer: dark },
+      { id: "sat", label: "Satellite", layer: sat }
+    ];
+    const staticOverlayEntries = [
+      { id: "bnm", label: "USCG Urgent BNMs (VHF/RSS)", layer: bnmGeoLayer, swatch: "#ec4899" },
+      { id: "enc", label: "NOAA ENC Charts", layer: noaaEnc },
+      { id: "seamap", label: "OpenSeaMap Seamarks", layer: openSeaMap },
+      { id: "nexrad", label: "NEXRAD Live Radar", layer: nexrad },
+      { id: "nws", label: "NWS Marine Alerts", layer: nwsAlertsLayer, swatch: "#ef4444" },
+      { id: "buoys", label: "NDBC Live Buoys", layer: buoysLayer, swatch: "#facc15" },
+      { id: "lnmPts", label: "USCG Hazards & Discrepant ATONs", layer: lnmPointsLayer, swatch: "#d97706" },
+      { id: "ais", label: "AIS Live Vessels", layer: aisLayer, swatch: "#38bdf8" },
+      { id: "mission", label: "Dropped Mission Track", layer: missionLayer, swatch: "#22c55e" }
+    ];
+    let dynamicPolyEntries = [];
+
     const layerControl = L.control.layers(
       { "OpenStreetMap": osm, "Night / Dark": dark, "Satellite": sat },
       {
@@ -176,6 +262,101 @@
       },
       { collapsed: true }
     ).addTo(map);
+
+    // --- Toolbar Data Layers Dropdown (with Uncheck Everything) ---
+    const btnDataLayers = document.getElementById("btn-data-layers");
+    const layersDropdown = document.getElementById("layers-dropdown");
+    const layersDropdownList = document.getElementById("layers-dropdown-list");
+    const chkUncheckAllLayers = document.getElementById("chk-uncheck-all-layers");
+    const btnCheckAllLayers = document.getElementById("btn-check-all-layers");
+
+    function getAllOverlayEntries() {
+      return [...staticOverlayEntries, ...dynamicPolyEntries];
+    }
+
+    function syncLayerUncheckBox() {
+      const all = getAllOverlayEntries();
+      const activeCount = all.filter(e => map.hasLayer(e.layer)).length;
+      chkUncheckAllLayers.checked = all.length > 0 && activeCount === 0;
+      btnDataLayers.textContent = `Data Layers (${activeCount}/${all.length}) ▾`;
+    }
+
+    function renderLayersDropdown() {
+      const baseHtml = `<div class="dropdown-group-title">Base Map</div>` +
+        baseMapEntries.map(b => `
+          <label class="dropdown-item">
+            <input type="radio" name="basemap-radio" data-basemap="${b.id}" ${map.hasLayer(b.layer) ? "checked" : ""} />
+            <span>${escapeHtml(b.label)}</span>
+          </label>
+        `).join("");
+
+      const staticHtml = `<div class="dropdown-group-title">Situational Awareness</div>` +
+        staticOverlayEntries.map(o => `
+          <label class="dropdown-item">
+            <input type="checkbox" data-overlay-id="${o.id}" ${map.hasLayer(o.layer) ? "checked" : ""} />
+            ${o.swatch ? `<span style="color:${o.swatch};">■</span>` : ""}
+            <span>${escapeHtml(o.label)}</span>
+          </label>
+        `).join("");
+
+      const polyHtml = dynamicPolyEntries.length
+        ? `<div class="dropdown-group-title">USCG LNM Polygons</div>` +
+          dynamicPolyEntries.map(p => `
+            <label class="dropdown-item">
+              <input type="checkbox" data-overlay-id="${escapeHtml(p.id)}" ${map.hasLayer(p.layer) ? "checked" : ""} />
+              <span style="color:${p.swatch};">■</span>
+              <span>${escapeHtml(p.label)}</span>
+              <span class="count">${p.count}</span>
+            </label>
+          `).join("")
+        : "";
+
+      layersDropdownList.innerHTML = baseHtml + staticHtml + polyHtml;
+      syncLayerUncheckBox();
+    }
+
+    layersDropdownList.addEventListener("change", (e) => {
+      const target = e.target;
+      if (target.dataset.basemap) {
+        baseMapEntries.forEach(b => {
+          if (b.id === target.dataset.basemap) {
+            if (!map.hasLayer(b.layer)) map.addLayer(b.layer);
+          } else if (map.hasLayer(b.layer)) {
+            map.removeLayer(b.layer);
+          }
+        });
+      } else if (target.dataset.overlayId) {
+        const entry = getAllOverlayEntries().find(x => x.id === target.dataset.overlayId);
+        if (entry) {
+          if (target.checked) map.addLayer(entry.layer);
+          else map.removeLayer(entry.layer);
+        }
+        syncLayerUncheckBox();
+      }
+    });
+
+    chkUncheckAllLayers.onchange = () => {
+      if (chkUncheckAllLayers.checked) {
+        getAllOverlayEntries().forEach(o => { if (map.hasLayer(o.layer)) map.removeLayer(o.layer); });
+        renderLayersDropdown();
+      } else {
+        getAllOverlayEntries().forEach(o => { if (!map.hasLayer(o.layer)) map.addLayer(o.layer); });
+        renderLayersDropdown();
+      }
+    };
+
+    btnCheckAllLayers.onclick = () => {
+      getAllOverlayEntries().forEach(o => { if (!map.hasLayer(o.layer)) map.addLayer(o.layer); });
+      renderLayersDropdown();
+    };
+
+    btnDataLayers.onclick = (e) => {
+      e.stopPropagation();
+      layersDropdown.classList.toggle("open");
+    };
+    layersDropdown.onclick = (e) => e.stopPropagation();
+    map.on("overlayadd overlayremove baselayerchange", renderLayersDropdown);
+    renderLayersDropdown();
 
     // --- Nautical Mile & Bearing Ruler ---
     L.control.polylineMeasure({
@@ -250,6 +431,7 @@
           (grouped[cat] ||= []).push(f);
         }
 
+        dynamicPolyEntries = [];
         for (const [name, features] of Object.entries(grouped).sort()) {
           const color = getColor(name);
           const grp = L.geoJSON({ type: "FeatureCollection", features }, {
@@ -257,8 +439,10 @@
             onEachFeature: (f, l) => l.bindPopup(buildPopup(f.properties))
           }).addTo(map);
           activePolyOverlays[name] = grp;
+          dynamicPolyEntries.push({ id: `poly:${name}`, label: name, layer: grp, swatch: color, count: features.length });
           layerControl.addOverlay(grp, `<span style="color:${color};">■</span> ${escapeHtml(name)} (${features.length})`);
         }
+        renderLayersDropdown();
 
         const updated = geojson.metadata?.updated_utc
           ? new Date(geojson.metadata.updated_utc).toLocaleString() : "Unknown";
@@ -303,34 +487,125 @@
       } catch (_) {}
     }
 
-    // --- Split NWS & BNM Sidebar + Sector Filter ---
+    // --- Split NWS & USCG RSS Sidebar + Multi-Select Checkbox Dropdown ---
     let activeTab = "bnm";
     let allBnmAlerts = [];
     let allBnmGeoFeatures = [];
+    let allFeedNames = [];
+    let feedCategories = {};
     let nwsCardsHtml = "";
-    let selectedSector = localStorage.getItem("selected_bnm_sector") || "ALL";
+    let selectedFeeds = null; // Set<string> once loaded
 
     const tabBnm = document.getElementById("tab-bnm");
     const tabNws = document.getElementById("tab-nws");
     const bnmFilterBar = document.getElementById("bnm-filter-bar");
-    const sectorSelect = document.getElementById("sector-select");
+    const btnSectorDropdown = document.getElementById("btn-sector-dropdown");
+    const sectorDropdownLabel = document.getElementById("sector-dropdown-label");
+    const sectorDropdownPanel = document.getElementById("sector-dropdown-panel");
+    const sectorCheckboxList = document.getElementById("sector-checkbox-list");
+    const chkUncheckAllFeeds = document.getElementById("chk-uncheck-all-feeds");
+    const btnFeedsAll = document.getElementById("btn-feeds-all");
+    const btnFeedsBnm = document.getElementById("btn-feeds-bnm");
+    const feedSearch = document.getElementById("feed-search");
+
+    function isGpsOrWxFeed(name) {
+      if (feedCategories[name]) return feedCategories[name] !== "USCG BNM";
+      return /gps|nanu|weather outlook|cgsic/i.test(name);
+    }
+
+    function loadSavedFeeds(available) {
+      try {
+        const raw = localStorage.getItem("selected_bnm_sectors");
+        if (raw !== null) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            const availSet = new Set(available);
+            return new Set(parsed.filter(s => availSet.has(s)));
+          }
+        }
+        const legacy = localStorage.getItem("selected_bnm_sector");
+        if (legacy && legacy !== "ALL" && available.includes(legacy)) {
+          return new Set([legacy]);
+        }
+      } catch (_) {}
+      return new Set(available);
+    }
+
+    function persistSelectedFeeds() {
+      if (!selectedFeeds) return;
+      localStorage.setItem("selected_bnm_sectors", JSON.stringify([...selectedFeeds]));
+    }
+
+    function updateFeedDropdownSummary() {
+      const total = allFeedNames.length;
+      const count = selectedFeeds ? selectedFeeds.size : 0;
+      chkUncheckAllFeeds.checked = total > 0 && count === 0;
+      if (count === 0) {
+        sectorDropdownLabel.textContent = `USCG RSS Feeds: None (0/${total})`;
+      } else if (count === total) {
+        sectorDropdownLabel.textContent = `USCG RSS Feeds: All (${total}/${total})`;
+      } else if (count === 1) {
+        sectorDropdownLabel.textContent = `USCG RSS: ${[...selectedFeeds][0]}`;
+      } else {
+        sectorDropdownLabel.textContent = `USCG RSS Feeds: ${count} of ${total} selected`;
+      }
+    }
+
+    function renderFeedCheckboxes() {
+      const query = (feedSearch.value || "").trim().toLowerCase();
+      const counts = {};
+      for (const a of allBnmAlerts) counts[a.sector] = (counts[a.sector] || 0) + 1;
+
+      const bnmFeeds = allFeedNames.filter(n => !isGpsOrWxFeed(n) && (!query || n.toLowerCase().includes(query)));
+      const gpsWxFeeds = allFeedNames.filter(n => isGpsOrWxFeed(n) && (!query || n.toLowerCase().includes(query)));
+
+      const makeItem = (name) => `
+        <label class="dropdown-item">
+          <input type="checkbox" class="feed-chk" value="${escapeHtml(name)}" ${selectedFeeds?.has(name) ? "checked" : ""} />
+          <span>${escapeHtml(name)}</span>
+          <span class="count">${counts[name] || 0}</span>
+        </label>
+      `;
+
+      let html = "";
+      if (bnmFeeds.length) {
+        html += `<div class="dropdown-group-title">USCG District &amp; Sector BNMs (${bnmFeeds.length})</div>` +
+          bnmFeeds.map(makeItem).join("");
+      }
+      if (gpsWxFeeds.length) {
+        html += `<div class="dropdown-group-title">GPS, NANUs &amp; Hazardous Weather (${gpsWxFeeds.length})</div>` +
+          gpsWxFeeds.map(makeItem).join("");
+      }
+      sectorCheckboxList.innerHTML = html || `<div style="padding:10px; color:var(--muted);">No matching feeds.</div>`;
+      updateFeedDropdownSummary();
+    }
+
+    function getFilteredBnmAlerts() {
+      if (!selectedFeeds) return allBnmAlerts;
+      return allBnmAlerts.filter(a => selectedFeeds.has(a.sector));
+    }
 
     function renderSidebar() {
       const body = document.getElementById("sidebar-body");
+      const filtered = getFilteredBnmAlerts();
+      tabBnm.textContent = `USCG BNMs (${filtered.length})`;
       if (activeTab === "bnm") {
         bnmFilterBar.style.display = "block";
-        const filtered = selectedSector === "ALL"
-          ? allBnmAlerts
-          : allBnmAlerts.filter(a => a.sector === selectedSector);
         body.innerHTML = filtered.length
-          ? filtered.map(a => `
-              <div class="alert-card">
-                <h4>${escapeHtml(a.title)}</h4>
-                <div class="meta">${escapeHtml(a.sector)} · ${escapeHtml(a.pubDate)}</div>
-                <div>${escapeHtml(a.description)}</div>
-              </div>
-            `).join("")
-          : "<p>No BNM alerts for this sector.</p>";
+          ? filtered.map(a => {
+              const cls = isGpsOrWxFeed(a.sector) ? "alert-card gps-wx" : "alert-card";
+              const titleHtml = a.link
+                ? `<a href="${escapeHtml(a.link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>`
+                : escapeHtml(a.title);
+              return `
+                <div class="${cls}">
+                  <h4>${titleHtml}</h4>
+                  <div class="meta">${escapeHtml(a.sector)} · ${escapeHtml(a.pubDate)}</div>
+                  <div>${escapeHtml(a.description)}</div>
+                </div>
+              `;
+            }).join("")
+          : "<p>No alerts for the selected USCG feeds.</p>";
       } else {
         bnmFilterBar.style.display = "none";
         body.innerHTML = nwsCardsHtml || "<p>No active NWS marine alerts.</p>";
@@ -338,9 +613,9 @@
     }
 
     function renderBnmMapLayer() {
-      const filteredFeatures = selectedSector === "ALL"
+      const filteredFeatures = !selectedFeeds
         ? allBnmGeoFeatures
-        : allBnmGeoFeatures.filter(f => f.properties?.sector === selectedSector);
+        : allBnmGeoFeatures.filter(f => selectedFeeds.has(f.properties?.sector));
 
       currentBnmGeoJSON = { type: "FeatureCollection", features: filteredFeatures };
       bnmGeoLayer.clearLayers();
@@ -361,6 +636,56 @@
       }).addTo(bnmGeoLayer);
     }
 
+    function applyFeedSelectionChange() {
+      persistSelectedFeeds();
+      updateFeedDropdownSummary();
+      renderSidebar();
+      renderBnmMapLayer();
+    }
+
+    sectorCheckboxList.addEventListener("change", (e) => {
+      if (!e.target.classList.contains("feed-chk") || !selectedFeeds) return;
+      if (e.target.checked) selectedFeeds.add(e.target.value);
+      else selectedFeeds.delete(e.target.value);
+      applyFeedSelectionChange();
+    });
+
+    chkUncheckAllFeeds.onchange = () => {
+      if (!selectedFeeds) return;
+      if (chkUncheckAllFeeds.checked) {
+        selectedFeeds.clear();
+      } else {
+        selectedFeeds = new Set(allFeedNames);
+      }
+      renderFeedCheckboxes();
+      applyFeedSelectionChange();
+    };
+
+    btnFeedsAll.onclick = () => {
+      selectedFeeds = new Set(allFeedNames);
+      renderFeedCheckboxes();
+      applyFeedSelectionChange();
+    };
+
+    btnFeedsBnm.onclick = () => {
+      selectedFeeds = new Set(allFeedNames.filter(n => !isGpsOrWxFeed(n)));
+      renderFeedCheckboxes();
+      applyFeedSelectionChange();
+    };
+
+    feedSearch.oninput = renderFeedCheckboxes;
+
+    btnSectorDropdown.onclick = (e) => {
+      e.stopPropagation();
+      sectorDropdownPanel.classList.toggle("open");
+    };
+    sectorDropdownPanel.onclick = (e) => e.stopPropagation();
+
+    document.addEventListener("click", () => {
+      layersDropdown.classList.remove("open");
+      sectorDropdownPanel.classList.remove("open");
+    });
+
     tabBnm.onclick = () => {
       activeTab = "bnm";
       tabBnm.classList.add("active");
@@ -372,12 +697,6 @@
       tabNws.classList.add("active");
       tabBnm.classList.remove("active");
       renderSidebar();
-    };
-    sectorSelect.onchange = () => {
-      selectedSector = sectorSelect.value;
-      localStorage.setItem("selected_bnm_sector", selectedSector);
-      renderSidebar();
-      renderBnmMapLayer();
     };
 
     async function loadNWSAlerts() {
@@ -414,13 +733,12 @@
         if (res.ok) {
           const data = await res.json();
           allBnmAlerts = data.alerts || [];
-          tabBnm.textContent = `USCG BNMs (${allBnmAlerts.length})`;
-
-          const sectors = data.sectors || [...new Set(allBnmAlerts.map(a => a.sector))].sort();
-          sectorSelect.innerHTML = `<option value="ALL">All USCG Sectors (${allBnmAlerts.length})</option>` +
-            sectors.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join("");
-          sectorSelect.value = sectors.includes(selectedSector) ? selectedSector : "ALL";
-          selectedSector = sectorSelect.value;
+          feedCategories = data.feed_categories || {};
+          allFeedNames = data.sectors || [...new Set(allBnmAlerts.map(a => a.sector))].sort();
+          if (selectedFeeds === null) {
+            selectedFeeds = loadSavedFeeds(allFeedNames);
+          }
+          renderFeedCheckboxes();
           renderSidebar();
         }
       } catch (_) {}
