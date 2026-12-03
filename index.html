@@ -125,6 +125,15 @@
       max-width: 420px; border-left: 4px solid #22c55e;
     }
     #mission-banner.warn { border-left-color: #ef4444; }
+    .vector-icon { background: transparent; border: none; }
+    .vector-icon svg { display: block; overflow: visible; filter: drop-shadow(0 0 2px rgba(15, 23, 42, 0.85)); }
+    #metocean-legend {
+      display: none; position: absolute; bottom: 28px; right: 10px; z-index: 999;
+      max-width: 260px; font-size: 11px; line-height: 1.45;
+    }
+    .legend-row { display: flex; align-items: center; gap: 6px; margin-top: 3px; flex-wrap: wrap; }
+    .legend-chip { display: inline-flex; align-items: center; gap: 3px; }
+    .legend-dot { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
   </style>
 </head>
 <body>
@@ -142,6 +151,9 @@
         <div id="layers-dropdown-list"></div>
       </div>
     </div>
+    <button id="btn-wind" class="btn" type="button" title="Toggle live Wind vector arrows">Wind</button>
+    <button id="btn-waves" class="btn" type="button" title="Toggle live Wave vector arrows">Waves</button>
+    <button id="btn-currents" class="btn" type="button" title="Toggle live Ocean Current vector arrows">Currents</button>
     <button id="btn-rings" class="btn" title="Click map to place 1/3/5/10 NM range rings">Range Rings</button>
     <button id="btn-clear-rings" class="btn">Clear Rings</button>
     <button id="btn-ais" class="btn" title="Connect live Open Waters AIS WebSocket">AIS: Off</button>
@@ -151,6 +163,7 @@
   <div id="mission-banner" class="hud-box"></div>
   <div id="status" class="hud-box">Loading USV situational awareness feeds...</div>
   <div id="coords" class="hud-box">Move cursor for DD / DDM</div>
+  <div id="metocean-legend" class="hud-box"></div>
 
   <aside id="sidebar">
     <div id="sidebar-header">
@@ -228,11 +241,19 @@
     const aisLayer = L.layerGroup().addTo(map);
     const missionLayer = L.layerGroup().addTo(map);
     const ringsLayer = L.layerGroup().addTo(map);
+    const windVectorsLayer = L.layerGroup();
+    const waveVectorsLayer = L.layerGroup();
+    const currentVectorsLayer = L.layerGroup();
 
     const baseMapEntries = [
       { id: "osm", label: "OpenStreetMap", layer: osm },
       { id: "dark", label: "Night / Dark", layer: dark },
       { id: "sat", label: "Satellite", layer: sat }
+    ];
+    const metoceanOverlayEntries = [
+      { id: "wind", label: "Wind Vectors (kt)", layer: windVectorsLayer, swatch: "#38bdf8" },
+      { id: "waves", label: "Wave Vectors (m)", layer: waveVectorsLayer, swatch: "#14b8a6" },
+      { id: "currents", label: "Ocean Current Vectors (kt)", layer: currentVectorsLayer, swatch: "#34d399" }
     ];
     const staticOverlayEntries = [
       { id: "bnm", label: "USCG Urgent BNMs (VHF/RSS)", layer: bnmGeoLayer, swatch: "#ec4899" },
@@ -250,6 +271,9 @@
     const layerControl = L.control.layers(
       { "OpenStreetMap": osm, "Night / Dark": dark, "Satellite": sat },
       {
+        "Wind Vectors (kt)": windVectorsLayer,
+        "Wave Vectors (m)": waveVectorsLayer,
+        "Ocean Current Vectors (kt)": currentVectorsLayer,
         "USCG Urgent BNMs (VHF/RSS)": bnmGeoLayer,
         "NOAA ENC Charts": noaaEnc,
         "OpenSeaMap Seamarks": openSeaMap,
@@ -271,7 +295,7 @@
     const btnCheckAllLayers = document.getElementById("btn-check-all-layers");
 
     function getAllOverlayEntries() {
-      return [...staticOverlayEntries, ...dynamicPolyEntries];
+      return [...metoceanOverlayEntries, ...staticOverlayEntries, ...dynamicPolyEntries];
     }
 
     function syncLayerUncheckBox() {
@@ -287,6 +311,15 @@
           <label class="dropdown-item">
             <input type="radio" name="basemap-radio" data-basemap="${b.id}" ${map.hasLayer(b.layer) ? "checked" : ""} />
             <span>${escapeHtml(b.label)}</span>
+          </label>
+        `).join("");
+
+      const metoceanHtml = `<div class="dropdown-group-title">Wind, Waves &amp; Currents (Vectors)</div>` +
+        metoceanOverlayEntries.map(m => `
+          <label class="dropdown-item">
+            <input type="checkbox" data-overlay-id="${m.id}" ${map.hasLayer(m.layer) ? "checked" : ""} />
+            <span style="color:${m.swatch};">➜</span>
+            <span>${escapeHtml(m.label)}</span>
           </label>
         `).join("");
 
@@ -311,7 +344,7 @@
           `).join("")
         : "";
 
-      layersDropdownList.innerHTML = baseHtml + staticHtml + polyHtml;
+      layersDropdownList.innerHTML = baseHtml + metoceanHtml + staticHtml + polyHtml;
       syncLayerUncheckBox();
     }
 
@@ -903,6 +936,341 @@
       aisSocket.onerror = () => { btnAis.textContent = "AIS: Error"; };
     };
 
+    // --- Wind, Wave & Ocean Current Vector Overlays (Open-Meteo Grid) ---
+    const btnWind = document.getElementById("btn-wind");
+    const btnWaves = document.getElementById("btn-waves");
+    const btnCurrents = document.getElementById("btn-currents");
+    const metoceanLegend = document.getElementById("metocean-legend");
+
+    let windAbort = null;
+    let marineAbort = null;
+    let cachedMarineKey = null;
+    let cachedMarineData = null;
+    let metoceanDebounce = null;
+
+    function normLon(lon) {
+      let x = ((lon + 180) % 360 + 360) % 360 - 180;
+      return Math.max(-180, Math.min(180, x));
+    }
+
+    function buildViewportGrid(cols = 8, rows = 6) {
+      const b = map.getBounds();
+      const s = Math.max(-84, b.getSouth());
+      const n = Math.min(84, b.getNorth());
+      const w = b.getWest();
+      const e = b.getEast();
+      const latSpan = Math.max(0.02, n - s);
+      const lonSpan = Math.max(0.02, Math.min(350, e - w));
+      const pts = [];
+      const seen = new Set();
+      for (let r = 0; r < rows; r++) {
+        const lat = +(s + ((r + 0.5) / rows) * latSpan).toFixed(3);
+        for (let c = 0; c < cols; c++) {
+          const lon = +normLon(w + ((c + 0.5) / cols) * lonSpan).toFixed(3);
+          const key = `${lat},${lon}`;
+          if (!seen.has(key)) {
+            seen.add(key);
+            pts.push([lat, lon]);
+          }
+        }
+      }
+      return { pts, key: `${s.toFixed(2)},${w.toFixed(2)},${n.toFixed(2)},${e.toFixed(2)}` };
+    }
+
+    function windColor(kt) {
+      if (kt < 10) return "#38bdf8";
+      if (kt < 15) return "#22c55e";
+      if (kt < 20) return "#facc15";
+      if (kt < 30) return "#f97316";
+      return "#ef4444";
+    }
+
+    function waveColor(m) {
+      if (m < 0.5) return "#67e8f9";
+      if (m < 1.5) return "#14b8a6";
+      if (m < 2.5) return "#f59e0b";
+      if (m < 4.0) return "#f97316";
+      return "#dc2626";
+    }
+
+    function currentColor(kt) {
+      if (kt < 0.5) return "#a7f3d0";
+      if (kt < 1.0) return "#34d399";
+      if (kt < 2.0) return "#a3e635";
+      return "#e879f9";
+    }
+
+    function makeVectorIcon(type, degTo, lengthPx, color, offsetX = 0, offsetY = 0) {
+      const size = 48;
+      const cx = size / 2;
+      const half = Math.max(8, Math.min(20, lengthPx / 2));
+      const yTop = cx - half;
+      const yBot = cx + half;
+      let inner = "";
+
+      if (type === "wind") {
+        // Solid directional shaft + open V arrowhead pointing toward wind flow
+        inner = `
+          <line x1="${cx}" y1="${yBot}" x2="${cx}" y2="${yTop}" stroke="#0f172a" stroke-width="4.2" stroke-linecap="round" />
+          <path d="M ${cx - 5.5} ${yTop + 7.5} L ${cx} ${yTop} L ${cx + 5.5} ${yTop + 7.5}" fill="none" stroke="#0f172a" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="${cx}" y1="${yBot}" x2="${cx}" y2="${yTop}" stroke="${color}" stroke-width="2.2" stroke-linecap="round" />
+          <path d="M ${cx - 5.5} ${yTop + 7.5} L ${cx} ${yTop} L ${cx + 5.5} ${yTop + 7.5}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        `;
+      } else if (type === "waves") {
+        // Perpendicular wave-crest bar + propagation vector arrow
+        inner = `
+          <line x1="${cx - 6}" y1="${yBot}" x2="${cx + 6}" y2="${yBot}" stroke="#0f172a" stroke-width="4.2" stroke-linecap="round" />
+          <line x1="${cx}" y1="${yBot}" x2="${cx}" y2="${yTop}" stroke="#0f172a" stroke-width="4" stroke-linecap="round" />
+          <polygon points="${cx},${yTop - 1} ${cx - 4.8},${yTop + 7} ${cx + 4.8},${yTop + 7}" fill="#0f172a" />
+          <line x1="${cx - 6}" y1="${yBot}" x2="${cx + 6}" y2="${yBot}" stroke="${color}" stroke-width="2.2" stroke-linecap="round" />
+          <line x1="${cx}" y1="${yBot}" x2="${cx}" y2="${yTop + 3}" stroke="${color}" stroke-width="2" stroke-linecap="round" />
+          <polygon points="${cx},${yTop} ${cx - 4},${yTop + 6.5} ${cx + 4},${yTop + 6.5}" fill="${color}" />
+        `;
+      } else {
+        // Streamlined ocean current shaft + double chevron pointing in set direction
+        inner = `
+          <line x1="${cx}" y1="${yBot}" x2="${cx}" y2="${yTop}" stroke="#0f172a" stroke-width="4" stroke-dasharray="4 3" stroke-linecap="round" />
+          <path d="M ${cx - 5} ${yTop + 6.5} L ${cx} ${yTop} L ${cx + 5} ${yTop + 6.5} M ${cx - 4.5} ${yTop + 12} L ${cx} ${yTop + 6} L ${cx + 4.5} ${yTop + 12}" fill="none" stroke="#0f172a" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="${cx}" y1="${yBot}" x2="${cx}" y2="${yTop + 2}" stroke="${color}" stroke-width="2" stroke-dasharray="4 3" stroke-linecap="round" />
+          <path d="M ${cx - 5} ${yTop + 6.5} L ${cx} ${yTop} L ${cx + 5} ${yTop + 6.5} M ${cx - 4.5} ${yTop + 12} L ${cx} ${yTop + 6} L ${cx + 4.5} ${yTop + 12}" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        `;
+      }
+
+      return L.divIcon({
+        className: "vector-icon",
+        iconSize: [size, size],
+        iconAnchor: [cx - offsetX, cx - offsetY],
+        html: `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><g transform="rotate(${degTo} ${cx} ${cx})">${inner}</g></svg>`
+      });
+    }
+
+    function updateMetoceanLegend() {
+      const hasWind = map.hasLayer(windVectorsLayer);
+      const hasWaves = map.hasLayer(waveVectorsLayer);
+      const hasCurrents = map.hasLayer(currentVectorsLayer);
+
+      btnWind.classList.toggle("active", hasWind);
+      btnWaves.classList.toggle("active", hasWaves);
+      btnCurrents.classList.toggle("active", hasCurrents);
+
+      const parts = [];
+      if (hasWind) {
+        parts.push(
+          `<div><strong>Wind</strong> (blowing toward): ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#38bdf8"></span>&lt;10</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#22c55e"></span>10–15</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#facc15"></span>15–20</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#f97316"></span>20–30</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#ef4444"></span>30+ kt</span></div>`
+        );
+      }
+      if (hasWaves) {
+        parts.push(
+          `<div><strong>Waves</strong> (moving toward): ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#67e8f9"></span>&lt;0.5</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#14b8a6"></span>0.5–1.5</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#f59e0b"></span>1.5–2.5</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#f97316"></span>2.5–4</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#dc2626"></span>4+ m</span></div>`
+        );
+      }
+      if (hasCurrents) {
+        parts.push(
+          `<div><strong>Currents</strong> (setting toward): ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#a7f3d0"></span>&lt;0.5</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#34d399"></span>0.5–1</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#a3e635"></span>1–2</span> ` +
+          `<span class="legend-chip"><span class="legend-dot" style="background:#e879f9"></span>2+ kt</span></div>`
+        );
+      }
+
+      if (parts.length) {
+        metoceanLegend.innerHTML = parts.join("");
+        metoceanLegend.style.display = "block";
+      } else {
+        metoceanLegend.style.display = "none";
+      }
+    }
+
+    async function loadWindVectors() {
+      if (!map.hasLayer(windVectorsLayer)) return;
+      if (windAbort) windAbort.abort();
+      windAbort = new AbortController();
+      btnWind.textContent = "Wind...";
+      try {
+        const { pts } = buildViewportGrid(8, 6);
+        const lats = pts.map(p => p[0]).join(",");
+        const lons = pts.map(p => p[1]).join(",");
+        const url = `https://api.open-meteo.com/v1/forecast?latitude=${lats}&longitude=${lons}&current=wind_speed_10m,wind_direction_10m,wind_gusts_10m&wind_speed_unit=kn`;
+        const res = await fetch(url, { signal: windAbort.signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const raw = await res.json();
+        const items = Array.isArray(raw) ? raw : [raw];
+        if (!map.hasLayer(windVectorsLayer)) return;
+
+        windVectorsLayer.clearLayers();
+        items.forEach((item, idx) => {
+          const cur = item?.current;
+          if (!cur || cur.wind_speed_10m == null || cur.wind_direction_10m == null) return;
+          const [lat, lon] = pts[idx] || [item.latitude, item.longitude];
+          const spd = Number(cur.wind_speed_10m);
+          const dirFrom = Math.round(Number(cur.wind_direction_10m));
+          const dirTo = (dirFrom + 180) % 360;
+          const gust = cur.wind_gusts_10m != null ? `, gust ${Number(cur.wind_gusts_10m).toFixed(1)} kt` : "";
+          const len = 16 + Math.min(24, spd * 0.8);
+          const color = windColor(spd);
+          const label = `Wind: ${spd.toFixed(1)} kt${gust} from ${String(dirFrom).padStart(3, "0")}°T`;
+          L.marker([lat, lon], {
+            icon: makeVectorIcon("wind", dirTo, len, color),
+            interactive: true
+          }).bindTooltip(label).bindPopup(
+            `<strong>Wind Vector</strong><br/>Speed: ${spd.toFixed(1)} kt${gust}<br/>From: ${String(dirFrom).padStart(3, "0")}°T (blowing → ${String(dirTo).padStart(3, "0")}°T)`
+          ).addTo(windVectorsLayer);
+        });
+      } catch (err) {
+        if (err.name !== "AbortError") console.warn("Wind vector load failed:", err);
+      } finally {
+        btnWind.textContent = "Wind";
+      }
+    }
+
+    function renderMarineLayers(pts, items) {
+      const showWaves = map.hasLayer(waveVectorsLayer);
+      const showCurrents = map.hasLayer(currentVectorsLayer);
+      const both = showWaves && showCurrents;
+      if (showWaves) waveVectorsLayer.clearLayers();
+      if (showCurrents) currentVectorsLayer.clearLayers();
+
+      items.forEach((item, idx) => {
+        const cur = item?.current;
+        if (!cur) return;
+        const [lat, lon] = pts[idx] || [item.latitude, item.longitude];
+
+        if (showWaves && cur.wave_height != null && cur.wave_direction != null) {
+          const hM = Number(cur.wave_height);
+          const hFt = hM * 3.28084;
+          const dirFrom = Math.round(Number(cur.wave_direction));
+          const dirTo = (dirFrom + 180) % 360;
+          const per = cur.wave_period != null ? ` @ ${Number(cur.wave_period).toFixed(1)} s` : "";
+          const len = 16 + Math.min(22, hM * 6.5);
+          const color = waveColor(hM);
+          const label = `Waves: ${hM.toFixed(2)} m (${hFt.toFixed(1)} ft)${per} from ${String(dirFrom).padStart(3, "0")}°T`;
+          L.marker([lat, lon], {
+            icon: makeVectorIcon("waves", dirTo, len, color, both ? -7 : 0, both ? -5 : 0),
+            interactive: true
+          }).bindTooltip(label).bindPopup(
+            `<strong>Wave Vector</strong><br/>Height: ${hM.toFixed(2)} m (${hFt.toFixed(1)} ft)${per}<br/>From: ${String(dirFrom).padStart(3, "0")}°T (moving → ${String(dirTo).padStart(3, "0")}°T)`
+          ).addTo(waveVectorsLayer);
+        }
+
+        if (showCurrents && cur.ocean_current_velocity != null && cur.ocean_current_direction != null) {
+          const kmh = Number(cur.ocean_current_velocity);
+          const kt = kmh * 0.539957;
+          const ms = kmh / 3.6;
+          const dirTo = Math.round(Number(cur.ocean_current_direction));
+          const len = 16 + Math.min(22, kt * 11);
+          const color = currentColor(kt);
+          const label = `Current: ${kt.toFixed(2)} kt (${ms.toFixed(2)} m/s) setting ${String(dirTo).padStart(3, "0")}°T`;
+          L.marker([lat, lon], {
+            icon: makeVectorIcon("currents", dirTo, len, color, both ? 7 : 0, both ? 5 : 0),
+            interactive: true
+          }).bindTooltip(label).bindPopup(
+            `<strong>Ocean Current Vector</strong><br/>Velocity: ${kt.toFixed(2)} kt (${ms.toFixed(2)} m/s)<br/>Set: ${String(dirTo).padStart(3, "0")}°T`
+          ).addTo(currentVectorsLayer);
+        }
+      });
+    }
+
+    async function loadMarineVectors() {
+      const showWaves = map.hasLayer(waveVectorsLayer);
+      const showCurrents = map.hasLayer(currentVectorsLayer);
+      if (!showWaves && !showCurrents) return;
+
+      const { pts, key } = buildViewportGrid(8, 6);
+      if (cachedMarineKey === key && cachedMarineData) {
+        renderMarineLayers(pts, cachedMarineData);
+        return;
+      }
+
+      if (marineAbort) marineAbort.abort();
+      marineAbort = new AbortController();
+      if (showWaves) btnWaves.textContent = "Waves...";
+      if (showCurrents) btnCurrents.textContent = "Currents...";
+      try {
+        const lats = pts.map(p => p[0]).join(",");
+        const lons = pts.map(p => p[1]).join(",");
+        const url = `https://marine-api.open-meteo.com/v1/marine?latitude=${lats}&longitude=${lons}&current=wave_height,wave_direction,wave_period,ocean_current_velocity,ocean_current_direction`;
+        const res = await fetch(url, { signal: marineAbort.signal });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const raw = await res.json();
+        const items = Array.isArray(raw) ? raw : [raw];
+        cachedMarineKey = key;
+        cachedMarineData = items;
+        renderMarineLayers(pts, items);
+      } catch (err) {
+        if (err.name !== "AbortError") console.warn("Marine vector load failed:", err);
+      } finally {
+        btnWaves.textContent = "Waves";
+        btnCurrents.textContent = "Currents";
+      }
+    }
+
+    function scheduleMetoceanRefresh() {
+      clearTimeout(metoceanDebounce);
+      metoceanDebounce = setTimeout(() => {
+        if (map.hasLayer(windVectorsLayer)) loadWindVectors();
+        if (map.hasLayer(waveVectorsLayer) || map.hasLayer(currentVectorsLayer)) loadMarineVectors();
+      }, 400);
+    }
+
+    function toggleMetoceanLayer(layer) {
+      if (map.hasLayer(layer)) map.removeLayer(layer);
+      else map.addLayer(layer);
+    }
+
+    btnWind.onclick = () => toggleMetoceanLayer(windVectorsLayer);
+    btnWaves.onclick = () => toggleMetoceanLayer(waveVectorsLayer);
+    btnCurrents.onclick = () => toggleMetoceanLayer(currentVectorsLayer);
+
+    map.on("layeradd", (e) => {
+      if (e.layer === windVectorsLayer) {
+        updateMetoceanLegend();
+        renderLayersDropdown();
+        loadWindVectors();
+      } else if (e.layer === waveVectorsLayer || e.layer === currentVectorsLayer) {
+        updateMetoceanLegend();
+        renderLayersDropdown();
+        loadMarineVectors();
+      }
+    });
+    map.on("layerremove", (e) => {
+      if (e.layer === windVectorsLayer) {
+        if (windAbort) windAbort.abort();
+        windVectorsLayer.clearLayers();
+        updateMetoceanLegend();
+        renderLayersDropdown();
+      } else if (e.layer === waveVectorsLayer || e.layer === currentVectorsLayer) {
+        if (e.layer === waveVectorsLayer) waveVectorsLayer.clearLayers();
+        if (e.layer === currentVectorsLayer) currentVectorsLayer.clearLayers();
+        if (!map.hasLayer(waveVectorsLayer) && !map.hasLayer(currentVectorsLayer) && marineAbort) {
+          marineAbort.abort();
+        } else if (cachedMarineData) {
+          const { pts } = buildViewportGrid(8, 6);
+          renderMarineLayers(pts, cachedMarineData);
+        }
+        updateMetoceanLegend();
+        renderLayersDropdown();
+      }
+    });
+    map.on("moveend", () => {
+      cachedMarineKey = null;
+      cachedMarineData = null;
+      if (map.hasLayer(windVectorsLayer) || map.hasLayer(waveVectorsLayer) || map.hasLayer(currentVectorsLayer)) {
+        scheduleMetoceanRefresh();
+      }
+    });
+    updateMetoceanLegend();
+
     // --- Sidebar Controls ---
     const sidebar = document.getElementById("sidebar");
     document.getElementById("btn-sidebar").onclick = () => sidebar.classList.toggle("open");
@@ -914,6 +1282,10 @@
       loadBuoys();
       loadNWSAlerts();
       loadBNM();
+      cachedMarineKey = null;
+      cachedMarineData = null;
+      if (map.hasLayer(windVectorsLayer)) loadWindVectors();
+      if (map.hasLayer(waveVectorsLayer) || map.hasLayer(currentVectorsLayer)) loadMarineVectors();
     }
     refreshAll();
     setInterval(refreshAll, 15 * 60 * 1000);
