@@ -11,12 +11,11 @@ from bs4 import BeautifulSoup
 
 MSI_URL = "https://navcen.uscg.gov/msi"
 NDBC_URL = "https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt"
+BNM_INDEX_URL = "https://navcen.uscg.gov/subscribe-email-rss-feeds"
 
-# Add any GovDelivery RSS URLs copied from https://navcen.uscg.gov/subscribe-email-rss-feeds
-BNM_RSS_FEEDS = {
+# Fallback if NAVCEN index page is temporarily unreachable
+FALLBACK_BNM_FEEDS = {
     "Sector Boston": "https://public.govdelivery.com/topics/USDHSCG_377/feed.rss",
-    # "Sector Northern New England": "https://public.govdelivery.com/topics/USDHSCG_XXX/feed.rss",
-    # "Sector New Orleans": "https://public.govdelivery.com/topics/USDHSCG_XXX/feed.rss",
 }
 
 DATA_DIR = Path("data")
@@ -28,7 +27,7 @@ BNM_PATH = DATA_DIR / "bnm_alerts.json"
 BNM_GEO_PATH = DATA_DIR / "bnm_geo.geojson"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.3; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.4; +https://github.com)"
 }
 
 # Matches standard USCG BNM coordinate formats (DMS, DDM, and degree symbols)
@@ -187,6 +186,28 @@ def circle_polygon(lon: float, lat: float, radius_m: float, steps: int = 36) -> 
     return {"type": "Polygon", "coordinates": [ring]}
 
 
+def discover_all_bnm_feeds() -> dict[str, str]:
+    feeds = {}
+    try:
+        r = requests.get(BNM_INDEX_URL, headers=HEADERS, timeout=30)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        for row in soup.find_all("tr"):
+            rss_link = row.find("a", href=lambda h: h and "feed.rss" in h.lower())
+            if not rss_link:
+                continue
+            cells = row.find_all("td")
+            name = cells[0].get_text(" ", strip=True) if cells else ""
+            if not name or any(skip in name.lower() for skip in ("gps", "nanu", "weather outlook", "cgsic")):
+                continue
+            feeds[name] = urljoin(BNM_INDEX_URL, rss_link["href"].strip())
+    except Exception as exc:
+        print(f"BNM feed discovery failed: {exc}")
+
+    print(f"Discovered {len(feeds)} BNM RSS feeds.")
+    return feeds or FALLBACK_BNM_FEEDS
+
+
 def sync_uscg_msi():
     resp = requests.get(MSI_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
@@ -317,10 +338,11 @@ def sync_ndbc_buoys():
 
 
 def sync_bnm_rss():
+    feeds = discover_all_bnm_feeds()
     alerts = []
     geo_features = []
 
-    for sector, url in BNM_RSS_FEEDS.items():
+    for sector, url in sorted(feeds.items()):
         try:
             r = requests.get(url, headers=HEADERS, timeout=20)
             if not r.ok:
@@ -332,8 +354,6 @@ def sync_bnm_rss():
             continue
 
         items = root.findall(".//item")
-        print(f"Fetched {len(items)} BNM items from {sector}")
-
         for item in items[:25]:
             title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
@@ -384,8 +404,14 @@ def sync_bnm_rss():
 
     now = datetime.now(timezone.utc).isoformat()
     if alerts:
-        BNM_PATH.write_text(json.dumps({"updated_utc": now, "alerts": alerts}, indent=2), encoding="utf-8")
-        print(f"Wrote {BNM_PATH.name} ({len(alerts)} BNM items).")
+        BNM_PATH.write_text(
+            json.dumps(
+                {"updated_utc": now, "sectors": sorted(feeds.keys()), "alerts": alerts},
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        print(f"Wrote {BNM_PATH.name} ({len(alerts)} BNM items across {len(feeds)} sectors).")
     if geo_features:
         write_if_features_changed(BNM_GEO_PATH, geo_features, {"updated_utc": now})
 
