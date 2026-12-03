@@ -2742,59 +2742,6 @@
         "coordinates": [
           [
             [
-              -121.85589999999996,
-              38.06385000000006
-            ],
-            [
-              -121.85803999999996,
-              38.06365000000005
-            ],
-            [
-              -121.85794999999996,
-              38.06135000000006
-            ],
-            [
-              -121.85511999999994,
-              38.06162000000006
-            ],
-            [
-              -121.85589999999996,
-              38.06385000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58207,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1794268800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.8559,38.06385],[-121.85804,38.06365],[-121.85795,38.06135],[-121.85512,38.06162],[-121.8559,38.06385]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1794342323000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Due to technical issues, a electronic digital AIS (Automated Information System) aid named \"TEMP AIS - Sacramento River Deep Water Ship Channel\" is being displayed in this position. Mariners are reminded that this aid is NOT active and there is NO buoy in this position 38-03-46.980N 121-51-20.940W. For any questions or concerns, contact US Coast Guard Sector San Francisco.",
-        "END_DATE": 1803772799000,
-        "ESRI_OID": 58207,
-        "MODIFIED_DATE": 1794349842000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay:sacrivdeewatshicha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58207,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Miscellaneous",
-        "TITLE": "Suisun Bay - Sacramento River Deep Water Ship Channel/General/Miscellaneous",
-        "TYPE": null,
-        "WATERWAY_NAME": "Sacramento River Deep Water Ship Channel",
-        "WTRW_UID": 100116385448
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -80.97389999999996,
               39.58847000000003
             ],

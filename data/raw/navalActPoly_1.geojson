@@ -1876,6 +1876,91 @@
         "WTRW_UID": 100116385490
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.78693999999996,
+              30.39778000000007
+            ],
+            [
+              -86.82360999999997,
+              30.392780000000073
+            ],
+            [
+              -86.91666999999995,
+              30.286940000000072
+            ],
+            [
+              -86.96943999999996,
+              30.186390000000074
+            ],
+            [
+              -86.95221999999995,
+              30.092220000000054
+            ],
+            [
+              -86.85221999999999,
+              30.01111000000003
+            ],
+            [
+              -86.77638999999994,
+              29.981390000000033
+            ],
+            [
+              -86.65999999999997,
+              30.000280000000032
+            ],
+            [
+              -86.60860999999994,
+              30.050000000000068
+            ],
+            [
+              -86.54971999999998,
+              30.156940000000077
+            ],
+            [
+              -86.57082999999994,
+              30.24750000000006
+            ],
+            [
+              -86.65666999999996,
+              30.324170000000038
+            ],
+            [
+              -86.78693999999996,
+              30.39778000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59677,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796256000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.78694,30.39778],[-86.82361,30.39278],[-86.91667,30.28694],[-86.96944,30.18639],[-86.95222,30.09222],[-86.85222,30.01111],[-86.77639,29.98139],[-86.66,30.00028],[-86.60861,30.05],[-86.54972,30.15694],[-86.57083,30.2475],[-86.65667,30.32417],[-86.78694,30.39778]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796318441000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - U.S. Air Force Operation --- From: 2026-12-14 To: 2026-12-18 --- The U.S. Air Force will conduct munition launches from Santa Rosa Island, FL, into the Gulf of America.  The hazard area will be active from 7:00 a.m. to 3:00 p.m., daily.  The hazard area will be bound by the following approximate positions: \n30-23-34N 086-49-25W,\n30-23-52N 086-47-13W,\n30-19-27N 086-39-24W,\n30-14-51N 086-34-15W,\n30-09-25N 086-32-59W,\n30-03-00N 086-36-31W,\n30-00-01N 086-39-36W,\n29-58-53N 086-46-35W,\n30-00-40N 086-51-08W,\n30-05-32N 086-57-08W,\n30-11-11N 086-58-10W and\n30-17-13N 086-55-00W.\nAll vessels are required to remain clear of the operation/hazard area during the mission periods.  Hot range advisories and broadcast notice to mariners will be transmitted via VHF-FM Channel 16 and on HF Upper Sideband 2182 KHZ, by the Eglin Joint Test and Training Operations Control Center (call sign: Wolfcall).",
+        "END_DATE": 1797724799000,
+        "ESRI_OID": 59677,
+        "MODIFIED_DATE": 1796319417000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59677,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ) - Sector Mobile, Territorial Sea/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector Mobile, Territorial Sea",
+        "WTRW_UID": 100116384645
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

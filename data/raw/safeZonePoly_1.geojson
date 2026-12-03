@@ -943,63 +943,6 @@
         "WTRW_UID": 100116385411
       },
       "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -74.23584999999997,
-              38.07562000000007
-            ],
-            [
-              -76.11825999999996,
-              38.03114000000005
-            ],
-            [
-              -77.22134999999997,
-              37.67598000000004
-            ],
-            [
-              -77.27938999999998,
-              36.53588000000008
-            ],
-            [
-              -74.43904999999995,
-              36.466530000000034
-            ],
-            [
-              -74.23584999999997,
-              38.07562000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59130,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1795737600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.23585,38.07562],[-76.11826,38.03114],[-77.22135,37.67598],[-77.27939,36.53588],[-74.43905,36.46653],[-74.23585,38.07562]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795805688000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Marine Safety Information Bulletin 106 - 26\nNovember 27, 2026\nUPDATE to Port Condition RECOVERY \nSUMMARY: Coast Guard Sector Virginia Captain of the Port (COTP) will update Port Condition RECOVERY at 1:00 p.m. on November 27th for waters of Sector Virginia. Hazardous marine conditions persist. Port condition RECOVERY suspended all vessel movements in the waters of Sector Virginia in accordance with 33 CFR 165.520. This notice lifts restrictions from Port Condition RECOVERY except those provided below, which will remain in place until risks to life and property can be understood and mitigated. Mariners should exercise caution as ATON may be unreliable.\nUpdated RESTRICTIONS\nVessel movement throughout waters of Sector Virginia may resume with the following restrictions: Thimble Shoals Channel has a reduced controlling depth of 37\u2019 on the North/Inbound side of the channel in vicinity of Thimble Shoal Lighted Buoy #6.\u202fWaterway assessments continue, and marine debris has been confirmed in most waterways throughout the Sector Virginia Area of Responsibility. All vessels are advised to keep a sharp lookout for and avoid marine debris.\nCOTP may update these restrictions to permit vessel traffic or impose specific waterway closures or navigational restrictions in accordance with 33CFR165.520 for the waters of Sector Virginia. Any such conditions will be broadcast on VHF Radio Channel 16 and supplemental broadcast notice to mariners and/or other bulletins.\nVessels assisting the COTP with waterways assessments or Search and Rescue are excepted from these restrictions only with direct authorization from the COTP. Port and waterway assessments continue to confirm patches of hazardous marine conditions, particularly debris, discovery of vessels adrift, and discrepancies to aids to navigation that cannot be corrected immediately. All vessel masters and facility operators shall continuously evaluate the risks of any operation and seek waivers as appropriate when conditions support safe operations.\nCOMMUNICATIONS:\u202fReport any vessel casualties, marine debris, shoaling, waterway obstructions, labor impacts, or facility degradations to the Marine Transportation System Recovery Unit at (757) 483-8567 or (757) 374-3408. Vessel masters, subject to restriction, must request waivers to operate from the COTP via the same. Report all aids to navigation discrepancies to the Sector Virginia Command Center.\nDirect any emergencies to the 24 / 7 Sector Virginia Command Center\u202fvia VHF Radio Channel 16 or\u202f(877) 722-5727.\n",
-        "END_DATE": 1796428799000,
-        "ESRI_OID": 59130,
-        "MODIFIED_DATE": 1796056402000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59130,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/LAA/RNA/COTP Restriction",
-        "TYPE": "COTP Restriction",
-        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173
-      },
-      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

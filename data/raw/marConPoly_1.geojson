@@ -11709,6 +11709,63 @@
         "coordinates": [
           [
             [
+              -90.34716999999995,
+              41.648780000000045
+            ],
+            [
+              -90.34912999999995,
+              41.64632000000006
+            ],
+            [
+              -90.34936999999996,
+              41.64470000000006
+            ],
+            [
+              -90.33827999999994,
+              41.64444000000003
+            ],
+            [
+              -90.33851999999996,
+              41.64850000000007
+            ],
+            [
+              -90.34716999999995,
+              41.648780000000045
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 57021,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1792972800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.34717,41.64878],[-90.34913,41.64632],[-90.34937,41.6447],[-90.33828,41.64444],[-90.33852,41.6485],[-90.34717,41.64878]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1793019114000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Continuing until January 31, 2027, the M/V LAURA K., will be installing concrete mats and riprap over a pipeline in the vicinity of Mile 500.5.  Work will be conducted from 7:00 a.m. until 5:00 p.m., 7-days a week.  The work extends about 600 ft from the left descending bank, into the navigation channel and across the sailing line.  Work barges will occupy the left descending side of the channel during work hours.  Commercial divers will be in the water daily.  We are asking vessels to pass on the right descending (Iowa) side after passing arrangements have been made.  The M/V LAURA K., will monitor VHF-FM Channel 13 or 16.  After work hours, the boat and all barges will be removed from the navigation channel and moored along the left descending bank, outside the channel, and will be lighted appropriately.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution.",
+        "END_DATE": 1801439999000,
+        "ESRI_OID": 57021,
+        "MODIFIED_DATE": 1796307925000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 57021,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -71.07517999999999,
               42.39513000000005
             ],
@@ -18103,6 +18160,275 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Pascagoula Channel",
         "WTRW_UID": 100116385017
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.05467999999996,
+              33.70574000000005
+            ],
+            [
+              -118.05566999999996,
+              33.70467000000008
+            ],
+            [
+              -118.05345999999997,
+              33.702810000000056
+            ],
+            [
+              -118.05317999999994,
+              33.70292000000006
+            ],
+            [
+              -118.05313999999998,
+              33.702720000000056
+            ],
+            [
+              -118.05294999999995,
+              33.702240000000074
+            ],
+            [
+              -118.05212999999998,
+              33.70162000000005
+            ],
+            [
+              -118.05004999999994,
+              33.69915000000003
+            ],
+            [
+              -118.04785999999996,
+              33.69699000000003
+            ],
+            [
+              -118.0469,
+              33.696560000000034
+            ],
+            [
+              -118.04639999999995,
+              33.69647000000003
+            ],
+            [
+              -118.04607999999996,
+              33.69608000000005
+            ],
+            [
+              -118.04583999999994,
+              33.695620000000076
+            ],
+            [
+              -118.04577999999998,
+              33.69480000000004
+            ],
+            [
+              -118.04459999999995,
+              33.69344000000007
+            ],
+            [
+              -118.04412999999994,
+              33.693400000000054
+            ],
+            [
+              -118.04392999999999,
+              33.69310000000007
+            ],
+            [
+              -118.04371999999995,
+              33.69260000000003
+            ],
+            [
+              -118.04305,
+              33.692210000000046
+            ],
+            [
+              -118.04281999999995,
+              33.69208000000003
+            ],
+            [
+              -118.04296999999997,
+              33.691940000000045
+            ],
+            [
+              -118.04298999999997,
+              33.691820000000064
+            ],
+            [
+              -118.04255999999998,
+              33.69164000000006
+            ],
+            [
+              -118.04204999999996,
+              33.691070000000025
+            ],
+            [
+              -118.04176999999999,
+              33.690710000000024
+            ],
+            [
+              -118.03674999999998,
+              33.68339000000003
+            ],
+            [
+              -118.03481,
+              33.68428000000006
+            ],
+            [
+              -118.03824999999995,
+              33.68980000000005
+            ],
+            [
+              -118.04174999999998,
+              33.69235000000003
+            ],
+            [
+              -118.04266999999999,
+              33.692810000000065
+            ],
+            [
+              -118.04311999999999,
+              33.693350000000066
+            ],
+            [
+              -118.04369999999994,
+              33.69396000000006
+            ],
+            [
+              -118.04377999999997,
+              33.694330000000036
+            ],
+            [
+              -118.04390999999998,
+              33.69455000000005
+            ],
+            [
+              -118.04418999999996,
+              33.694560000000024
+            ],
+            [
+              -118.04472999999996,
+              33.69592000000006
+            ],
+            [
+              -118.04480999999998,
+              33.696060000000045
+            ],
+            [
+              -118.04530999999997,
+              33.69646000000006
+            ],
+            [
+              -118.04579999999999,
+              33.69662000000005
+            ],
+            [
+              -118.04717,
+              33.698060000000055
+            ],
+            [
+              -118.04772999999994,
+              33.698030000000074
+            ],
+            [
+              -118.04792999999995,
+              33.69805000000002
+            ],
+            [
+              -118.04819999999995,
+              33.69840000000005
+            ],
+            [
+              -118.04843999999997,
+              33.698600000000056
+            ],
+            [
+              -118.04877999999997,
+              33.69874000000004
+            ],
+            [
+              -118.04899999999998,
+              33.69888000000003
+            ],
+            [
+              -118.05036999999999,
+              33.70085000000006
+            ],
+            [
+              -118.05098999999996,
+              33.702260000000024
+            ],
+            [
+              -118.05131999999998,
+              33.70279000000005
+            ],
+            [
+              -118.05227999999994,
+              33.70288000000005
+            ],
+            [
+              -118.05281999999994,
+              33.702950000000044
+            ],
+            [
+              -118.05294999999995,
+              33.70312000000007
+            ],
+            [
+              -118.05294999999995,
+              33.70320000000004
+            ],
+            [
+              -118.05279999999999,
+              33.703490000000045
+            ],
+            [
+              -118.05384999999995,
+              33.704350000000034
+            ],
+            [
+              -118.05422999999996,
+              33.70469000000003
+            ],
+            [
+              -118.05440999999996,
+              33.705040000000054
+            ],
+            [
+              -118.05457999999999,
+              33.70536000000004
+            ],
+            [
+              -118.05467999999996,
+              33.70574000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59632,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796342400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.05468,33.70574],[-118.05567,33.70467],[-118.05346,33.70281],[-118.05318,33.70292],[-118.05314,33.70272],[-118.05295,33.70224],[-118.05213,33.70162],[-118.05005,33.69915],[-118.04786,33.69699],[-118.0469,33.69656],[-118.0464,33.69647],[-118.04608,33.69608],[-118.04584,33.69562],[-118.04578,33.6948],[-118.0446,33.69344],[-118.04413,33.6934],[-118.04393,33.6931],[-118.04372,33.6926],[-118.04305,33.69221],[-118.04282,33.69208],[-118.04297,33.69194],[-118.04299,33.69182],[-118.04256,33.69164],[-118.04205,33.69107],[-118.04177,33.69071],[-118.03675,33.68339],[-118.03481,33.68428],[-118.03825,33.6898],[-118.04175,33.69235],[-118.04267,33.69281],[-118.04312,33.69335],[-118.0437,33.69396],[-118.04378,33.69433],[-118.04391,33.69455],[-118.04419,33.69456],[-118.04473,33.69592],[-118.04481,33.69606],[-118.04531,33.69646],[-118.0458,33.69662],[-118.04717,33.69806],[-118.04773,33.69803],[-118.04793,33.69805],[-118.0482,33.6984],[-118.04844,33.6986],[-118.04878,33.69874],[-118.049,33.69888],[-118.05037,33.70085],[-118.05099,33.70226],[-118.05132,33.70279],[-118.05228,33.70288],[-118.05282,33.70295],[-118.05295,33.70312],[-118.05295,33.7032],[-118.0528,33.70349],[-118.05385,33.70435],[-118.05423,33.70469],[-118.05441,33.70504],[-118.05458,33.70536],[-118.05468,33.70574]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796312762000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Pacific Dredge &amp;amp; Construction will conduct dredging operations at the Bolsa Chica Lowlands Inlet and Lagoon under contract with State Lands.  Dredging operations will be commencing on or about December 4, 2026, and concluding on or about January 15, 2027. Operations may be conducted 24 hours a day, seven days a week. The cutter-head dredge SANDERLING will operate inside Bolsa Chica Lagoon at approximately 33.685711, -118.034697, connected to a floating pipeline up to 1,500 feet in length. Project equipment includes dredge SANDERLING, anchor boat RIVERA, and work skiffs. Dredge SANDERLING and anchor boat RIVERA will monitor VHF-FM Channels 6 and 16. Mariners requiring transit through the area are urged to transit at their slowest safe speed to minimize wake and proceed only after passing arrangements have been made. For further information or comments, contact Matt Scullard, Project Superintendent, at 831-287-4769. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1800143999000,
+        "ESRI_OID": 59632,
+        "MODIFIED_DATE": 1796319689000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59632,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490
       },
       "type": "Feature"
     }
