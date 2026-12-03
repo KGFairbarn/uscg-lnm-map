@@ -28,16 +28,29 @@ BNM_PATH = DATA_DIR / "bnm_alerts.json"
 BNM_GEO_PATH = DATA_DIR / "bnm_geo.geojson"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.2; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.3; +https://github.com)"
 }
 
-# Matches USCG BNM coordinate formats (DMS, DDM, and degree symbols)
+# Matches standard USCG BNM coordinate formats (DMS, DDM, and degree symbols)
 COORD_RE = re.compile(
     r"(?P<lat_d>\d{1,2})\s*[-°\s]\s*(?P<lat_m>\d{1,2}(?:\.\d+)?)"
     r"(?:\s*[-'\s]\s*(?P<lat_s>\d{1,2}(?:\.\d+)?))?\s*[\"']?\s*(?P<lat_h>[NS])"
     r"[\s,/]+"
     r"(?P<lon_d>0?\d{1,3})\s*[-°\s]\s*(?P<lon_m>\d{1,2}(?:\.\d+)?)"
     r"(?:\s*[-'\s]\s*(?P<lon_s>\d{1,2}(?:\.\d+)?))?\s*[\"']?\s*(?P<lon_h>[EW])",
+    re.IGNORECASE,
+)
+
+# Matches spelled-out coordinates (e.g. "42 DEGREES 10 MINUTES NORTH")
+WORD_LAT_RE = re.compile(
+    r"\b(?P<d>\d{1,2})\s*(?:degrees?|deg|°)\s*(?P<m>\d{1,2}(?:\.\d+)?)\s*(?:minutes?|min|')?"
+    r"(?:\s*(?P<s>\d{1,2}(?:\.\d+)?)\s*(?:seconds?|sec|\")?)?\s*(?P<h>north|south|n|s)\b",
+    re.IGNORECASE,
+)
+
+WORD_LON_RE = re.compile(
+    r"\b(?P<d>0?\d{1,3})\s*(?:degrees?|deg|°)\s*(?P<m>\d{1,2}(?:\.\d+)?)\s*(?:minutes?|min|')?"
+    r"(?:\s*(?P<s>\d{1,2}(?:\.\d+)?)\s*(?:seconds?|sec|\")?)?\s*(?P<h>east|west|e|w)\b",
     re.IGNORECASE,
 )
 
@@ -93,26 +106,50 @@ def write_if_features_changed(path: Path, features: list, metadata: dict):
     print(f"Wrote {path.name} ({len(features)} features).")
 
 
+def _to_dd(d: str, m: str, s: str | None, hemi: str) -> float:
+    val = float(d) + float(m) / 60.0 + (float(s) / 3600.0 if s else 0.0)
+    return -val if hemi.upper()[0] in ("S", "W") else val
+
+
 def extract_coords(text: str) -> list[list[float]]:
+    # 1. Standard paired USCG coordinates (e.g. 43-04.5N 070-42.1W)
     coords = []
     for m in COORD_RE.finditer(text):
-        lat = float(m.group("lat_d")) + float(m.group("lat_m")) / 60.0
-        if m.group("lat_s"):
-            lat += float(m.group("lat_s")) / 3600.0
-        if m.group("lat_h").upper() == "S":
-            lat = -lat
-
-        lon = float(m.group("lon_d")) + float(m.group("lon_m")) / 60.0
-        if m.group("lon_s"):
-            lon += float(m.group("lon_s")) / 3600.0
-        if m.group("lon_h").upper() == "W":
-            lon = -lon
-
+        lat = _to_dd(m.group("lat_d"), m.group("lat_m"), m.group("lat_s"), m.group("lat_h"))
+        lon = _to_dd(m.group("lon_d"), m.group("lon_m"), m.group("lon_s"), m.group("lon_h"))
         if -90 <= lat <= 90 and -180 <= lon <= 180:
             pt = [round(lon, 6), round(lat, 6)]
             if not coords or coords[-1] != pt:
                 coords.append(pt)
-    return coords
+    if coords:
+        return coords
+
+    # 2. Spelled-out coordinates (e.g. "42 DEGREES 10 MINUTES NORTH, 41 DEGREES 40 MINUTES NORTH...")
+    lats = [
+        round(_to_dd(m.group("d"), m.group("m"), m.group("s"), m.group("h")), 6)
+        for m in WORD_LAT_RE.finditer(text)
+    ]
+    lons = [
+        round(_to_dd(m.group("d"), m.group("m"), m.group("s"), m.group("h")), 6)
+        for m in WORD_LON_RE.finditer(text)
+    ]
+
+    # 2 latitudes + 2 longitudes = bounding box rectangle (e.g. Right Whale Slow Zones)
+    if len(lats) == 2 and len(lons) == 2:
+        min_lat, max_lat = min(lats), max(lats)
+        min_lon, max_lon = min(lons), max(lons)
+        return [
+            [min_lon, min_lat],
+            [max_lon, min_lat],
+            [max_lon, max_lat],
+            [min_lon, max_lat],
+        ]
+
+    # Matching count of spelled-out lats and lons = ordered points/polygon
+    if lats and len(lats) == len(lons):
+        return [[lon, lat] for lat, lon in zip(lats, lons)]
+
+    return []
 
 
 def extract_radius_meters(text: str) -> float | None:
