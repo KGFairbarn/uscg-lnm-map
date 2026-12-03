@@ -1,4 +1,5 @@
 import json
+import math
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -10,13 +11,15 @@ from bs4 import BeautifulSoup
 
 MSI_URL = "https://navcen.uscg.gov/msi"
 NDBC_URL = "https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt"
+BNM_INDEX_URL = "https://navcen.uscg.gov/subscribe-email-rss-feeds"
 
-# Add or swap any USCG Sector BNM RSS feed URLs from navcen.uscg.gov/subscribe-email-rss-feeds
-BNM_RSS_FEEDS = {
-    "Sector Northern New England": "https://www.navcen.uscg.gov/rss/bnm-sector-northern-new-england",
-    "Sector Boston": "https://www.navcen.uscg.gov/rss/bnm-sector-boston",
-    "Sector New Orleans": "https://www.navcen.uscg.gov/rss/bnm-sector-new-orleans",
-}
+# Match any Sector or District names listed on navcen.uscg.gov/subscribe-email-rss-feeds
+TARGET_SECTORS = [
+    "Sector Northern New England",
+    "Sector Boston",
+    "Sector Southeastern New England",
+    "Sector New Orleans",
+]
 
 DATA_DIR = Path("data")
 RAW_DIR = DATA_DIR / "raw"
@@ -24,9 +27,53 @@ POLYGONS_PATH = DATA_DIR / "lnm_polygons.geojson"
 POINTS_LINES_PATH = DATA_DIR / "lnm_points_lines.geojson"
 BUOYS_PATH = DATA_DIR / "ndbc_buoys.geojson"
 BNM_PATH = DATA_DIR / "bnm_alerts.json"
+BNM_GEO_PATH = DATA_DIR / "bnm_geo.geojson"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.0; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.1; +https://github.com)"
+}
+
+# Matches USCG BNM coordinate formats (DMS, DDM, and degree symbols)
+COORD_RE = re.compile(
+    r"(?P<lat_d>\d{1,2})\s*[-°\s]\s*(?P<lat_m>\d{1,2}(?:\.\d+)?)"
+    r"(?:\s*[-'\s]\s*(?P<lat_s>\d{1,2}(?:\.\d+)?))?\s*[\"']?\s*(?P<lat_h>[NS])"
+    r"[\s,/]+"
+    r"(?P<lon_d>0?\d{1,3})\s*[-°\s]\s*(?P<lon_m>\d{1,2}(?:\.\d+)?)"
+    r"(?:\s*[-'\s]\s*(?P<lon_s>\d{1,2}(?:\.\d+)?))?\s*[\"']?\s*(?P<lon_h>[EW])",
+    re.IGNORECASE,
+)
+
+# Matches phrases like "500-yard radius", "2 NM radius", "within 1,000 yards"
+RADIUS_RE = re.compile(
+    r"(?:within\s+(?:a\s+|an\s+)?"
+    r"(?P<val1>\d[\d,]*(?:\.\d+)?)\s*[-]?\s*"
+    r"(?P<unit1>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\b)"
+    r"|"
+    r"(?:(?P<val2>\d[\d,]*(?:\.\d+)?)\s*[-]?\s*"
+    r"(?P<unit2>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\s+radius\b)",
+    re.IGNORECASE,
+)
+
+UNIT_TO_METERS = {
+    "nm": 1852.0,
+    "nautical mile": 1852.0,
+    "nautical miles": 1852.0,
+    "yd": 0.9144,
+    "yds": 0.9144,
+    "yard": 0.9144,
+    "yards": 0.9144,
+    "ft": 0.3048,
+    "foot": 0.3048,
+    "feet": 0.3048,
+    "m": 1.0,
+    "meter": 1.0,
+    "meters": 1.0,
+    "km": 1000.0,
+    "kilometer": 1000.0,
+    "kilometers": 1000.0,
+    "mi": 1609.344,
+    "mile": 1609.344,
+    "miles": 1609.344,
 }
 
 
@@ -48,6 +95,63 @@ def write_if_features_changed(path: Path, features: list, metadata: dict):
     print(f"Wrote {path.name} ({len(features)} features).")
 
 
+def extract_coords(text: str) -> list[list[float]]:
+    coords = []
+    for m in COORD_RE.finditer(text):
+        lat = float(m.group("lat_d")) + float(m.group("lat_m")) / 60.0
+        if m.group("lat_s"):
+            lat += float(m.group("lat_s")) / 3600.0
+        if m.group("lat_h").upper() == "S":
+            lat = -lat
+
+        lon = float(m.group("lon_d")) + float(m.group("lon_m")) / 60.0
+        if m.group("lon_s"):
+            lon += float(m.group("lon_s")) / 3600.0
+        if m.group("lon_h").upper() == "W":
+            lon = -lon
+
+        if -90 <= lat <= 90 and -180 <= lon <= 180:
+            pt = [round(lon, 6), round(lat, 6)]
+            if not coords or coords[-1] != pt:
+                coords.append(pt)
+    return coords
+
+
+def extract_radius_meters(text: str) -> float | None:
+    m = RADIUS_RE.search(text)
+    if not m:
+        return None
+    raw_val = (m.group("val1") or m.group("val2")).replace(",", "")
+    raw_unit = re.sub(r"\s+", " ", (m.group("unit1") or m.group("unit2")).lower()).strip()
+    factor = UNIT_TO_METERS.get(raw_unit)
+    if not factor:
+        return None
+    meters = float(raw_val) * factor
+    return meters if 10.0 <= meters <= 92600.0 else None
+
+
+def circle_polygon(lon: float, lat: float, radius_m: float, steps: int = 36) -> dict:
+    earth_r = 6371008.8
+    lat_r = math.radians(lat)
+    lon_r = math.radians(lon)
+    ang_dist = radius_m / earth_r
+
+    ring = []
+    for i in range(steps):
+        brng = 2.0 * math.pi * i / steps
+        p_lat = math.asin(
+            math.sin(lat_r) * math.cos(ang_dist)
+            + math.cos(lat_r) * math.sin(ang_dist) * math.cos(brng)
+        )
+        p_lon = lon_r + math.atan2(
+            math.sin(brng) * math.sin(ang_dist) * math.cos(lat_r),
+            math.cos(ang_dist) - math.sin(lat_r) * math.sin(p_lat),
+        )
+        ring.append([round(math.degrees(p_lon), 6), round(math.degrees(p_lat), 6)])
+    ring.append(ring[0])
+    return {"type": "Polygon", "coordinates": [ring]}
+
+
 def sync_uscg_msi():
     resp = requests.get(MSI_URL, headers=HEADERS, timeout=30)
     resp.raise_for_status()
@@ -63,7 +167,6 @@ def sync_uscg_msi():
         url_filename = unquote(full_url.split("/")[-1])
         label = a.get_text(" ", strip=True) or url_filename
 
-        # Skip full Light List (massive) and generic Buoys list
         low = label.lower()
         if "light list" in low or url_filename.lower().startswith("lightlist"):
             continue
@@ -72,7 +175,8 @@ def sync_uscg_msi():
 
         is_polygon = "polygon" in low or "polygon" in url_filename.lower()
         is_key_point_line = any(
-            k in low for k in ("hazard", "discrepant federal", "safety zone", "autonomous", "construction", "naval", "space")
+            k in low
+            for k in ("hazard", "discrepant federal", "safety zone", "autonomous", "construction", "naval", "space")
         )
         if not (is_polygon or is_key_point_line):
             continue
@@ -134,8 +238,7 @@ def sync_ndbc_buoys():
         return
 
     features = []
-    lines = r.text.splitlines()
-    for line in lines[2:]:  # Skip header + units rows
+    for line in r.text.splitlines()[2:]:
         parts = line.split()
         if len(parts) < 15:
             continue
@@ -163,7 +266,6 @@ def sync_ndbc_buoys():
             "air_temp_c": clean(parts[16], " °C") if len(parts) > 16 else None,
             "water_temp_c": clean(parts[17], " °C") if len(parts) > 17 else None,
         }
-        # Only keep stations with at least wind or wave data
         if not (props["wind_kt"] or props["wave_m"]):
             continue
 
@@ -175,40 +277,105 @@ def sync_ndbc_buoys():
 
     if features:
         write_if_features_changed(
-            BUOYS_PATH,
-            features,
-            {"updated_utc": datetime.now(timezone.utc).isoformat()},
+            BUOYS_PATH, features, {"updated_utc": datetime.now(timezone.utc).isoformat()}
         )
 
 
+def discover_bnm_rss_feeds() -> dict[str, str]:
+    feeds = {}
+    try:
+        r = requests.get(BNM_INDEX_URL, headers=HEADERS, timeout=30)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+    except Exception as exc:
+        print(f"Failed to load BNM RSS index: {exc}")
+        return feeds
+
+    targets_low = {t.lower(): t for t in TARGET_SECTORS}
+    for row in soup.find_all("tr"):
+        row_text = row.get_text(" ", strip=True).lower()
+        matched_sector = next((orig for low, orig in targets_low.items() if low in row_text), None)
+        if not matched_sector:
+            continue
+        for a in row.find_all("a", href=True):
+            href = a["href"].strip()
+            if "rss" in href.lower() or "xml" in href.lower() or "feed" in href.lower():
+                feeds[matched_sector] = urljoin(BNM_INDEX_URL, href)
+                break
+
+    print(f"Discovered {len(feeds)} BNM RSS feeds: {list(feeds.keys())}")
+    return feeds
+
+
 def sync_bnm_rss():
+    feeds = discover_bnm_rss_feeds()
     alerts = []
-    for sector, url in BNM_RSS_FEEDS.items():
+    geo_features = []
+
+    for sector, url in feeds.items():
         try:
             r = requests.get(url, headers=HEADERS, timeout=20)
             if not r.ok:
                 continue
             root = ET.fromstring(r.content)
-            for item in root.findall(".//item")[:15]:
-                alerts.append({
-                    "sector": sector,
-                    "title": (item.findtext("title") or "").strip(),
-                    "link": (item.findtext("link") or "").strip(),
-                    "pubDate": (item.findtext("pubDate") or "").strip(),
-                    "description": BeautifulSoup(
-                        item.findtext("description") or "", "html.parser"
-                    ).get_text(" ", strip=True)[:500],
-                })
         except Exception as exc:
             print(f"Skipping BNM RSS {sector}: {exc}")
+            continue
 
+        for item in root.findall(".//item")[:25]:
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub_date = (item.findtext("pubDate") or "").strip()
+            desc = BeautifulSoup(item.findtext("description") or "", "html.parser").get_text(" ", strip=True)
+
+            coords = extract_coords(f"{title} {desc}")
+            alerts.append({
+                "sector": sector,
+                "title": title,
+                "link": link,
+                "pubDate": pub_date,
+                "description": desc[:600],
+                "has_geometry": len(coords) > 0,
+            })
+
+            if not coords:
+                continue
+
+            radius_m = None
+            if len(coords) == 1:
+                radius_m = extract_radius_meters(f"{title} {desc}")
+                if radius_m:
+                    geom = circle_polygon(coords[0][0], coords[0][1], radius_m)
+                else:
+                    geom = {"type": "Point", "coordinates": coords[0]}
+            elif len(coords) == 2:
+                geom = {"type": "LineString", "coordinates": coords}
+            else:
+                ring = coords + ([coords[0]] if coords[0] != coords[-1] else [])
+                geom = {"type": "Polygon", "coordinates": [ring]}
+
+            props = {
+                "sector": sector,
+                "title": title,
+                "pubDate": pub_date,
+                "description": desc[:600],
+                "link": link,
+            }
+            if radius_m:
+                props["radius_m"] = round(radius_m, 1)
+
+            geo_features.append({
+                "type": "Feature",
+                "geometry": geom,
+                "properties": props,
+            })
+
+    now = datetime.now(timezone.utc).isoformat()
     if alerts:
-        payload = {
-            "updated_utc": datetime.now(timezone.utc).isoformat(),
-            "alerts": alerts,
-        }
-        BNM_PATH.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        BNM_PATH.write_text(json.dumps({"updated_utc": now, "alerts": alerts}, indent=2), encoding="utf-8")
         print(f"Wrote {BNM_PATH.name} ({len(alerts)} BNM items).")
+    if geo_features:
+        write_if_features_changed(BNM_GEO_PATH, geo_features, {"updated_utc": now})
 
 
 if __name__ == "__main__":
