@@ -27,7 +27,7 @@ BNM_PATH = DATA_DIR / "bnm_alerts.json"
 BNM_GEO_PATH = DATA_DIR / "bnm_geo.geojson"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.4; +https://github.com)"
+    "User-Agent": "Mozilla/5.0 (compatible; USCG-USV-SA-Sync/2.5; +https://github.com)"
 }
 
 # Matches standard USCG BNM coordinate formats (DMS, DDM, and degree symbols)
@@ -63,6 +63,8 @@ RADIUS_RE = re.compile(
     r"(?P<unit2>nautical\s*miles?|nm|yards?|yds?|feet|foot|ft|meters?|m|kilometers?|km|miles?|mi)\s+radius\b)",
     re.IGNORECASE,
 )
+
+TOPIC_ID_RE = re.compile(r"(USDHSCG_\d+)", re.IGNORECASE)
 
 UNIT_TO_METERS = {
     "nm": 1852.0,
@@ -188,23 +190,36 @@ def circle_polygon(lon: float, lat: float, radius_m: float, steps: int = 36) -> 
 
 def discover_all_bnm_feeds() -> dict[str, str]:
     feeds = {}
+    skip_words = ("gps", "nanu", "weather outlook", "cgsic", "subscribe to")
     try:
         r = requests.get(BNM_INDEX_URL, headers=HEADERS, timeout=30)
         r.raise_for_status()
         soup = BeautifulSoup(r.text, "html.parser")
+
         for row in soup.find_all("tr"):
-            rss_link = row.find("a", href=lambda h: h and "feed.rss" in h.lower())
-            if not rss_link:
+            cells = row.find_all(["td", "th"])
+            if not cells:
                 continue
-            cells = row.find_all("td")
-            name = cells[0].get_text(" ", strip=True) if cells else ""
-            if not name or any(skip in name.lower() for skip in ("gps", "nanu", "weather outlook", "cgsic")):
+            name = cells[0].get_text(" ", strip=True)
+            if not name or any(s in name.lower() for s in skip_words):
                 continue
-            feeds[name] = urljoin(BNM_INDEX_URL, rss_link["href"].strip())
+
+            rss_url = None
+            for a in row.find_all("a", href=True):
+                href = a["href"].strip()
+                if "feed.rss" in href.lower():
+                    rss_url = urljoin(BNM_INDEX_URL, href)
+                    break
+                m = TOPIC_ID_RE.search(href)
+                if m:
+                    rss_url = f"https://public.govdelivery.com/topics/{m.group(1).upper()}/feed.rss"
+
+            if rss_url:
+                feeds[name] = rss_url
     except Exception as exc:
         print(f"BNM feed discovery failed: {exc}")
 
-    print(f"Discovered {len(feeds)} BNM RSS feeds.")
+    print(f"Discovered {len(feeds)} BNM RSS feeds: {sorted(feeds.keys())}")
     return feeds or FALLBACK_BNM_FEEDS
 
 
