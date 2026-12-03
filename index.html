@@ -34,7 +34,7 @@
     #coords { position: absolute; bottom: 10px; left: 10px; z-index: 1000; font-family: ui-monospace, monospace; }
     #status { position: absolute; bottom: 44px; left: 10px; z-index: 1000; }
     #sidebar {
-      position: absolute; top: 0; right: 0; width: 340px; max-width: 90vw; height: 100%;
+      position: absolute; top: 0; right: 0; width: 350px; max-width: 90vw; height: 100%;
       z-index: 1001; background: rgba(15, 23, 42, 0.96); color: var(--text);
       border-left: 1px solid var(--border); transform: translateX(100%);
       transition: transform 0.2s ease; display: flex; flex-direction: column;
@@ -43,6 +43,21 @@
     #sidebar-header {
       padding: 12px; border-bottom: 1px solid var(--border);
       display: flex; justify-content: space-between; align-items: center; font-weight: 600;
+    }
+    .sidebar-tabs { display: flex; border-bottom: 1px solid var(--border); }
+    .tab-btn {
+      flex: 1; background: transparent; color: var(--muted); border: none;
+      padding: 9px 6px; font-size: 12px; font-weight: 600; cursor: pointer;
+      border-bottom: 2px solid transparent;
+    }
+    .tab-btn.active {
+      color: var(--text); border-bottom-color: var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+    }
+    #bnm-filter-bar { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+    #sector-select {
+      width: 100%; background: #1e293b; color: var(--text);
+      border: 1px solid var(--border); border-radius: 4px; padding: 6px; font-size: 12px;
     }
     #sidebar-body { padding: 10px 12px; overflow-y: auto; flex: 1; font-size: 12px; }
     .alert-card {
@@ -85,8 +100,17 @@
 
   <aside id="sidebar">
     <div id="sidebar-header">
-      <span>BNM &amp; Marine Alerts</span>
+      <span>Alerts</span>
       <button id="btn-close-sidebar" class="btn">Close</button>
+    </div>
+    <div class="sidebar-tabs">
+      <button id="tab-bnm" class="tab-btn active">USCG BNMs (0)</button>
+      <button id="tab-nws" class="tab-btn">NWS Marine (0)</button>
+    </div>
+    <div id="bnm-filter-bar">
+      <select id="sector-select">
+        <option value="ALL">All USCG Sectors</option>
+      </select>
     </div>
     <div id="sidebar-body">Loading alerts...</div>
   </aside>
@@ -279,13 +303,82 @@
       } catch (_) {}
     }
 
-    // --- NWS Marine Alerts & BNM Sidebar + Map Layer ---
+    // --- Split NWS & BNM Sidebar + Sector Filter ---
+    let activeTab = "bnm";
+    let allBnmAlerts = [];
+    let allBnmGeoFeatures = [];
     let nwsCardsHtml = "";
-    let bnmCardsHtml = "";
+    let selectedSector = localStorage.getItem("selected_bnm_sector") || "ALL";
+
+    const tabBnm = document.getElementById("tab-bnm");
+    const tabNws = document.getElementById("tab-nws");
+    const bnmFilterBar = document.getElementById("bnm-filter-bar");
+    const sectorSelect = document.getElementById("sector-select");
+
     function renderSidebar() {
-      document.getElementById("sidebar-body").innerHTML =
-        (nwsCardsHtml || "") + (bnmCardsHtml || "<p>No BNM alerts loaded yet.</p>");
+      const body = document.getElementById("sidebar-body");
+      if (activeTab === "bnm") {
+        bnmFilterBar.style.display = "block";
+        const filtered = selectedSector === "ALL"
+          ? allBnmAlerts
+          : allBnmAlerts.filter(a => a.sector === selectedSector);
+        body.innerHTML = filtered.length
+          ? filtered.map(a => `
+              <div class="alert-card">
+                <h4>${escapeHtml(a.title)}</h4>
+                <div class="meta">${escapeHtml(a.sector)} · ${escapeHtml(a.pubDate)}</div>
+                <div>${escapeHtml(a.description)}</div>
+              </div>
+            `).join("")
+          : "<p>No BNM alerts for this sector.</p>";
+      } else {
+        bnmFilterBar.style.display = "none";
+        body.innerHTML = nwsCardsHtml || "<p>No active NWS marine alerts.</p>";
+      }
     }
+
+    function renderBnmMapLayer() {
+      const filteredFeatures = selectedSector === "ALL"
+        ? allBnmGeoFeatures
+        : allBnmGeoFeatures.filter(f => f.properties?.sector === selectedSector);
+
+      currentBnmGeoJSON = { type: "FeatureCollection", features: filteredFeatures };
+      bnmGeoLayer.clearLayers();
+      L.geoJSON(currentBnmGeoJSON, {
+        pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+          radius: 7, fillColor: "#ec4899", color: "#fff", weight: 2, fillOpacity: 0.9
+        }),
+        style: { color: "#ec4899", weight: 3, dashArray: "6 4", fillColor: "#ec4899", fillOpacity: 0.25 },
+        onEachFeature: (f, l) => {
+          const p = f.properties;
+          const rad = p.radius_m ? `<br/><strong>Radius:</strong> ${p.radius_m} m` : "";
+          l.bindPopup(
+            `<strong>BNM: ${escapeHtml(p.title)}</strong><br/>` +
+            `<small>${escapeHtml(p.sector)} · ${escapeHtml(p.pubDate)}</small>${rad}<br/><br/>` +
+            `${escapeHtml(p.description)}`
+          );
+        }
+      }).addTo(bnmGeoLayer);
+    }
+
+    tabBnm.onclick = () => {
+      activeTab = "bnm";
+      tabBnm.classList.add("active");
+      tabNws.classList.remove("active");
+      renderSidebar();
+    };
+    tabNws.onclick = () => {
+      activeTab = "nws";
+      tabNws.classList.add("active");
+      tabBnm.classList.remove("active");
+      renderSidebar();
+    };
+    sectorSelect.onchange = () => {
+      selectedSector = sectorSelect.value;
+      localStorage.setItem("selected_bnm_sector", selectedSector);
+      renderSidebar();
+      renderBnmMapLayer();
+    };
 
     async function loadNWSAlerts() {
       try {
@@ -303,14 +396,15 @@
           )
         }).addTo(nwsAlertsLayer);
 
-        nwsCardsHtml = marine.slice(0, 15).map(f => `
+        tabNws.textContent = `NWS Marine (${marine.length})`;
+        nwsCardsHtml = marine.slice(0, 30).map(f => `
           <div class="alert-card nws">
             <h4>NWS: ${escapeHtml(f.properties.event)}</h4>
             <div class="meta">${escapeHtml(f.properties.areaDesc || "")}</div>
             <div>${escapeHtml(f.properties.headline || "")}</div>
           </div>
         `).join("");
-        renderSidebar();
+        if (activeTab === "nws") renderSidebar();
       } catch (_) {}
     }
 
@@ -319,13 +413,14 @@
         const res = await fetch(`./data/bnm_alerts.json?t=${Date.now()}`);
         if (res.ok) {
           const data = await res.json();
-          bnmCardsHtml = (data.alerts || []).map(a => `
-            <div class="alert-card">
-              <h4>${escapeHtml(a.title)}</h4>
-              <div class="meta">${escapeHtml(a.sector)} · ${escapeHtml(a.pubDate)}</div>
-              <div>${escapeHtml(a.description)}</div>
-            </div>
-          `).join("");
+          allBnmAlerts = data.alerts || [];
+          tabBnm.textContent = `USCG BNMs (${allBnmAlerts.length})`;
+
+          const sectors = data.sectors || [...new Set(allBnmAlerts.map(a => a.sector))].sort();
+          sectorSelect.innerHTML = `<option value="ALL">All USCG Sectors (${allBnmAlerts.length})</option>` +
+            sectors.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join("");
+          sectorSelect.value = sectors.includes(selectedSector) ? selectedSector : "ALL";
+          selectedSector = sectorSelect.value;
           renderSidebar();
         }
       } catch (_) {}
@@ -334,23 +429,8 @@
         const resGeo = await fetch(`./data/bnm_geo.geojson?t=${Date.now()}`);
         if (resGeo.ok) {
           const geo = await resGeo.json();
-          currentBnmGeoJSON = geo;
-          bnmGeoLayer.clearLayers();
-          L.geoJSON(geo, {
-            pointToLayer: (f, latlng) => L.circleMarker(latlng, {
-              radius: 7, fillColor: "#ec4899", color: "#fff", weight: 2, fillOpacity: 0.9
-            }),
-            style: { color: "#ec4899", weight: 3, dashArray: "6 4", fillColor: "#ec4899", fillOpacity: 0.25 },
-            onEachFeature: (f, l) => {
-              const p = f.properties;
-              const rad = p.radius_m ? `<br/><strong>Radius:</strong> ${p.radius_m} m` : "";
-              l.bindPopup(
-                `<strong>BNM: ${escapeHtml(p.title)}</strong><br/>` +
-                `<small>${escapeHtml(p.sector)} · ${escapeHtml(p.pubDate)}</small>${rad}<br/><br/>` +
-                `${escapeHtml(p.description)}`
-              );
-            }
-          }).addTo(bnmGeoLayer);
+          allBnmGeoFeatures = geo.features || [];
+          renderBnmMapLayer();
         }
       } catch (_) {}
     }
