@@ -1,1 +1,1 @@
-# uscg-lnm-maphttps://kgfairbarn.github.io/uscg-lnm-map/
+https://kgfairbarn.github.io/uscg-lnm-map/
