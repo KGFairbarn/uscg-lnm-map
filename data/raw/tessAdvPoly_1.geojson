@@ -5,59 +5,6 @@
         "coordinates": [
           [
             [
-              -68.91666999999995,
-              44.116670000000056
-            ],
-            [
-              -68.91666999999995,
-              43.61666000000008
-            ],
-            [
-              -67.91666999999995,
-              43.61666000000008
-            ],
-            [
-              -67.91666999999995,
-              44.116670000000056
-            ],
-            [
-              -68.91666999999995,
-              44.116670000000056
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58834,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1795132800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-68.91667,44.11667],[-68.91667,43.61666],[-67.91667,43.61666],[-67.91667,44.11667],[-68.91667,44.11667]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795176215000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-11-20 To: 2026-12-04\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT SOUTH OF BAR HARBOR, MAINE TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 3, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE SOUTH OF BAR HARBOR SLOW ZONE AREA IS BOUNDED BY: 44 DEGREES 07 MINUTES NORTH, 43 DEGREES 37 MINUTES NORTH, 067 DEGREES 55 MINUTES WEST, 068 DEGREES 37 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n\n\n\n",
-        "END_DATE": 1796428799000,
-        "ESRI_OID": 58834,
-        "MODIFIED_DATE": 1795176219000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:islauhaubay:easpenbay",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58834,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
-        "TITLE": "Isle Au Haut Bay - East Penobscot Bay/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
-        "TYPE": "Marine Wildlife Migration",
-        "WATERWAY_NAME": "East Penobscot Bay",
-        "WTRW_UID": 100116381718
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -70.66669999999993,
               42.16670000000005
             ],

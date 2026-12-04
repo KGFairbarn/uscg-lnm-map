@@ -1014,59 +1014,6 @@
         "coordinates": [
           [
             [
-              -86.76560999999998,
-              30.40578000000005
-            ],
-            [
-              -86.78135999999995,
-              30.40453000000008
-            ],
-            [
-              -86.78421999999995,
-              30.399280000000033
-            ],
-            [
-              -86.76530999999994,
-              30.399940000000072
-            ],
-            [
-              -86.76560999999998,
-              30.40578000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59331,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1795996800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.76561,30.40578],[-86.78136,30.40453],[-86.78422,30.39928],[-86.76531,30.39994],[-86.76561,30.40578]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796062613000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Santa Rosa Sound - GIWW - USAF Unmanned Surface Vessel Tests --- From: 2026-12-01 To: 2026-12-03 --- The U.S. Air Force will conduct unmanned surface vessel testing operations in the Santa Rosa Sound, north of GIWW Mile 210.0, EHL.  Testing operations will be conducted from 8:00 a.m. to 4:00 p.m., daily.  On-scene vessels will include the USV K3 SCOUT and a 31 ft safety boat.  Mariners should maintain a 200 yd closest point of approach and transit the area with caution.  VHF-FM Channel: 16,  POC: (850) 881-5284 or (313) 384-8556",
-        "END_DATE": 1796428799000,
-        "ESRI_OID": 59331,
-        "MODIFIED_DATE": 1796064534000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:chobay:wesbaytosanrossou:sanrossouent:sanrossou",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59331,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Autonomous Vessel Operations",
-        "TITLE": "Santa Rosa Sound Entrance - Santa Rosa Sound/General/Autonomous Vessel Operations/RNA (AVO)",
-        "TYPE": "RNA (AVO)",
-        "WATERWAY_NAME": "Santa Rosa Sound",
-        "WTRW_UID": 100118425650
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -70.87460999999996,
               42.45881000000003
             ],

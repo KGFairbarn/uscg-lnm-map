@@ -4216,59 +4216,6 @@
         "coordinates": [
           [
             [
-              -93.68542999999994,
-              29.43852000000004
-            ],
-            [
-              -93.68580999999995,
-              29.37372000000005
-            ],
-            [
-              -93.64702999999997,
-              29.374430000000075
-            ],
-            [
-              -93.64754999999997,
-              29.438150000000064
-            ],
-            [
-              -93.68542999999994,
-              29.43852000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 47561,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1776988800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.68543,29.43852],[-93.68581,29.37372],[-93.64703,29.37443],[-93.64755,29.43815],[-93.68543,29.43852]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1782831311000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Drag Operation --- From: 2026-04-24 To: Until Further Notice --- The M/Vs JESSICA MARIE, PAPPY'S PRIDE, PAMLICO SOUND, ANNAMARIA ROSE and SIMPLE MAN are conducting trawling/drag operations and the Dredges ELLIS ISLAND, PADRE ISLAND, and AMELIA ISLAND are dredging near the Sabine Bank Channel entrance, south of Sabine Bank Channel Lighted Buoy SB (LLNR-1085).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
-        "END_DATE": 1801439999000,
-        "ESRI_OID": 47561,
-        "MODIFIED_DATE": 1796061514000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 47561,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sabine Bank Channel",
-        "WTRW_UID": 100116385188
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -80.66012999999998,
               40.22354000000007
             ],
@@ -7590,12 +7537,12 @@
               29.52988000000005
             ],
             [
-              -93.71812999999997,
-              29.522410000000036
+              -93.68894999999998,
+              29.497760000000028
             ],
             [
-              -93.71342999999996,
-              29.525840000000073
+              -93.68441999999999,
+              29.501340000000027
             ],
             [
               -93.72036999999995,
@@ -7613,15 +7560,15 @@
       "properties": {
         "ATU": 8,
         "BEGIN_DATE": 1788825600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.75223,29.55823],[-93.75634,29.55534],[-93.73083,29.53388],[-93.7266,29.52988],[-93.71813,29.52241],[-93.71343,29.52584],[-93.72037,29.53169],[-93.75223,29.55823]]]}",
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.75223,29.55823],[-93.75634,29.55534],[-93.73083,29.53388],[-93.7266,29.52988],[-93.68895,29.49776],[-93.68442,29.50134],[-93.72037,29.53169],[-93.75223,29.55823]]]}",
         "COORDINATES_TYPE": "Polygon",
         "CREATE_DATE": 1788877574000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/V MR. TOMMY and the Dredge DODGE ISLAND will be conducting dragging and dredging operations in the Sabine Bank Channel between Sabine Bank Channel Lighted Buoy 17 (LLNR-22370) and Sabine Bank Channel Lighted Buoy 22 (LLNR-22385).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
-        "END_DATE": 1801439999000,
+        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/Vs MR. TOMMY, SIMPLE MAN, PAPPYS PRIDE, and PAMLICO SOUND, and the Dredges DODGE ISLAND and PADRE ISLAND will be conducting dragging and dredging operations in the Sabine Bank Channel between Sabine Bank Channel Lighted Buoy 13 (LLNR-22360) and Sabine Bank Channel Lighted Buoy 22 (LLNR-22385).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "END_DATE": 1806883199000,
         "ESRI_OID": 53201,
-        "MODIFIED_DATE": 1796060324000,
+        "MODIFIED_DATE": 1796400112000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
         "MSI_GROUP": "General",
         "MSI_UID": 53201,
@@ -14712,7 +14659,7 @@
         "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-05 To: 2027-04-25 --- The Dredge MBI-08 will be conducting dredging operations in the Houston Ship Channel from Sims Bayou to the Upper Turning Basin.  Hopper barges will be loaded at the worksite and transported to an unloader barge located near Sims Bayou along the Houston Ship Channel.  Additional on-scene vessels will include hopper barges and the T/Vs GRAND ANN, JACKSON FOSTER, CHUCK BOONE, WALKER BOONE and TOWNES JEFFERY.  Vessels are urged to transit the area with caution and coordinate passing arrangements 1-hour in advance for ships and 30-minutes in advance for tows.  VHF-FM Channel: 76 and 78,  POC: (228) 213-0600",
         "END_DATE": 1808783999000,
         "ESRI_OID": 58562,
-        "MODIFIED_DATE": 1796238614000,
+        "MODIFIED_DATE": 1796410054000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 58562,
@@ -16975,123 +16922,6 @@
         "coordinates": [
           [
             [
-              -90.74183999999997,
-              30.01869000000005
-            ],
-            [
-              -90.74333999999999,
-              30.01869000000005
-            ],
-            [
-              -90.74458999999996,
-              30.018020000000035
-            ],
-            [
-              -90.75007999999997,
-              30.018140000000074
-            ],
-            [
-              -90.75097999999997,
-              30.018470000000036
-            ],
-            [
-              -90.75205999999997,
-              30.018400000000042
-            ],
-            [
-              -90.75308999999999,
-              30.01810000000006
-            ],
-            [
-              -90.75372999999996,
-              30.017760000000067
-            ],
-            [
-              -90.76398999999998,
-              30.018290000000036
-            ],
-            [
-              -90.76749999999998,
-              30.018140000000074
-            ],
-            [
-              -90.77681999999999,
-              30.016090000000077
-            ],
-            [
-              -90.77852999999999,
-              30.015610000000038
-            ],
-            [
-              -90.77483999999998,
-              30.008620000000064
-            ],
-            [
-              -90.76406999999995,
-              30.011340000000075
-            ],
-            [
-              -90.76337999999998,
-              30.01189000000005
-            ],
-            [
-              -90.75561999999996,
-              30.01312000000007
-            ],
-            [
-              -90.75144999999998,
-              30.01353000000006
-            ],
-            [
-              -90.74587999999994,
-              30.013450000000034
-            ],
-            [
-              -90.74127999999996,
-              30.012600000000077
-            ],
-            [
-              -90.74132999999995,
-              30.018170000000055
-            ],
-            [
-              -90.74183999999997,
-              30.01869000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59132,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1795737600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.74184,30.01869],[-90.74334,30.01869],[-90.74459,30.01802],[-90.75008,30.01814],[-90.75098,30.01847],[-90.75206,30.0184],[-90.75309,30.0181],[-90.75373,30.01776],[-90.76399,30.01829],[-90.7675,30.01814],[-90.77682,30.01609],[-90.77853,30.01561],[-90.77484,30.00862],[-90.76407,30.01134],[-90.76338,30.01189],[-90.75562,30.01312],[-90.75145,30.01353],[-90.74588,30.01345],[-90.74128,30.0126],[-90.74133,30.01817],[-90.74184,30.01869]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795809525000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mississippi River, LDB, Mile 152.0, AHOP - Revetment Operations --- From: 2026-11-27 To: 2026-12-03 --- The USACE will be conducting revetment operations at Mile 152.0, LDB, AHOP.  Operations will be conducted, from 6:00 a.m. to 7:00 p.m., daily.  One-way traffic will be implemented during the hours of operations, limiting vessels to a maximum 30 ft draft.  The on-scene vessels are the M/V WILLIAM JAMES, M/V HARRISON, M/V MARY WEPFER and M/V BENYAURD.  Mariners are required to transit this area at their slowest safe speed to minimize wake and proceed with caution from Mile 151.0 to 153.0, AHOP, for staged USACE vessels and a quarters barge.  VHF-FM Channels: 67 and 82",
-        "END_DATE": 1796428799000,
-        "ESRI_OID": 59132,
-        "MODIFIED_DATE": 1796158545000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59132,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "New Orleans Harbor - New Orleans To Baton Rouge/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "New Orleans To Baton Rouge",
-        "WTRW_UID": 100119138784
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -90.69238999999999,
               39.01094000000006
             ],
@@ -18498,6 +18328,296 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
         "WTRW_UID": 100116385490
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -93.79068999999998,
+              29.59033000000005
+            ],
+            [
+              -93.79479999999995,
+              29.587440000000072
+            ],
+            [
+              -93.76928999999996,
+              29.565990000000056
+            ],
+            [
+              -93.76505999999995,
+              29.561990000000037
+            ],
+            [
+              -93.76259999999996,
+              29.559450000000027
+            ],
+            [
+              -93.75789999999995,
+              29.563480000000027
+            ],
+            [
+              -93.77015999999998,
+              29.574100000000044
+            ],
+            [
+              -93.79068999999998,
+              29.59033000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59761,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1788825600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.79069,29.59033],[-93.7948,29.58744],[-93.76929,29.56599],[-93.76506,29.56199],[-93.7626,29.55945],[-93.7579,29.56348],[-93.77016,29.5741],[-93.79069,29.59033]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796395410000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/Vs JESSICA MARIE and ANNAMARIA ROSE and the Dredges AMELIA ISLAND and ELLIS ISLAND will be conducting dragging and dredging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 25 (LLNR-22390).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "END_DATE": 1806883199000,
+        "ESRI_OID": 59761,
+        "MODIFIED_DATE": 1796400052000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59761,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sabine Bank Channel",
+        "WTRW_UID": 100116385188
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.82151999999996,
+              29.815150000000074
+            ],
+            [
+              -89.83136999999994,
+              29.814980000000048
+            ],
+            [
+              -89.84708999999998,
+              29.809570000000065
+            ],
+            [
+              -89.83669999999995,
+              29.800940000000026
+            ],
+            [
+              -89.82997999999998,
+              29.789500000000032
+            ],
+            [
+              -89.82433999999995,
+              29.785340000000076
+            ],
+            [
+              -89.80582999999996,
+              29.787120000000073
+            ],
+            [
+              -89.79710999999998,
+              29.782250000000033
+            ],
+            [
+              -89.79247999999995,
+              29.778310000000033
+            ],
+            [
+              -89.79086999999998,
+              29.774500000000046
+            ],
+            [
+              -89.78745999999995,
+              29.77329000000003
+            ],
+            [
+              -89.79165999999998,
+              29.768650000000036
+            ],
+            [
+              -89.79341999999997,
+              29.76457000000005
+            ],
+            [
+              -89.79241999999994,
+              29.760880000000043
+            ],
+            [
+              -89.78827999999999,
+              29.75947000000008
+            ],
+            [
+              -89.78310999999997,
+              29.75637000000006
+            ],
+            [
+              -89.77976999999998,
+              29.755310000000065
+            ],
+            [
+              -89.76998999999995,
+              29.754260000000045
+            ],
+            [
+              -89.76469999999995,
+              29.754660000000058
+            ],
+            [
+              -89.76410999999996,
+              29.771150000000034
+            ],
+            [
+              -89.76886999999994,
+              29.77096000000006
+            ],
+            [
+              -89.76870999999994,
+              29.76547000000005
+            ],
+            [
+              -89.76762999999994,
+              29.761090000000024
+            ],
+            [
+              -89.76750999999996,
+              29.756610000000023
+            ],
+            [
+              -89.77162999999996,
+              29.756140000000073
+            ],
+            [
+              -89.77725999999996,
+              29.756790000000024
+            ],
+            [
+              -89.77977999999996,
+              29.757000000000062
+            ],
+            [
+              -89.78286999999995,
+              29.75846000000007
+            ],
+            [
+              -89.78832999999997,
+              29.76093000000003
+            ],
+            [
+              -89.79044999999996,
+              29.761930000000064
+            ],
+            [
+              -89.79116999999997,
+              29.764220000000023
+            ],
+            [
+              -89.79015999999996,
+              29.767120000000034
+            ],
+            [
+              -89.78802999999994,
+              29.769460000000038
+            ],
+            [
+              -89.78609999999998,
+              29.77138000000008
+            ],
+            [
+              -89.78320999999994,
+              29.773460000000057
+            ],
+            [
+              -89.78717999999998,
+              29.776280000000042
+            ],
+            [
+              -89.79234999999994,
+              29.780040000000042
+            ],
+            [
+              -89.78305999999998,
+              29.778580000000034
+            ],
+            [
+              -89.78051999999997,
+              29.781490000000076
+            ],
+            [
+              -89.77947999999998,
+              29.787930000000074
+            ],
+            [
+              -89.77963999999997,
+              29.793060000000025
+            ],
+            [
+              -89.78390999999993,
+              29.79758000000004
+            ],
+            [
+              -89.78829999999994,
+              29.79714000000007
+            ],
+            [
+              -89.79552999999999,
+              29.796830000000057
+            ],
+            [
+              -89.79576999999995,
+              29.800730000000044
+            ],
+            [
+              -89.80087999999995,
+              29.80523000000005
+            ],
+            [
+              -89.81403999999998,
+              29.81290000000007
+            ],
+            [
+              -89.82151999999996,
+              29.815150000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59775,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796342400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.82152,29.81515],[-89.83137,29.81498],[-89.84709,29.80957],[-89.8367,29.80094],[-89.82998,29.7895],[-89.82434,29.78534],[-89.80583,29.78712],[-89.79711,29.78225],[-89.79248,29.77831],[-89.79087,29.7745],[-89.78746,29.77329],[-89.79166,29.76865],[-89.79342,29.76457],[-89.79242,29.76088],[-89.78828,29.75947],[-89.78311,29.75637],[-89.77977,29.75531],[-89.76999,29.75426],[-89.7647,29.75466],[-89.76411,29.77115],[-89.76887,29.77096],[-89.76871,29.76547],[-89.76763,29.76109],[-89.76751,29.75661],[-89.77163,29.75614],[-89.77726,29.75679],[-89.77978,29.757],[-89.78287,29.75846],[-89.78833,29.76093],[-89.79045,29.76193],[-89.79117,29.76422],[-89.79016,29.76712],[-89.78803,29.76946],[-89.7861,29.77138],[-89.78321,29.77346],[-89.78718,29.77628],[-89.79235,29.78004],[-89.78306,29.77858],[-89.78052,29.78149],[-89.77948,29.78793],[-89.77964,29.79306],[-89.78391,29.79758],[-89.7883,29.79714],[-89.79553,29.79683],[-89.79577,29.80073],[-89.80088,29.80523],[-89.81404,29.8129],[-89.82152,29.81515]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796403902000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Lake Lery - Bayou Lery - Bayou Terreaux Boeufs - Dredge Operation --- From: 2026-12-04 To: 2027-07-31 --- Dredging and pump off operations will be conducted in Lake Lery and in the marshes east of Bayou Terreaux Boeufs.  Work will take place 24-hours a day, 7-days a week.  The dredges will work in a borrow area located east of the charted mudflats in Lake Lery.  A booster pump barge will be located at the mouth of Bayou Lery.  Floating and submerged pipeline will be located throughout Lake Lery, Bayou Lery, and along Bayou Terreaux Boeufs leading to the placement site located in the marsh east of Bayou Terreaux Boeufs in Delacroix, LA.  Dredge pipe will be marked every 250 ft with lighted buoys and \"Danger Submerged Pipeline-No Crossing\" signs will be posted in the area.  Designated areas for recreational boat crossings will be established in the project area and will be marked with red and green lighted buoys.  All other subline areas should be avoided.  On-scene vessels and equipment include a quarters barge, three booster pump barges, two dredges and three tender boats.  Vessels should proceed with caution, abide by posted signage and markers, and transit the area at their slowest safe speed to minimize wake.  VHF-FM Channels: 13, 16, and 19,  POC: (985) 960-2105",
+        "END_DATE": 1817164799000,
+        "ESRI_OID": 59775,
+        "MODIFIED_DATE": 1796404101000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59775,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector New Orleans, Territorial Sea - Sector New Orleans, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector New Orleans, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384639
       },
       "type": "Feature"
     }
