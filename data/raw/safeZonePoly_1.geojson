@@ -890,59 +890,6 @@
         "WTRW_UID": 100116385077
       },
       "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -120.86939999999998,
-              35.36528000000004
-            ],
-            [
-              -120.87689999999998,
-              35.36139000000003
-            ],
-            [
-              -120.86999999999995,
-              35.355830000000026
-            ],
-            [
-              -120.86409999999995,
-              35.36056000000008
-            ],
-            [
-              -120.86939999999998,
-              35.36528000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59122,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1795737600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-120.8694,35.36528],[-120.8769,35.36139],[-120.87,35.35583],[-120.8641,35.36056],[-120.8694,35.36528]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795795116000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The Captain of the Port is enforcing a Regulated Navigation Area for the closure of the Morro Bay Harbor Entrance due to hazardous breaking seas, rough sea conditions, or shoaling. The closure includes all navigable waters from the surface to the seafloor of the Morro Bay Harbor Entrance Channel, bounded by the following coordinates: \n\n35.35583, -120.87000; \n35.36139, -120.87694; \n35.36528, -120.86944; \n35.36056, -120.86417; \n\nand returning to the point of origin (NAD 83). No vessels may enter, transit through, or remain within the regulated area unless authorized by the U.S. Coast Guard or assisting agencies. Vessels seeking permission to transit through the regulated area should contact the Coast Guard on VHF-FM Channel 16.",
-        "END_DATE": 1796428799000,
-        "ESRI_OID": 59122,
-        "MODIFIED_DATE": 1795796571000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:morbaycha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59122,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Morro Bay Channel/General/LAA/RNA/Temporary Regulated Navigation Zone",
-        "TYPE": "Temporary Regulated Navigation Zone",
-        "WATERWAY_NAME": "Morro Bay Channel",
-        "WTRW_UID": 100116385411
-      },
-      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

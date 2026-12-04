@@ -1961,6 +1961,67 @@
         "WTRW_UID": 100116384645
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -85.52217999999993,
+              29.99106000000006
+            ],
+            [
+              -86.14611999999994,
+              29.608010000000036
+            ],
+            [
+              -86.16414999999995,
+              29.458650000000034
+            ],
+            [
+              -85.98132999999996,
+              29.439960000000042
+            ],
+            [
+              -85.35557999999997,
+              29.886040000000037
+            ],
+            [
+              -85.42102999999997,
+              29.947790000000055
+            ],
+            [
+              -85.52217999999993,
+              29.99106000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59734,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796256000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-85.52218,29.99106],[-86.14612,29.60801],[-86.16415,29.45865],[-85.98133,29.43996],[-85.35558,29.88604],[-85.42103,29.94779],[-85.52218,29.99106]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796332410000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - U.S. Navy Operation --- From: 2026-12-08 To: 2026-12-11 --- The U.S. Navy will conduct surface testing of various systems in the Gulf of America in an area bound by approximate positions:\n29-30-48.1N 086-09-57.8W,\n29-53-09.7N 085-21-20.1W,\n29-30-15.0N 086-00-01.0W,\n29-36-33.1N 086-09-12.9W and\n30-00-01.0N 085-32-05.1W.\nTesting will take place Wednesday through Friday, 24-hours a day.  On-scene naval support craft will include a 165 ft naval vessel and six naval support crafts ranging from 38-15 ft.  Mariners should avoid the area, maintain at least a 2 mile closest point of approach from all naval craft and take all direction from U.S. Naval support vessels.  VHF-FM Channel: 16, 81A and 82A",
+        "END_DATE": 1797119999000,
+        "ESRI_OID": 59734,
+        "MODIFIED_DATE": 1796335094000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59734,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ) - Sector Mobile, Territorial Sea/General/Naval Activity/Naval Testing (Surface/Underwater)",
+        "TYPE": "Naval Testing (Surface/Underwater)",
+        "WATERWAY_NAME": "Sector Mobile, Territorial Sea",
+        "WTRW_UID": 100116384645
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

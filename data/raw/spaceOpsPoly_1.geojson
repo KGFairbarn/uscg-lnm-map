@@ -5,6 +5,144 @@
         "coordinates": [
           [
             [
+              -75.38929999999993,
+              37.88650000000007
+            ],
+            [
+              -75.42439999999993,
+              37.88170000000008
+            ],
+            [
+              -75.48239999999998,
+              37.837000000000046
+            ],
+            [
+              -75.49419999999998,
+              37.769600000000025
+            ],
+            [
+              -75.28769999999997,
+              37.58230000000003
+            ],
+            [
+              -75.15949999999998,
+              37.62650000000008
+            ],
+            [
+              -75.08649999999994,
+              37.72860000000003
+            ],
+            [
+              -75.09179999999998,
+              37.83340000000004
+            ],
+            [
+              -75.38929999999993,
+              37.88650000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59028,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.3893,37.8865],[-75.4244,37.8817],[-75.4824,37.837],[-75.4942,37.7696],[-75.2877,37.5823],[-75.1595,37.6265],[-75.0865,37.7286],[-75.0918,37.8334],[-75.3893,37.8865]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795532237000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Space Operations/Security Zone/Government Supported (Security)\n\nFrom: 2026-12-08 To: 2026-12-11\n\nLocation:\n37-53-11.400N/075-23-21.480W\n37-50-00.240N/075-05-30.480W\n37-43-42.960N/075-05-11.400W\n37-37-35.400N/075-09-34.200W\n37-34-56.280N/075-17-15.720W\n37-46-10.560N/075-29-39.120W\n37-50-13.200N/075-28-56.640W\n37-52-54.120N/075-25-27.840W\n37-53-11.400N/075-23-21.480W\n\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch during on 8 DEC between 12:00 and 5:15 pm with backup launch dates of 09 or 10 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59028.\n\n\n\n",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 59028,
+        "MODIFIED_DATE": 1796300922000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59028,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Security Zone",
+        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/Space Operations/Security Zone/Government Supported (Security)",
+        "TYPE": "Government Supported (Security)",
+        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383173
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.62849999999997,
+              37.789100000000076
+            ],
+            [
+              -74.88119999999998,
+              37.682300000000055
+            ],
+            [
+              -75.02459999999996,
+              37.44730000000004
+            ],
+            [
+              -75.00609999999995,
+              37.24270000000007
+            ],
+            [
+              -74.81299999999999,
+              37.15650000000005
+            ],
+            [
+              -74.58299999999997,
+              37.259700000000066
+            ],
+            [
+              -74.41599999999994,
+              37.48440000000005
+            ],
+            [
+              -74.41269999999997,
+              37.70550000000003
+            ],
+            [
+              -74.62849999999997,
+              37.789100000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59029,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.6285,37.7891],[-74.8812,37.6823],[-75.0246,37.4473],[-75.0061,37.2427],[-74.813,37.1565],[-74.583,37.2597],[-74.416,37.4844],[-74.4127,37.7055],[-74.6285,37.7891]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795534162000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Space Operations/Security Zone/Government Supported (Security)\n\nFrom: 2026-12-08 To: 2026-12-11\n\nLocation:\n37-47-20.760N/074-37-42.600W\n37-42-19.800N/074-24-45.720W\n37-29-03.840N/074-24-57.600W\n37-15-34.920N/074-34-58.800W\n37-09-23.400N/074-48-46.800W\n37-14-33.720N/075-00-21.960W\n37-26-50.280N/075-01-28.560W\n37-40-56.280N/074-52-52.320W\n37-47-20.760N/074-37-42.600W\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch during on 8 DEC between 12:00 and 5:15 pm with backup launch dates of 09 or 10 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59029.\n",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 59029,
+        "MODIFIED_DATE": 1796300894000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59029,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Security Zone",
+        "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/Space Operations/Security Zone/Government Supported (Security)",
+        "TYPE": "Government Supported (Security)",
+        "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
+        "WTRW_UID": 100116383169
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -120.63332999999994,
               34.66667000000007
             ],

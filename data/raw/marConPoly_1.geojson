@@ -18431,6 +18431,75 @@
         "WTRW_UID": 100116385490
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.19848999999999,
+              33.76094000000006
+            ],
+            [
+              -118.20006999999998,
+              33.758650000000046
+            ],
+            [
+              -118.19800999999995,
+              33.75763000000006
+            ],
+            [
+              -118.19704999999999,
+              33.75551000000007
+            ],
+            [
+              -118.18743999999998,
+              33.75140000000005
+            ],
+            [
+              -118.18489999999997,
+              33.75546000000003
+            ],
+            [
+              -118.19072999999997,
+              33.75768000000005
+            ],
+            [
+              -118.19573999999994,
+              33.75985000000003
+            ],
+            [
+              -118.19848999999999,
+              33.76094000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59686,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796256000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.19849,33.76094],[-118.20007,33.75865],[-118.19801,33.75763],[-118.19705,33.75551],[-118.18744,33.7514],[-118.1849,33.75546],[-118.19073,33.75768],[-118.19574,33.75985],[-118.19849,33.76094]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796320645000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Curtin Maritime (CMC) will conduct 24-hour maintenance dredging operations in the Los Angeles River Estuary (LARE) Sand Trap and Area 1, beneath the Queensway Bridge, and in the Port of Long Beach (POLB) Entrance Channel. Operations are scheduled to begin on or about December 10, 2026, operating 24 hours a day, 7 days a week. Dredged material will be transported in split-hull scows to the LA-2 Surface Disposal Zone, centered at coordinates 33.618333, -118.290000 with a 1,000-foot radius. The dredging fleet will include dredges DB Ironbound, DB Ben Weston, and DB Salta Verde, supported by scows Arrow Point and Long Point, and tugs Emma C, Navy Bean, Seanna C, and Gretchen C. Mariners are requested to transit the dredging and disposal areas with caution, minimize wake, and maintain a safe clearance from all dredging equipment and anchor spreads. On-scene vessels will monitor VHF-FM channels 13 and 16. For passing arrangements or project inquiries, contact Project Manager Alexandro Rodriguez at 562-241-2350.",
+        "END_DATE": 1801526399000,
+        "ESRI_OID": 59686,
+        "MODIFIED_DATE": 1796334652000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59686,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
