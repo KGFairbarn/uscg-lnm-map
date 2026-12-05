@@ -3037,6 +3037,87 @@
         "WTRW_UID": 100116385853
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.01346999999998,
+              36.964500000000044
+            ],
+            [
+              -122.02308,
+              36.96263000000005
+            ],
+            [
+              -122.01799999999997,
+              36.959340000000054
+            ],
+            [
+              -122.01744999999994,
+              36.95791000000003
+            ],
+            [
+              -122.00027999999998,
+              36.955940000000055
+            ],
+            [
+              -122.00014999999996,
+              36.961640000000045
+            ],
+            [
+              -122.00261999999998,
+              36.96285000000006
+            ],
+            [
+              -122.00797999999998,
+              36.96362000000005
+            ],
+            [
+              -122.01071999999999,
+              36.96318000000008
+            ],
+            [
+              -122.01193999999998,
+              36.96311000000003
+            ],
+            [
+              -122.01203999999996,
+              36.96443000000005
+            ],
+            [
+              -122.01346999999998,
+              36.964500000000044
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59694,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796256000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.01347,36.9645],[-122.02308,36.96263],[-122.018,36.95934],[-122.01745,36.95791],[-122.00028,36.95594],[-122.00015,36.96164],[-122.00262,36.96285],[-122.00798,36.96362],[-122.01072,36.96318],[-122.01194,36.96311],[-122.01204,36.96443],[-122.01347,36.9645]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796321023000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Santa Cruz Harbor Federal Navigation Channel has shoaling, including areas of reduced depth extending across the harbor entrance. Breaking waves may occur across the entrance at all stages of the tide. Mariners are strongly advised to exercise extreme caution when transiting the entrance and to review the most current channel sounding before transit. Current sounding information is available through the Santa Cruz Port District website at www.santacruzharbor.org.",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 59694,
+        "MODIFIED_DATE": 1796421289000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59694,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector San Francisco, Territorial Sea - Sector San Francisco, Submerged Land Act (SLA)/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector San Francisco, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385458
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
