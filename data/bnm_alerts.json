@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T08:29:16.048984+00:00",
+  "updated_utc": "2026-12-06T17:25:06.292523+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3902,6 +3902,24 @@
     {
       "sector": "Sector Eastern Great Lakes",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC EGL BNM 0267-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355496",
+      "pubDate": "Sun, 06 Dec 2026 10:55:06 -0600",
+      "description": "1. CANCEL SEC EGL BNM 0267-26 DTG 061622Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Eastern Great Lakes",
+      "category": "USCG BNM",
+      "title": "SAFETY/OH - LAKE ERIE - CUYAHOGA RIVER /BRIDGE/SEC EGL BNM 0267-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435544e",
+      "pubDate": "Sun, 06 Dec 2026 10:54:20 -0600",
+      "description": "1. THE CENTER STREET BRIDGE (CUYAHOGA RIVER - MILE MARKER 1.39) IS EXPERIENCING EQUIPMENT FAILURE WITH AN UNKNOWN ESTIMATED TIME OF REPAIR. ELECTRICIANS ARE ENROUTE. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Eastern Great Lakes",
+      "category": "USCG BNM",
       "title": "SAFETY/NY - ST LAWRENCE SEAWAY - CORNWALL ISLAND/ATON/SEC EGL BNM 0266-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43540b5",
       "pubDate": "Sat, 05 Dec 2026 09:46:54 -0600",
@@ -4105,24 +4123,6 @@
       "pubDate": "Mon, 26 Oct 2026 14:20:22 -0500",
       "description": "1. THE WILLOW AVENUE BRIDGE (RIVER MARKER 1.02) IS INOPERABLE, STUCK IN THE DOWN POSITION DUE ELECTRICAL ISSUES IN POSN: 41-26.852N 081-42.634W. THERE IS NO ESTIMATED TIME OF REPAIRS. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
       "has_geometry": true
-    },
-    {
-      "sector": "Sector Eastern Great Lakes",
-      "category": "USCG BNM",
-      "title": "SAFETY/LAKE ERIE - OHIO - CUYAHOGA RIVER/BRIDGE/SEC EGL BNM 0254-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43075f8",
-      "pubDate": "Mon, 26 Oct 2026 07:13:47 -0500",
-      "description": "1. THE WILLOW AVENUE BRIDGE (RIVER MARKER 1.02) WILL BE DELAYED RAISING AND LOWERING DUE TO ELECTRICAL ISSUES IN POSN 41-29.852N 081-42.634W. THERE IS NO ESTIMATED TIME OF REPAIR. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector Eastern Great Lakes",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC EGL BNM 0253-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42fe668",
-      "pubDate": "Wed, 21 Oct 2026 02:37:10 -0500",
-      "description": "1. CANCEL SEC EGL BNM 0253-26 DTG 202253Z OCT 26 BT",
-      "has_geometry": false
     },
     {
       "sector": "Sector Honolulu",
@@ -4802,6 +4802,15 @@
     {
       "sector": "Sector Jacksonville",
       "category": "USCG BNM",
+      "title": "SAFETY/LORIDA - ATLANTIC OCEAN - ST MARY'S INLET/ATON/SEC JAX BNM 0226-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355379",
+      "pubDate": "Sun, 06 Dec 2026 10:09:34 -0600",
+      "description": "1. ST MARY'S SOUTH JETTY BUOY B (LLNR 6615) IS REPORTED OFF STATION. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//201513Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Jacksonville",
+      "category": "USCG BNM",
       "title": "SAFETY/HALIFAX RIVER/ATON/SEC JAX BNM 0225-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43542ee",
       "pubDate": "Sat, 05 Dec 2026 10:53:52 -0600",
@@ -5013,15 +5022,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4326141",
       "pubDate": "Tue, 10 Nov 2026 14:41:26 -0600",
       "description": "1. CANCEL SEC JAX BNM 0196-26 DTG 061719Z NOV 26 A. AID NAME: MATANZAS RIVER DAYBEACON 100 B. LLNR: 39640 C. SUPERCEDED BY: NONE D. COMMENTS: UNIT FOUND AID MISSING BOTH DAYBOARDS. INSTALLED NEW 4TR'S. LWP BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Jacksonville",
-      "category": "USCG BNM",
-      "title": "SAFETY/AMELIA RIVER /ATON/SEC JAX BNM 0203-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4326034",
-      "pubDate": "Tue, 10 Nov 2026 14:27:37 -0600",
-      "description": "1. AMELIA RIVER LIGHTED BUOY 8 (LLNR 7080) IS REPORTED OFF STATION. 2. ALL MARINERS BE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//241742Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -5477,6 +5477,15 @@
     {
       "sector": "Sector Lake Michigan",
       "category": "USCG BNM",
+      "title": "SAFETY/MI - LAKE MICHIGAN - BLACK RIVER, SOUTH HAVEN/MARINE EVENT/SEC SLM BNM 0378-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355497",
+      "pubDate": "Sun, 06 Dec 2026 10:55:55 -0600",
+      "description": "1. ALL MARINERS BE ADVISED THAT A LAND BASED FIREWORKS DISPLAY IS SCHEDULED TO TAKE PLACE NEAR THE SOUTH HAVEN MARINA SOUTH DOCKS ON THE BLACK RIVER IN SOUTH HAVEN, MI. THE DISPLAY WILL BEGIN AT APPROXIMATELY MIDNIGHT ON JANUARY 1, 2027, AND WILL LAST FOR 5 MINUTES. THE FALLOUT ZONE FOR THE FIREWORKS WILL EXTEND APPROXIMATELY 210 FEET AROUND THE FIREWORKS LAUNCH SITE. MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION AND MAINTAIN A SAFE DISTANCE FROM THE FIREWORKS LAUNCH SITE. 2. START BROADCAST AT 0500Z EVERY 30 MIN UNTIL 0600Z CANCEL AT//010530Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Lake Michigan",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SLM BNM 0377-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435368f",
       "pubDate": "Fri, 04 Dec 2026 18:23:20 -0600",
@@ -5688,15 +5697,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/431f740",
       "pubDate": "Fri, 06 Nov 2026 14:24:49 -0600",
       "description": "1. ON NOVEMBER 6, 2026 THROUGH NOVEMBER 7, 2026 FROM 6:00 A.M. TO 5:00 P.M. DAILY, ZENITH ENERGY JOLIET TERMINAL IS CONDUCTING A BARGE OFFLOADING OPERATION ON THE DES PLAINES RIVER AT MILE MARKER 284. A TUG AND BARGE THAT IS 315 FEET IN COMBINED LENGTH WILL BE SITTING PERPENDICULAR TO THE RIVER WALL WITHIN THE 400-FOOT WIDE CHANNEL LEAVING A 85 FOOT WIDE AREA NAVIGABLE FOR TRANSIT. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION, REACH OUT TO THE ON SCENE VESSEL AT LEAST 45 MINUTES PRIOR TO TRANSIT THROUGH AREA. FOR FURTHER INFORMATION CONTACT ON SCENE VESSEL AT (630)800-8358 OR VHF ",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Lake Michigan",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SLM BNM 0360-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/431da2f",
-      "pubDate": "Thu, 05 Nov 2026 18:21:47 -0600",
-      "description": "1. CANCEL SEC SLM BNM 0360-26 DTG 052104Z NOV 26 BT",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,24 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "UPDATE/GREEN RIVER/SAFETY ZONE/SEC OHV BNM 0614-26 UPDATE-1",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355140",
+      "pubDate": "Sun, 06 Dec 2026 07:41:23 -0600",
+      "description": "CAPTAIN OF THE PORT OHIO VALLEY ADVISES ALL MARINERS OF A SAFETY ZONE AT GREEN RIVER MILE MARKER 49.0 ON DECEMBER 7 THRU DECEMBER 10, 2026, FROM 7 A.M TO 5 P.M EACH DAY. AERIAL POWER LINES AND CABLES WILL BE REPLACED AND THE RIVER WILL BE OPEN TO NAVIGATIONAL TRAFFIC EXCEPT FOR BRIEF DELAYS WHICH MAY BE NECESSARY WHERE TRAFFIC NEEDS TO STOP. ALL TRAFFIC SHALL MAKE CONTACT WITH SAFETY BOATS ON SCENE ON MARINE RADIO FOR PASSING INSTRUCTIONS. ALTERNATE MEANS FOR COMMUNICATION WILL BE BY PHONE 270-836-3389 AND 270-526-7089 CANCEL AT//110300Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
+      "title": "SAFETY/GREEN RIVER/SAFETY ZONE/SEC OHV BNM 0614-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354ed1",
+      "pubDate": "Sun, 06 Dec 2026 05:02:46 -0600",
+      "description": "CAPTAIN OF THE POWER OHIO VALLEY ADVISES ALL MARINERS OF A SAFETY ZONE AT GREEN RIVER MILE MARKER 49.0 ON DECEMBER 7 THRU DECEMBER 10, 2026, FROM 7 A.M TO 5 P.M EACH DAY. AERIAL POWER LINES AND CABLES WILL BE REPLACED AND THE RIVER WILL BE OPEN TO NAVIGATIONAL TRAFFIC EXCEPT FOR BRIEF DELAYS WHICH MAY BE NECESSARY WHERE TRAFFIC NEEDS TO STOP. ALL TRAFFIC SHALL MAKE CONTACT WITH SAFETY BOATS ON SCENE ON MARINE RADIO FOR PASSING INSTRUCTIONS. ALTERNATE MEANS FOR COMMUNICATION WILL BE BY PHONE 270-836-3389 AND 270-526-7089 CANCEL AT//102200Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "SAFETY/TENNESSEE RIVER/ATON/SEC OHV BNM 0613-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354b59",
       "pubDate": "Sat, 05 Dec 2026 21:43:03 -0600",
@@ -8157,21 +8175,12 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector Ohio Valley",
+      "sector": "Sector Puget Sound",
       "category": "USCG BNM",
-      "title": "SAFETY/MM 1 ALLEGHENY RIVER /MARINE EVENT/SEC OHV BNM 0597-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4338faa",
-      "pubDate": "Fri, 20 Nov 2026 11:59:56 -0600",
-      "description": "THE CAPTAIN OF THE PORT PITTSBURGH HAS ESTABLISHED A FULL RIVER SAFETY ZONE WITHIN 100 YARDS OF THE FIREWORKS BARGE AT MILE MARKER 1 ON THE ALLEGHENY RIVER FROM 6:00 P.M. UNTIL APPROXIMATELY 11:00 P.M ON NOVEMBER 21, 2026. ENTRY OF VESSELS OR PERSONS INTO THIS ZONE IS PROHIBITED UNLESS AUTHORIZED BY THE COAST GUARD CAPTAIN OF THE PORT PITTSBURGH. THE COAST GUARD CAN BE REACHED ON VHF-FM CHANNEL 16. CANCEL AT//230459Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/MM 470 OHIO RIVER/MARINE EVENT/SEC OHV BNM 0596-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4338376",
-      "pubDate": "Fri, 20 Nov 2026 07:37:26 -0600",
-      "description": "THE CAPTAIN OF THE PORT OHIO VALLEY ADVISERS ALL MARINERS THAT THE NEWPORT ON THE LEEVEE TREE LIGHTING FIREWORKS DISPLAY WILL TAKE PLACE ALONG THE LEFT BANK OF THE OHIO RIVER AT MM 470 FROM 6:30P.M. TO 7:30 P.M. LOCAL TIME ON NOVEMBER 21,2026. MARINERS ARE URGED TO USE CAUTION AND MAINTAIN A PROPER LOOKOUT. FOR MORE INFORMATION ON THIS EVENT PLEASE CONTACT THE EVENT MANAGER AT 513-683-0620. CANCEL AT//220503Z NOV 26// BT",
+      "title": "SAFETY/WASHINGTON - LAKE WASHINGTON/ATON/SEC SPS BNM 0116-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435544b",
+      "pubDate": "Sun, 06 Dec 2026 10:53:47 -0600",
+      "description": "NORTH LESCHI BREAKWATER LIGHTS (5) (LLNR: 18387) & SOUTH LESCHI BREAKWATER LIGHTS (5) (LLNR: 18385) WERE REPORTED EXTINGUISHED. CANCEL AT//131628Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -8388,15 +8397,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4329731",
       "pubDate": "Thu, 12 Nov 2026 13:08:50 -0600",
       "description": "THE BLAIR WATERWAY LIGHT # 4 HAS BEEN REPORTED AS EXTINGUISHED. CANCEL AT//191833Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Puget Sound",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SPS BNM 0095-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43291da",
-      "pubDate": "Thu, 12 Nov 2026 11:06:45 -0600",
-      "description": "1. CANCEL SEC SPS BNM 0095-26 DTG 091932Z NOV 26 2. AID NAME (LLNR 16559) IS WATCHING PROPERLY. BT",
       "has_geometry": false
     },
     {
