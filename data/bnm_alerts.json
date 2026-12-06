@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05T18:52:01.269251+00:00",
+  "updated_utc": "2026-12-06T00:45:13.009807+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -1904,6 +1904,15 @@
     {
       "sector": "Northeast Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "SAFETY/CAPE COD BAY /RIGHT WHALE SLOW ZONE/CGD-NE BNM 0022-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354659",
+      "pubDate": "Sat, 05 Dec 2026 15:44:37 -0600",
+      "description": "QUOTE: NOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT IN CAPE COD BAY, MASSACHUSETTS TO PROTECT RIGHT WHALES. THE RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 19, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. THE CAPE COD BAY SLOW ZONE AREA IS BOUNDED BY: 42 DEGREES 07 MINUTES NORTH, 41 DEGREES 34 MINUTES NORTH, 069 DEGREES 53 MINUTES WEST, 070 DEGREES 37 MINUTES WEST. INFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:HTTPS",
+      "has_geometry": true
+    },
+    {
+      "sector": "Northeast Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "SAFETY/EAST OF NANTUCKET, MA/RIGHT WHALE SLOW ZONE/CGD-NE BNM 0021-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4353053",
       "pubDate": "Fri, 04 Dec 2026 14:55:53 -0600",
@@ -2115,15 +2124,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4012530",
       "pubDate": "Mon, 22 Dec 2025 15:48:11 -0600",
       "description": "QUOTE: NOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT IN CAPE COD BAY, MASSACHUSETTS TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH JANUARY 5, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.THE CAPE COD BAY SLOW ZONE AREA IS BOUNDED BY: 42 DEGREES 15 MINUTES NORTH, 41 DEGREES 35 MINUTES NORTH, 069 DEGREES 53 MINUTES WEST, 070 DEGREES 47 MINUTES WEST. INFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT: HTTPS:",
-      "has_geometry": true
-    },
-    {
-      "sector": "Northeast Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "SAFETY/CAPE COD BAY/RIGHT WHALE SLOW ZONE/CGD-NE BNM 0029-25",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/3ffdbd8",
-      "pubDate": "Sun, 14 Dec 2025 13:54:35 -0600",
-      "description": "QUOTE: NOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT IN CAPE COD BAY, MASSACHUSETTS TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 27, 2025. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. THE CAPE COD BAY SLOW ZONE AREA IS BOUNDED BY: 42 DEGREES 15 MINUTES NORTH, 41 DEGREES 35 MINUTES NORTH, 069 DEGREES 53 MINUTES WEST, 070 DEGREES 47 MINUTES WEST. INFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT: HTT",
       "has_geometry": true
     },
     {
@@ -6152,6 +6152,33 @@
     {
       "sector": "Sector Maryland-National Capital Region",
       "category": "USCG BNM",
+      "title": "SAFETY/WICOMICO RIVER - MANOKIN, WICOMICO AND NANTICOKE RIVERS (CHART US4MD1BF)/ATON/SEC MNCR BNM 0415-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354719",
+      "pubDate": "Sat, 05 Dec 2026 16:43:41 -0600",
+      "description": "WEBSTER COVE CHANNEL BUOY 1 (LLNR 23795) REPORTED AS MISSING. CANCEL AT//122000Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Maryland-National Capital Region",
+      "category": "USCG BNM",
+      "title": "SAFETY/CHESAPEAKE BAY - BACK RIVER, HAWK COVE, AND MIDDLE RIVER (CHART US5BALCD)/ATON/SEC MNCR BNM 0414-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43546b5",
+      "pubDate": "Sat, 05 Dec 2026 15:47:37 -0600",
+      "description": "GUNPOWDER RIVER LIGHTED BUOY 2G (LLNR 27175) OFF STATION IN APPROXIMATE GPS POSN 39-17-17.158N, 076-20-13.998W. CANCEL AT//122000Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Maryland-National Capital Region",
+      "category": "USCG BNM",
+      "title": "SAFETY/CHESAPEAKE BAY - SEVENFOOT KNOLL (CHART US5BALBD)/ATON/SEC MNCR BNM 0413-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43546b4",
+      "pubDate": "Sat, 05 Dec 2026 15:47:10 -0600",
+      "description": "POOLES ISLAND FLATS LIGHTED BUOY 01 (LLNR 8645) EXTINGUISHED. CANCEL AT//122000Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Maryland-National Capital Region",
+      "category": "USCG BNM",
       "title": "SAFETY/CHESAPEAKE BAY - HEAD OF CHESAPEAKE BAY - HARVE DE GRACE YACHT BASIN (CHART US4MD1CD)/ATON/SEC MNCR BNM 0412-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350f08",
       "pubDate": "Thu, 03 Dec 2026 16:49:13 -0600",
@@ -6345,33 +6372,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4339f44",
       "pubDate": "Fri, 20 Nov 2026 19:02:42 -0600",
       "description": "1. CANCEL SEC MNCR BNM 0384-26 DTG 172354Z NOV 26 2. CHOPTANK RIVER LIGHTED BUOY 10 (LLNR 24830) LWP. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Maryland-National Capital Region",
-      "category": "USCG BNM",
-      "title": "SAFETY/OCEAN CITY INLET (CHART US5MD50M)/ATON/SEC MNCR BNM 0391-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4339ee1",
-      "pubDate": "Fri, 20 Nov 2026 19:01:31 -0600",
-      "description": "1. OCEAN CITY INLET LB 13 (LLNR 4758) RPTD EXT. CANCEL AT//272000Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Maryland-National Capital Region",
-      "category": "USCG BNM",
-      "title": "SAFETY/CHESAPEAKE BAY - TAVERN CREEK AND SWAN CREEK (CHART US5BALBF)/ATON/SEC MNCR BNM 0390-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433659b",
-      "pubDate": "Thu, 19 Nov 2026 10:02:27 -0600",
-      "description": "1. UPPER CHESAPEAKE CHANNEL LIGHTED BUOY 26 (LLNR 8550) IMPROPER CHARACTERISTICS. CANCEL AT//262000Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Maryland-National Capital Region",
-      "category": "USCG BNM",
-      "title": "SAFETY/CHESAPEAKE BAY - TAVERN CREEK AND SWAN CREEK (CHART US5BALBF)/ATON/SEC MNCR BNM 0389-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433654b",
-      "pubDate": "Thu, 19 Nov 2026 09:59:58 -0600",
-      "description": "1. UPPER CHESAPEAKE CHANNEL LIGHTED BUOY 19 (LLNR 8485) IMPROPER CHARACTERISTICS. CANCEL AT//262000Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -6602,6 +6602,15 @@
     {
       "sector": "Sector Mobile",
       "category": "USCG BNM",
+      "title": "UPDATE/SANTA ROSA SOUND TO DAUPHIN ISLAND /ATON/SEC MOB BNM 0509-26 UPDATE-1",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43546b1",
+      "pubDate": "Sat, 05 Dec 2026 15:45:24 -0600",
+      "description": "1. PENSACOLA-MOBILE LIGHT 7 (LLNR: 33185) A. AID WAS DESTROYED WITH WRECKAGE ON SCENE. UNIT REMOVED WRECKAGE AND SET 5CFR ON STATION WITH 30FT OF 1/2\" INCH CHAIN AND 70LB DORMOR. WITH CARMANAH M850 SET TO THE ADVERTISED CHARACTERISTICS. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//190600Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Mobile",
+      "category": "USCG BNM",
       "title": "SAFETY/GULF SHORES, AL - ICW/ATON/SEC MOB BNM 0510-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43542e9",
       "pubDate": "Sat, 05 Dec 2026 10:52:05 -0600",
@@ -6816,12 +6825,12 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector Mobile",
+      "sector": "Sector New Orleans",
       "category": "USCG BNM",
-      "title": "SAFETY/MS - DOG KEYS PASS TO WAVELAND/ATON/SEC MOB BNM 0493-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e4cb",
-      "pubDate": "Mon, 23 Nov 2026 21:00:40 -0600",
-      "description": "1. BILOXI CHANNEL DAYBEACON 22 (LLNR 9050) AID DESTROYED WITHOUT WRECKAGE. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//070600Z DEC 26// BT",
+      "title": "SAFETY/LA-LMR-CRESCENT CITY CONNECTION BRIDGE PIER/DIVING OPS/SEC NOLA BNM 0681-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354658",
+      "pubDate": "Sat, 05 Dec 2026 15:43:58 -0600",
+      "description": "THE CG RCVD A REPORT THAT BEGINNING ON DECEMBER 07, 2026, AND CONTINUING UNTIL DECEMBER 09, 2026, FROM 6:45 A.M. UNTIL 5:00 P.M., NOAA AND WOODS HOLE GROUP WILL BE CONDUCTING WORK AND DIVE OPERATIONS ON THE NORTHWEST CRESCENT CITY CONNECTION BRIDGE PIER FENDER. THIS OPERATION WILL NOT CLOSE OR RESTRICT ANY CCC BRIDGE SPAN, HOWEVER, THE ALTERNATE SPAN DOES REMAIN CLOSED TO ALL TRAFFIC AT THIS TIME DUE TO THE EXISTING SAFETY ZONE TO SUPPORT P/V AMERICAN HERITAGE SALVAGE OPERATIONS. MARINERS ARE URGED TO PROCEED WITH CAUTION AND USE THEIR SLOWEST SAFE SPEED WHILE PASSING DURING THE HOURS OF OPERA",
       "has_geometry": false
     },
     {
@@ -7038,15 +7047,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e99f",
       "pubDate": "Tue, 24 Nov 2026 05:20:57 -0600",
       "description": "1. CANCEL SEC NOLA BNM 0657-26 DTG 210807Z NOV 26 BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New Orleans",
-      "category": "USCG BNM",
-      "title": "SAFETY/LA - ICW MM159 WHL/ATON/SEC NOLA BNM 0662-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d9dc",
-      "pubDate": "Mon, 23 Nov 2026 14:05:51 -0600",
-      "description": "THE CG RECIEVED A REPORT THAT THE VERMILLION RIVER LIGHT 2 (LLNR 35278) IS LEANING AND PARTIALLY SUBMERGED IN ASSIGNED POSITION. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//071946Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "SAFETY/CUMBERLAND/MARINE EVENT/SEC OHV BNM 0612-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43546b3",
+      "pubDate": "Sat, 05 Dec 2026 15:46:39 -0600",
+      "description": "\"THE CAPTAIN OF THE PORT SECTOR OHIO VALLEY ADVISES ALL MARINERS THAT THE DECK THE HULLS WILL TAKE PLACE ON THE CUMBERLAND RIVER NEAR MILE MARKER 222 IN THE KING CREEK INLET, FROM 4:30 P.M. TO 9 P.M. LOCAL TIME ON DECEMBER 5, 2026. MARINERS ARE URGED TO USE CAUTION AND MAINTAIN A PROPER LOOKOUT. FOR MORE INFORMATION ON THIS EVENT PLEASE CONTACT THE EVENT MANAGER AT (615) 403-8024. CANCEL AT//062035Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "SAFETY/MM 264.5-265.5/SAFETY ZONE/SEC OHV BNM 0611-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435250e",
       "pubDate": "Fri, 04 Dec 2026 10:44:12 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4331daa",
       "pubDate": "Tue, 17 Nov 2026 11:20:49 -0600",
       "description": "ON THE WILLIAM H. HARSHA BRIDGE MM 411.3 OHR THE U/B RED LIGHTS ON THE LDB ARE REPORTED EXTINGUISHED. MARINERS ARE ADVISED TO TRANSIT WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/MONONGAHELA RIVER MM 15-16/SAFETY ZONE/SEC OHV BNM 0594-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432ed13",
-      "pubDate": "Mon, 16 Nov 2026 07:24:25 -0600",
-      "description": "THE CAPTAIN OF THE PORT PITTSBURGH HAS ESTABLISHED A SAFETY ZONE FOR OVERHEAD POWER LINE INSTALLATION OPERATIONS. A FULL RIVER SAFETY ZONE WILL BE IN EFFECT ON THE MONONGAHELA RIVER FROM MILE MARKER 15 TO MILE MARKER 16 FROM 8 A.M. TO 5 P.M., 16 NOVEMBER THROUGH 19 NOVEMBER 2026. VESSELS WILL NOT BE ALLOWED TO TRANSIT THE AREA WITHOUT THE PERMISSION OF THE U.S. COAST GUARD. MARINE SAFETY UNIT PITTSBURGH CAN BE REACHED AT (412) 670-4288. THE COAST GUARD CAN BE REACHED ON VHF-FM CHANNEL 16. CANCEL AT//201307Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -9077,6 +9077,15 @@
     {
       "sector": "Sector Southeast Alaska",
       "category": "USCG BNM",
+      "title": "SAFETY/ALASKA - SOUTHEAST - ALL OF SOUTHEAST ALASKA/COMMUNICATIONS OUTAGE/SEC SEAK BNM 0205-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435465c",
+      "pubDate": "Sat, 05 Dec 2026 15:46:03 -0600",
+      "description": "SECTOR SOUTHEAST ALASKA BNM 205-26 ALASKA - SOUTHEAST - ALL OF SOUTHEAST ALASKA THE COAST GUARD IS EXPERIENCING INTERMITTENT COMMUNICATION OUTAGES ON CH16 IN THE FOLLOWING AREAS: ALL OF SOUTHEAST ALASKA. ALL MARINERS ARE REQUESTED TO RELAY ANY UNANSWERED DISTRESS CALLS TO THE NEAREST COAST GUARD UNIT OR CONTACT COAST GUARD SECTOR SEAK AT 1-866-759-6061 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Southeast Alaska",
+      "category": "USCG BNM",
       "title": "SAFETY/GASTINEAU CHANNEL/ATON/SEC SEAK BNM 0204-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4332ff5",
       "pubDate": "Tue, 17 Nov 2026 20:25:25 -0600",
@@ -9289,15 +9298,6 @@
       "pubDate": "Thu, 01 Oct 2026 00:38:42 -0500",
       "description": "THE BUSHY ISLAND LIGHT (LLNR 22510) HAS BEEN REPORTED AS HAVING IMPROPER CHARACTERISTICS IN GPS POSITION: 56-16-34.844N 132-57-34.698W. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//140400Z OCT 26// BT",
       "has_geometry": true
-    },
-    {
-      "sector": "Sector Southeast Alaska",
-      "category": "USCG BNM",
-      "title": "SAFETY/ALASKA - SOUTHEAST - GASTINEAU CHANNEL - MENDENHALL BAR/ATON/SEC SEAK BNM 0181-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42c6f71",
-      "pubDate": "Fri, 25 Sep 2026 00:31:08 -0500",
-      "description": "1. THE FOLLOWING AIDS TO NAVIGATION HAVE BEEN DECOMMISSIONED FOR THE SEASON ON 24SEP26: A. MENDENHALL BAR BUOY 7A (LLNR 23733) B. MENDENHALL BAR BUOY 8 (LLNR 23735) C. MENDENHALL BAR BUOY 8A (23735.15) D. MENDENHALL BAR BUOY 8B (LLNR 23735.25) E. MENDENHALL BAR BUOY 9 (LLNR 23735.1) F. MENDENHALL BAR BUOY 9A (LLNR 23735.2) G. MENDENHALL BAR BUOY 9B (LLNR 23735.3) H. MENDENHALL BAR BUOY 10 (LLNR 23735.35) I. MENDENHALL BAR BUOY 10A (LLNR 23735.45) J. MENDENHALL BAR BUOY 10B (LLNR 23735.55) K. MENDENHALL BAR BUOY 10C (LLNR 23735.62) ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANC",
-      "has_geometry": false
     },
     {
       "sector": "Sector Southeastern New England",

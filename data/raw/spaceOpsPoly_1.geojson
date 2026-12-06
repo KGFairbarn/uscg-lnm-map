@@ -289,6 +289,238 @@
         "coordinates": [
           [
             [
+              -75.42999999999995,
+              37.87000000000006
+            ],
+            [
+              -75.47999999999996,
+              37.86000000000007
+            ],
+            [
+              -75.50999999999993,
+              37.85000000000008
+            ],
+            [
+              -75.50999999999993,
+              37.82000000000005
+            ],
+            [
+              -75.46999999999997,
+              37.79000000000008
+            ],
+            [
+              -75.24999999999994,
+              37.67000000000007
+            ],
+            [
+              -75.16999999999996,
+              37.660000000000025
+            ],
+            [
+              -75.19999999999999,
+              37.80000000000007
+            ],
+            [
+              -75.27999999999997,
+              37.86000000000007
+            ],
+            [
+              -75.42999999999995,
+              37.87000000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59425,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.43,37.87],[-75.48,37.86],[-75.51,37.85],[-75.51,37.82],[-75.47,37.79],[-75.25,37.67],[-75.17,37.66],[-75.2,37.8],[-75.28,37.86],[-75.43,37.87]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796147868000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Space Operations/Safety Zone/Government Supported (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 14 DEC with backup launch dates between 15 and 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59425.\n\n",
+        "END_DATE": 1797897599000,
+        "ESRI_OID": 59425,
+        "MODIFIED_DATE": 1796148051000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59425,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383173
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.75999999999993,
+              36.680000000000064
+            ],
+            [
+              -72.65999999999997,
+              35.59000000000003
+            ],
+            [
+              -70.09999999999997,
+              33.53000000000003
+            ],
+            [
+              -69.21999999999997,
+              34.60000000000008
+            ],
+            [
+              -71.75999999999993,
+              36.680000000000064
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59426,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.76,36.68],[-72.66,35.59],[-70.1,33.53],[-69.22,34.6],[-71.76,36.68]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796148503000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nLocation:\n36-40-48.000N/071-45-36.000W\n34-36-00.000N/069-13-12.000W\n33-31-48.000N/070-05-60.000W\n35-35-24.000N/072-39-36.000W\n36-40-48.000N/071-45-36.000W\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 14 DEC with backup launch dates between 15 and 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59426.\n",
+        "END_DATE": 1797897599000,
+        "ESRI_OID": 59426,
+        "MODIFIED_DATE": 1796148534000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59426,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "Sector North Carolina, Exclusive Economic Zone (EEZ)/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "Sector North Carolina, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116383155
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -64.41999999999996,
+              31.590000000000032
+            ],
+            [
+              -65.81999999999994,
+              29.910000000000025
+            ],
+            [
+              -59.89999999999998,
+              25.28000000000003
+            ],
+            [
+              -58.68999999999994,
+              26.920000000000073
+            ],
+            [
+              -64.41999999999996,
+              31.590000000000032
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59427,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-64.42,31.59],[-65.82,29.91],[-59.9,25.28],[-58.69,26.92],[-64.42,31.59]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796148888000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nLocation:\n31-35-24.000N/064-25-12.000W\n26-55-12.000N/058-41-24.000W\n25-16-48.000N/059-53-60.000W\n29-54-36.000N/065-49-12.000W\n31-35-24.000N/064-25-12.000W\n\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 14 DEC with backup launch dates between 15 and 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59427.\n",
+        "END_DATE": 1797897599000,
+        "ESRI_OID": 59427,
+        "MODIFIED_DATE": 1796149609000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59427,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "NAVAREA IV/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "NAVAREA IV",
+        "WTRW_UID": 100116382366
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -44.96999999999997,
+              15.460000000000036
+            ],
+            [
+              -47.87999999999994,
+              13.020000000000039
+            ],
+            [
+              -38.01999999999998,
+              2.9400000000000546
+            ],
+            [
+              -35.45999999999998,
+              5.250000000000057
+            ],
+            [
+              -44.96999999999997,
+              15.460000000000036
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59435,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-44.97,15.46],[-47.88,13.02],[-38.02,2.94],[-35.46,5.25],[-44.97,15.46]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796150041000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nLocation:\n15-27-36.000N/044-58-12.000W\n05-15-00.000N/035-27-36.000W\n02-56-24.000N/038-01-12.000W\n13-01-12.000N/047-52-48.000W\n15-27-36.000N/044-58-12.000W\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 14 DEC with backup launch dates between 15 and 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59435.\n",
+        "END_DATE": 1797897599000,
+        "ESRI_OID": 59435,
+        "MODIFIED_DATE": 1796150547000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 59435,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "NAVAREA IV - District 7, Oceanic boundary to EEZ/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "District 7, Oceanic boundary to EEZ",
+        "WTRW_UID": 100116384413
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -80.13332999999994,
               29.100000000000023
             ],
