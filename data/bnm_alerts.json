@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T17:25:06.292523+00:00",
+  "updated_utc": "2026-12-06T23:32:02.851661+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3002,6 +3002,15 @@
     {
       "sector": "Sector Columbia River",
       "category": "USCG BNM",
+      "title": "SAFETY/COLUMBIA RIVER - VANCOUVER TO BONNEVILLE/BRIDGE/SEC SCR BNM 0198-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43556cd",
+      "pubDate": "Sun, 06 Dec 2026 13:39:21 -0600",
+      "description": "I-205 BRIDGE LIGHTS ARE REPORTED TO BE DISPLAYING IMPROPER CHARACTERISTICS. THE BOTTOM WHITE LIGHT IS REPORTED TO BE EXTINGUISHED. CANCEL AT//131829Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
       "title": "SAFETY/OREGON - CAPE BLANCO TO YAQUINA HEAD/ATON/SEC SCR BNM 0196-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350ed5",
       "pubDate": "Thu, 03 Dec 2026 17:25:02 -0600",
@@ -3213,15 +3222,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43322ce",
       "pubDate": "Tue, 17 Nov 2026 13:16:34 -0600",
       "description": "SARGENT RAILROAD BRIDGE (LLNR 13617) IS REPORTED EXTINGUISHED. CANCEL AT//241858Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "SAFETY/OREGON - COOS BAY/ATON/SEC SCR BNM 0178-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4330a53",
-      "pubDate": "Mon, 16 Nov 2026 21:38:17 -0600",
-      "description": "1. COOS BAY ENTRANCE LIGHTED BUOY 2: LLNR-8750 A. DISCREPANCY: OFF STATION CANCEL AT//240243Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -3677,6 +3677,15 @@
     {
       "sector": "Sector Detroit",
       "category": "USCG BNM",
+      "title": "SAFETY/SANDUSKY BAY/BRIDGE/SEC DET BNM 0219-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43558cc",
+      "pubDate": "Sun, 06 Dec 2026 16:43:31 -0600",
+      "description": "1. THE NORFOLK SOUTHERN RR BRIDGE (M.M. 3.50) HAS DEPLOYED A WINDBLOCKER DUE TO THE HIGH WINDS IN THE AREA. 2. ALL MARINERS ARE REQUESTED TO USE CAUTION WHEN TRANSITING THE AREA. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Detroit",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC DET BNM 0218-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43541a8",
       "pubDate": "Sat, 05 Dec 2026 09:50:59 -0600",
@@ -3888,15 +3897,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4316754",
       "pubDate": "Mon, 02 Nov 2026 15:02:54 -0600",
       "description": "BOLLES HARBOR RANGE FRONT LIGHT(LLNR 6550). HAS BEEN REPORTED EXTINGUISHED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Detroit",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC DET BNM 0204-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4314537",
-      "pubDate": "Sun, 01 Nov 2026 14:36:08 -0600",
-      "description": "1. CANCEL SEC DET BNM 0204-26 DTG 301134Z OCT 26 BT",
       "has_geometry": false
     },
     {
@@ -7277,6 +7277,15 @@
     {
       "sector": "Sector North Carolina",
       "category": "USCG BNM",
+      "title": "SAFETY/NC - CAMP LEJEUNE/ATON/SEC SNC BNM 0492-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355983",
+      "pubDate": "Sun, 06 Dec 2026 16:41:38 -0600",
+      "description": "MCB CAMP LEJEUNE NOTICE OF LIVE FIRE TRAINING AND EXERCISES FOR 07-13 DECEMBER 2026. THE RESTRICTED AREAS IN THE NEW RIVER, AS SHOWN ON NATIONAL OCEAN SERVICE CHART 11542 THAT WILL BE CLOSED TO NAVIGATION BECAUSE OF STONE BAY RIFLE RANGE FIRING EXERCISES DURING THE FOLLOWING PERIODS: STONE CREEK SECTOR 12:01 A.M. TO MIDNIGHT \u2013 DAILY STONE BAY SECTOR 12:01 A.M. TO MIDNIGHT \u2013 DAILY WEST OF THE 77 (DEG) 26 (MIN) LONGITUDE LINE. THE RESTRICTED AREAS THAT MAY BE CLOSED TO NAVIGATION BECAUSE OF FIRING EXERCISES DURING THE FOLLOWING PERIODS: TRAPS BAY SECTOR 12:01 A.M. TO MIDNIGHT \u2013 DAILY COURTHOUSE ",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector North Carolina",
+      "category": "USCG BNM",
       "title": "UPDATE/ROANOKE SOUND/ATON/SEC SNC BNM 0491-26 UPDATE-1",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43542ed",
       "pubDate": "Sat, 05 Dec 2026 10:53:19 -0600",
@@ -7488,15 +7497,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434b8b8",
       "pubDate": "Tue, 01 Dec 2026 12:51:25 -0600",
       "description": "1. HATTERAS CONNECTOR BUOY 13 (LLNR 28702) IS MISSING. CANCEL AT//081815Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector North Carolina",
-      "category": "USCG BNM",
-      "title": "UPDATE/NC - HATTERAS/ATON/SEC SNC BNM 0467-26 UPDATE-1",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434b8b7",
-      "pubDate": "Tue, 01 Dec 2026 12:50:49 -0600",
-      "description": "1. HATTERAS CONNECTOR LIGHTED BUOY 11 (LLNR 28700) IS MISSING. CANCEL AT//081813Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -8402,6 +8402,15 @@
     {
       "sector": "Sector San Diego",
       "category": "USCG BNM",
+      "title": "SAFETY/SOUTHERN CALIFORNIA IVO SAN CLEMENTE ISLAND/HAZ OPS/SEC SSD BNM 0141-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355984",
+      "pubDate": "Sun, 06 Dec 2026 16:42:17 -0600",
+      "description": "A. THE U.S. NAVY WILL CONDUCT UNDERWATER DETONATIONS WITHIN 1,014 YARDS OF THE FOLLOWING POSITION FROM DECEMBER 8TH AT 0700 LOCAL TIME UNTIL DECEMBER 10 AT 2000 LOCAL TIME. B. POSITION -- AT THE NORTHERN END OF SAN CLEMENTE ISLAND -- 33\u00b0 01.8198' N BY 118\u00b0 35.2597' W C. ALL MARINERS SHOULD STAY WELL CLEAR OF THE AREA. CANCEL AT//110400Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector San Diego",
+      "category": "USCG BNM",
       "title": "SAFETY/SOUTHERN CA/ATON/SEC SSD BNM 0140-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354abb",
       "pubDate": "Sat, 05 Dec 2026 21:42:12 -0600",
@@ -8613,15 +8622,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/431495e",
       "pubDate": "Sun, 01 Nov 2026 21:04:35 -0600",
       "description": "Hazardous operations will take place from 01 November to 01 December in an area bounded by the following coordinates. 32\u00b0 55.00' N 118\u00b0 25.00' W 32\u00b0 55.00' N 118\u00b0 15.00' W 32\u00b0 40.00' N 118\u00b0 15.00' W 32\u00b0 40.00' N 118\u00b0 35.00' W 32\u00b0 45.00' N 118\u00b0 35.00' W To point of origin. CANCEL AT//010800Z DEC 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector San Diego",
-      "category": "USCG BNM",
-      "title": "SAFETY/SOUTHERN CALIFORNIA/HAZ OPS/SEC SSD BNM 0122-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43148f6",
-      "pubDate": "Sun, 01 Nov 2026 21:03:18 -0600",
-      "description": "Hazardous operations will take place from 01 November to 01 December in an area bounded by the following coordinates. 32\u00b0 52.700' N 119\u00b0 11.967' W 33\u00b0 08.067' N 118\u00b0 52.083' W 33\u00b0 08.067' N 118\u00b0 46.033' W 33\u00b0 03.867' N 118\u00b0 41.800' W 33\u00b0 02.533' N 118\u00b0 43.550' W 32\u00b0 58.883' N 118\u00b0 43.517' W 32\u00b0 58.883' N 118\u00b0 43.517' W 32\u00b0 47.667' N 118\u00b0 32.350' W 32\u00b0 36.917' N 118\u00b0 45.000' W 32\u00b0 36.917' N 118\u00b0 56.950' W to point of origin. CANCEL AT//010800Z DEC 26// BT",
       "has_geometry": true
     },
     {
@@ -10427,6 +10427,15 @@
     {
       "sector": "Southeast Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "SAFETY/ATLANTIC OCEAN-GEORGIA-FLORIDA/HAZ OPS/CGD-SE BNM 0056-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355980",
+      "pubDate": "Sun, 06 Dec 2026 16:39:58 -0600",
+      "description": "1. The following areas will contain US Navy exercises hazardous to surface vessels in the areas below during subject week (all times are in local unless specified). The Coast Guard is broadcasting on behalf of the Navy and has no further information. For further information contact FACSFAC directly at +1 (904) 542-2113. A. GUNEX AREA W-137L 07/0000 DEC 26 to 13/2359 DEC 26 30-45N/80-56W 30-45N/80-30W 30-34N/80-30W 30-34N/80-57W 30-36N/80-57W B. GUNEX AREA W-138L 07/0000 DEC 26 to 13/2359 DEC 26 30-45N/80-30W 30-45N/79-38W 30-34N/79-41W 30-34N/80-30W C. GUNEX AREA 31J 07/0000 DEC 26 to 13/2359 ",
+      "has_geometry": true
+    },
+    {
+      "sector": "Southeast Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "SAFETY/ATLANTIC OCEAN-FLORIDA-CAPE CANAVERAL/SPACE OPERATIONS/CGD-SE BNM 9083-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434b923",
       "pubDate": "Tue, 01 Dec 2026 12:49:43 -0600",
@@ -10638,15 +10647,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42cc3bd",
       "pubDate": "Sun, 27 Sep 2026 13:24:56 -0500",
       "description": "1. The following areas will contain US Navy exercises hazardous to surface vessels in the areas below during subject week (all times are in local unless specified). The Coast Guard is broadcasting on behalf of the Navy and has no further information. For further information contact FACSFAC directly at +1 (904) 542-2113. A. GUNEX AREA W-137L 28/0000 SEP 26 to 04/2359 OCT 26 30-45N/80-56W 30-45N/80-30W 30-34N/80-30W 30-34N/80-57W 30-36N/80-57W B. GUNEX AREA W-138L 28/0000 SEP 26 to 04/2359 OCT 26 30-45N/80-30W 30-45N/79-38W 30-34N/79-41W 30-34N/80-30W C. GUNEX AREA 31J 28/0000 SEP 26 to 04/2359 ",
-      "has_geometry": true
-    },
-    {
-      "sector": "Southeast Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "SAFETY/ATLANTIC OCEAN-GEORGIA-FLORIDA/HAZ OPS/CGD-SE BNM 0045-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42bbcd0",
-      "pubDate": "Mon, 21 Sep 2026 02:01:37 -0500",
-      "description": "1. The following areas will contain US Navy exercises hazardous to surface vessels in the areas below during subject week (all times are in local unless specified). The Coast Guard is broadcasting on behalf of the Navy and has no further information. For further information contact FACSFAC directly at +1 (904) 542-2113. A. GUNEX AREA W-137L 21/0000 SEP 26 to 27/2359 SEP 26 30-45N/80-56W 30-45N/80-30W 30-34N/80-30W 30-34N/80-57W 30-36N/80-57W B. GUNEX AREA W-138L 21/0000 SEP 26 to 27/2359 SEP 26 30-45N/80-30W 30-45N/79-38W 30-34N/79-41W 30-34N/80-30W C. GUNEX AREA 31J 21/0000 SEP 26 to 27/2359 ",
       "has_geometry": true
     },
     {
