@@ -964,59 +964,6 @@
         "coordinates": [
           [
             [
-              -118.27606999999995,
-              33.71257000000003
-            ],
-            [
-              -118.28687999999994,
-              33.69722000000007
-            ],
-            [
-              -118.25898999999998,
-              33.695790000000045
-            ],
-            [
-              -118.25915999999995,
-              33.71221000000003
-            ],
-            [
-              -118.27606999999995,
-              33.71257000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 57205,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1793059200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.27607,33.71257],[-118.28688,33.69722],[-118.25899,33.69579],[-118.25916,33.71221],[-118.27607,33.71257]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1793132170000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The Cabrillo Beach Yacht Club will sponsor the Holiday (Opti) Regatta Carrie #3 on December 5\u20136, 2026, from noon to 6 p.m. each day. Approximately 35 sailing dinghies will race on a course in the Los Angeles Harbor Shallow Water Habitat between Angel\u2019s Gate and the Cabrillo Marina Entrance, centered at 33.708, -118.267. Mariners are requested to use caution when transiting in the vicinity of event participants. For more details or comments, contact Jonathan Mitsumori at (310) 831-4757. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1796687999000,
-        "ESRI_OID": 57205,
-        "MODIFIED_DATE": 1793135408000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 57205,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Events",
-        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Events/Regatta (Race)",
-        "TYPE": "Regatta (Race)",
-        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -77.59390999999994,
               43.27018000000004
             ],

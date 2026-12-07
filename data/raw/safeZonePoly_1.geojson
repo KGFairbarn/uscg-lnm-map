@@ -890,6 +890,152 @@
         "WTRW_UID": 100116385077
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -87.40546999999998,
+              37.58973000000003
+            ],
+            [
+              -87.40560999999997,
+              37.58921000000004
+            ],
+            [
+              -87.40323999999998,
+              37.58905000000004
+            ],
+            [
+              -87.40313999999995,
+              37.589500000000044
+            ],
+            [
+              -87.40546999999998,
+              37.58973000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59862,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-87.40547,37.58973],[-87.40561,37.58921],[-87.40324,37.58905],[-87.40314,37.5895],[-87.40547,37.58973]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796653877000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 8, 2026, and continuing through December 10, 2026, the U.S. Coast Guard COTP Ohio Valley has established a Safety Zone, at Mile 49.0, due to aerial powerline work.  Work will be conducted from 7:00 a.m. until 5:00 p.m., daily.  During working hours, expect minimal delays due to the powerlines being too low, at times, to allow safe passage through the area.  Mariners shall contact the on-site safety boat via VHF-FM Channel 13, to make passing arrangements.  Mariners may contact the onsite foreman at (270) 836-3389 or (270) 526-7089, for further information.",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 59862,
+        "MODIFIED_DATE": 1796658370000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:greriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59862,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Ohio River - Green River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Green River",
+        "WTRW_UID": 100116381266
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.06015999999994,
+              29.943290000000047
+            ],
+            [
+              -90.06135999999998,
+              29.943220000000053
+            ],
+            [
+              -90.06100999999995,
+              29.939200000000028
+            ],
+            [
+              -90.06087999999994,
+              29.93598000000003
+            ],
+            [
+              -90.06216999999998,
+              29.93148000000008
+            ],
+            [
+              -90.06310999999994,
+              29.929830000000038
+            ],
+            [
+              -90.06465999999995,
+              29.927370000000053
+            ],
+            [
+              -90.06370999999996,
+              29.92685000000006
+            ],
+            [
+              -90.06265999999994,
+              29.928410000000042
+            ],
+            [
+              -90.06104999999997,
+              29.93083000000007
+            ],
+            [
+              -90.06012999999996,
+              29.933500000000038
+            ],
+            [
+              -90.05964999999998,
+              29.936030000000073
+            ],
+            [
+              -90.05974999999995,
+              29.93784000000005
+            ],
+            [
+              -90.05982999999998,
+              29.939850000000035
+            ],
+            [
+              -90.06015999999994,
+              29.943290000000047
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59867,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.06016,29.94329],[-90.06136,29.94322],[-90.06101,29.9392],[-90.06088,29.93598],[-90.06217,29.93148],[-90.06311,29.92983],[-90.06466,29.92737],[-90.06371,29.92685],[-90.06266,29.92841],[-90.06105,29.93083],[-90.06013,29.9335],[-90.05965,29.93603],[-90.05975,29.93784],[-90.05983,29.93985],[-90.06016,29.94329]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796654740000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mississippi River - New Orleans Harbor - Waterway Closure --- Reported: 2026-11-13 --- The U.S. Coast Guard Captain of the Port New Orleans has issued a Safety Zone on the Mississippi River from Mile 95.5 to Mile 96.5, AHOP, extending from the LDB out 500 ft, closing the alternate span of the Crescent City Connection Bridge.  The Safety Zone has been instituted to protect personnel, vessels, and the marine environment from operations involving the sunken cruise ship AMERICAN HERITAGE.  Two-way traffic is authorized outside the Safety Zone.  For additional information, mariners can contact the U.S. Coast Guard VTS Lower Mississippi River at (504) 365-2514.",
+        "END_DATE": 1801439999000,
+        "ESRI_OID": 59867,
+        "MODIFIED_DATE": 1796654925000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59867,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Head Of Passes To New Orleans - New Orleans Harbor/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "New Orleans Harbor",
+        "WTRW_UID": 100116385060
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

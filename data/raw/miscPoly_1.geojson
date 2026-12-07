@@ -2848,59 +2848,6 @@
         "coordinates": [
           [
             [
-              -74.49999999999994,
-              37.50000000000006
-            ],
-            [
-              -74.49999999999994,
-              37.00000000000006
-            ],
-            [
-              -73.99999999999994,
-              37.00000000000006
-            ],
-            [
-              -73.99999999999994,
-              37.50000000000006
-            ],
-            [
-              -74.49999999999994,
-              37.50000000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59014,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1796083200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.5,37.5],[-74.5,37],[-74,37],[-74,37.5],[-74.5,37.5]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795523767000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Miscellaneous\n\nFrom: 2026-12-01 To: 2026-12-07\n\nLocation:\n37-30-00.000N/074-30-00.000W\n37-30-00.000N/074-00-00.000W\n37-00-00.000N/074-00-00.000W\n37-00-00.000N/074-30-00.000W\n37-30-00.000N/074-30-00.000W\n\nThe US Navy will be conducting underwater surveys onboard the HOS ROSEBUD from December 01, 2026 to December 04, 2026 in the area involving restrictions to maneuverability. HOS ROSEBUD will be monitoring VHF-FM channel 16.  All mariners are requested to use caution when transiting in the area. MSI #59014.",
-        "END_DATE": 1796687999000,
-        "ESRI_OID": 59014,
-        "MODIFIED_DATE": 1795524018000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59014,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Miscellaneous",
-        "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/General/Miscellaneous",
-        "TYPE": null,
-        "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
-        "WTRW_UID": 100116383169
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -117.59022999999996,
               33.381260000000054
             ],
@@ -3116,6 +3063,63 @@
         "TYPE": null,
         "WATERWAY_NAME": "Sector San Francisco, Submerged Land Act (SLA)",
         "WTRW_UID": 100116385458
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.30415999999997,
+              35.220480000000066
+            ],
+            [
+              -88.30624999999998,
+              35.21882000000005
+            ],
+            [
+              -88.30522999999994,
+              35.21824000000004
+            ],
+            [
+              -88.30440999999996,
+              35.219040000000064
+            ],
+            [
+              -88.30345999999997,
+              35.219880000000046
+            ],
+            [
+              -88.30415999999997,
+              35.220480000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59856,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.30416,35.22048],[-88.30625,35.21882],[-88.30523,35.21824],[-88.30441,35.21904],[-88.30346,35.21988],[-88.30416,35.22048]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796653014000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "A nun buoy has been reported off station, in the vicinity of Mile 193.0.  Mariners are urged to exercise caution in the area.",
+        "END_DATE": 1799107199000,
+        "ESRI_OID": 59856,
+        "MODIFIED_DATE": 1796653346000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:tenriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59856,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Ohio River - Tennessee River/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Tennessee River",
+        "WTRW_UID": 100116381408
       },
       "type": "Feature"
     }

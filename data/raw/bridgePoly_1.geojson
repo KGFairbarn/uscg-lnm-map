@@ -404,6 +404,59 @@
         "WTRW_UID": 100116386066
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.78047999999995,
+              36.177410000000066
+            ],
+            [
+              -86.78165999999999,
+              36.17727000000008
+            ],
+            [
+              -86.78093999999999,
+              36.17539000000005
+            ],
+            [
+              -86.77981999999997,
+              36.17557000000005
+            ],
+            [
+              -86.78047999999995,
+              36.177410000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59868,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.78048,36.17741],[-86.78166,36.17727],[-86.78094,36.17539],[-86.77982,36.17557],[-86.78048,36.17741]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796654766000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "An application has been received by the Commander Heartland District from Oracle America, Inc. for a U.S. Coast Guard Bridge Permit.  The permit is for the North/Germantown Bicycle &amp;amp; Pedestrian Bridge across the Cumberland River, Mile 189.8., near Nashville, Davidson County, TN.  The bridge will have a vertical clearance of 70.6 feet at the left descending pier, 70.6 feet at the right descending pier, 75.0 feet at the center channel and horizontal clearance of 323.8 feet. \n\nPublic Notice (PN 936) dated 3DEC2026 contains a detailed description of the proposed bridge project including location maps and bridge drawings with navigational clearances.  Interested parties may access the notice at the following website: https://cms-prod.navcen.uscg.gov/sites/default/files/pdf/bridges/publicNotices/D08_PN936-26_NorthGermantownBicycle&amp;amp;PedestrianBridge_CumberlandRiver_TN.pdf.  The public notice may also be obtained by calling the Coast Guard District Bridge Branch at 571-607-2270, by writing to the address above, or by email request at Eric.Washburn@uscg.mil. \n\nInterested parties are requested to express their views, in writing, on the proposed bridge project including its possible impacts to the environment and navigation.  Comments will be received for the record at the address given in Public Notice (PN 936) through January 3, 2027.  Comments of an environmental nature will be forwarded to the lead Federal agency for action.",
+        "END_DATE": 1799107199000,
+        "ESRI_OID": 59868,
+        "MODIFIED_DATE": 1796654993000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:cumriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59868,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "Ohio River - Cumberland River/General/Bridges/Public Notice",
+        "TYPE": "Public Notice",
+        "WATERWAY_NAME": "Cumberland River",
+        "WTRW_UID": 100116381248
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

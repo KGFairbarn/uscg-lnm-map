@@ -1340,67 +1340,6 @@
         "coordinates": [
           [
             [
-              -93.30014999999997,
-              30.094170000000076
-            ],
-            [
-              -93.30182999999994,
-              30.092800000000068
-            ],
-            [
-              -93.29173999999995,
-              30.086150000000032
-            ],
-            [
-              -93.28868999999997,
-              30.084400000000073
-            ],
-            [
-              -93.28817999999995,
-              30.084850000000074
-            ],
-            [
-              -93.29607999999996,
-              30.090270000000032
-            ],
-            [
-              -93.30014999999997,
-              30.094170000000076
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 49438,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1784764800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.30015,30.09417],[-93.30183,30.0928],[-93.29174,30.08615],[-93.28869,30.0844],[-93.28818,30.08485],[-93.29608,30.09027],[-93.30015,30.09417]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1784828567000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "GIWW, Mile 238.5, WHL - Calcasieu Lock - Lock Hazard Advisory --- From: 2026-07-23 To: Until Further Notice --- Surveys have indicated corrosion and degradation of the structural sheetpile skin plate existing below the waterline of the northeast longwall dolphin at the Calcasieu Lock.  Therefore, mariners are to use extreme caution in the vicinity of the lock and avoid contact with the northeast longwall dolphin.  POC: (337) 477-1482 or (504) 862-2060\n",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 49438,
-        "MODIFIED_DATE": 1789059363000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:sechouexcecozon:secneworltersea:sechoutersea:secneworlsublanact:sechousublanact:neworl",
-        "MSI_GROUP": "General",
-        "MSI_UID": 49438,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "MSIB",
-        "TITLE": "New Orleans Port Arthur/General/MSIB",
-        "TYPE": null,
-        "WATERWAY_NAME": "New Orleans Port Arthur",
-        "WTRW_UID": 100118285173
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -91.66535999999996,
               30.822020000000066
             ],
@@ -2841,6 +2780,361 @@
         "STATUS": "Approved",
         "SUB_CATEGORY": "MSIB",
         "TITLE": "Sector Upper Mississippi River MSI/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.22889999999995,
+              37.88083000000006
+            ],
+            [
+              -76.29206999999997,
+              37.66590000000008
+            ],
+            [
+              -76.26734999999996,
+              37.61152000000004
+            ],
+            [
+              -76.34425999999996,
+              37.600640000000055
+            ],
+            [
+              -76.35523999999998,
+              37.57888000000003
+            ],
+            [
+              -76.27833999999996,
+              37.55275000000006
+            ],
+            [
+              -76.22615999999994,
+              37.400180000000034
+            ],
+            [
+              -76.25910999999996,
+              37.29537000000005
+            ],
+            [
+              -76.35798999999997,
+              37.25166000000007
+            ],
+            [
+              -76.26185999999996,
+              37.085320000000024
+            ],
+            [
+              -76.27833999999996,
+              36.96252000000004
+            ],
+            [
+              -76.09706999999997,
+              36.920810000000074
+            ],
+            [
+              -76.00093999999996,
+              36.94716000000005
+            ],
+            [
+              -75.95423999999997,
+              37.06341000000003
+            ],
+            [
+              -75.98994999999996,
+              37.069980000000044
+            ],
+            [
+              -75.98170999999996,
+              37.10723000000007
+            ],
+            [
+              -76.03938999999997,
+              37.28007000000008
+            ],
+            [
+              -75.96522999999996,
+              37.533150000000035
+            ],
+            [
+              -75.83613999999994,
+              37.781040000000075
+            ],
+            [
+              -76.01466999999997,
+              37.84179000000006
+            ],
+            [
+              -76.22889999999995,
+              37.88083000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59785,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796083200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.2289,37.88083],[-76.29207,37.6659],[-76.26735,37.61152],[-76.34426,37.60064],[-76.35524,37.57888],[-76.27834,37.55275],[-76.22616,37.40018],[-76.25911,37.29537],[-76.35799,37.25166],[-76.26186,37.08532],[-76.27834,36.96252],[-76.09707,36.92081],[-76.00094,36.94716],[-75.95424,37.06341],[-75.98995,37.06998],[-75.98171,37.10723],[-76.03939,37.28007],[-75.96523,37.53315],[-75.83614,37.78104],[-76.01467,37.84179],[-76.2289,37.88083]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796408353000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Marine Safety Information Bulletin 109-26\nIce Navigation Season - Winter Seasonal Alert\nDecember 4, 2026\n \n \nSUMMARY: December 1, 2026, marked the beginning of ice navigation season. The Sector Virginia COTP has set Winter Seasonal alert. This alert will continue through February 28, 2027. Ice historically forms in the lower Chesapeake Bay in the late December/early January time frame. Mariners are advised to exercise caution during icey conditions.\n \nSITUATION: Winter port conditions. When ice formation is reported within the navigable waters of the lower Chesapeake Bay, sector Virginia may set the following port conditions in affected areas.\n \nA. Winter port condition one: Readiness condition in which the short-term forecast is favorable for the formation of ice on these waterways.\nB. Winter port condition two: Alert condition in which appreciable ice has formed in the waterways within Sector Virginia\u2019s area of responsibility.\n \nIce conditions: In accordance with 33 C.F.R. \u00a7 165.550(a)(3)(i) Chesapeake Bay and tangier sound, ice conditions may be set with imposed restrictions when observed ice meets the following parameters.\n \nA. Ice condition one: 30% of a zone is reported covered with ice 1-3 inches thick.\nB. Ice condition two: 30% to 90% of a zone is reported covered with ice 3-9 inches thick.\nC. Ice condition three: 90% or more of a zone is reported covered with ice 9 inches thick.\n \nCOMMUNICATIONS: While Winter Port and Ice Conditions are in effect, Mariners are encouraged to report ice observations to Sector Virginia Command Center on VHF channel 16.\n \nSetting of, or modifications to winter port conditions or ice conditions will be communicated via marine safety information bulletin (MSIB) and broadcast notice to mariners (BNM).\n \nQuestions\u202frelating to this bulletin\u202fmay be sent to\u202fthe Waterways Management Division via email at\u202fVirginiaWaterways@uscg.mil.",
+        "END_DATE": 1803945599000,
+        "ESRI_OID": 59785,
+        "MODIFIED_DATE": 1796653750000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:capchatowoltra",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59785,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Chesapeake Channel - Cape Charles To Wolf Trap/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Cape Charles To Wolf Trap",
+        "WTRW_UID": 100116383192
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.31350999999995,
+              36.993480000000034
+            ],
+            [
+              -76.33761999999996,
+              36.97228000000007
+            ],
+            [
+              -76.34493999999995,
+              36.96569000000005
+            ],
+            [
+              -76.34463999999997,
+              36.95935000000003
+            ],
+            [
+              -76.34158999999994,
+              36.950330000000065
+            ],
+            [
+              -76.34371999999996,
+              36.92203000000006
+            ],
+            [
+              -76.33944999999994,
+              36.898360000000025
+            ],
+            [
+              -76.33334999999994,
+              36.87005000000005
+            ],
+            [
+              -76.29763999999994,
+              36.84417000000008
+            ],
+            [
+              -76.29946999999999,
+              36.85003000000006
+            ],
+            [
+              -76.32876999999996,
+              36.87127000000004
+            ],
+            [
+              -76.33761999999996,
+              36.91203000000007
+            ],
+            [
+              -76.33303999999998,
+              36.968620000000044
+            ],
+            [
+              -76.31045999999998,
+              36.989100000000064
+            ],
+            [
+              -76.31350999999995,
+              36.993480000000034
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59866,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796083200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.31351,36.99348],[-76.33762,36.97228],[-76.34494,36.96569],[-76.34464,36.95935],[-76.34159,36.95033],[-76.34372,36.92203],[-76.33945,36.89836],[-76.33335,36.87005],[-76.29764,36.84417],[-76.29947,36.85003],[-76.32877,36.87127],[-76.33762,36.91203],[-76.33304,36.96862],[-76.31046,36.9891],[-76.31351,36.99348]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796654477000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Marine Safety Information Bulletin 109-26\nIce Navigation Season - Winter Seasonal Alert\nDecember 4, 2026\n \n \nSUMMARY: December 1, 2026, marked the beginning of ice navigation season. The Sector Virginia COTP has set Winter Seasonal alert. This alert will continue through February 28, 2027. Ice historically forms in the lower Chesapeake Bay in the late December/early January time frame. Mariners are advised to exercise caution during icey conditions.\n \nSITUATION: Winter port conditions. When ice formation is reported within the navigable waters of the lower Chesapeake Bay, sector Virginia may set the following port conditions in affected areas.\n \nA. Winter port condition one: Readiness condition in which the short-term forecast is favorable for the formation of ice on these waterways.\nB. Winter port condition two: Alert condition in which appreciable ice has formed in the waterways within Sector Virginia\u2019s area of responsibility.\n \nIce conditions: In accordance with 33 C.F.R. \u00a7 165.550(a)(3)(i) Chesapeake Bay and tangier sound, ice conditions may be set with imposed restrictions when observed ice meets the following parameters.\n \nA. Ice condition one: 30% of a zone is reported covered with ice 1-3 inches thick.\nB. Ice condition two: 30% to 90% of a zone is reported covered with ice 3-9 inches thick.\nC. Ice condition three: 90% or more of a zone is reported covered with ice 9 inches thick.\n \nCOMMUNICATIONS: While Winter Port and Ice Conditions are in effect, Mariners are encouraged to report ice observations to Sector Virginia Command Center on VHF channel 16.\n \nSetting of, or modifications to winter port conditions or ice conditions will be communicated via marine safety information bulletin (MSIB) and broadcast notice to mariners (BNM).\n \nQuestions\u202frelating to this bulletin\u202fmay be sent to\u202fthe Waterways Management Division via email at\u202fVirginiaWaterways@uscg.mil.",
+        "END_DATE": 1803945599000,
+        "ESRI_OID": 59866,
+        "MODIFIED_DATE": 1796654540000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv:eliriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59866,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "James River - Elizabeth River/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Elizabeth River",
+        "WTRW_UID": 100116382768
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -91.66535999999996,
+              30.822020000000066
+            ],
+            [
+              -90.92108999999994,
+              30.904400000000066
+            ],
+            [
+              -90.95128999999997,
+              31.45583000000005
+            ],
+            [
+              -90.57523999999995,
+              31.548590000000047
+            ],
+            [
+              -90.52711999999997,
+              32.28364000000005
+            ],
+            [
+              -89.58138999999994,
+              33.152750000000026
+            ],
+            [
+              -89.69187999999997,
+              33.36127000000005
+            ],
+            [
+              -90.55985999999996,
+              33.41213000000005
+            ],
+            [
+              -90.49525999999997,
+              33.83173000000005
+            ],
+            [
+              -90.07069999999999,
+              34.58309000000003
+            ],
+            [
+              -89.55869999999999,
+              34.70333000000005
+            ],
+            [
+              -88.72635999999994,
+              36.63239000000004
+            ],
+            [
+              -94.42827999999997,
+              36.655610000000024
+            ],
+            [
+              -94.60706999999996,
+              37.15253000000007
+            ],
+            [
+              -103.17773999999997,
+              37.05693000000008
+            ],
+            [
+              -103.04779999999994,
+              36.34563000000003
+            ],
+            [
+              -100.19300999999996,
+              36.34767000000005
+            ],
+            [
+              -100.08464999999995,
+              34.421370000000024
+            ],
+            [
+              -97.16292999999996,
+              33.56669000000005
+            ],
+            [
+              -96.88890999999995,
+              33.80666000000008
+            ],
+            [
+              -96.36116999999996,
+              33.53386000000006
+            ],
+            [
+              -95.23438999999996,
+              33.79896000000008
+            ],
+            [
+              -94.25397999999996,
+              33.479580000000055
+            ],
+            [
+              -94.18480999999997,
+              32.10084000000006
+            ],
+            [
+              -93.52858999999995,
+              32.075500000000034
+            ],
+            [
+              -92.33849999999995,
+              30.99216000000007
+            ],
+            [
+              -91.95805999999999,
+              31.08426000000003
+            ],
+            [
+              -91.66535999999996,
+              30.822020000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59875,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-91.66536,30.82202],[-90.92109,30.9044],[-90.95129,31.45583],[-90.57524,31.54859],[-90.52712,32.28364],[-89.58139,33.15275],[-89.69188,33.36127],[-90.55986,33.41213],[-90.49526,33.83173],[-90.0707,34.58309],[-89.5587,34.70333],[-88.72636,36.63239],[-94.42828,36.65561],[-94.60707,37.15253],[-103.17774,37.05693],[-103.0478,36.34563],[-100.19301,36.34767],[-100.08465,34.42137],[-97.16293,33.56669],[-96.88891,33.80666],[-96.36117,33.53386],[-95.23439,33.79896],[-94.25398,33.47958],[-94.18481,32.10084],[-93.52859,32.0755],[-92.3385,30.99216],[-91.95806,31.08426],[-91.66536,30.82202]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796656683000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Lower Mississippi River (LMR) has entered the Low Water Recovery phase in accordance with the LMR Waterways Action Plan.  Effective December 4th, 2026, at 8 A.M., no draft or tow-size restrictions are recommended between Miles 869.0 and 303.0.  Mariners should plan operations with caution and remain mindful of the recent guidance provided in MSIB 26-17. Sudden declines in the river level may occur with little to no warning.  Officers in charge of the watch shall conduct navigational assessments in accordance with 46 CFR 140.635 and maintain situational awareness through proactive planning, risk mitigation, and diligent navigation practices.  This includes giving due regard to current and forecasted river stages.  For additional information, please contact Sector Lower Mississippi River Waterways Management Division at (901) 208-0311.",
+        "END_DATE": 1803945599000,
+        "ESRI_OID": 59875,
+        "MODIFIED_DATE": 1796656928000,
+        "MRN": null,
+        "MSI_GROUP": "General",
+        "MSI_UID": 59875,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Lower Mississippi River MSI/General/MSIB",
         "TYPE": null,
         "WATERWAY_NAME": null,
         "WTRW_UID": null
