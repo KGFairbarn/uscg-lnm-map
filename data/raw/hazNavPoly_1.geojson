@@ -4859,24 +4859,24 @@
         "coordinates": [
           [
             [
-              -77.36686999999995,
-              34.56746000000004
+              -77.37615999999997,
+              34.57249000000007
             ],
             [
-              -77.36719999999997,
-              34.56699000000003
+              -77.37774999999993,
+              34.570440000000076
             ],
             [
-              -77.36467999999996,
-              34.565870000000075
+              -77.36561999999998,
+              34.56557000000004
             ],
             [
-              -77.36433999999997,
-              34.56633000000005
+              -77.36397999999997,
+              34.56758000000008
             ],
             [
-              -77.36686999999995,
-              34.56746000000004
+              -77.37615999999997,
+              34.57249000000007
             ]
           ]
         ],
@@ -4886,15 +4886,15 @@
       "properties": {
         "ATU": 5,
         "BEGIN_DATE": 1783641600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.36687,34.56746],[-77.3672,34.56699],[-77.36468,34.56587],[-77.36434,34.56633],[-77.36687,34.56746]]]}",
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.37616,34.57249],[-77.37775,34.57044],[-77.36562,34.56557],[-77.36398,34.56758],[-77.37616,34.57249]]]}",
         "COORDINATES_TYPE": "Polygon",
         "CREATE_DATE": 1783689107000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Hazards To Navigation/Shoaling Reported\n\nFrom: 2026-07-10 To: 2031-06-14\n\nLocation:\n34-34-02.856N/077-22-00.732W\n34-33-58.788N/077-21-51.624W\n34-33-57.132N/077-21-52.848W\n34-34-01.164N/077-22-01.920W\n34-34-02.856N/077-22-00.732W\n\nACOE survey has identified shoaling in the vicinity of New River Channel Light 17 (LLNR 29760) and New River Channel Buoy 17A (LLNR 29763) with depth as low at 2FT MLW.\nMSI # 48509.",
+        "DESCRIPTION": "General/Hazards To Navigation/Shoaling Reported\n\nFrom: 2026-07-10 To: 2031-06-14\n\nLocation:\n34-34-02.856N/077-22-00.732W\n34-33-58.788N/077-21-51.624W\n34-33-57.132N/077-21-52.848W\n34-34-01.164N/077-22-01.920W\n34-34-02.856N/077-22-00.732W\n\nACOE survey has identified shoaling in the vicinity between New River Channel Light 17 (LLNR 29760), New River Channel Buoy 17A (LLNR 29763) and New River Channel LT 18 (LLNR 29795) with depths as low at 2FT MLW.\nMSI # 48509.",
         "END_DATE": 1939247999000,
         "ESRI_OID": 48509,
-        "MODIFIED_DATE": 1783689129000,
+        "MODIFIED_DATE": 1796741489000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:newrivinl:newriv",
         "MSI_GROUP": "General",
         "MSI_UID": 48509,
@@ -6701,6 +6701,59 @@
         "TYPE": "Obstructions",
         "WATERWAY_NAME": "Lake Boudreaux",
         "WTRW_UID": 100117578564
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -77.35254999999995,
+              34.55556000000007
+            ],
+            [
+              -77.35360999999995,
+              34.55508000000003
+            ],
+            [
+              -77.35200999999995,
+              34.552670000000035
+            ],
+            [
+              -77.35009999999994,
+              34.553480000000036
+            ],
+            [
+              -77.35254999999995,
+              34.55556000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59961,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.35255,34.55556],[-77.35361,34.55508],[-77.35201,34.55267],[-77.3501,34.55348],[-77.35255,34.55556]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796742035000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Hazards To Navigation/Shoaling Reported\n\nFrom: 2026-12-08 To: 2031-11-12\n\nLocation:\n34-33-20.016N/077-21-09.180W\n34-33-12.528N/077-21-00.360W\n34-33-09.612N/077-21-07.236W\n34-33-18.288N/077-21-12.996W\n34-33-20.016N/077-21-09.180W\n\nShoaling has been reported across the entire channel in the vicinity of the entrance to New River Channel, near New River Channel Buoy 11 (LLNR 29730) with depths as shallow as 3-5 ft in the channel at MLLW. All mariners are advised to use caution when transiting the area. MSI #59961.\n",
+        "END_DATE": 1952294399000,
+        "ESRI_OID": 59961,
+        "MODIFIED_DATE": 1796742059000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:newrivinl:newriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59961,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazards To Navigation",
+        "TITLE": "New River Inlet - New River/General/Hazards To Navigation/Shoaling Reported",
+        "TYPE": "Shoaling Reported",
+        "WATERWAY_NAME": "New River",
+        "WTRW_UID": 100117174726
       },
       "type": "Feature"
     }

@@ -4886,95 +4886,6 @@
         "coordinates": [
           [
             [
-              -88.10175999999996,
-              30.462750000000028
-            ],
-            [
-              -88.10162999999994,
-              30.46076000000005
-            ],
-            [
-              -88.10340999999994,
-              30.457980000000077
-            ],
-            [
-              -88.10402999999997,
-              30.45718000000005
-            ],
-            [
-              -88.10372999999998,
-              30.456680000000063
-            ],
-            [
-              -88.10447999999997,
-              30.456150000000036
-            ],
-            [
-              -88.10497999999995,
-              30.456080000000043
-            ],
-            [
-              -88.10561999999999,
-              30.455520000000035
-            ],
-            [
-              -88.10538999999994,
-              30.455200000000048
-            ],
-            [
-              -88.10368999999997,
-              30.455340000000035
-            ],
-            [
-              -88.10265999999996,
-              30.457800000000077
-            ],
-            [
-              -88.10120999999998,
-              30.45989000000003
-            ],
-            [
-              -88.10063999999994,
-              30.462620000000072
-            ],
-            [
-              -88.10175999999996,
-              30.462750000000028
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 49123,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1784505600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.10176,30.46275],[-88.10163,30.46076],[-88.10341,30.45798],[-88.10403,30.45718],[-88.10373,30.45668],[-88.10448,30.45615],[-88.10498,30.45608],[-88.10562,30.45552],[-88.10539,30.4552],[-88.10369,30.45534],[-88.10266,30.4578],[-88.10121,30.45989],[-88.10064,30.46262],[-88.10176,30.46275]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1784564649000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mobile Bay \u2013 Fowl River \u2013 Dredge Operation --- From: 2026-07-27 To: 2026-12-07 --- Hydraulic dredging and marsh placement will be conducted south of Fowl River Access Channel.  Work will take place 24-hours a day, Monday through Friday.  On-scene equipment and vessels will include 8,500 feet of dredge pipe, the Dredge BLACKHAWK and Tender Boats PIN OAK and TODD MICHAEL.  Watch for signs designating the 16\" submerged Plastic Pipeline.  All Pipeline will be lighted per USCG Regulations as well as all vessels.  Vessels are urged to transit with extreme caution, as underwater dredged material will be present and used to remediate and shape the marsh.  Mariners are requested to coordinate passing arrangements in advance, maintain a safe distance from all project equipment, and transit the work area with caution.  VHF-FM Channels: 13, 16 and 77",
-        "END_DATE": 1796774399000,
-        "ESRI_OID": 49123,
-        "MODIFIED_DATE": 1795622254000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:fowriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 49123,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Mobile Channel - Fowl River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Fowl River",
-        "WTRW_UID": 100116384526
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -78.92964999999998,
               42.88277000000005
             ],
@@ -17201,59 +17112,6 @@
         "coordinates": [
           [
             [
-              -75.96606999999995,
-              36.830310000000054
-            ],
-            [
-              -75.96866999999997,
-              36.830070000000035
-            ],
-            [
-              -75.96853999999996,
-              36.82929000000007
-            ],
-            [
-              -75.96602999999999,
-              36.829530000000034
-            ],
-            [
-              -75.96606999999995,
-              36.830310000000054
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59463,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1796169600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.96607,36.83031],[-75.96867,36.83007],[-75.96854,36.82929],[-75.96603,36.82953],[-75.96607,36.83031]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796216390000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "\n\nFrom: 2026-12-02 To: 2026-12-10\n\nLocation:\n\nEmergency sidecast dredging operations between the hours of 0600-1800 daily in the vicinity of the Rudee Inlet jetty entrance.\n\nVessels should contact the USACE Dredge MERRITT on VHF-FM Channels 13 or 16 for information or to make passing arrangements.\nMSI #59463.\n\n",
-        "END_DATE": 1796774399000,
-        "ESRI_OID": 59463,
-        "MODIFIED_DATE": 1796216450000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59463,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -94.86474999999996,
               29.640610000000038
             ],
@@ -18280,6 +18138,279 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Houston Ship Channel",
         "WTRW_UID": 100116385131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -121.86516999999998,
+              38.07030000000003
+            ],
+            [
+              -121.86572999999999,
+              38.06937000000005
+            ],
+            [
+              -121.86584999999997,
+              38.06854000000004
+            ],
+            [
+              -121.86612999999994,
+              38.06791000000004
+            ],
+            [
+              -121.86599999999999,
+              38.06675000000007
+            ],
+            [
+              -121.86612999999994,
+              38.06612000000007
+            ],
+            [
+              -121.86681999999996,
+              38.06514000000004
+            ],
+            [
+              -121.86741999999998,
+              38.06470000000007
+            ],
+            [
+              -121.86812999999995,
+              38.06410000000005
+            ],
+            [
+              -121.86853999999994,
+              38.06335000000007
+            ],
+            [
+              -121.86896999999999,
+              38.06293000000005
+            ],
+            [
+              -121.86936999999995,
+              38.06268000000006
+            ],
+            [
+              -121.86984999999999,
+              38.062580000000025
+            ],
+            [
+              -121.87087999999994,
+              38.061770000000024
+            ],
+            [
+              -121.87172999999996,
+              38.061600000000055
+            ],
+            [
+              -121.87323999999995,
+              38.06092000000007
+            ],
+            [
+              -121.87434999999999,
+              38.06021000000004
+            ],
+            [
+              -121.87458999999996,
+              38.06023000000005
+            ],
+            [
+              -121.87541999999996,
+              38.05954000000003
+            ],
+            [
+              -121.87632999999994,
+              38.05896000000007
+            ],
+            [
+              -121.87760999999995,
+              38.05857000000003
+            ],
+            [
+              -121.87812999999994,
+              38.05832000000004
+            ],
+            [
+              -121.87863999999996,
+              38.05791000000005
+            ],
+            [
+              -121.87902999999994,
+              38.057660000000055
+            ],
+            [
+              -121.87921999999998,
+              38.05761000000007
+            ],
+            [
+              -121.87938999999994,
+              38.05756000000008
+            ],
+            [
+              -121.87941999999998,
+              38.057360000000074
+            ],
+            [
+              -121.88018999999997,
+              38.056850000000054
+            ],
+            [
+              -121.88147999999995,
+              38.05624000000006
+            ],
+            [
+              -121.88156999999995,
+              38.05611000000005
+            ],
+            [
+              -121.88199999999995,
+              38.05594000000008
+            ],
+            [
+              -121.88284999999996,
+              38.055810000000065
+            ],
+            [
+              -121.88393999999994,
+              38.05589000000003
+            ],
+            [
+              -121.88505999999995,
+              38.055810000000065
+            ],
+            [
+              -121.88585999999998,
+              38.05555000000004
+            ],
+            [
+              -121.88704999999999,
+              38.05511000000007
+            ],
+            [
+              -121.88832999999994,
+              38.054580000000044
+            ],
+            [
+              -121.88989999999995,
+              38.054410000000075
+            ],
+            [
+              -121.89124999999996,
+              38.05447000000004
+            ],
+            [
+              -121.89122999999995,
+              38.05433000000005
+            ],
+            [
+              -121.89041999999995,
+              38.054230000000075
+            ],
+            [
+              -121.88995999999997,
+              38.05415000000005
+            ],
+            [
+              -121.88888999999995,
+              38.054320000000075
+            ],
+            [
+              -121.88832999999994,
+              38.05438000000004
+            ],
+            [
+              -121.88820999999996,
+              38.054400000000044
+            ],
+            [
+              -121.88815999999997,
+              38.05451000000005
+            ],
+            [
+              -121.88549999999998,
+              38.05529000000007
+            ],
+            [
+              -121.88516999999996,
+              38.055360000000064
+            ],
+            [
+              -121.88482999999997,
+              38.05543000000006
+            ],
+            [
+              -121.88449999999995,
+              38.05552000000006
+            ],
+            [
+              -121.88373999999999,
+              38.05551000000003
+            ],
+            [
+              -121.88343999999995,
+              38.05553000000003
+            ],
+            [
+              -121.88242999999994,
+              38.05562000000003
+            ],
+            [
+              -121.88094999999998,
+              38.056080000000065
+            ],
+            [
+              -121.88029999999998,
+              38.054580000000044
+            ],
+            [
+              -121.87450999999999,
+              38.05749000000003
+            ],
+            [
+              -121.86947999999995,
+              38.05977000000007
+            ],
+            [
+              -121.86403999999999,
+              38.06407000000007
+            ],
+            [
+              -121.86223999999999,
+              38.07004000000006
+            ],
+            [
+              -121.86516999999998,
+              38.07030000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59925,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796774400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.86517,38.0703],[-121.86573,38.06937],[-121.86585,38.06854],[-121.86613,38.06791],[-121.866,38.06675],[-121.86613,38.06612],[-121.86682,38.06514],[-121.86742,38.0647],[-121.86813,38.0641],[-121.86854,38.06335],[-121.86897,38.06293],[-121.86937,38.06268],[-121.86985,38.06258],[-121.87088,38.06177],[-121.87173,38.0616],[-121.87324,38.06092],[-121.87435,38.06021],[-121.87459,38.06023],[-121.87542,38.05954],[-121.87633,38.05896],[-121.87761,38.05857],[-121.87813,38.05832],[-121.87864,38.05791],[-121.87903,38.05766],[-121.87922,38.05761],[-121.87939,38.05756],[-121.87942,38.05736],[-121.88019,38.05685],[-121.88148,38.05624],[-121.88157,38.05611],[-121.882,38.05594],[-121.88285,38.05581],[-121.88394,38.05589],[-121.88506,38.05581],[-121.88586,38.05555],[-121.88705,38.05511],[-121.88833,38.05458],[-121.8899,38.05441],[-121.89125,38.05447],[-121.89123,38.05433],[-121.89042,38.05423],[-121.88996,38.05415],[-121.88889,38.05432],[-121.88833,38.05438],[-121.88821,38.0544],[-121.88816,38.05451],[-121.8855,38.05529],[-121.88517,38.05536],[-121.88483,38.05543],[-121.8845,38.05552],[-121.88374,38.05551],[-121.88344,38.05553],[-121.88243,38.05562],[-121.88095,38.05608],[-121.8803,38.05458],[-121.87451,38.05749],[-121.86948,38.05977],[-121.86404,38.06407],[-121.86224,38.07004],[-121.86517,38.0703]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796675966000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Marine operations for material placement will be conducted along the eastern side of Van Sickle Island in Solano County, California, from December 9 through December 31, 2026. The project will use crane barge TM20, a tugboat, and a material barge. TM20 will be secured by spuds at various locations within and along the construction area. The crane barge and tugboat will mobilize from Dutra\u2019s Rio Vista Yard to Van Sickle Island. Work will begin at the northeastern corner of the island and progress southward, while loaded material barges will be towed out of the construction area. Work will occur during daylight hours; however, barge maneuvering outside the construction area may continue at all hours. At the end of each shift, the barges and other marine equipment will display steady-burning white lights on all corners. Project vessels will monitor VHF-FM Channels 9 and 16, with Channel 68A as the working channel. Mariners may also contact the project at 707-333-5029. Mariners are advised to exercise extreme caution while transiting the construction site, proceed at their slowest safe speed, and minimize wake. Latitude and longitude coordinates were not provided. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 59925,
+        "MODIFIED_DATE": 1796748892000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59925,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Carquinez Strait - Suisun Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Suisun Bay",
+        "WTRW_UID": 100116385511
       },
       "type": "Feature"
     }
