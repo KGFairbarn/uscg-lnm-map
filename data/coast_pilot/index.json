@@ -1,0 +1,218 @@
+{
+  "updated_utc": "2026-12-08T14:49:22.533647+00:00",
+  "source": "https://nauticalcharts.noaa.gov/publications/coast-pilot/index.html",
+  "books": [
+    {
+      "book": 1,
+      "title": "Coast Pilot 1",
+      "edition": "56th",
+      "year": "2026",
+      "description": "covers the coasts of Maine, New Hampshire, and part of Massachusetts, from Eastport, ME to Provincetown, MA.",
+      "color": "#007ec2",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp1/CPB1_WEB.pdf",
+      "file": "cp1.json",
+      "bboxes": [
+        [
+          41.1918,
+          -71.0773,
+          45.1534,
+          -66.1433
+        ]
+      ],
+      "feature_count": 2029,
+      "chapter_count": 13
+    },
+    {
+      "book": 2,
+      "title": "Coast Pilot 2",
+      "edition": "56th",
+      "year": "2027",
+      "description": "covers the Atlantic coast from Cape Cod, MA to Sandy Hook, NJ, including the coasts of Rhode Island, Connecticut, and New York.",
+      "color": "#eab308",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp2/CPB2_WEB.pdf",
+      "file": "cp2.json",
+      "bboxes": [
+        [
+          40.3834,
+          -74.386,
+          42.7301,
+          -66.1433
+        ]
+      ],
+      "feature_count": 1499,
+      "chapter_count": 13
+    },
+    {
+      "book": 3,
+      "title": "Coast Pilot 3",
+      "edition": "59th",
+      "year": "2026",
+      "description": "covers the Atlantic coast from Sandy Hook, NJ to Cape Henry, VA, including Delaware Bay and Chesapeake Bay.",
+      "color": "#00a984",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_WEB.pdf",
+      "file": "cp3.json",
+      "bboxes": [
+        [
+          36.819,
+          -77.4319,
+          40.4432,
+          -73.9593
+        ]
+      ],
+      "feature_count": 1064,
+      "chapter_count": 16
+    },
+    {
+      "book": 4,
+      "title": "Coast Pilot 4",
+      "edition": "58th",
+      "year": "2026",
+      "description": "covers the Atlantic coast from Cape Henry, VA to Key West, FL.",
+      "color": "#e41d2e",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp4/CPB4_WEB.pdf",
+      "file": "cp4.json",
+      "bboxes": [
+        [
+          24.5093,
+          -82.8554,
+          36.8529,
+          -75.4685
+        ]
+      ],
+      "feature_count": 692,
+      "chapter_count": 13
+    },
+    {
+      "book": 5,
+      "title": "Coast Pilot 5",
+      "edition": "54th",
+      "year": "2026",
+      "description": "covers the Gulf coast from Key West, FL to the Rio Grande, including Puerto Rico and the Virgin Islands.",
+      "color": "#35a4c7",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp5/CPB5_WEB.pdf",
+      "file": "cp5.json",
+      "bboxes": [
+        [
+          17.6791,
+          -97.6014,
+          30.7871,
+          -64.5657
+        ]
+      ],
+      "feature_count": 1585,
+      "chapter_count": 15
+    },
+    {
+      "book": 6,
+      "title": "Coast Pilot 6",
+      "edition": "56th",
+      "year": "2026",
+      "description": "covers the Great Lakes, connecting waters, and the St. Lawrence River.",
+      "color": "#b71e40",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp6/CPB6_WEB.pdf",
+      "file": "cp6.json",
+      "bboxes": [
+        [
+          41.3981,
+          -92.2732,
+          48.2621,
+          -73.1829
+        ]
+      ],
+      "feature_count": 1160,
+      "chapter_count": 15
+    },
+    {
+      "book": 7,
+      "title": "Coast Pilot 7",
+      "edition": "58th",
+      "year": "2026",
+      "description": "covers the coasts of California.",
+      "color": "#882574",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp7/CPB7_WEB.pdf",
+      "file": "cp7.json",
+      "bboxes": [
+        [
+          32.6239,
+          -124.4034,
+          41.9734,
+          -117.0984
+        ]
+      ],
+      "feature_count": 510,
+      "chapter_count": 9
+    },
+    {
+      "book": 8,
+      "title": "Coast Pilot 8",
+      "edition": "48th",
+      "year": "2026",
+      "description": "covers the panhandle section of Alaska between the south boundary and Cape Spencer.",
+      "color": "#008385",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_WEB.pdf",
+      "file": "cp8.json",
+      "bboxes": [
+        [
+          54.6678,
+          -137.0433,
+          59.2667,
+          -130.0025
+        ]
+      ],
+      "feature_count": 2344,
+      "chapter_count": 16
+    },
+    {
+      "book": 9,
+      "title": "Coast Pilot 9",
+      "edition": "44th",
+      "year": "2026",
+      "description": "covers the Pacific and Arctic coasts of Alaska from Cape Spencer to the Beaufort Sea.",
+      "color": "#ebac67",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_WEB.pdf",
+      "file": "cp9.json",
+      "bboxes": [
+        [
+          51.2194,
+          -179.1214,
+          71.3875,
+          -136.6297
+        ],
+        [
+          51.3644,
+          171.0,
+          54.35,
+          179.9833
+        ]
+      ],
+      "feature_count": 2592,
+      "chapter_count": 10
+    },
+    {
+      "book": 10,
+      "title": "Coast Pilot 10",
+      "edition": "07th",
+      "year": "2026",
+      "description": "Oregon, Washington, Hawaii and Pacific Islands",
+      "color": "#de7869",
+      "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp10/CPB10_WEB.pdf",
+      "file": "cp10.json",
+      "bboxes": [
+        [
+          -14.5458,
+          -178.3276,
+          48.9998,
+          -116.4402
+        ],
+        [
+          13.4289,
+          144.6164,
+          20.5381,
+          166.6503
+        ]
+      ],
+      "feature_count": 1331,
+      "chapter_count": 11
+    }
+  ]
+}

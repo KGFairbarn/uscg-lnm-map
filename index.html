@@ -6,6 +6,8 @@
   <title>USV Situational Awareness Map</title>
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
   <link rel="stylesheet" href="https://ppete2.github.io/Leaflet.PolylineMeasure/Leaflet.PolylineMeasure.css" />
   <style>
     :root {
@@ -134,6 +136,45 @@
     .legend-row { display: flex; align-items: center; gap: 6px; margin-top: 3px; flex-wrap: wrap; }
     .legend-chip { display: inline-flex; align-items: center; gap: 3px; }
     .legend-dot { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+    #cp-filter-bar {
+      display: none; padding: 8px 12px; border-bottom: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.5);
+    }
+    .cp-row { display: flex; gap: 6px; margin-bottom: 6px; }
+    .cp-row:last-child { margin-bottom: 0; }
+    .cp-control {
+      flex: 1; background: #1e293b; color: var(--text);
+      border: 1px solid var(--border); border-radius: 4px; padding: 5px 7px; font-size: 12px;
+      min-width: 0;
+    }
+    .cp-card {
+      border: 1px solid var(--border); border-left: 3px solid #007ec2;
+      border-radius: 4px; padding: 8px; margin-bottom: 8px; background: rgba(30, 41, 59, 0.75);
+    }
+    .cp-card.selected {
+      background: rgba(14, 116, 144, 0.25); border-color: var(--accent);
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.35);
+    }
+    .cp-card-hdr { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+    .cp-card h4 { margin: 0 0 3px; font-size: 12px; color: #f8fafc; cursor: pointer; }
+    .cp-card h4:hover { color: var(--accent); }
+    .cp-badge {
+      display: inline-block; font-size: 10px; padding: 1px 5px; border-radius: 3px;
+      background: rgba(148, 163, 184, 0.18); color: #cbd5e1; margin-right: 4px;
+    }
+    .cp-para {
+      margin: 6px 0 0; padding-top: 6px; border-top: 1px solid rgba(148, 163, 184, 0.16);
+      line-height: 1.45; color: #e2e8f0;
+    }
+    .cp-para-num { color: var(--accent); font-weight: 600; margin-right: 4px; }
+    .cp-links { margin-top: 6px; display: flex; gap: 8px; flex-wrap: wrap; font-size: 11px; }
+    .cp-links a { color: var(--accent); text-decoration: none; }
+    .cp-links a:hover { text-decoration: underline; }
+    .cp-cluster {
+      background: rgba(0, 126, 194, 0.85); color: #fff; border: 2px solid #e0f2fe;
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 11px; box-shadow: 0 2px 6px rgba(0,0,0,0.45);
+    }
   </style>
 </head>
 <body>
@@ -154,6 +195,7 @@
     <button id="btn-wind" class="btn" type="button" title="Toggle live Wind vector arrows">Wind</button>
     <button id="btn-waves" class="btn" type="button" title="Toggle live Wave vector arrows">Waves</button>
     <button id="btn-currents" class="btn" type="button" title="Toggle live Ocean Current vector arrows">Currents</button>
+    <button id="btn-coast-pilot" class="btn" type="button" title="Toggle interactive NOAA Coast Pilot geotagged entries">Coast Pilot</button>
     <button id="btn-rings" class="btn" title="Click map to place 1/3/5/10 NM range rings">Range Rings</button>
     <button id="btn-clear-rings" class="btn">Clear Rings</button>
     <button id="btn-ais" class="btn" title="Connect live Open Waters AIS WebSocket">AIS: Off</button>
@@ -167,12 +209,13 @@
 
   <aside id="sidebar">
     <div id="sidebar-header">
-      <span>Alerts</span>
+      <span>Alerts &amp; Coast Pilot</span>
       <button id="btn-close-sidebar" class="btn">Close</button>
     </div>
     <div class="sidebar-tabs">
       <button id="tab-bnm" class="tab-btn active">USCG BNMs (0)</button>
       <button id="tab-nws" class="tab-btn">NWS Marine (0)</button>
+      <button id="tab-cp" class="tab-btn">Coast Pilot</button>
     </div>
     <div id="bnm-filter-bar">
       <div id="sector-select" class="dropdown-wrap">
@@ -193,10 +236,34 @@
         </div>
       </div>
     </div>
+    <div id="cp-filter-bar">
+      <div class="cp-row">
+        <select id="cp-book-select" class="cp-control">
+          <option value="AUTO">Auto (Volumes in Map View)</option>
+        </select>
+        <button id="btn-cp-zoom" class="mini-btn" type="button" title="Zoom map to selected Coast Pilot volume">Zoom</button>
+      </div>
+      <div class="cp-row">
+        <input id="cp-search" class="cp-control" type="text" placeholder="Search harbors, channels, rocks, bridges..." />
+      </div>
+      <div class="cp-row">
+        <select id="cp-class-select" class="cp-control">
+          <option value="ALL">All Feature Types</option>
+          <option value="HARBOR">Harbors, Bays &amp; Coves</option>
+          <option value="CHANNEL">Channels, Straits &amp; Passes</option>
+          <option value="HAZARD">Bars, Shoals, Rocks &amp; Ledges</option>
+          <option value="LAND">Islands, Capes &amp; Points</option>
+          <option value="STRUCT">Bridges, Canals, Dams &amp; Locks</option>
+          <option value="PLACE">Populated Places &amp; Other</option>
+        </select>
+        <button id="btn-cp-clear-sel" class="mini-btn" type="button" style="display:none;">All in view</button>
+      </div>
+    </div>
     <div id="sidebar-body">Loading alerts...</div>
   </aside>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
   <script src="https://ppete2.github.io/Leaflet.PolylineMeasure/Leaflet.PolylineMeasure.js"></script>
   <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
   <script src="https://unpkg.com/leaflet-omnivore@0.3.4/leaflet-omnivore.min.js"></script>
@@ -244,6 +311,22 @@
     const windVectorsLayer = L.layerGroup();
     const waveVectorsLayer = L.layerGroup();
     const currentVectorsLayer = L.layerGroup();
+    const coastPilotLayer = L.markerClusterGroup({
+      chunkedLoading: true,
+      maxClusterRadius: 46,
+      disableClusteringAtZoom: 13,
+      spiderfyOnMaxZoom: true,
+      showCoverageOnHover: false,
+      iconCreateFunction: (cluster) => {
+        const cnt = cluster.getChildCount();
+        const sz = cnt >= 100 ? 34 : cnt >= 20 ? 30 : 26;
+        return L.divIcon({
+          html: `<div class="cp-cluster" style="width:${sz}px;height:${sz}px;">${cnt}</div>`,
+          className: "",
+          iconSize: [sz, sz]
+        });
+      }
+    });
 
     const baseMapEntries = [
       { id: "osm", label: "OpenStreetMap", layer: osm },
@@ -256,6 +339,7 @@
       { id: "currents", label: "Ocean Current Vectors (kt)", layer: currentVectorsLayer, swatch: "#34d399" }
     ];
     const staticOverlayEntries = [
+      { id: "coastPilot", label: "NOAA Coast Pilot (Interactive)", layer: coastPilotLayer, swatch: "#007ec2" },
       { id: "bnm", label: "USCG Urgent BNMs (VHF/RSS)", layer: bnmGeoLayer, swatch: "#ec4899" },
       { id: "enc", label: "NOAA ENC Charts", layer: noaaEnc },
       { id: "seamap", label: "OpenSeaMap Seamarks", layer: openSeaMap },
@@ -274,6 +358,7 @@
         "Wind Vectors (kt)": windVectorsLayer,
         "Wave Vectors (m)": waveVectorsLayer,
         "Ocean Current Vectors (kt)": currentVectorsLayer,
+        "NOAA Coast Pilot (Interactive)": coastPilotLayer,
         "USCG Urgent BNMs (VHF/RSS)": bnmGeoLayer,
         "NOAA ENC Charts": noaaEnc,
         "OpenSeaMap Seamarks": openSeaMap,
@@ -531,7 +616,9 @@
 
     const tabBnm = document.getElementById("tab-bnm");
     const tabNws = document.getElementById("tab-nws");
+    const tabCp = document.getElementById("tab-cp");
     const bnmFilterBar = document.getElementById("bnm-filter-bar");
+    const cpFilterBar = document.getElementById("cp-filter-bar");
     const btnSectorDropdown = document.getElementById("btn-sector-dropdown");
     const sectorDropdownLabel = document.getElementById("sector-dropdown-label");
     const sectorDropdownPanel = document.getElementById("sector-dropdown-panel");
@@ -624,6 +711,7 @@
       tabBnm.textContent = `USCG BNMs (${filtered.length})`;
       if (activeTab === "bnm") {
         bnmFilterBar.style.display = "block";
+        cpFilterBar.style.display = "none";
         body.innerHTML = filtered.length
           ? filtered.map(a => {
               const cls = isGpsOrWxFeed(a.sector) ? "alert-card gps-wx" : "alert-card";
@@ -639,9 +727,14 @@
               `;
             }).join("")
           : "<p>No alerts for the selected USCG feeds.</p>";
+      } else if (activeTab === "nws") {
+        bnmFilterBar.style.display = "none";
+        cpFilterBar.style.display = "none";
+        body.innerHTML = nwsCardsHtml || "<p>No active NWS marine alerts.</p>";
       } else {
         bnmFilterBar.style.display = "none";
-        body.innerHTML = nwsCardsHtml || "<p>No active NWS marine alerts.</p>";
+        cpFilterBar.style.display = "block";
+        renderCoastPilotSidebar();
       }
     }
 
@@ -719,18 +812,19 @@
       sectorDropdownPanel.classList.remove("open");
     });
 
-    tabBnm.onclick = () => {
-      activeTab = "bnm";
-      tabBnm.classList.add("active");
-      tabNws.classList.remove("active");
+    function setActiveTab(name) {
+      activeTab = name;
+      tabBnm.classList.toggle("active", name === "bnm");
+      tabNws.classList.toggle("active", name === "nws");
+      tabCp.classList.toggle("active", name === "cp");
       renderSidebar();
-    };
-    tabNws.onclick = () => {
-      activeTab = "nws";
-      tabNws.classList.add("active");
-      tabBnm.classList.remove("active");
-      renderSidebar();
-    };
+      if (name === "cp") {
+        syncCoastPilotForView();
+      }
+    }
+    tabBnm.onclick = () => setActiveTab("bnm");
+    tabNws.onclick = () => setActiveTab("nws");
+    tabCp.onclick = () => setActiveTab("cp");
 
     async function loadNWSAlerts() {
       try {
@@ -1232,6 +1326,322 @@
     btnWaves.onclick = () => toggleMetoceanLayer(waveVectorsLayer);
     btnCurrents.onclick = () => toggleMetoceanLayer(currentVectorsLayer);
 
+    // --- Interactive NOAA Coast Pilot (Lazy-Loaded by Volume) ---
+    const btnCoastPilot = document.getElementById("btn-coast-pilot");
+    const cpBookSelect = document.getElementById("cp-book-select");
+    const cpSearch = document.getElementById("cp-search");
+    const cpClassSelect = document.getElementById("cp-class-select");
+    const btnCpZoom = document.getElementById("btn-cp-zoom");
+    const btnCpClearSel = document.getElementById("btn-cp-clear-sel");
+
+    let cpIndex = null;
+    const loadedCpBooks = {};
+    const cpBookPromises = {};
+    const cpMarkerIndex = new Map();
+    let cpRenderedKey = "";
+    let selectedCpFeatureKey = null;
+    let cpMoveDebounce = null;
+
+    function cpFeatureKey(bookNum, f) {
+      return `${bookNum}|${f.n}|${f.lat}|${f.lon}`;
+    }
+
+    function classifyCpFeature(fclass = "") {
+      const c = fclass.toLowerCase();
+      if (/harbor|bay|cove|basin|anchorage|inlet|sound|bight/.test(c)) return "HARBOR";
+      if (/channel|strait|gut|pass|reach|narrows|stream|river/.test(c)) return "CHANNEL";
+      if (/bar|shoal|rock|ledge|reef|pillar|hazard|cliff/.test(c)) return "HAZARD";
+      if (/island|cape|point|peninsula|beach|head|arch/.test(c)) return "LAND";
+      if (/bridge|canal|dam|lock|levee|tower|building|locale/.test(c)) return "STRUCT";
+      return "PLACE";
+    }
+
+    function bboxesIntersect(b1, b2) {
+      // [s, w, n, e]
+      return !(b1[2] < b2[0] || b1[0] > b2[2] || b1[3] < b2[1] || b1[1] > b2[3]);
+    }
+
+    async function ensureCoastPilotIndex() {
+      if (cpIndex) return cpIndex;
+      try {
+        const res = await fetch(`./data/coast_pilot/index.json?t=${Date.now()}`);
+        if (!res.ok) return null;
+        cpIndex = await res.json();
+        const opts = `<option value="AUTO">Auto (Volumes in Map View)</option>` +
+          (cpIndex.books || []).map(b =>
+            `<option value="${b.book}">CP${b.book} (${b.edition} Ed. ${b.year}) — ${b.feature_count} pts</option>`
+          ).join("");
+        cpBookSelect.innerHTML = opts;
+      } catch (err) {
+        console.warn("Coast Pilot index load failed:", err);
+      }
+      return cpIndex;
+    }
+
+    async function loadCoastPilotBook(bookNum) {
+      if (loadedCpBooks[bookNum]) return loadedCpBooks[bookNum];
+      if (!cpBookPromises[bookNum]) {
+        cpBookPromises[bookNum] = fetch(`./data/coast_pilot/cp${bookNum}.json`)
+          .then(r => (r.ok ? r.json() : null))
+          .then(data => {
+            if (data) loadedCpBooks[bookNum] = data;
+            return data;
+          })
+          .catch(() => null);
+      }
+      return cpBookPromises[bookNum];
+    }
+
+    function getTargetCpBookNumbers() {
+      if (!cpIndex?.books) return [];
+      const chosen = cpBookSelect.value;
+      if (chosen !== "AUTO") return [Number(chosen)];
+      const mb = map.getBounds();
+      const viewBox = [mb.getSouth(), mb.getWest(), mb.getNorth(), mb.getEast()];
+      const matches = cpIndex.books
+        .filter(b => (b.bboxes || []).some(bb => bboxesIntersect(bb, viewBox)))
+        .map(b => b.book);
+      return matches.length ? matches : [1];
+    }
+
+    function getFilteredCpFeatures(bookNums, constrainToViewport = false) {
+      const q = (cpSearch.value || "").trim().toLowerCase();
+      const clsFilter = cpClassSelect.value;
+      const mb = constrainToViewport ? map.getBounds() : null;
+      const out = [];
+
+      for (const bn of bookNums) {
+        const book = loadedCpBooks[bn];
+        if (!book) continue;
+        for (const f of book.features || []) {
+          if (clsFilter !== "ALL" && classifyCpFeature(f.c) !== clsFilter) continue;
+          if (mb && !mb.contains([f.lat, f.lon])) continue;
+          if (q) {
+            const nameHit = (f.n || "").toLowerCase().includes(q) || (f.c || "").toLowerCase().includes(q);
+            const textHit = !nameHit && (f.entries || []).some(e => (e.t || "").toLowerCase().includes(q));
+            if (!nameHit && !textHit) continue;
+          }
+          out.push({ book, f, key: cpFeatureKey(bn, f) });
+        }
+      }
+      return out;
+    }
+
+    function buildCpPopupHtml(book, f, key) {
+      const first = (f.entries || [])[0];
+      const chMeta = book.chapters?.[first?.ch || f.ch];
+      const excerpt = first?.t
+        ? (first.t.length > 260 ? first.t.slice(0, 260) + "…" : first.t)
+        : "No text available.";
+      const pdfLink = chMeta?.pdf
+        ? `<a href="${escapeHtml(chMeta.pdf)}" target="_blank" rel="noopener noreferrer">Chapter PDF ↗</a>`
+        : "";
+      return (
+        `<div style="max-width:290px;">` +
+        `<div style="border-left:4px solid ${book.color};padding-left:6px;margin-bottom:5px;">` +
+        `<strong>${escapeHtml(f.n)}</strong>` +
+        `${f.c ? ` <small style="color:#475569;">(${escapeHtml(f.c)}${f.s ? ", " + escapeHtml(f.s) : ""})</small>` : ""}<br/>` +
+        `<small style="color:#475569;">${escapeHtml(book.title)} · ${escapeHtml(book.edition)} Ed. (${escapeHtml(book.year)})` +
+        `${chMeta ? " · " + escapeHtml(chMeta.title) : ""}</small></div>` +
+        `<div style="font-size:12px;line-height:1.4;margin-bottom:6px;">${first?.p ? `<strong>${escapeHtml(first.p)}</strong> ` : ""}${escapeHtml(excerpt)}</div>` +
+        `<div style="display:flex;gap:10px;align-items:center;font-size:12px;">` +
+        `<a href="#" class="cp-open-reader" data-cp-key="${escapeHtml(key)}" style="font-weight:600;">Read full entry (${(f.entries || []).length}) →</a>` +
+        `${pdfLink}</div></div>`
+      );
+    }
+
+    function renderCoastPilotMapLayer(bookNums) {
+      const filterSig = `${bookNums.join(",")}|${cpSearch.value.trim().toLowerCase()}|${cpClassSelect.value}`;
+      if (filterSig === cpRenderedKey && coastPilotLayer.getLayers().length > 0) return;
+      cpRenderedKey = filterSig;
+
+      coastPilotLayer.clearLayers();
+      cpMarkerIndex.clear();
+      const matches = getFilteredCpFeatures(bookNums, false);
+      const markers = [];
+
+      for (const { book, f, key } of matches) {
+        const m = L.circleMarker([f.lat, f.lon], {
+          radius: 6,
+          fillColor: book.color,
+          color: "#f8fafc",
+          weight: 1.5,
+          fillOpacity: 0.92
+        });
+        m.bindTooltip(`CP${book.book} · ${f.n}${f.c ? ` (${f.c})` : ""}`, { direction: "top" });
+        m.bindPopup(() => buildCpPopupHtml(book, f, key), { maxWidth: 320 });
+        m.on("popupopen", (ev) => {
+          const el = ev.popup.getElement()?.querySelector(".cp-open-reader");
+          if (el) {
+            el.onclick = (clickEv) => {
+              clickEv.preventDefault();
+              openCoastPilotFeature(key);
+            };
+          }
+        });
+        cpMarkerIndex.set(key, { marker: m, book, f });
+        markers.push(m);
+      }
+      coastPilotLayer.addLayers(markers);
+    }
+
+    function renderCoastPilotCard(book, f, key, expanded = false) {
+      const chMeta = book.chapters?.[f.ch];
+      const entries = f.entries || [];
+      const parasHtml = expanded
+        ? entries.map(e => {
+            const eCh = book.chapters?.[e.ch];
+            const chTag = eCh ? `<div class="meta">${escapeHtml(eCh.title)}: ${escapeHtml(eCh.desc || "")}</div>` : "";
+            return `<div class="cp-para">${chTag}<span class="cp-para-num">${escapeHtml(e.p || "")}</span>${escapeHtml(e.t)}</div>`;
+          }).join("")
+        : (entries[0]
+            ? `<div class="cp-para"><span class="cp-para-num">${escapeHtml(entries[0].p || "")}</span>${escapeHtml(entries[0].t.length > 210 ? entries[0].t.slice(0, 210) + "…" : entries[0].t)}</div>`
+            : "");
+
+      const pdfLinks = [];
+      if (chMeta?.pdf) pdfLinks.push(`<a href="${escapeHtml(chMeta.pdf)}" target="_blank" rel="noopener noreferrer">${escapeHtml(chMeta.title)} PDF ↗</a>`);
+      if (book.pdf_url) pdfLinks.push(`<a href="${escapeHtml(book.pdf_url)}" target="_blank" rel="noopener noreferrer">Full CP${book.book} PDF ↗</a>`);
+      pdfLinks.push(`<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/index.html" target="_blank" rel="noopener noreferrer">NOAA Coast Pilot ↗</a>`);
+
+      return `
+        <div class="cp-card ${expanded ? "selected" : ""}" style="border-left-color:${book.color};" data-cp-card="${escapeHtml(key)}">
+          <div class="cp-card-hdr">
+            <h4 class="cp-fly-trigger" data-cp-key="${escapeHtml(key)}">${escapeHtml(f.n)}</h4>
+            <button class="mini-btn cp-fly-trigger" type="button" data-cp-key="${escapeHtml(key)}">Fly to</button>
+          </div>
+          <div class="meta">
+            <span class="cp-badge" style="border-left:2px solid ${book.color};">CP${book.book}</span>
+            ${f.c ? `<span class="cp-badge">${escapeHtml(f.c)}</span>` : ""}
+            ${f.s ? `<span class="cp-badge">${escapeHtml(f.s)}</span>` : ""}
+            <span>${escapeHtml(book.edition)} Ed. (${escapeHtml(book.year)})</span>
+            ${entries.length > 1 ? ` · ${entries.length} entries` : ""}
+          </div>
+          ${parasHtml}
+          <div class="cp-links">${pdfLinks.join("")}</div>
+        </div>
+      `;
+    }
+
+    function renderCoastPilotSidebar() {
+      if (activeTab !== "cp") return;
+      const body = document.getElementById("sidebar-body");
+      if (!cpIndex) {
+        body.innerHTML = "<p>Loading NOAA Coast Pilot catalog...</p>";
+        return;
+      }
+
+      const bookNums = getTargetCpBookNumbers();
+      const missing = bookNums.filter(bn => !loadedCpBooks[bn]);
+      if (missing.length) {
+        body.innerHTML = `<p>Loading Coast Pilot ${missing.map(b => "CP" + b).join(", ")}...</p>`;
+        return;
+      }
+
+      const q = (cpSearch.value || "").trim();
+      const constrainView = cpBookSelect.value === "AUTO" && !q;
+      let items = getFilteredCpFeatures(bookNums, constrainView);
+
+      let headerNote = "";
+      if (selectedCpFeatureKey) {
+        btnCpClearSel.style.display = "inline-block";
+        const [selBook] = selectedCpFeatureKey.split("|");
+        const book = loadedCpBooks[Number(selBook)];
+        const hit = book?.features?.find(f => cpFeatureKey(book.book, f) === selectedCpFeatureKey);
+        if (hit) {
+          headerNote = renderCoastPilotCard(book, hit, selectedCpFeatureKey, true);
+          items = items.filter(it => it.key !== selectedCpFeatureKey);
+        }
+      } else {
+        btnCpClearSel.style.display = "none";
+      }
+
+      const summary = `<div class="meta" style="margin-bottom:8px;">Showing ${Math.min(items.length, 80)} of ${items.length} Coast Pilot features (${bookNums.map(b => "CP" + b).join(", ")}${constrainView ? " in map view" : ""}).</div>`;
+      const cards = items.slice(0, 80).map(it => renderCoastPilotCard(it.book, it.f, it.key, false)).join("");
+      body.innerHTML = headerNote + summary + (cards || "<p>No Coast Pilot entries match this area/filter. Pan to a U.S. coast or select a Coast Pilot volume above.</p>");
+
+      body.querySelectorAll(".cp-fly-trigger").forEach(el => {
+        el.onclick = () => flyToCoastPilotFeature(el.dataset.cpKey);
+      });
+    }
+
+    async function syncCoastPilotForView(forceRerender = false) {
+      const idx = await ensureCoastPilotIndex();
+      if (!idx) return;
+      const layerOn = map.hasLayer(coastPilotLayer);
+      const tabOn = activeTab === "cp";
+      if (!layerOn && !tabOn) return;
+
+      const bookNums = getTargetCpBookNumbers();
+      if (layerOn) btnCoastPilot.textContent = "Coast Pilot...";
+      await Promise.all(bookNums.map(loadCoastPilotBook));
+      if (forceRerender) cpRenderedKey = "";
+      if (map.hasLayer(coastPilotLayer)) {
+        renderCoastPilotMapLayer(bookNums);
+        tabCp.textContent = `Coast Pilot (${coastPilotLayer.getLayers().length})`;
+      } else {
+        tabCp.textContent = "Coast Pilot";
+      }
+      if (activeTab === "cp") renderCoastPilotSidebar();
+      btnCoastPilot.textContent = "Coast Pilot";
+    }
+
+    function openCoastPilotFeature(key) {
+      selectedCpFeatureKey = key;
+      sidebar.classList.add("open");
+      setActiveTab("cp");
+      renderCoastPilotSidebar();
+      document.getElementById("sidebar-body").scrollTop = 0;
+    }
+
+    async function flyToCoastPilotFeature(key) {
+      selectedCpFeatureKey = key;
+      const [bookStr] = key.split("|");
+      const bookNum = Number(bookStr);
+      await loadCoastPilotBook(bookNum);
+      if (!map.hasLayer(coastPilotLayer)) {
+        map.addLayer(coastPilotLayer);
+      }
+      await syncCoastPilotForView(true);
+      const rec = cpMarkerIndex.get(key);
+      if (rec) {
+        map.setView([rec.f.lat, rec.f.lon], Math.max(map.getZoom(), 13), { animate: true });
+        coastPilotLayer.zoomToShowLayer(rec.marker, () => rec.marker.openPopup());
+      }
+      renderCoastPilotSidebar();
+    }
+
+    btnCoastPilot.onclick = () => {
+      if (map.hasLayer(coastPilotLayer)) map.removeLayer(coastPilotLayer);
+      else map.addLayer(coastPilotLayer);
+    };
+
+    cpBookSelect.onchange = () => {
+      selectedCpFeatureKey = null;
+      syncCoastPilotForView(true);
+    };
+    cpClassSelect.onchange = () => syncCoastPilotForView(true);
+    let cpSearchTimer = null;
+    cpSearch.oninput = () => {
+      clearTimeout(cpSearchTimer);
+      cpSearchTimer = setTimeout(() => syncCoastPilotForView(true), 200);
+    };
+    btnCpClearSel.onclick = () => {
+      selectedCpFeatureKey = null;
+      renderCoastPilotSidebar();
+    };
+    btnCpZoom.onclick = async () => {
+      const idx = await ensureCoastPilotIndex();
+      if (!idx) return;
+      const chosen = cpBookSelect.value;
+      if (chosen === "AUTO") return;
+      const book = idx.books.find(b => String(b.book) === String(chosen));
+      if (book?.bboxes?.[0]) {
+        const [s, w, n, e] = book.bboxes[0];
+        map.fitBounds([[s, w], [n, e]], { padding: [20, 20] });
+        if (!map.hasLayer(coastPilotLayer)) map.addLayer(coastPilotLayer);
+      }
+    };
+
     map.on("layeradd", (e) => {
       if (e.layer === windVectorsLayer) {
         updateMetoceanLegend();
@@ -1241,6 +1651,10 @@
         updateMetoceanLegend();
         renderLayersDropdown();
         loadMarineVectors();
+      } else if (e.layer === coastPilotLayer) {
+        btnCoastPilot.classList.add("active");
+        renderLayersDropdown();
+        syncCoastPilotForView(true);
       }
     });
     map.on("layerremove", (e) => {
@@ -1260,6 +1674,12 @@
         }
         updateMetoceanLegend();
         renderLayersDropdown();
+      } else if (e.layer === coastPilotLayer) {
+        btnCoastPilot.classList.remove("active");
+        coastPilotLayer.clearLayers();
+        cpRenderedKey = "";
+        tabCp.textContent = "Coast Pilot";
+        renderLayersDropdown();
       }
     });
     map.on("moveend", () => {
@@ -1267,6 +1687,10 @@
       cachedMarineData = null;
       if (map.hasLayer(windVectorsLayer) || map.hasLayer(waveVectorsLayer) || map.hasLayer(currentVectorsLayer)) {
         scheduleMetoceanRefresh();
+      }
+      if (map.hasLayer(coastPilotLayer) || activeTab === "cp") {
+        clearTimeout(cpMoveDebounce);
+        cpMoveDebounce = setTimeout(() => syncCoastPilotForView(false), 300);
       }
     });
     updateMetoceanLegend();
