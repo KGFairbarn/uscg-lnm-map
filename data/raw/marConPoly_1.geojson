@@ -6079,6 +6079,79 @@
         "coordinates": [
           [
             [
+              -92.26731999999998,
+              29.758880000000033
+            ],
+            [
+              -92.26778999999999,
+              29.75720000000007
+            ],
+            [
+              -92.26722999999998,
+              29.75738000000007
+            ],
+            [
+              -92.26675999999998,
+              29.75735000000003
+            ],
+            [
+              -92.26512999999994,
+              29.757240000000024
+            ],
+            [
+              -92.26400999999998,
+              29.757010000000037
+            ],
+            [
+              -92.26100999999994,
+              29.756530000000055
+            ],
+            [
+              -92.26095999999995,
+              29.757420000000025
+            ],
+            [
+              -92.26254999999998,
+              29.75828000000007
+            ],
+            [
+              -92.26731999999998,
+              29.758880000000033
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 51612,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1772755200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-92.26732,29.75888],[-92.26779,29.7572],[-92.26723,29.75738],[-92.26676,29.75735],[-92.26513,29.75724],[-92.26401,29.75701],[-92.26101,29.75653],[-92.26096,29.75742],[-92.26255,29.75828],[-92.26732,29.75888]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1787077560000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Schooner Bayou Control Structure \u2013 Guidewall Repairs--- From: 2026-03-06 To: 2026-12-31 --- From 6:00 a.m. until 6:00 p.m., each day, mariners are urged to take extra precautions when locking through the Schooner Bayou Control Structure, due to a contractor removing existing guidewalls and installing new timber guidewalls.  All vessels should contact the Schooner Bayou Control Structure on VHF-FM Channel 14 to make arrangements on which side of the channel to navigate when locking through the structure.  Locking procedures will change based on water levels and salinity in the area.  Mariners are urged to contact the Lockmaster for up-to-date locking procedures.  Leland Bowman Lock can be used as an alternate route.  The Lockmaster can be reached at (337) 737-2470 or (337) 316-3662.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 51612,
+        "MODIFIED_DATE": 1796676637000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 51612,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector New Orleans, Territorial Sea - Sector New Orleans, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Sector New Orleans, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384639
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -94.89048999999994,
               29.661110000000065
             ],
@@ -18053,6 +18126,160 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sabine Bank Channel",
         "WTRW_UID": 100116385188
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.09398999999996,
+              29.751990000000035
+            ],
+            [
+              -95.10066999999998,
+              29.74714000000006
+            ],
+            [
+              -95.09634999999997,
+              29.74315000000007
+            ],
+            [
+              -95.09513999999996,
+              29.744700000000023
+            ],
+            [
+              -95.09769999999997,
+              29.74727000000007
+            ],
+            [
+              -95.09408999999994,
+              29.749630000000025
+            ],
+            [
+              -95.09342999999996,
+              29.75021000000004
+            ],
+            [
+              -95.09266999999994,
+              29.750820000000033
+            ],
+            [
+              -95.09324999999995,
+              29.751320000000078
+            ],
+            [
+              -95.09398999999996,
+              29.751990000000035
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59911,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.09399,29.75199],[-95.10067,29.74714],[-95.09635,29.74315],[-95.09514,29.7447],[-95.0977,29.74727],[-95.09409,29.74963],[-95.09343,29.75021],[-95.09267,29.75082],[-95.09325,29.75132],[-95.09399,29.75199]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796671380000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-09 To: 2026-12-23 --- The Dredge MBI-05 will be conducting maintenance dredging operations along the Houston Ship Channel at the Vopak Deer Park Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 30-minutes notice for vessels bound for the Vopak Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (228) 224-7395",
+        "END_DATE": 1798156799000,
+        "ESRI_OID": 59911,
+        "MODIFIED_DATE": 1796672249000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59911,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.16561999999999,
+              29.751510000000053
+            ],
+            [
+              -95.16564999999997,
+              29.750820000000033
+            ],
+            [
+              -95.16934999999995,
+              29.748410000000035
+            ],
+            [
+              -95.16994999999997,
+              29.749040000000036
+            ],
+            [
+              -95.17309999999998,
+              29.747210000000052
+            ],
+            [
+              -95.16972999999996,
+              29.745820000000037
+            ],
+            [
+              -95.16806999999994,
+              29.747030000000052
+            ],
+            [
+              -95.16567999999995,
+              29.74917000000005
+            ],
+            [
+              -95.16501999999997,
+              29.749750000000063
+            ],
+            [
+              -95.16425999999996,
+              29.750360000000057
+            ],
+            [
+              -95.16483999999997,
+              29.750860000000046
+            ],
+            [
+              -95.16561999999999,
+              29.751510000000053
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59915,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.16562,29.75151],[-95.16565,29.75082],[-95.16935,29.74841],[-95.16995,29.74904],[-95.1731,29.74721],[-95.16973,29.74582],[-95.16807,29.74703],[-95.16568,29.74917],[-95.16502,29.74975],[-95.16426,29.75036],[-95.16484,29.75086],[-95.16562,29.75151]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796671742000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: 2027-01-01 --- The Dredge MBI-012 will be conducting maintenance dredging operations along the Houston Ship Channel at the Quickrete Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 30-minutes notice for vessels bound for the Quickrete Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (409) 277-5775",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 59915,
+        "MODIFIED_DATE": 1796672220000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59915,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     }
