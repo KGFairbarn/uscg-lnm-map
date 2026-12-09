@@ -574,6 +574,112 @@
         "WTRW_UID": 100116384645
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              39.833300000000065
+            ],
+            [
+              -73.28332999999998,
+              39.833300000000065
+            ],
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60035,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.28333,40.35],[-73.95,40.35],[-73.95,39.8333],[-73.28333,39.8333],[-73.28333,40.35]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796758204000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-08 To: 2026-12-23\n\nLocation:\n40-21-00.000N/073-16-59.988W\n39-49-59.880N/073-16-59.988W\n39-49-59.880N/073-57-00.000W\n40-21-00.000N/073-57-00.000W\n40-21-00.000N/073-16-59.988W\n\nNOAA Fisheries announces a voluntary vessel speed restriction zone under the Right Whale Slow Zones NOAA requests mariners to route around this zone or transit through it at ten knots or less. This Right Whale Slow Zone is in effect through December 22, 2026.\nThe South of New York, NY slow zone area is bounded by: 40 Degrees 21 Minutes North, 39 Degrees 50 Minutes North, 073 Degrees 17 Minutes West, 073 Degrees 57 Minutes West.  \n\nFor more information, consult the U.S. Coast Pilot. MSR arrival reports can be sent via TELEX number 48156090 or email to rightwhale.msr(at)noaa.gov. \n\nNOAA's updated Compliance guide for Right Whale Ship Strike Reduction Rules is located at: \n\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES. \n\n\n\n ",
+        "END_DATE": 1798070399000,
+        "ESRI_OID": 60035,
+        "MODIFIED_DATE": 1796758285000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60035,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.92999999999995,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ],
+            [
+              -73.92999999999995,
+              40.35000000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60040,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.93,40.35],[-73.95,39.83333],[-73.28333,39.83333],[-73.28333,40.35],[-73.93,40.35]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796758811000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-08 To: 2026-12-23\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT SOUTH OF NEW YORK, NEW YORK TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 22, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. \n\nTHE SOUTH OF NEW YORK SLOW ZONE AREA IS BOUNDED BY: 40 DEGREES 21 MINUTES NORTH, 39 DEGREES 50 MINUTES NORTH, 073 DEGREES 17 MINUTES WEST, 073 DEGREES 57 MINUTES WEST. \n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n\n",
+        "END_DATE": 1798070399000,
+        "ESRI_OID": 60040,
+        "MODIFIED_DATE": 1796758818000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60040,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

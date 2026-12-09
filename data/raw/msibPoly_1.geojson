@@ -3345,6 +3345,95 @@
         "WTRW_UID": 100116381408
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.31180999999998,
+              36.992180000000076
+            ],
+            [
+              -76.33917999999994,
+              36.971880000000056
+            ],
+            [
+              -76.34220999999997,
+              36.91932000000003
+            ],
+            [
+              -76.33470999999997,
+              36.872520000000065
+            ],
+            [
+              -76.32156999999995,
+              36.862730000000056
+            ],
+            [
+              -76.32869999999997,
+              36.85741000000007
+            ],
+            [
+              -76.31682999999998,
+              36.85818000000006
+            ],
+            [
+              -76.31422999999995,
+              36.85996000000006
+            ],
+            [
+              -76.33124999999995,
+              36.873830000000055
+            ],
+            [
+              -76.33784999999995,
+              36.912010000000066
+            ],
+            [
+              -76.33534999999995,
+              36.943970000000036
+            ],
+            [
+              -76.33148999999997,
+              36.96999000000005
+            ],
+            [
+              -76.30839999999995,
+              36.989580000000046
+            ],
+            [
+              -76.31180999999998,
+              36.992180000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60034,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.31181,36.99218],[-76.33918,36.97188],[-76.34221,36.91932],[-76.33471,36.87252],[-76.32157,36.86273],[-76.3287,36.85741],[-76.31683,36.85818],[-76.31423,36.85996],[-76.33125,36.87383],[-76.33785,36.91201],[-76.33535,36.94397],[-76.33149,36.96999],[-76.3084,36.98958],[-76.31181,36.99218]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796757366000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/MSIB\n\nFrom: 2026-12-08 To: 2026-12-09\n\nMariners are advised that M/V CHARYBDIS will depart Portsmouth Marine Terminal (PMT), at 1:00 p.m. on December, 8th, 2026. Due to the vessel's dimensions, the Captain of the Port Sector Virginia will [in accordance with 33 CFR 165.501(f)(1)] impose one-way traffic restrictions during the vessel's transit from PMT, including Pinner Point, Lambert Bend, Craney Island Reach, and Norfolk Harbor Reach, beginning at 1:00 p.m. and ending at 3:00 p.m. on December 8th, 2026. \nThe restrictions are to promote a safe transit by preventing a meeting situation between the M/V CHARYBDIS and other vessels whose draft and size require them to transit within the channel. Vessels using either the deepwater or auxiliary channel shall not impede the passage of the vessel during its transit. MSI #60034.\n\n\n",
+        "END_DATE": 1796860799000,
+        "ESRI_OID": 60034,
+        "MODIFIED_DATE": 1796757392000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv:eliriv:pormarter",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60034,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Elizabeth River - Portsmouth Marine Terminal/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Portsmouth Marine Terminal",
+        "WTRW_UID": 100116382753
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

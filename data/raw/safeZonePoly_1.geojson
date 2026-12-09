@@ -1036,6 +1036,204 @@
         "WTRW_UID": 100116385060
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ],
+            [
+              -73.56928999999997,
+              40.358940000000075
+            ],
+            [
+              -73.34773999999999,
+              40.261900000000026
+            ],
+            [
+              -73.26991999999996,
+              40.301360000000045
+            ],
+            [
+              -73.26899999999995,
+              40.320910000000026
+            ],
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60053,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796774400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.56563,40.37952],[-73.56929,40.35894],[-73.34774,40.2619],[-73.26992,40.30136],[-73.269,40.32091],[-73.56563,40.37952]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796762492000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-12-09 To: 2026-12-17\n\nA 500-meter Safety Zone will be enforced around Empire Wind operations from 8:00am, December 09, 2026, to 8:00am, December 16, 2026, Mariners are to avoid transiting within 500 meters of the following positions:\n\nC09: 40\u00b020\u203225.307N, 073\u00b026\u203250.160W; E08: 40\u00b018\u203257.671N, 73\u00b027\u203243.888W; B06: 40\u00b021\u203235.981N, 73\u00b029\u203223.800W; B19: 40\u00b019\u203225.511N, 73\u00b018\u203214.273W; D02: 40\u00b021\u203212.870N, 73\u00b032\u203251.312W; D14: 40\u00b018\u203254.499N, 73\u00b022\u203233.644W; B03: 40\u00b022\u203205.938N, 73\u00b031\u203258.412W; B04: 40\u00b021\u203255.959N, 73\u00b031\u203206.870W; C01: 40\u00b021\u203235.382N, 73\u00b033\u203242.583W; B01: 40\u00b022\u203225.878N, 73\u00b033\u203241.509W; E07: 40\u00b019\u203220.220N, 73\u00b028\u203235.102W; E06: 40\u00b019\u203242.762N, 73\u00b029\u203226.325W; D05: 40\u00b020\u203205.299N, 73\u00b030\u203217.557W; D04: 40\u00b020\u203227.828N, 73\u00b031\u203208.799W; E10: 40\u00b018\u203253.969N, 73\u00b026\u203200.534W; F11: 40\u00b017\u203249.988N, 73\u00b025\u203210.306W; D17: 40\u00b018\u203224.335N, 73\u00b019\u203259.229W; D19: 40\u00b018\u203204.195N, 73\u00b018\u203216.307W; C18: 40\u00b018\u203254.926N, 73\u00b019\u203206.757W; C20: 40\u00b018\u203234.773N, 73\u00b017\u203223.828W; C11: 40\u00b020\u203205.266N, 73\u00b025\u203207.150W; C13: 40\u00b019\u203245.200N, 73\u00b023\u203224.159W; B14: 40\u00b020\u203215.817N, 73\u00b022\u203231.694W; B16: 40\u00b019\u203255.714N, 73\u00b020\u203248.712W; B21: 40\u00b019\u203205.344N, 73\u00b016\u203231.335W; B12: 40\u00b020\u203235.896N, 73\u00b024\u203214.694W; B11: 40\u00b020\u203245.926N, 73\u00b025\u203206.201W; B13: 40\u00b020\u203225.860N, 73\u00b023\u203223.192W;\nC10: 40\u00b020\u203215.2898N, 73\u00b025\u203258.653W; B10: 40\u00b020\u203255.950N, 73\u00b025\u203257.712W;\nB09: 40\u00b021\u203205.967N, 73\u00b026\u203249.227W; B08: 40\u00b021\u203215.978N, 73\u00b027\u203240.747W;\nB07: 40\u00b021\u203225.983N, 73\u00b028\u203232.271W; B05: 40\u00b021\u203245.973N, 73\u00b030\u203215.333W;\nB02: 40\u00b022\u203215.912N, 73\u00b032\u203249.958W; D03: 40\u00b020\u203250.352N, 73\u00b032\u203200.051W; \nF09: 40\u00b018\u203235.116N, 73\u00b026\u203252.685W; E11: 40\u00b018\u203243.946N, 73\u00b025\u203209.048W;\nD10: 40\u00b019\u203234.629N, 73\u00b025\u203259.594W; D11: 40\u00b019\u203224.606N, 73\u00b025\u203208.100W;\nC12: 40\u00b019\u203255.236N; 73\u00b024\u203215.652W.\n\nOffshore vessels include: ECO LIBERTY, C PIONEER, CROSSWAY EAGLE, PERSISTENCE LAB, BRAVENES and PATRIOT LEADER. Local fishing vessels will also support this work to promote communication and safety on the waterway. Potential vessels include: PAMELA ANN, GABRIELLE ELIZABETH, TRIUNFO, BARBARA ANN, ITALIAN PRINCESS, REDEMPTION, ENFORCER, FLEET KING, FLEET QUEEN, OCEAN QUEEN, NEW HORIZON, OCEAN PRIDE, MISTER MARCO, MADISON KATE and JO ANN V.\n\n\n",
+        "END_DATE": 1797551999000,
+        "ESRI_OID": 60053,
+        "MODIFIED_DATE": 1796762499000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60053,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ],
+            [
+              -71.17839999999995,
+              41.22912000000008
+            ],
+            [
+              -71.26582999999994,
+              41.16092000000003
+            ],
+            [
+              -71.26536999999996,
+              41.15265000000005
+            ],
+            [
+              -71.12025999999997,
+              41.15575000000007
+            ],
+            [
+              -71.11064999999996,
+              41.14541000000003
+            ],
+            [
+              -71.08729999999997,
+              41.13713000000007
+            ],
+            [
+              -71.08775999999995,
+              41.12403000000006
+            ],
+            [
+              -71.06944999999996,
+              41.12300000000005
+            ],
+            [
+              -71.06623999999994,
+              41.07298000000003
+            ],
+            [
+              -70.94126999999997,
+              41.07436000000007
+            ],
+            [
+              -70.94126999999997,
+              41.09678000000008
+            ],
+            [
+              -70.92845999999997,
+              41.10713000000004
+            ],
+            [
+              -70.83277999999996,
+              41.10955000000007
+            ],
+            [
+              -70.83460999999994,
+              41.135410000000036
+            ],
+            [
+              -70.91334999999998,
+              41.136790000000076
+            ],
+            [
+              -70.92524999999995,
+              41.132310000000075
+            ],
+            [
+              -70.94996999999995,
+              41.11507000000006
+            ],
+            [
+              -70.94950999999998,
+              41.10230000000007
+            ],
+            [
+              -70.98612999999995,
+              41.10161000000005
+            ],
+            [
+              -70.98704999999995,
+              41.11713000000003
+            ],
+            [
+              -71.03099999999995,
+              41.11782000000005
+            ],
+            [
+              -71.03236999999996,
+              41.156780000000026
+            ],
+            [
+              -70.96690999999998,
+              41.15644000000003
+            ],
+            [
+              -70.96736999999996,
+              41.16747000000004
+            ],
+            [
+              -71.05799999999994,
+              41.16781000000003
+            ],
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60054,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796774400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.058,41.23325],[-71.1784,41.22912],[-71.26583,41.16092],[-71.26537,41.15265],[-71.12026,41.15575],[-71.11065,41.14541],[-71.0873,41.13713],[-71.08776,41.12403],[-71.06945,41.123],[-71.06624,41.07298],[-70.94127,41.07436],[-70.94127,41.09678],[-70.92846,41.10713],[-70.83278,41.10955],[-70.83461,41.13541],[-70.91335,41.13679],[-70.92525,41.13231],[-70.94997,41.11507],[-70.94951,41.1023],[-70.98613,41.10161],[-70.98705,41.11713],[-71.031,41.11782],[-71.03237,41.15678],[-70.96691,41.15644],[-70.96737,41.16747],[-71.058,41.16781],[-71.058,41.23325]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796762574000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-12-09 To: 2026-12-17\n\nA 500-meter Safety Zone may be enforced around \u00d8rsted Northeast Program operations from 8:00am, December 09, 2026, to 8:00am, December 16, 2026, Mariners are to avoid transiting within 500-meters of the following positions:\n\nSunrise Wind Lease Area 487 Offshore Converter Station (OCS):\nAU08: 40-59-36.262N, 071-07-16.954W.\n\nSunrise Wind Lease Area 487 Wind Turbine Generator (WTG)\nAV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W,\nAS13: 41-01-43.145N, 71-00-43.977W, AW11: 40-57-40.262N, 071-03-15.036W,\n\nNortheast Program\nSCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip.\n\nLEVIATHAN is stationed at AU08 for offshore converter station commissioning.\n\nNDEAVOR is installing inter-array cable protection. There may be areas of exposed cable. Please contact Safety Vessels on scene before conducting bottom-contacting activities.\nARIES RAM XII is conducting maintenance at Block Island Wind Farm.\n\n\n",
+        "END_DATE": 1797551999000,
+        "ESRI_OID": 60054,
+        "MODIFIED_DATE": 1796762585000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60054,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116382374
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

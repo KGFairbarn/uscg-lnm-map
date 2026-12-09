@@ -6921,10 +6921,10 @@
         "CREATE_DATE": 1787683250000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Arroyo Colorado River - Dredge Operation --- From: 2026-09-04 To: 2027-01-31 --- The Dredge RANGER will conduct dredging operations from the mouth of the Arroyo Colorado River Cutoff Channel to Rio Hondo, approximate Mile 20.0. Dredging will start near the mouth of the river and proceed west towards the Port of Harlingen.  Operation will take place 24-hours a day, 7-days a week.  On-scene vessels and equipment will include approximately 15,000 linear ft of pipe, two supply barges, one anchor barge, one crane barge, a fuel barge, and three tender boats.  The Dredge RANGER requests vessels transiting this stretch of the river coordinate passing arrangements at least 45-minutes in advance.  Mariners are requested to avoid meeting or overtaking in the area and should transit at their slowest safe speed to minimize wake.  VHF-FM Channels; 13 and 16,  POC: (713) 913-7205",
+        "DESCRIPTION": "Arroyo Colorado River - Dredge Operation --- From: 2026-09-04 To: 2027-01-31 --- The Dredge RANGER will conduct dredging operations from the mouth of the Arroyo Colorado River Cutoff Channel to Rio Hondo, approximate Mile 20.0. Dredging will start near the mouth of the river and proceed west towards the Port of Harlingen.  Operations will take place 24-hours a day, 7-days a week.  On-scene vessels and equipment will include approximately 15,000 linear ft of pipe, two supply barges, one anchor barge, one crane barge, a fuel barge, and three tender boats.  The Dredge RANGER requests vessels transiting this stretch of the river coordinate passing arrangements at least 45-minutes in advance.  Mariners are requested to avoid meeting or overtaking in the area and should transit at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 16,  POC: (713) 913-7205",
         "END_DATE": 1801526399000,
         "ESRI_OID": 52188,
-        "MODIFIED_DATE": 1787684381000,
+        "MODIFIED_DATE": 1796758085000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact:brasanpas:harisa:arrcolcutcha",
         "MSI_GROUP": "General",
         "MSI_UID": 52188,
@@ -11261,10 +11261,10 @@
         "CREATE_DATE": 1792579810000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-11-02 To: 2027-04-20\n\nManson Construction Co will be conducting dredge operations from 2 November 2026 to 14 April 2027 along six reaches on Bogue Banks from Emerald Isle to Atlantic Beach. The operation will be conducted 24 hours per day, 7 days a week and consist of two hopper dredges (Dredge Glenn Edwards and Dredge Frederick Paup), survey vessels (M/V Nancy and M/V Deborah) and tugs Capt KG and Lou Anna Guidry; they will be utilizing submerged pipeline to transfer the beach fill material. All vessels will be monitoring VHF-FM channels 16,13,66, and 67. Mariners are urged to proceed with caution when transiting the area. MSI #56743.\n\n\n",
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-09 To: 2027-04-20\n\nManson Construction Co will be conducting dredge operations from 9 December 2026 to 14 April 2027 along six discontinuous reaches on Bogue Banks from Emerald Isle to Atlantic Beach. The operation will be conducted 24 hours per day, 7 days a week and consist of two hopper dredges (Dredge Glenn Edwards and Dredge Frederick Paup), survey vessels (M/V Nancy and M/V Deborah) and tug Capt KG; they will be utilizing submerged pipeline to transfer the beach fill material. All vessels will be monitoring VHF-FM channels 16,13,66, and 67. Mariners are urged to proceed with caution when transiting the area. MSI #56743.\n\n\n",
         "END_DATE": 1808265599000,
         "ESRI_OID": 56743,
-        "MODIFIED_DATE": 1793098205000,
+        "MODIFIED_DATE": 1796756308000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact",
         "MSI_GROUP": "General",
         "MSI_UID": 56743,
@@ -12326,10 +12326,10 @@
         "CREATE_DATE": 1793633545000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Biloxi East Channel - Mississippi Sound - Dredge and Disposal Operation --- From: 2026-11-10 To: 2027-02-28 --- Dredging and disposal operations will be conducted in the Mississippi Sound near the Biloxi East Channel and Deer Island.  Operations will be conducted 24-hours a day, 7-days a week.  The Dredge COASTAL ROSE will conduct dredging operations in the project area.  Dredged material will be transported via floating and submerged pipeline to fill and rehabilitation areas located off the southern and eastern tips of Deer Island.  On-scene vessels and equipment will include barges, tug boats, crew boats, floating pipeline, submerged pipeline, and additional construction equipment.  Vessels, pipeline, and equipment will be staged in or near the project area and outside of the channel.  Mariners are urged to transit the area with caution and at their slowest safe speed after coordinating with the on-scene project vessels.  VHF-FM Channels: 13 ,16, 69 and 74,  POC: (985) 960-2819",
+        "DESCRIPTION": "Biloxi East Channel - Mississippi Sound - Dredge and Disposal Operation --- From: 2026-11-10 To: 2027-02-28 --- Dredging and disposal operations will be conducted in the Mississippi Sound near the Biloxi East Channel and Deer Island.  Operations will be conducted 24-hours a day, 7-days a week.  The Dredge COASTAL ROSE will conduct dredging operations in the project area.  Dredged material will be transported via floating and submerged pipeline to fill rehabilitation areas located off the southern and eastern tips of Deer Island.  On-scene vessels and equipment will include barges, tug boats, crew boats, floating pipeline, submerged pipeline, and additional construction equipment.  Vessels, pipeline, and equipment will be staged in or near the project area and outside of the channel.  Mariners are urged to transit the area with caution and at their slowest safe speed after coordinating with the on-scene project vessels.  VHF-FM Channels: 13 ,16, 69 and 74,  POC: (985) 960-2819",
         "END_DATE": 1803945599000,
         "ESRI_OID": 57631,
-        "MODIFIED_DATE": 1793633835000,
+        "MODIFIED_DATE": 1796760235000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:bileascha",
         "MSI_GROUP": "General",
         "MSI_UID": 57631,
@@ -16173,10 +16173,10 @@
         "CREATE_DATE": 1795525785000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Atchafalaya River \u2013 Stouts Pass \u2013 Dredge Operation --- From: 2026-11-24 To: 2026-12-24 --- U.S. Government Contract Cutterhead Dredge ROBERT M. WHITE is conducting dredging operations in the Atchafalaya River Channel between Miles 112.0 and 117.0, Stouts Pass.  Work will take place 24-hours a day, 7-days a week.  Dredged material will be deposited through a combination of floating and submerged pipelines into the disposal sites located in Little Island Pass and on the right and left side of the Atchafalaya River.  Besides dredging equipment, there are numerous work and support vessels associated with this dredging operation.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16, POC: USACE (504) 862-2360, (504) 862-2153 or (504) 862-2366.\n",
+        "DESCRIPTION": "Atchafalaya River \u2013 Stouts Pass \u2013 Dredge Operation --- From: 2026-11-24 To: 2026-12-24 --- U.S. Government Contract Cutterhead Dredge ROBERT M. WHITE is conducting dredging operations in the Atchafalaya River Channel between Miles 112.0 and 117.0, Stouts Pass.  Work will take place 24-hours a day, 7-days a week.  Dredged material will be deposited through a combination of floating and submerged pipelines into the disposal sites located in Little Island Pass and on the right and left side of the Atchafalaya River.  Besides dredging equipment, there are numerous work and support vessels associated with this dredging operation.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16, POC: USACE (504) 862-2360, (504) 862-2153 or (504) 862-2366",
         "END_DATE": 1798415999000,
         "ESRI_OID": 59019,
-        "MODIFIED_DATE": 1796158880000,
+        "MODIFIED_DATE": 1796758319000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:lowoldriv:atcriv",
         "MSI_GROUP": "General",
         "MSI_UID": 59019,
@@ -18411,6 +18411,103 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Suisun Bay",
         "WTRW_UID": 100116385511
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.88938999999999,
+              29.379910000000052
+            ],
+            [
+              -94.88971999999995,
+              29.376630000000034
+            ],
+            [
+              -94.88896999999997,
+              29.366720000000043
+            ],
+            [
+              -94.88981999999999,
+              29.36504000000008
+            ],
+            [
+              -94.89185999999995,
+              29.363730000000032
+            ],
+            [
+              -94.89362999999997,
+              29.363500000000045
+            ],
+            [
+              -94.91739999999999,
+              29.363590000000045
+            ],
+            [
+              -94.91707999999994,
+              29.36018000000007
+            ],
+            [
+              -94.91293999999999,
+              29.36008000000004
+            ],
+            [
+              -94.91288999999995,
+              29.361720000000048
+            ],
+            [
+              -94.91240999999997,
+              29.361910000000023
+            ],
+            [
+              -94.89132999999998,
+              29.362090000000023
+            ],
+            [
+              -94.88740999999999,
+              29.36439000000007
+            ],
+            [
+              -94.88445999999999,
+              29.366720000000043
+            ],
+            [
+              -94.88466999999997,
+              29.37701000000004
+            ],
+            [
+              -94.88938999999999,
+              29.379910000000052
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60002,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.88939,29.37991],[-94.88972,29.37663],[-94.88897,29.36672],[-94.88982,29.36504],[-94.89186,29.36373],[-94.89363,29.3635],[-94.9174,29.36359],[-94.91708,29.36018],[-94.91294,29.36008],[-94.91289,29.36172],[-94.91241,29.36191],[-94.89133,29.36209],[-94.88741,29.36439],[-94.88446,29.36672],[-94.88467,29.37701],[-94.88939,29.37991]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796750731000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Texas City Channel - Dredge Operation --- From: 2026-12-09 To: 2027-03-25 --- The Dredge GENERAL EISENHOWER will conduct dredging operations in the Texas City Channel from Dock 11 to Dock 68.  Work will take place 24-hours a day, 7-days a week.  Floating and submerged pipeline will be located throughout the project area.  Sublines may cross the channel in a southeastern direction from multiple docks in the Port of Texas City.  A barge fleeting area will be located near Texas City Cut B Inner Range Front Light (LLNR-26110).  Mariners are urged to transit the area at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "END_DATE": 1806105599000,
+        "ESRI_OID": 60002,
+        "MODIFIED_DATE": 1796755605000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:texcitcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60002,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay Entrance Channel - Texas City Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Texas City Channel",
+        "WTRW_UID": 100116385094
       },
       "type": "Feature"
     }
