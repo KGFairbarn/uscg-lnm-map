@@ -6709,24 +6709,24 @@
         "coordinates": [
           [
             [
-              -77.35254999999995,
-              34.55556000000007
+              -77.35292999999996,
+              34.55577000000005
             ],
             [
-              -77.35360999999995,
-              34.55508000000003
+              -77.35336999999998,
+              34.55551000000003
             ],
             [
-              -77.35200999999995,
-              34.552670000000035
+              -77.35270999999995,
+              34.55422000000004
             ],
             [
-              -77.35009999999994,
-              34.553480000000036
+              -77.35190999999998,
+              34.55466000000007
             ],
             [
-              -77.35254999999995,
-              34.55556000000007
+              -77.35292999999996,
+              34.55577000000005
             ]
           ]
         ],
@@ -6736,15 +6736,15 @@
       "properties": {
         "ATU": 5,
         "BEGIN_DATE": 1796688000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.35255,34.55556],[-77.35361,34.55508],[-77.35201,34.55267],[-77.3501,34.55348],[-77.35255,34.55556]]]}",
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.35293,34.55577],[-77.35337,34.55551],[-77.35271,34.55422],[-77.35191,34.55466],[-77.35293,34.55577]]]}",
         "COORDINATES_TYPE": "Polygon",
         "CREATE_DATE": 1796742035000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Hazards To Navigation/Shoaling Reported\n\nFrom: 2026-12-08 To: 2031-11-12\n\nLocation:\n34-33-20.016N/077-21-09.180W\n34-33-12.528N/077-21-00.360W\n34-33-09.612N/077-21-07.236W\n34-33-18.288N/077-21-12.996W\n34-33-20.016N/077-21-09.180W\n\nShoaling has been reported across the entire channel in the vicinity of the entrance to New River Channel, near New River Channel Buoy 11 (LLNR 29730) with depths as shallow as 3-5 ft in the channel at MLLW. All mariners are advised to use caution when transiting the area. MSI #59961.\n",
+        "DESCRIPTION": "General/Hazards To Navigation/Shoaling Reported\n\nFrom: 2026-12-08 To: 2031-11-12\n\nLocation:\n34-33-20.772N/077-21-10.548W\n34-33-16.776N/077-21-06.876W\n34-33-15.192N/077-21-09.756W\n34-33-19.836N/077-21-12.132W\n34-33-20.772N/077-21-10.548W\n\nShoaling has been reported across the entire channel in the vicinity of the entrance to New River Channel, near New River Channel Buoy 11 (LLNR 29730) with depths as shallow as 3-5 ft in the channel at MLLW. All mariners are advised to use caution when transiting the area. MSI #59961.",
         "END_DATE": 1952294399000,
         "ESRI_OID": 59961,
-        "MODIFIED_DATE": 1796742059000,
+        "MODIFIED_DATE": 1796821446000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:newrivinl:newriv",
         "MSI_GROUP": "General",
         "MSI_UID": 59961,

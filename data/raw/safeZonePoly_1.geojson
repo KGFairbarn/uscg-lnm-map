@@ -1042,6 +1042,59 @@
         "coordinates": [
           [
             [
+              -95.10740999999996,
+              29.76162000000005
+            ],
+            [
+              -95.10809999999998,
+              29.760980000000075
+            ],
+            [
+              -95.10445999999996,
+              29.759360000000072
+            ],
+            [
+              -95.10409999999996,
+              29.760530000000074
+            ],
+            [
+              -95.10740999999996,
+              29.76162000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60051,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796688000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.10741,29.76162],[-95.1081,29.76098],[-95.10446,29.75936],[-95.1041,29.76053],[-95.10741,29.76162]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796761608000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Carpenters Bayou - Houston Ship Channel - VTS Waterway Closure --- On: 2026-12-09 --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no vessel movements in Carpenters Bayou near the Powell Industries Terminal, from 7:00 a.m. to 1:00 p.m., due to roll on operations.  Vessels will not be allowed to stop or push-in along the channel during the closure.  For additional information on the closure, mariners can contact the U.S. Coast Guard VTS Houston-Galveston at (281) 464-4837. ",
+        "END_DATE": 1796947199000,
+        "ESRI_OID": 60051,
+        "MODIFIED_DATE": 1796822464000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60051,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/LAA/RNA/COTP Restriction",
+        "TYPE": "COTP Restriction",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -73.56562999999994,
               40.37952000000007
             ],
@@ -1232,6 +1285,59 @@
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
         "WTRW_UID": 100116382374
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.10740999999996,
+              29.76162000000005
+            ],
+            [
+              -95.10809999999998,
+              29.760980000000075
+            ],
+            [
+              -95.10445999999996,
+              29.759360000000072
+            ],
+            [
+              -95.10409999999996,
+              29.760530000000074
+            ],
+            [
+              -95.10740999999996,
+              29.76162000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60068,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796774400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.10741,29.76162],[-95.1081,29.76098],[-95.10446,29.75936],[-95.1041,29.76053],[-95.10741,29.76162]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796822118000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Carpenters Bayou - Houston Ship Channel - VTS Waterway Closure --- On: 2026-12-14 --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no vessel movements in Carpenters Bayou near the Powell Industries Terminal, from 7:00 a.m. to 1:00 p.m., due to roll on operations.  Vessels will not be allowed to stop or push-in along the channel during the closure.  For additional information on the closure, mariners can contact the U.S. Coast Guard VTS Houston-Galveston at (281) 464-4837.",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 60068,
+        "MODIFIED_DATE": 1796822387000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60068,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/LAA/RNA/COTP Restriction",
+        "TYPE": "COTP Restriction",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     }
