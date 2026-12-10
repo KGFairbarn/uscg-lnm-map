@@ -680,6 +680,59 @@
         "WTRW_UID": 100116382294
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.24814999999995,
+              37.09483000000006
+            ],
+            [
+              -76.21365999999995,
+              36.93571000000003
+            ],
+            [
+              -75.87317999999993,
+              36.91802000000007
+            ],
+            [
+              -75.87276999999995,
+              37.093470000000025
+            ],
+            [
+              -76.24814999999995,
+              37.09483000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60132,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796774400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.24815,37.09483],[-76.21366,36.93571],[-75.87318,36.91802],[-75.87277,37.09347],[-76.24815,37.09483]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796842384000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-09 To: 2026-12-12\n\nOn December 12, 2026, a mother and calf pair of endangered right whales were sighted at the entrance of Chesapeake Bay. Right whales are slow-moving animals that are prone to collisions with vessels. Federal law prohibits vessels from approaching within 500 yards of a right whale and requires vessels 65 feet or more in length to transit seasonal management areas at 10 knots or less. NOAA fisheries recommend all vessels use caution and transit this area slowly to prevent lethal collisions with right whales. Please report all right whale sightings to 866-755-NOAA or to the Coast Guard via channel 16. \n\n",
+        "END_DATE": 1797119999000,
+        "ESRI_OID": 60132,
+        "MODIFIED_DATE": 1796842712000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60132,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383173
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
