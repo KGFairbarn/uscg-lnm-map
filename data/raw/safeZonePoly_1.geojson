@@ -1042,59 +1042,6 @@
         "coordinates": [
           [
             [
-              -95.10740999999996,
-              29.76162000000005
-            ],
-            [
-              -95.10809999999998,
-              29.760980000000075
-            ],
-            [
-              -95.10445999999996,
-              29.759360000000072
-            ],
-            [
-              -95.10409999999996,
-              29.760530000000074
-            ],
-            [
-              -95.10740999999996,
-              29.76162000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60051,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1796688000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.10741,29.76162],[-95.1081,29.76098],[-95.10446,29.75936],[-95.1041,29.76053],[-95.10741,29.76162]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796761608000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Carpenters Bayou - Houston Ship Channel - VTS Waterway Closure --- On: 2026-12-09 --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no vessel movements in Carpenters Bayou near the Powell Industries Terminal, from 7:00 a.m. to 2:00 p.m., due to roll on operations.  Vessels will not be allowed to stop or push-in along the channel during the closure.  For additional information on the closure, mariners can contact the U.S. Coast Guard VTS Houston-Galveston at (281) 464-4837. ",
-        "END_DATE": 1796947199000,
-        "ESRI_OID": 60051,
-        "MODIFIED_DATE": 1796840156000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60051,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/LAA/RNA/COTP Restriction",
-        "TYPE": "COTP Restriction",
-        "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -73.56562999999994,
               40.37952000000007
             ],
@@ -1338,6 +1285,59 @@
         "TYPE": "COTP Restriction",
         "WATERWAY_NAME": "Houston Ship Channel",
         "WTRW_UID": 100116385131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -97.24207999999999,
+              27.860220000000027
+            ],
+            [
+              -97.24361999999996,
+              27.859790000000032
+            ],
+            [
+              -97.23791999999997,
+              27.848560000000077
+            ],
+            [
+              -97.23662999999999,
+              27.848920000000078
+            ],
+            [
+              -97.24207999999999,
+              27.860220000000027
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60081,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796774400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-97.24208,27.86022],[-97.24362,27.85979],[-97.23792,27.84856],[-97.23663,27.84892],[-97.24208,27.86022]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796826635000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "La Quinta Channel - Safety Zone --- On: 2026-12-09 --- The U.S. Coast Guard will establish a temporary Safety Zone, form 12:01 a.m. to 3:00 p.m., in the La Quinta Channel between La Quinta Channel Light 12 (LLNR-29055) and La Quinta Channel Light 14 (LLNR-29065) near Kiewit Offshore Services.  In accordance with Temporary Final Rule USCG-2026-14901, no vessel shall enter the Safety Zone unless authorized by the Captain of the Port or designated representative.  For further information, mariners can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143 or email the Waterways Management Division at CCWaterways@uscg.mil.",
+        "END_DATE": 1797033599000,
+        "ESRI_OID": 60081,
+        "MODIFIED_DATE": 1796902902000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact:arapastobafbay:corchrcha:laquicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60081,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Corpus Christi Channel - La Quinta Channel/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "La Quinta Channel",
+        "WTRW_UID": 100116385150
       },
       "type": "Feature"
     }

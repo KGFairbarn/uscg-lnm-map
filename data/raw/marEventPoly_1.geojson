@@ -3171,6 +3171,167 @@
         "coordinates": [
           [
             [
+              -119.64998999999995,
+              34.41733000000005
+            ],
+            [
+              -119.65179999999998,
+              34.41703000000007
+            ],
+            [
+              -119.65310999999997,
+              34.41686000000004
+            ],
+            [
+              -119.65431999999998,
+              34.416720000000055
+            ],
+            [
+              -119.65600999999998,
+              34.41679000000005
+            ],
+            [
+              -119.65713999999997,
+              34.41689000000002
+            ],
+            [
+              -119.65852999999998,
+              34.41697000000005
+            ],
+            [
+              -119.66017,
+              34.416810000000055
+            ],
+            [
+              -119.66207999999995,
+              34.416720000000055
+            ],
+            [
+              -119.66423999999995,
+              34.41659000000004
+            ],
+            [
+              -119.66493999999994,
+              34.41668000000004
+            ],
+            [
+              -119.66553999999996,
+              34.41662000000008
+            ],
+            [
+              -119.66586999999998,
+              34.416630000000055
+            ],
+            [
+              -119.66686999999996,
+              34.416600000000074
+            ],
+            [
+              -119.67061999999999,
+              34.41626000000008
+            ],
+            [
+              -119.67244,
+              34.416030000000035
+            ],
+            [
+              -119.67377999999997,
+              34.41592000000003
+            ],
+            [
+              -119.67458999999997,
+              34.415860000000066
+            ],
+            [
+              -119.67551999999995,
+              34.41570000000007
+            ],
+            [
+              -119.67866999999995,
+              34.415080000000046
+            ],
+            [
+              -119.68014,
+              34.41479000000004
+            ],
+            [
+              -119.68238999999994,
+              34.414180000000044
+            ],
+            [
+              -119.68397999999996,
+              34.413830000000075
+            ],
+            [
+              -119.68585999999999,
+              34.41318000000007
+            ],
+            [
+              -119.68847999999997,
+              34.41189000000003
+            ],
+            [
+              -119.68582999999995,
+              34.410930000000064
+            ],
+            [
+              -119.68445999999994,
+              34.40888000000007
+            ],
+            [
+              -119.68223999999998,
+              34.41002000000003
+            ],
+            [
+              -119.67450999999994,
+              34.41246000000007
+            ],
+            [
+              -119.66459999999995,
+              34.41360000000003
+            ],
+            [
+              -119.65115999999995,
+              34.41533000000004
+            ],
+            [
+              -119.64998999999995,
+              34.41733000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59794,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797120000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.64999,34.41733],[-119.6518,34.41703],[-119.65311,34.41686],[-119.65432,34.41672],[-119.65601,34.41679],[-119.65714,34.41689],[-119.65853,34.41697],[-119.66017,34.41681],[-119.66208,34.41672],[-119.66424,34.41659],[-119.66494,34.41668],[-119.66554,34.41662],[-119.66587,34.41663],[-119.66687,34.4166],[-119.67062,34.41626],[-119.67244,34.41603],[-119.67378,34.41592],[-119.67459,34.41586],[-119.67552,34.4157],[-119.67867,34.41508],[-119.68014,34.41479],[-119.68239,34.41418],[-119.68398,34.41383],[-119.68586,34.41318],[-119.68848,34.41189],[-119.68583,34.41093],[-119.68446,34.40888],[-119.68224,34.41002],[-119.67451,34.41246],[-119.6646,34.4136],[-119.65116,34.41533],[-119.64999,34.41733]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796419898000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The City of Santa Barbara Waterfront Department will sponsor the Santa Barbara Parade of Lights and Fireworks Display on December 13, 2026, in Santa Barbara Harbor. The boat parade will occur from 1730 to 1930 and involve approximately 20 vessels proceeding from offshore of Santa Barbara Harbor northeast toward East Beach, then returning to Santa Barbara Harbor along the East Beach shoreline. A fireworks display will follow at West Beach, Santa Barbara Harbor, from 2000 to 2030. A Special Local Regulation and Safety Zone will be enforced for the parade route and fireworks display. Non-participants are prohibited from entering, transiting through, or loitering within the event area without permission from the Captain of the Port Los Angeles-Long Beach or a designated representative. Latitude and longitude coordinates and VHF-FM channels monitored were not provided. For further information or comments, contact LT Ryan Kelly at 805-560-7524. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1797292799000,
+        "ESRI_OID": 59794,
+        "MODIFIED_DATE": 1796421240000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:sanbarhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59794,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Santa Barbara Harbor/General/Marine Events/Boat Parade",
+        "TYPE": "Boat Parade",
+        "WATERWAY_NAME": "Santa Barbara Harbor",
+        "WTRW_UID": 100116385576
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -117.92810999999995,
               33.620850000000075
             ],
@@ -4458,6 +4619,232 @@
         "TYPE": "Boat Parade",
         "WATERWAY_NAME": "New River Sound",
         "WTRW_UID": 100116384015
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.04581999999994,
+              36.91098000000005
+            ],
+            [
+              -76.04920999999996,
+              36.91064000000006
+            ],
+            [
+              -76.05190999999996,
+              36.909020000000055
+            ],
+            [
+              -76.05491999999998,
+              36.90786000000003
+            ],
+            [
+              -76.05843999999996,
+              36.90700000000004
+            ],
+            [
+              -76.06328999999994,
+              36.90542000000005
+            ],
+            [
+              -76.06821999999994,
+              36.904480000000035
+            ],
+            [
+              -76.07145999999995,
+              36.904120000000034
+            ],
+            [
+              -76.07396999999997,
+              36.903670000000034
+            ],
+            [
+              -76.07924999999994,
+              36.904570000000035
+            ],
+            [
+              -76.08262999999994,
+              36.904210000000035
+            ],
+            [
+              -76.08484999999996,
+              36.90479000000005
+            ],
+            [
+              -76.08511999999996,
+              36.90465000000006
+            ],
+            [
+              -76.08742999999998,
+              36.906330000000025
+            ],
+            [
+              -76.08867999999995,
+              36.906750000000045
+            ],
+            [
+              -76.09030999999999,
+              36.90688000000006
+            ],
+            [
+              -76.09095999999994,
+              36.90528000000006
+            ],
+            [
+              -76.09091999999998,
+              36.90444000000008
+            ],
+            [
+              -76.08888999999994,
+              36.90425000000005
+            ],
+            [
+              -76.08699999999999,
+              36.90393000000006
+            ],
+            [
+              -76.08478999999994,
+              36.90442000000007
+            ],
+            [
+              -76.08267999999998,
+              36.903940000000034
+            ],
+            [
+              -76.07931999999994,
+              36.904220000000066
+            ],
+            [
+              -76.07469999999995,
+              36.90343000000007
+            ],
+            [
+              -76.06671999999998,
+              36.902570000000026
+            ],
+            [
+              -76.04873999999995,
+              36.90079000000003
+            ],
+            [
+              -76.03834999999998,
+              36.89770000000004
+            ],
+            [
+              -76.03139999999996,
+              36.90343000000007
+            ],
+            [
+              -76.03242999999998,
+              36.90549000000004
+            ],
+            [
+              -76.03405999999995,
+              36.90683000000007
+            ],
+            [
+              -76.03572999999994,
+              36.907790000000034
+            ],
+            [
+              -76.03761999999995,
+              36.909230000000036
+            ],
+            [
+              -76.03959999999995,
+              36.909710000000075
+            ],
+            [
+              -76.04263999999995,
+              36.91046000000006
+            ],
+            [
+              -76.04581999999994,
+              36.91098000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60192,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.04582,36.91098],[-76.04921,36.91064],[-76.05191,36.90902],[-76.05492,36.90786],[-76.05844,36.907],[-76.06329,36.90542],[-76.06822,36.90448],[-76.07146,36.90412],[-76.07397,36.90367],[-76.07925,36.90457],[-76.08263,36.90421],[-76.08485,36.90479],[-76.08512,36.90465],[-76.08743,36.90633],[-76.08868,36.90675],[-76.09031,36.90688],[-76.09096,36.90528],[-76.09092,36.90444],[-76.08889,36.90425],[-76.087,36.90393],[-76.08479,36.90442],[-76.08268,36.90394],[-76.07932,36.90422],[-76.0747,36.90343],[-76.06672,36.90257],[-76.04874,36.90079],[-76.03835,36.8977],[-76.0314,36.90343],[-76.03243,36.90549],[-76.03406,36.90683],[-76.03573,36.90779],[-76.03762,36.90923],[-76.0396,36.90971],[-76.04264,36.91046],[-76.04582,36.91098]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796915892000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "VA \u2013 CHES BAY \u2013 LYNNHAVEN INLET  \nMARINERS ARE ADVISED OF A LIGHTED BOAT PARADE IN VIRGINIA BEACH ON SATURDAY, DECEMBER 12TH, INCREASING VESSEL CONCENTRATONS IN THE AREA FROM 4 P.M. UNTIL 9 P.M. THE PARADE WILL COMMENCE AT LONG BAY POINT MARINA AND CONCLUDE AT THE LESNER BRIDGE. MARINERS SHOULD USE CAUTION WHEN TRANSITING THE AREA.\n\nSEC SVA BNM 0394-26 \nMSI: 60192\n",
+        "END_DATE": 1797119999000,
+        "ESRI_OID": 60192,
+        "MODIFIED_DATE": 1796915964000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:lyninl:loncre",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60192,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Lynnhaven Inlet - Long Creek/General/Marine Events/Boat Parade",
+        "TYPE": "Boat Parade",
+        "WATERWAY_NAME": "Long Creek",
+        "WTRW_UID": 100116382633
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.24288999999999,
+              43.65745000000004
+            ],
+            [
+              -70.25280999999995,
+              43.648900000000026
+            ],
+            [
+              -70.25079999999997,
+              43.64821000000006
+            ],
+            [
+              -70.24107999999995,
+              43.65587000000005
+            ],
+            [
+              -70.24288999999999,
+              43.65745000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60193,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797033600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.24289,43.65745],[-70.25281,43.6489],[-70.2508,43.64821],[-70.24108,43.65587],[-70.24289,43.65745]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796915943000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "ME \u2013Portland Harbor Christmas Parade of Lights\u2013 Portland \u2013 BOAT PARADE AND FIREWORKS\nMariners are advised that the Portland Harbor Christmas Parade of Lights is scheduled to be held in Portland Harbor and Fore River near the vicinity of Portland, ME.  The event will be held from 04:15 p.m. to 06:30 p.m. on December 12, 2026 with a small fireworks display at 05:30 p.m. Chart number: 13260.  For event information contact: (207) 408-7525.\n",
+        "END_DATE": 1797119999000,
+        "ESRI_OID": 60193,
+        "MODIFIED_DATE": 1796915949000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:porharapp",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60193,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA) - Portland Harbor Approach/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Portland Harbor Approach",
+        "WTRW_UID": 100116381849
       },
       "type": "Feature"
     }

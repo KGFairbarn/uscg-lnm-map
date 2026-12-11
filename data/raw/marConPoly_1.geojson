@@ -12651,59 +12651,6 @@
         "coordinates": [
           [
             [
-              -118.27848999999998,
-              33.75676000000004
-            ],
-            [
-              -118.28209999999996,
-              33.75579000000005
-            ],
-            [
-              -118.28187999999994,
-              33.75490000000008
-            ],
-            [
-              -118.27814999999998,
-              33.75601000000006
-            ],
-            [
-              -118.27848999999998,
-              33.75676000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 57904,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1795996800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.27849,33.75676],[-118.2821,33.75579],[-118.28188,33.7549],[-118.27815,33.75601],[-118.27849,33.75676]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1793895464000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Jilk Heavy Construction will conduct pier repair operations for the Berths 118-119 MOTEMS Repairs project in San Pedro, California. Operations will include the removal and reinstallation of timber fender piles using a 60-foot by 70-foot Flexi-Float-mounted barge crane, moored by spuds, with several 18-foot work skiffs operating alongside. Work will occur from November 30 through on or about December 9, 2026, during daylight hours, Monday through Friday, from approximately 0600 to 1630. The project area is located along Berths 118 and 119 at approximately 33.755972, -118.281417. All floating and land-based equipment will monitor VHF-FM Channel 16. Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. For further information or comments, contact General Superintendent Joe Salgado at 310-505-0142, Barge Foreman Freddy Chapman at 951-570-8520, or Project Manager Jeremy Kehoe at 310-505-0196. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1796947199000,
-        "ESRI_OID": 57904,
-        "MODIFIED_DATE": 1793896998000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 57904,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -88.02238999999997,
               30.692570000000046
             ],
@@ -18447,6 +18394,299 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Texas City Channel",
         "WTRW_UID": 100116385094
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.18177999999995,
+              38.69222000000008
+            ],
+            [
+              -82.18269999999995,
+              38.69205000000005
+            ],
+            [
+              -82.18584999999996,
+              38.674780000000055
+            ],
+            [
+              -82.18434999999994,
+              38.67465000000004
+            ],
+            [
+              -82.18177999999995,
+              38.69222000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60169,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.18178,38.69222],[-82.1827,38.69205],[-82.18585,38.67478],[-82.18435,38.67465],[-82.18178,38.69222]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796907202000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 15, 2026, and continuing until December 19, 2026, and again from January 4, 2027, through January 11, 2027, Amherst Madison, a contractor for the USACE will conduct dredging operations at the Robert C. Byrd L/D, in the vicinity of Mile 279.2.  The contractor\u2019s floating plant will consist of the M/V MILTON and BUS BROWN, 2 dump scows and one barge-mounted crane.  Work will be conducted from 6:00 a.m. until midnight, 7-days a week.  During non-working hours, the contractors floating plant will be moored at the worksite and lighted accordingly.  The contractor\u2019s floating plant will monitor VHF-FM Channel 13 and 16.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution after passing arrangements have been made.    ",
+        "END_DATE": 1799798399000,
+        "ESRI_OID": 60169,
+        "MODIFIED_DATE": 1796908602000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60169,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.75356999999997,
+              27.584490000000073
+            ],
+            [
+              -82.75997999999998,
+              27.58179000000007
+            ],
+            [
+              -82.75570999999997,
+              27.57638000000003
+            ],
+            [
+              -82.76302999999996,
+              27.534980000000076
+            ],
+            [
+              -82.71175999999997,
+              27.46135000000004
+            ],
+            [
+              -82.69924999999995,
+              27.463250000000073
+            ],
+            [
+              -82.71816999999999,
+              27.506840000000068
+            ],
+            [
+              -82.74288999999999,
+              27.529300000000035
+            ],
+            [
+              -82.74562999999995,
+              27.539310000000057
+            ],
+            [
+              -82.75020999999998,
+              27.57665000000003
+            ],
+            [
+              -82.75356999999997,
+              27.584490000000073
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60211,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.75357,27.58449],[-82.75998,27.58179],[-82.75571,27.57638],[-82.76303,27.53498],[-82.71176,27.46135],[-82.69925,27.46325],[-82.71817,27.50684],[-82.74289,27.5293],[-82.74563,27.53931],[-82.75021,27.57665],[-82.75357,27.58449]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796924145000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n60211\nMarinex Construction, Inc. will perform dredging work to renourishment Anna Maria Island\u2019s Beach.\nCrews from the DREDGE SAVANNAH will arrive to the marine staging area just SouthEast of Egmont Key as early as December 7, 2026. Crews will install submerged pipeline from the first borrow site located approximately 1 mile offshore of Bean Point/Anna Maria Island (27-31-40.9789N / 082-45-32.3278W) to approximately the 77th Street Beach Access. The initial pipeline placement will be reconfigured two more times as the Dredge Savannah renourishes the Beach and utilizes a second Borrow Site also situated offshore approximately 1.5 miles offshore Anna Maria Island (27-30-43.4652N / 082-45-16.5939W).\nThe DREDGE WADMALAW will operate 24/7 and monitor VHF-FM channels 13 and 16, from approximately December 7, 2026 through June 30, 2027.",
+        "END_DATE": 1817078399000,
+        "ESRI_OID": 60211,
+        "MODIFIED_DATE": 1796924229000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipeterseala",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60211,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383296
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -81.62837999999994,
+              30.318940000000055
+            ],
+            [
+              -81.62874999999997,
+              30.318640000000073
+            ],
+            [
+              -81.62765999999993,
+              30.317630000000065
+            ],
+            [
+              -81.62728999999996,
+              30.31794000000008
+            ],
+            [
+              -81.62837999999994,
+              30.318940000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60219,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.62838,30.31894],[-81.62875,30.31864],[-81.62766,30.31763],[-81.62729,30.31794],[-81.62838,30.31894]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796927460000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n60219\nFrom: 2026-12-10 To: 2027-03-31\n\nLocation:\n30-19-08.184N/081-37-42.168W\n30-19-04.584N/081-37-38.244W\n30-19-03.468N/081-37-39.576W\n30-19-07.104N/081-37-43.500W\n30-19-08.184N/081-37-42.168W\n\nGreat Lakes Dredge and Dock Company, LLC plans to dredge the dry dock pit at the Fincantieri shipyard, 2060 East Adams Street, on the St. Johns River immediately north of the Hart Bridge in Jacksonville. Operations are expected to begin on or about December 10, 2026, with an estimated completion date of February, 2027.\n\nThe DREDGE NEW YORK will excavate during daylight hours, 7 days a week and load material into scows alongside the dredge. Tugs will exchange loaded and empty scows at the work site. Scow transport and offloading may continue after dark.\nMariners are requested to pass the dredge at slow bell, minimize wake and allow room for tugs maneuvering scows alongside the dredge and keep clear of the dredge, its equipment during scow exchanges, and not to pass between a tug and its tow. Expect survey and crew boats to operate near the dredge and between the work area and the shipyard.",
+        "END_DATE": 1806537599000,
+        "ESRI_OID": 60219,
+        "MODIFIED_DATE": 1796927473000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea:secjacsublanact:stjohriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60219,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Jacksonville, Submerged Land Act (SLA) - St Johns River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "St Johns River",
+        "WTRW_UID": 100116383440
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -75.77990999999997,
+              35.19645000000003
+            ],
+            [
+              -75.78253999999998,
+              35.195970000000045
+            ],
+            [
+              -75.78123999999997,
+              35.191140000000075
+            ],
+            [
+              -75.77758999999998,
+              35.189490000000035
+            ],
+            [
+              -75.77418999999998,
+              35.190690000000075
+            ],
+            [
+              -75.77990999999997,
+              35.19645000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60238,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.77991,35.19645],[-75.78254,35.19597],[-75.78124,35.19114],[-75.77759,35.18949],[-75.77419,35.19069],[-75.77991,35.19645]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796931189000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-10 To: 2026-12-23\n \nThe \"MISS KATIE\" dredge vessel is providing dredging services in the Hatteras Sloop Channel outside of the Ocracoke-South Dock Ferry Terminal, dependent upon weather conditions, maintenance, etc. Dredging operations will be performed on a schedule of 12 hours and/or 24 hours a day, seven (7) days a week. All mariners are requested to use caution in the area. MISS KATIE can be reached on VHF-FM CH 16 and 13. For more information, contact Jordan Hennessy at jhennessy@ejedredgng.com or (252) 597-5752. MSI #60238.\n\n\n\n",
+        "END_DATE": 1798070399000,
+        "ESRI_OID": 60238,
+        "MODIFIED_DATE": 1796931210000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:hatinl:barslocha:souferter",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60238,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Barney Slough Channel - South Ferry Terminal/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "South Ferry Terminal",
+        "WTRW_UID": 100117225397
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.06868999999995,
+              42.77322000000004
+            ],
+            [
+              -71.06890999999996,
+              42.772980000000075
+            ],
+            [
+              -71.06875999999994,
+              42.772890000000075
+            ],
+            [
+              -71.06853999999998,
+              42.773150000000044
+            ],
+            [
+              -71.06868999999995,
+              42.77322000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60245,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.06869,42.77322],[-71.06891,42.77298],[-71.06876,42.77289],[-71.06854,42.77315],[-71.06869,42.77322]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796932777000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes\n\nFrom: 2026-12-10 To: 2027-12-31\n\nLocation:\n42-46-23.592N/071-04-07.284W\n42-46-23.340N/071-04-06.744W\n42-46-22.404N/071-04-07.536W\n42-46-22.728N/071-04-08.076W\n42-46-23.592N/071-04-07.284W\nMA - HAVERHILL \u2013 MERRIMACK RIVER \u2013 Emergency Watermain Installation\nMariners are advised the city of Haverhill Water Division in conjunction with Granese and Sons Inc will be installing an emergency water main into the Merrimack River in PA 42.77587N / 071.02467W, to replenish the town\u2019s reservoir. The water line will extend into the navigable channel approximately 200 feet anchored to the bottom with rip rap mats. The intake portion of the line will be elevated approximately four feet off the bottom of the river. On-scene equipment will consist of a work barge and multiple tending vessels. For more information, mariners may contact Granese Inc at (781) 576-9060. On-scene support vessels may be contacted via VHF-FM Ch 13/16. Mariners are advised to use caution and plan their transits accordingly and proceed at no wake speed through the work area.\n\n\n",
+        "END_DATE": 1830297599000,
+        "ESRI_OID": 60245,
+        "MODIFIED_DATE": 1796932795000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:pluislsou:merriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60245,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Plum Island Sound - Merrimack River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Merrimack River",
+        "WTRW_UID": 100116382039
       },
       "type": "Feature"
     }

@@ -457,6 +457,59 @@
         "WTRW_UID": 100116381248
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.24870999999996,
+              36.72420000000005
+            ],
+            [
+              -76.24891999999994,
+              36.72394000000003
+            ],
+            [
+              -76.24638999999996,
+              36.723070000000064
+            ],
+            [
+              -76.24625999999995,
+              36.72333000000003
+            ],
+            [
+              -76.24870999999996,
+              36.72420000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60091,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1799107200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.24871,36.7242],[-76.24892,36.72394],[-76.24639,36.72307],[-76.24626,36.72333],[-76.24871,36.7242]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796831978000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Bridges/Repairs, Painting, Or Fender Replacement\n\nFrom: 2027-1-05 To: 2027-01-25\n\nLocation:\n36-43-27.120N/076-14-55.356W\n36-43-23.988N/076-14-46.536W\n36-43-23.052N/076-14-47.004W\n36-43-26.184N/076-14-56.112W\n36-43-27.120N/076-14-55.356W\n\nBridge Name: 168 State Route Bridge\n\nThe Great Bridge Lock will undergo emergency repairs in the month of January to ensure continued, reliable service. During the period 5 January\u2013 25 January 2027 the lock will be limited to service during low tide, fair weather permitting. Those planning to use the Great Bridge Lock to transit the Albemarle and Chesapeake Canal are advised to anticipate delays and plan accordingly.\nMariners can contact the Great Bridge lock operators at 757-547-3311 and on Marine Channel 13. MSI #60091.",
+        "END_DATE": 1801267199000,
+        "ESRI_OID": 60091,
+        "MODIFIED_DATE": 1796832073000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirsecnorcarexcecozon:secvirsecnorcartersea:secvirsecnorcarexcecozon:oreinl:pamsou:crosou:albsou:grebritoalbsou",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60091,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Bridges",
+        "TITLE": "Great Bridge To Albemarle Sound/General/Bridges/Repairs, Painting, Or Fender Replacement",
+        "TYPE": "Repairs, Painting, Or Fender Replacement",
+        "WATERWAY_NAME": "Great Bridge To Albemarle Sound",
+        "WTRW_UID": 100116382887
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

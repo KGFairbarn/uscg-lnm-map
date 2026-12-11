@@ -3122,6 +3122,91 @@
         "WTRW_UID": 100116381408
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.33761999999996,
+              37.782800000000066
+            ],
+            [
+              -122.34903999999995,
+              37.779480000000035
+            ],
+            [
+              -122.35212999999999,
+              37.768080000000054
+            ],
+            [
+              -122.34516999999994,
+              37.75899000000004
+            ],
+            [
+              -122.33452999999997,
+              37.75424000000004
+            ],
+            [
+              -122.31933999999995,
+              37.75193000000007
+            ],
+            [
+              -122.30517999999995,
+              37.75302000000005
+            ],
+            [
+              -122.29718999999994,
+              37.76075000000003
+            ],
+            [
+              -122.29847999999998,
+              37.76903000000004
+            ],
+            [
+              -122.30851999999999,
+              37.77317000000005
+            ],
+            [
+              -122.31143999999995,
+              37.77575000000007
+            ],
+            [
+              -122.32001999999994,
+              37.77697000000006
+            ],
+            [
+              -122.33761999999996,
+              37.782800000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60213,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1796947200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.33762,37.7828],[-122.34904,37.77948],[-122.35213,37.76808],[-122.34517,37.75899],[-122.33453,37.75424],[-122.31934,37.75193],[-122.30518,37.75302],[-122.29719,37.76075],[-122.29848,37.76903],[-122.30852,37.77317],[-122.31144,37.77575],[-122.32002,37.77697],[-122.33762,37.7828]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796926000000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The U.S. Coast Guard will conduct a live-fire training exercise in the vicinity of Anchorage 9 on December 11, 2026, from 1100 to 1230. Mariners are advised to avoid the exercise area, maintain a safe distance from participating vessels, and comply with directions from Coast Guard personnel. For further information, contact BM1 Samuel W. Zarraonandia at 415-578-8608. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1797119999000,
+        "ESRI_OID": 60213,
+        "MODIFIED_DATE": 1796926787000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanfraoakbaybriwescro:alanavairstacha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60213,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "San Francisco Oakland Bay Bridge West Crossing - Alameda Naval Air Station Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Alameda Naval Air Station Channel",
+        "WTRW_UID": 100116385433
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

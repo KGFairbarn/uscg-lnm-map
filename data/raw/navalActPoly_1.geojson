@@ -2022,6 +2022,67 @@
         "WTRW_UID": 100116384645
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.75279999999998,
+              48.082550000000026
+            ],
+            [
+              -122.75999999999999,
+              48.07207000000005
+            ],
+            [
+              -122.74752999999998,
+              48.04860000000008
+            ],
+            [
+              -122.74219999999997,
+              48.04890000000006
+            ],
+            [
+              -122.74717999999996,
+              48.07199000000003
+            ],
+            [
+              -122.74566999999996,
+              48.08006000000006
+            ],
+            [
+              -122.75279999999998,
+              48.082550000000026
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60204,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1796860800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.7528,48.08255],[-122.76,48.07207],[-122.74753,48.0486],[-122.7422,48.0489],[-122.74718,48.07199],[-122.74567,48.08006],[-122.7528,48.08255]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796921713000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Navy will conduct tactical boat operations on the 16th of December 2026 on the water along the western side of US Naval Magazine Indian Island, during the hours of 1500-1600.  The exercise area is located from the southern portion of Crane Point at 48-02-55.352N, 122-44-31.121W extending westward to 48-02-55.352N, 122-44-52.674W, extending NNW to 48-04-19.272N, 122-45-36.436W, and extending to the N and NE encompassing 500 meters standoff from the Portable Security Barrier (PSB) system to Walan Point.  Potential hazards will include two 33-foot Police boats, grey in color with blue lights flashing conducting high-speed maneuvers intercepting surface vessels performing simulated attacks on the waterfront of Indian Island.  Military Police personnel will be using machine guns with blank fire to repel simulated hostile forces. This training area is restricted to U.S. Navy, Coast Guard and Jefferson County Sheriff vessels during the above-mentioned times.  It is required that all vessels maintain a safe distance in all directions from the northern edge of the Ammunition Pier extending from Walan Point extending westward to the identified coordinates and south of Crane Point area as well as 500 yards from the vessels engaged in exercises. Vessels involved in the exercise can be contacted on VHF-FM channels 69, 71 and 16.  For more information, contact Naval Magazine Indian Island, MA1 Logan Brown at (407) 408-3813, Email: logan.h.brown4.mil@us.navy.mil",
+        "END_DATE": 1797551999000,
+        "ESRI_OID": 60204,
+        "MODIFIED_DATE": 1796921720000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:portow",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60204,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Admiralty Inlet - PortTownsend/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "PortTownsend",
+        "WTRW_UID": 100116385847
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
