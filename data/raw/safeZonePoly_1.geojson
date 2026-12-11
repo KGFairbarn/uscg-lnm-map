@@ -896,59 +896,6 @@
         "coordinates": [
           [
             [
-              -87.40546999999998,
-              37.58973000000003
-            ],
-            [
-              -87.40560999999997,
-              37.58921000000004
-            ],
-            [
-              -87.40323999999998,
-              37.58905000000004
-            ],
-            [
-              -87.40313999999995,
-              37.589500000000044
-            ],
-            [
-              -87.40546999999998,
-              37.58973000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59862,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1796601600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-87.40547,37.58973],[-87.40561,37.58921],[-87.40324,37.58905],[-87.40314,37.5895],[-87.40547,37.58973]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796653877000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Commencing December 8, 2026, and continuing through December 10, 2026, the U.S. Coast Guard COTP Ohio Valley has established a Safety Zone, at Mile 49.0, due to aerial powerline work.  Work will be conducted from 7:00 a.m. until 5:00 p.m., daily.  During working hours, expect minimal delays due to the powerlines being too low, at times, to allow safe passage through the area.  Mariners shall contact the on-site safety boat via VHF-FM Channel 13, to make passing arrangements.  Mariners may contact the onsite foreman at (270) 836-3389 or (270) 526-7089, for further information.",
-        "END_DATE": 1797033599000,
-        "ESRI_OID": 59862,
-        "MODIFIED_DATE": 1796658370000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:greriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59862,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Ohio River - Green River/General/LAA/RNA/Safety Zone",
-        "TYPE": "Safety Zone",
-        "WATERWAY_NAME": "Green River",
-        "WTRW_UID": 100116381266
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -90.06015999999994,
               29.943290000000047
             ],
@@ -1285,59 +1232,6 @@
         "TYPE": "COTP Restriction",
         "WATERWAY_NAME": "Houston Ship Channel",
         "WTRW_UID": 100116385131
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -97.24207999999999,
-              27.860220000000027
-            ],
-            [
-              -97.24361999999996,
-              27.859790000000032
-            ],
-            [
-              -97.23791999999997,
-              27.848560000000077
-            ],
-            [
-              -97.23662999999999,
-              27.848920000000078
-            ],
-            [
-              -97.24207999999999,
-              27.860220000000027
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60081,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1796774400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-97.24208,27.86022],[-97.24362,27.85979],[-97.23792,27.84856],[-97.23663,27.84892],[-97.24208,27.86022]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796826635000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "La Quinta Channel - Safety Zone --- On: 2026-12-09 --- The U.S. Coast Guard will establish a temporary Safety Zone, form 12:01 a.m. to 3:00 p.m., in the La Quinta Channel between La Quinta Channel Light 12 (LLNR-29055) and La Quinta Channel Light 14 (LLNR-29065) near Kiewit Offshore Services.  In accordance with Temporary Final Rule USCG-2026-14901, no vessel shall enter the Safety Zone unless authorized by the Captain of the Port or designated representative.  For further information, mariners can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143 or email the Waterways Management Division at CCWaterways@uscg.mil.",
-        "END_DATE": 1797033599000,
-        "ESRI_OID": 60081,
-        "MODIFIED_DATE": 1796902902000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact:arapastobafbay:corchrcha:laquicha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60081,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Corpus Christi Channel - La Quinta Channel/General/LAA/RNA/Safety Zone",
-        "TYPE": "Safety Zone",
-        "WATERWAY_NAME": "La Quinta Channel",
-        "WTRW_UID": 100116385150
       },
       "type": "Feature"
     }

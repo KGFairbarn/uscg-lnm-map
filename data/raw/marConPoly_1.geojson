@@ -15802,59 +15802,6 @@
         "coordinates": [
           [
             [
-              -75.96574999999996,
-              36.83033000000006
-            ],
-            [
-              -75.96839999999997,
-              36.83006000000006
-            ],
-            [
-              -75.96841999999998,
-              36.829440000000034
-            ],
-            [
-              -75.96570999999994,
-              36.82961000000006
-            ],
-            [
-              -75.96574999999996,
-              36.83033000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58999,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1795824000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.96575,36.83033],[-75.9684,36.83006],[-75.96842,36.82944],[-75.96571,36.82961],[-75.96575,36.83033]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795464967000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-11-28 To: 2026-12-11\n\nThe US Army Corps of Engineers will be performing emergency dredging operations at Rudee Inlet in Virginia Beach, VA commencing on or about 1 December 2026 through 7 December 2026. The sidecast dredge Merritt will be performing the dredging within the Rudee Inlet entrance channel operating between the hours of 6am and 6pm, weather and conditions permitting. The dredge Merritt will be monitoring channels 13 and 16 VHF-FM. MSI #58999.\n",
-        "END_DATE": 1797033599000,
-        "ESRI_OID": 58999,
-        "MODIFIED_DATE": 1795465053000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58999,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Virginia, Territorial Sea - Sector Virginia, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sector Virginia, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383173
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -91.27212999999995,
               29.765030000000024
             ],
@@ -18687,6 +18634,59 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Merrimack River",
         "WTRW_UID": 100116382039
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -96.24270999999999,
+              42.007510000000025
+            ],
+            [
+              -96.24335999999994,
+              42.00604000000004
+            ],
+            [
+              -96.24121999999994,
+              42.005840000000035
+            ],
+            [
+              -96.24091999999996,
+              42.007130000000075
+            ],
+            [
+              -96.24270999999999,
+              42.007510000000025
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60268,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1796947200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-96.24271,42.00751],[-96.24336,42.00604],[-96.24122,42.00584],[-96.24092,42.00713],[-96.24271,42.00751]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796997057000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 14, 2026, and continuing until December 21, 2026, Sunflower Enterprises Inc., will be conducting geotechnical soil boring near the center pier of the Burt County Missouri River Bridge at Mile 691.0.  Depending on final positioning at the center pier, the spudded drill platform could extend approximately 35\u201345 feet into the channel.  The M/V WOODRUFF will monitor VHF-FM Channels 13.  Mariners may contact Brandon Robinson, at (608) 723-8016, for further information.  Mariners are urged to pass at the slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.",
+        "END_DATE": 1797983999000,
+        "ESRI_OID": 60268,
+        "MODIFIED_DATE": 1796997819000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:misriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60268,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Missouri River/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
+        "TYPE": "Boring and Core Samples",
+        "WATERWAY_NAME": "Missouri River",
+        "WTRW_UID": 100116381331
       },
       "type": "Feature"
     }

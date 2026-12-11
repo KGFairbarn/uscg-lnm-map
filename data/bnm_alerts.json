@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T00:30:24.157443+00:00",
+  "updated_utc": "2026-12-11T15:39:56.977484+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -1229,6 +1229,15 @@
     {
       "sector": "GPS Operational Advisories",
       "category": "GPS & Weather",
+      "title": "GPS OPERATIONAL ADVISORY JDAY 345",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f854",
+      "pubDate": "Thu, 10 Dec 2026 20:42:36 -0600",
+      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 345.OA1 SUBJ: GPS STATUS 11 DEC 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
+      "has_geometry": false
+    },
+    {
+      "sector": "GPS Operational Advisories",
+      "category": "GPS & Weather",
       "title": "GPS OPERATIONAL ADVISORY JDAY 341",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355c5e",
       "pubDate": "Sun, 06 Dec 2026 20:42:22 -0600",
@@ -1440,15 +1449,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4312f86",
       "pubDate": "Sat, 31 Oct 2026 04:51:51 -0500",
       "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 304.OA1 SUBJ: GPS STATUS 31 OCT 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
-      "has_geometry": false
-    },
-    {
-      "sector": "GPS Operational Advisories",
-      "category": "GPS & Weather",
-      "title": "GPS OPERATIONAL ADVISORY JDAY 302",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430df0a",
-      "pubDate": "Wed, 28 Oct 2026 21:28:37 -0500",
-      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 302.OA1 SUBJ: GPS STATUS 29 OCT 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
       "has_geometry": false
     },
     {
@@ -2552,6 +2552,15 @@
     {
       "sector": "Sector Boston",
       "category": "USCG BNM",
+      "title": "SUMMARY/SEC BOS",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f852",
+      "pubDate": "Thu, 10 Dec 2026 20:40:48 -0600",
+      "description": "1. THE FOLLOWING SECTOR BOSTON BROADCAST NOTICE TO MARINERS ARE STILL IN EFFECT AS OF 110105Z DEC 26: A. SEC BOS BNM 0120-26 : SAFETY, ISSUED 010837Z OCT 26. B. SEC BOS BNM 0137-26 : SAFETY, ISSUED 021855Z DEC 26. 2. ALL OTHER SECTOR BOSTON BROADCAST NOTICES TO MARINERS ARE NO LONGER IN EFFECT OR HAVE BEEN INCLUDED IN THE LNM AS OF THE DATE-TIME IN PARAGRAPH 1. BT CANCEL MESSAGES: {SEC BOS BNM 0138-26 DTG 022351Z DEC 26}",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Boston",
+      "category": "USCG BNM",
       "title": "SAFETY/IPSWICH BAY TO GLOUCESTER HARBOR - SALEM AND LYNN HARBORS/ATON/SEC BOS BNM 0137-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e82d",
       "pubDate": "Wed, 02 Dec 2026 16:15:45 -0600",
@@ -2763,15 +2772,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4300159",
       "pubDate": "Wed, 21 Oct 2026 15:36:03 -0500",
       "description": "1. Prime: ANT Boston/Secondary: N/A 2. Aid Name: South River Buoy 10, South Buoy River 14 3. LLNR: 12375, 12385 4. Discrepancy DTG: 211718 OCT 26 5. POC: Sector Boston Command Center (617) 223-5761 6. Narrative: Paton has excessive bird fouling, Ant Boston will notify paton owner of discrepancy. 7. BNM SEC 123-26 - MA - MASSACHUSETTS BAY - South River Buoy 10 and South Buoy River 14 (LLNR 12375, 12385) have been reported showing improper characteristics. All mariners are urged to use caution while transiting the area. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Boston",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC BOS BNM 0122-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42fb96e",
-      "pubDate": "Mon, 19 Oct 2026 15:25:28 -0500",
-      "description": "1. CANCEL SEC BOS BNM 0122-26 DTG 092055Z OCT 26 2. SUNKEN VESSEL HAS BEEN RECOVERED. BT",
       "has_geometry": false
     },
     {
@@ -4352,6 +4352,24 @@
     {
       "sector": "Sector Houston/Galveston",
       "category": "USCG BNM",
+      "title": "SAFETY/LOUISIANA - CALCASIEU CHANNEL/ATON/SEC SHG BNM 0603-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f851",
+      "pubDate": "Thu, 10 Dec 2026 20:40:06 -0600",
+      "description": "CALCASIEU CHANNEL LIGHT 50 (LLNR 21430) IS REPORTED MISSING. CANCEL AT//241200Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
+      "title": "SAFETY/LOUISIANA - CALCASIEU CHANNEL/ATON/SEC SHG BNM 0602-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f63b",
+      "pubDate": "Thu, 10 Dec 2026 18:54:05 -0600",
+      "description": "CALCASIEU CHANNEL LIGHT 52 (LLNR 21435) IS REPORTED SHOWING IMPROPER CHARACTERISTICS. CANCEL AT//241200Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
       "title": "SAFETY/TEXAS - GALVESTON-FREEPORT/ATON/SEC SHG BNM 0601-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435e7ec",
       "pubDate": "Thu, 10 Dec 2026 12:36:17 -0600",
@@ -4554,24 +4572,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e994",
       "pubDate": "Tue, 24 Nov 2026 05:19:51 -0600",
       "description": "DICKINSON BAYOU CHANNEL LIGHT 14 (LLNR 26270) IS REPORTED EXTINGUISHED. CANCEL AT//081057Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0580-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433af2c",
-      "pubDate": "Sat, 21 Nov 2026 20:12:06 -0600",
-      "description": "HOUSTON SHIP CHANNEL LIGHT 89 (LLNR 24565) IS MISSING. CANCEL AT//051200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/LOUISIANA - CALCASIEU RIVER/ATON/SEC SHG BNM 0579-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433aa32",
-      "pubDate": "Sat, 21 Nov 2026 11:46:06 -0600",
-      "description": "CALCASIEU RIVER LIGHT 120 (LLNR 22145) DAY BEACON IS REPORTED LEANING. CANCEL AT//051200Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7277,6 +7277,15 @@
     {
       "sector": "Sector North Carolina",
       "category": "USCG BNM",
+      "title": "SAFETY/NC - CAPE FEAR RIVER/ATON/SEC SNC BNM 0499-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435faf6",
+      "pubDate": "Fri, 11 Dec 2026 00:27:24 -0600",
+      "description": "1. CAPE FEAR RIVER CHANNEL LIGHTED BUOY 35 (LLNR 30695) RPTD EXTENGUISHED. CANCEL AT//180503Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector North Carolina",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SNC BNM 0497-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435e7aa",
       "pubDate": "Thu, 10 Dec 2026 12:28:13 -0600",
@@ -7488,15 +7497,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e886",
       "pubDate": "Wed, 02 Dec 2026 16:38:12 -0600",
       "description": "1. NEW RIVER CHANNEL BUOY 12A (LLNR 29737). 2. RPTD BY STEVE (415) 309 \u2013 9491. 3. AID REPORTED MISSING. 4. PRIMARY UNIT NTFD: ANT FORT MACON. 5. SEC NC TO RELEASE BNM. CANCEL AT//092055Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector North Carolina",
-      "category": "USCG BNM",
-      "title": "SAFETY/NEW RIVER, NC/ATON/SEC SNC BNM 0842-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e7e0",
-      "pubDate": "Wed, 02 Dec 2026 16:37:31 -0600",
-      "description": "1. NEW RIVER CHANNEL BUOY 11 (LLNR 29730). 2. RPTD BY STEVE (415) 309 \u2013 9491. 3. AID REPORTED TO BE OFF STATION. 4. PRIMARY UNIT NTFD: ANT FORT MACON. 5. SEC NC TO RELEASE BNM. CANCEL AT//092052Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -9077,6 +9077,15 @@
     {
       "sector": "Sector Southeast Alaska",
       "category": "USCG BNM",
+      "title": "SAFETY/ALASKA - SOUTHEAST - SUMNER STRAIT/ATON/SEC SEAK BNM 0206-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435fac0",
+      "pubDate": "Fri, 11 Dec 2026 00:25:51 -0600",
+      "description": "AMELIUS ISLAND SHOAL LIGHTED BUOY 5 (LLNR 23400) HAS BEEN REPORTED OFF-STATION IN POSITION 55-59.3N 133-57.8W. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//252359Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Southeast Alaska",
+      "category": "USCG BNM",
       "title": "SAFETY/ALASKA - SOUTHEAST - ALL OF SOUTHEAST ALASKA/COMMUNICATIONS OUTAGE/SEC SEAK BNM 0205-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435465c",
       "pubDate": "Sat, 05 Dec 2026 15:46:03 -0600",
@@ -9289,15 +9298,6 @@
       "pubDate": "Fri, 02 Oct 2026 06:08:17 -0500",
       "description": "1. CANCEL SEC SEAK BNM 0182-26 DTG 010404Z OCT 26 A. AID NAME: BUSHY ISLAND LIGHT B. LLNR: 22510 C. SUPERCEDED BY: BNM 0183-26 D. COMMENTS: MESSAGE TO COME BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Sector Southeast Alaska",
-      "category": "USCG BNM",
-      "title": "SAFETY/ALASKA - SOUTHEAST - SNOW PASSAGE - CLARENCE STRAIT/ATON/SEC SEAK BNM 0182-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42d5a67",
-      "pubDate": "Thu, 01 Oct 2026 00:38:42 -0500",
-      "description": "THE BUSHY ISLAND LIGHT (LLNR 22510) HAS BEEN REPORTED AS HAVING IMPROPER CHARACTERISTICS IN GPS POSITION: 56-16-34.844N 132-57-34.698W. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//140400Z OCT 26// BT",
-      "has_geometry": true
     },
     {
       "sector": "Sector Southeastern New England",
@@ -9977,6 +9977,33 @@
     {
       "sector": "Sector Virginia",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SVA BNM 0398-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f853",
+      "pubDate": "Thu, 10 Dec 2026 20:41:13 -0600",
+      "description": "1. CANCEL SEC SVA BNM 0398-26 DTG 102355Z DEC 26 A. AID NAME: WACHAPREAGUE CHANNEL LIGHTED WRECK BUOY WR4 B. LLNR: 6660 C. COMMENTS: MESSAGE WAS RELEASED WITH ERRORS BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SVA BNM 0393-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f616",
+      "pubDate": "Thu, 10 Dec 2026 18:38:01 -0600",
+      "description": "1. CANCEL SEC SVA BNM 0393-26 DTG 100255Z DEC 26 A. AID NAME: POQUOSON FLATS DBN 3 B. LLNR: 13150 C. COMMENTS: INSTALLED CARMANAH BATT 05-201643, SET TO FL Q AT 25 CANDELA. AID LW. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
+      "title": "SAFETY/CHESAPEAKE BAY/ATON/SEC SVA BNM 0398-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f614",
+      "pubDate": "Thu, 10 Dec 2026 18:36:34 -0600",
+      "description": "WACHAPREAGUE CHANNEL LIGHTED WRECK BUOY WR4 (LLNR 6660) RPTD OFF STATION. CANCEL AT//172356Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SVA BNM 0396-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f384",
       "pubDate": "Thu, 10 Dec 2026 16:58:26 -0600",
@@ -10171,33 +10198,6 @@
       "pubDate": "Wed, 02 Dec 2026 16:40:45 -0600",
       "description": "1.MARINERS ARE ADVISED THE LAUNCH DIRECTOR, NATIONAL AERONAUTICS AND SPACE ADMINISTRATION - WALLOPS FLIGHT FACILITY, WALLOPS ISLAND, VIRGINIA, HAS ADVISED THAT THE AREA IN THE ATLANTIC OCEAN WITHIN THE EXISTING DANGER ZONE OFF WALLOPS ISLAND AND CHINCOTEAGUE INLET (DEPICTED AS 334.130) AS SHOWN ON NATIONAL OCEAN SERVICE CHART 12210, WILL BE HAZARDOUS TO NAVIGATION BECAUSE OF A ROCKET LAUNCH DURING THE PERIODS AND TIMES STATED ABOVE. THE ATTACHED IS LISTED AS HAZARD AREAS FOR BOATS AND SHIPS. 2.THE PRIMARY TESTING WINDOW WILL BE ON 12/8/26 FROM 12:00PM-05:15PM LOCAL (1700Z08DEC2026 - 2215Z08DEC",
       "has_geometry": true
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "SAFETY/VA - ATLANTIC OCEAN - WALLOPS ISLAND/SPACE OPERATIONS/SEC SVA BNM 0376-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e7e4",
-      "pubDate": "Wed, 02 Dec 2026 16:39:34 -0600",
-      "description": "1.MARINERS ARE ADVISED THAT THE LAUNCH DIRECTOR, NATIONAL AERONAUTICS AND SPACE ADMINISTRATION - WALLOPS FLIGHT FACILITY, WALLOPS ISLAND, VIRGINIA, HAS ADVISED THAT THE AREAS IN THE ATLANTIC OCEAN INCLUDING THE EXISTING DANGER ZONE OFF WALLOPS ISLAND AND CHINCOTEAGUE INLET (DEPICTED AS 334.130) AS SHOWN ON NATIONAL OCEAN SERVICE CHART, WILL BE HAZARDOUS TO NAVIGATION BECAUSE OF A ROCKET LAUNCH DURING THE PERIODS AND TIMES. 2.THE PRIMARY TESTING WINDOW WILL BE ON 12/14/26 FROM 12:30PM-06:15PM LOCAL (1730Z14DEC2026 - 2315Z14DEC2026) WITH BACKUP WINDOWS AT THE SAME TIMES ON DEC 15, 16 AND 17 3.FO",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SVA BNM 0367-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e7d7",
-      "pubDate": "Wed, 02 Dec 2026 16:35:11 -0600",
-      "description": "1. CANCEL SEC SVA BNM 0367-26 DTG 271850Z NOV 26 A. AID NAME: THIMBLE SHOAL LIGHTED BUOY 6 B. LLNR: 9230 C. SUPERCEDED BY: CGC FRANK DREW D. COMMENTS: AID HAS BEEN REPLACED. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "SAFETY/TYLERS BEACH/ATON/SEC SVA BNM 0375-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e7c5",
-      "pubDate": "Wed, 02 Dec 2026 16:28:45 -0600",
-      "description": "SUBJ: ATON DISCREPANCY 1. TYLERS BEACH CHANNEL DAYBEACON 1TB (LLNR 11705). RPTD SUBMERGED. A. RPTD PARTY, (804) 815-6741. B. NOTIFIED PRIMARY UNIT ANT HAMPTON ROADS. c. SEC VA ISSUED BNM 0375-26 CANCEL AT//161951Z DEC 26// BT",
-      "has_geometry": false
     },
     {
       "sector": "Sector Western Alaska and U.S. Arctic",

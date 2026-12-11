@@ -5,59 +5,6 @@
         "coordinates": [
           [
             [
-              -68.81665999999996,
-              44.11666000000008
-            ],
-            [
-              -68.78165999999999,
-              43.23333000000008
-            ],
-            [
-              -67.91666999999995,
-              43.23333000000008
-            ],
-            [
-              -67.91666999999995,
-              44.11666000000008
-            ],
-            [
-              -68.81665999999996,
-              44.11666000000008
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59127,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1795737600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-68.81666,44.11666],[-68.78166,43.23333],[-67.91667,43.23333],[-67.91667,44.11666],[-68.81666,44.11666]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795800679000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-11-27 To: 2026-12-11\n\nLocation:\n44-06-59.976N/068-48-59.976W\n44-06-59.976N/067-55-00.012W\n43-13-59.988N/067-55-00.012W\n43-13-59.988N/068-46-53.976W\n44-06-59.976N/068-48-59.976W\n\nNOAA FISHERIES ANNOUNCES THAT TWO VOLUNTARY VESSEL SPEED RESTRICTION ZONES UNDER THE RIGHT WHALE SLOW ZONE PROGRAM ARE CURRENTLY IN EFFECT IN SOUTH OF BAR HARBOR, MAINE TO PROTECT RIGHT WHALES. THE RIGHT WHALE SLOW ZONES ARE IN EFFECT THROUGH DECEMBER 010, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE SOUTH OF BAR HARBOR SLOW ZONE AREAS ARE BOUNDED BY: 44 DEGREES 07 MINUTES NORTH, 43 DEGREES 14 MINUTES NORTH, 067 DEGREES 55 MINUTES WEST, 068 DEGREES 49 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n",
-        "END_DATE": 1797033599000,
-        "ESRI_OID": 59127,
-        "MODIFIED_DATE": 1795800686000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact:islauhaubay:easpenbay",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59127,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
-        "TITLE": "Isle Au Haut Bay - East Penobscot Bay/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
-        "TYPE": "Marine Wildlife Migration",
-        "WATERWAY_NAME": "East Penobscot Bay",
-        "WTRW_UID": 100116381718
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -73.94999999999999,
               40.35000000000008
             ],
