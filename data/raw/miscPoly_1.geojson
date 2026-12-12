@@ -3032,6 +3032,67 @@
         "WTRW_UID": 100116385433
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.33657,
+              48.011810000000025
+            ],
+            [
+              -122.36468999999994,
+              48.00966000000005
+            ],
+            [
+              -122.32857999999999,
+              47.97213000000005
+            ],
+            [
+              -122.23766999999998,
+              47.97183000000007
+            ],
+            [
+              -122.25844999999998,
+              47.99184000000008
+            ],
+            [
+              -122.31714,
+              47.992440000000045
+            ],
+            [
+              -122.33657,
+              48.011810000000025
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60306,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1796947200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.33657,48.01181],[-122.36469,48.00966],[-122.32858,47.97213],[-122.23767,47.97183],[-122.25845,47.99184],[-122.31714,47.99244],[-122.33657,48.01181]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797024821000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Foss Maritime Co. will conduct special operations towing of a wave energy system for testing from 11 Dec \u2013 14 Dec 2026. On Friday, 12/11 and Saturday, 12/12 we're planning to tow from Everett through the Strait to areas north and east of Neah Bay for testing. The system will remain under continuous control of the tug during this period. On Sunday, 12/13 we plan to return to Possession Sound for a brief period of detached testing with the tug on station before docking in Everett Monday, 12/14.\n\nThe towing operation will proceed at a slow speed with the system approximately 400-800 feet astern of the Denise Foss during the operation. The system is yellow and white in color, displaying an all-around white navigation light on top of the system flashing the Morse code for Romeo at night. The system has a draft of approximately 160 feet during operations. Due to the system\u2019s deep draft, the tug and towed system may be restricted in ability to maneuver.\n\nThe Denise Foss will monitor VHF-FM Channels 05, 13, and 16. Mariners are requested to keep a safe distance when in the vicinity with a minimum 0.3 nm CPA and contact the \u201cDenise Foss\u201d on channel 13 for passing arrangements or other general concerns. For additional information, contact Foss Maritime at (206) 281-3810 or oceanops@foss.com.\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 60306,
+        "MODIFIED_DATE": 1797024831000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:possou",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60306,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Puget Sound - Possession Sound/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Possession Sound",
+        "WTRW_UID": 100116385853
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

@@ -1796,10 +1796,10 @@
         "CREATE_DATE": 1774018639000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mississippi Sound - Dredge Operation --- From: 2026-03-30 To: 2027-05-24 --- Dredging operations will be conducted from Deer Island to Henderson Point in the Mississippi Sound and adjacent navigation channels.  Work will take place 24-hours a day, 7-days a week.  On-scene vessels and equipment will include the Dredge CREW COMPASS, barges, pipeline, and support craft.  Operations may restrict navigation due to the presence of floating and submerged pipelines, anchor wires, and limited maneuverability of the dredging equipment.  Vessels are requested to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16,  POC: (904) 334-0893",
+        "DESCRIPTION": "Mississippi Sound - Dredge Operation --- From: 2026-03-30 To: 2027-05-24 --- Dredging operations will be conducted from Deer Island to Henderson Point in the Mississippi Sound and adjacent navigation channels.  Work will take place 24-hours a day, 7-days a week.  On-scene vessels and equipment will include the Dredge CREW COMPASS, Dredge ZEUS, barges, excavators, booster pumps, floating and submerged pipeline, and support craft.  Dredges may operate simultaneously at separate locations or within the same general project area.  Operations may restrict navigation due to the presence of floating and submerged pipelines, anchor wires, limited maneuverability of the dredging equipment and vessels, and increased vessel presence in the project area.  Vessels should coordinate with the dredge(s) before transiting the work area to confirm current dredge positions, pipeline configurations, navigational restrictions, and safe passage arrangements.  Vessels are requested to transit the area at their slowest safe speed and proceed with caution.  VHF-FM Channels: 13 and 16,  POC: (904) 334-0893",
         "END_DATE": 1811289599000,
         "ESRI_OID": 39553,
-        "MODIFIED_DATE": 1774019134000,
+        "MODIFIED_DATE": 1797004510000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:missou",
         "MSI_GROUP": "General",
         "MSI_UID": 39553,
@@ -17465,10 +17465,10 @@
         "CREATE_DATE": 1796395410000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/Vs PAMLICO SOUND and ANNAMARIA ROSE will be conducting dragging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 25 (LLNR-22390).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/Vs PAMLICO SOUND and JESSICA MARIE will be conducting dragging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 25 (LLNR-22390).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
         "END_DATE": 1806883199000,
         "ESRI_OID": 59761,
-        "MODIFIED_DATE": 1796658506000,
+        "MODIFIED_DATE": 1797003498000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
         "MSI_GROUP": "General",
         "MSI_UID": 59761,
@@ -17804,10 +17804,10 @@
         "CREATE_DATE": 1796658017000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Drag Operation --- From: 2026-12-07 To: Until Further Notice --- The M/Vs JESSICA MARIE and MR. TOMMY are conducting trawling/drag operations and the Dredge AMELIA ISLAND is dredging near the Sabine Bank Channel entrance, south of Sabine Bank Channel Lighted Buoy SB (LLNR-1085).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, OHIO RIVER, and SUN RAY.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "DESCRIPTION": "Sabine Bank Channel - Drag Operation --- From: 2026-12-07 To: Until Further Notice --- The M/Vs ANNAMARIA ROSE and MR. TOMMY are conducting trawling/drag operations and the Dredges AMELIA ISLAND and ELLIS ISLAND are dredging near the Sabine Bank Channel entrance, south of Sabine Bank Channel Lighted Buoy SB (LLNR-1085).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, OHIO RIVER, and SUN RAY.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
         "END_DATE": 1806883199000,
         "ESRI_OID": 59889,
-        "MODIFIED_DATE": 1796658465000,
+        "MODIFIED_DATE": 1797004455000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
         "MSI_GROUP": "General",
         "MSI_UID": 59889,
@@ -18328,10 +18328,10 @@
         "CREATE_DATE": 1796750731000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Texas City Channel - Dredge Operation --- From: 2026-12-09 To: 2027-03-25 --- The Dredge GENERAL EISENHOWER will conduct dredging operations in the Texas City Channel from Dock 11 to Dock 68.  Work will take place 24-hours a day, 7-days a week.  Floating and submerged pipeline will be located throughout the project area.  Sublines may cross the channel in a southeastern direction from multiple docks in the Port of Texas City.  A barge fleeting area will be located near Texas City Cut B Inner Range Front Light (LLNR-26110).  Mariners are urged to transit the area at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "DESCRIPTION": "Texas City Channel - Dredge Operation --- From: 2026-12-09 To: 2027-03-25 --- The Dredge GENERAL EISENHOWER will conduct dredging operations in the Texas City Channel from Dock 11 to Dock 68.  Work will take place 24-hours a day, 7-days a week.  Floating and submerged pipeline will be located throughout the project area.  Sublines may cross the channel in a southeastern direction from multiple docks in the Port of Texas City.  A barge fleeting area will be located near Texas City Cut B Inner Range Front Light (LLNR-26110).  The dredge requests 30-minutes notice for vessel going to/from Docks 12, 14, and 15.  Mariners are urged to transit the area at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channel: 16",
         "END_DATE": 1806105599000,
         "ESRI_OID": 60002,
-        "MODIFIED_DATE": 1796755605000,
+        "MODIFIED_DATE": 1797004558000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:texcitcha",
         "MSI_GROUP": "General",
         "MSI_UID": 60002,
@@ -18687,6 +18687,461 @@
         "TYPE": "Boring and Core Samples",
         "WATERWAY_NAME": "Missouri River",
         "WTRW_UID": 100116381331
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.74103999999994,
+              29.425140000000056
+            ],
+            [
+              -94.74594999999994,
+              29.42187000000007
+            ],
+            [
+              -94.73856999999998,
+              29.415090000000077
+            ],
+            [
+              -94.74332999999996,
+              29.41199000000006
+            ],
+            [
+              -94.74206999999996,
+              29.409050000000036
+            ],
+            [
+              -94.74440999999996,
+              29.40718000000004
+            ],
+            [
+              -94.74912999999998,
+              29.406810000000064
+            ],
+            [
+              -94.74869999999999,
+              29.40438000000006
+            ],
+            [
+              -94.75304999999997,
+              29.401050000000055
+            ],
+            [
+              -94.75727999999998,
+              29.39722000000006
+            ],
+            [
+              -94.75995999999998,
+              29.395310000000052
+            ],
+            [
+              -94.76047999999997,
+              29.39423000000005
+            ],
+            [
+              -94.76251999999994,
+              29.392190000000028
+            ],
+            [
+              -94.76459999999997,
+              29.390840000000026
+            ],
+            [
+              -94.76493999999997,
+              29.390300000000025
+            ],
+            [
+              -94.76590999999996,
+              29.389380000000074
+            ],
+            [
+              -94.76693999999998,
+              29.38862000000006
+            ],
+            [
+              -94.76997999999998,
+              29.385890000000074
+            ],
+            [
+              -94.77120999999994,
+              29.385380000000055
+            ],
+            [
+              -94.77263999999997,
+              29.384020000000078
+            ],
+            [
+              -94.77386999999999,
+              29.38277000000005
+            ],
+            [
+              -94.77744999999999,
+              29.379940000000033
+            ],
+            [
+              -94.77583999999996,
+              29.37862000000007
+            ],
+            [
+              -94.77686999999997,
+              29.37770000000006
+            ],
+            [
+              -94.77821999999998,
+              29.37617000000006
+            ],
+            [
+              -94.77888999999999,
+              29.37411000000003
+            ],
+            [
+              -94.78205999999994,
+              29.367080000000044
+            ],
+            [
+              -94.78411999999997,
+              29.358630000000062
+            ],
+            [
+              -94.78077999999994,
+              29.359000000000037
+            ],
+            [
+              -94.78068999999994,
+              29.364910000000066
+            ],
+            [
+              -94.77941999999996,
+              29.365560000000073
+            ],
+            [
+              -94.77873999999997,
+              29.36659000000003
+            ],
+            [
+              -94.77768999999995,
+              29.368870000000072
+            ],
+            [
+              -94.77718999999996,
+              29.371080000000063
+            ],
+            [
+              -94.77783999999997,
+              29.37271000000004
+            ],
+            [
+              -94.77783999999997,
+              29.37334000000004
+            ],
+            [
+              -94.77729999999997,
+              29.37402000000003
+            ],
+            [
+              -94.77697999999998,
+              29.37486000000007
+            ],
+            [
+              -94.77753999999999,
+              29.375680000000045
+            ],
+            [
+              -94.77693999999997,
+              29.376430000000028
+            ],
+            [
+              -94.77647999999994,
+              29.37701000000004
+            ],
+            [
+              -94.77583999999996,
+              29.377380000000073
+            ],
+            [
+              -94.77553999999998,
+              29.378240000000062
+            ],
+            [
+              -94.77499999999998,
+              29.378690000000063
+            ],
+            [
+              -94.77645999999999,
+              29.380170000000078
+            ],
+            [
+              -94.77347999999995,
+              29.38250000000005
+            ],
+            [
+              -94.77184999999997,
+              29.384210000000053
+            ],
+            [
+              -94.77109999999999,
+              29.38456000000008
+            ],
+            [
+              -94.77072999999996,
+              29.385180000000048
+            ],
+            [
+              -94.76991999999996,
+              29.385610000000042
+            ],
+            [
+              -94.76808999999997,
+              29.387180000000058
+            ],
+            [
+              -94.76446999999996,
+              29.39008000000007
+            ],
+            [
+              -94.76420999999999,
+              29.390640000000076
+            ],
+            [
+              -94.76218999999998,
+              29.392000000000053
+            ],
+            [
+              -94.76008999999999,
+              29.39393000000007
+            ],
+            [
+              -94.75916999999998,
+              29.39509000000004
+            ],
+            [
+              -94.75654999999995,
+              29.397290000000055
+            ],
+            [
+              -94.75137999999998,
+              29.401650000000075
+            ],
+            [
+              -94.74772999999999,
+              29.40455000000003
+            ],
+            [
+              -94.74545999999998,
+              29.405710000000056
+            ],
+            [
+              -94.74109999999996,
+              29.408980000000042
+            ],
+            [
+              -94.74216999999999,
+              29.411560000000065
+            ],
+            [
+              -94.73757999999998,
+              29.41503000000006
+            ],
+            [
+              -94.72892999999999,
+              29.421460000000025
+            ],
+            [
+              -94.74103999999994,
+              29.425140000000056
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60269,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796947200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.74104,29.42514],[-94.74595,29.42187],[-94.73857,29.41509],[-94.74333,29.41199],[-94.74207,29.40905],[-94.74441,29.40718],[-94.74913,29.40681],[-94.7487,29.40438],[-94.75305,29.40105],[-94.75728,29.39722],[-94.75996,29.39531],[-94.76048,29.39423],[-94.76252,29.39219],[-94.7646,29.39084],[-94.76494,29.3903],[-94.76591,29.38938],[-94.76694,29.38862],[-94.76998,29.38589],[-94.77121,29.38538],[-94.77264,29.38402],[-94.77387,29.38277],[-94.77745,29.37994],[-94.77584,29.37862],[-94.77687,29.3777],[-94.77822,29.37617],[-94.77889,29.37411],[-94.78206,29.36708],[-94.78412,29.35863],[-94.78078,29.359],[-94.78069,29.36491],[-94.77942,29.36556],[-94.77874,29.36659],[-94.77769,29.36887],[-94.77719,29.37108],[-94.77784,29.37271],[-94.77784,29.37334],[-94.7773,29.37402],[-94.77698,29.37486],[-94.77754,29.37568],[-94.77694,29.37643],[-94.77648,29.37701],[-94.77584,29.37738],[-94.77554,29.37824],[-94.775,29.37869],[-94.77646,29.38017],[-94.77348,29.3825],[-94.77185,29.38421],[-94.7711,29.38456],[-94.77073,29.38518],[-94.76992,29.38561],[-94.76809,29.38718],[-94.76447,29.39008],[-94.76421,29.39064],[-94.76219,29.392],[-94.76009,29.39393],[-94.75917,29.39509],[-94.75655,29.39729],[-94.75138,29.40165],[-94.74773,29.40455],[-94.74546,29.40571],[-94.7411,29.40898],[-94.74217,29.41156],[-94.73758,29.41503],[-94.72893,29.42146],[-94.74104,29.42514]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796999911000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "GIWW - Point Bolivar - Dredge Operation --- From: 2026-12-11 To: 2027-02-09 --- Maintenance dredging will be conducted at the Bolivar Ferry Landing.  Dredge pipe will be mobilized during the initial two weeks of the project and assembled from the ferry landing, across the GIWW, and along the north bank to a placement area near Mile 345.0, WHL.  The pipeline will cross the channel approximately 400 ft east of Bolivar Peninsula Light 13A (LLNR-35910) and Bolivar Peninsula Light 14 (LLNR-35915).  Two booster barges will be staged on the north bank of the GIWW near the pipeline crossing and near GIWW Mile 346.5, WHL.  On-scene vessels will include the Dredge GENERAL MARSHALL, two booster barges, T/V SEA CAT, and the Survey Vessel CONSTITUTION 4.  No fishing or trolling activities should take place along or within the pipeline areas to avoid damage to nets, vessels, and pipe. Vessels are requested not to anchor, spud down, or drag over the submerged pipelines.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13, 16 and 78,  POC: (409) 739-6508 ",
+        "END_DATE": 1802303999000,
+        "ESRI_OID": 60269,
+        "MODIFIED_DATE": 1797004408000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:galbay:bolpen",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60269,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay - Bolivar Peninsula/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Bolivar Peninsula",
+        "WTRW_UID": 100116384812
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.73510999999996,
+              29.411860000000047
+            ],
+            [
+              -94.73834999999997,
+              29.40957000000003
+            ],
+            [
+              -94.73789999999997,
+              29.40909000000005
+            ],
+            [
+              -94.73465999999996,
+              29.411370000000034
+            ],
+            [
+              -94.73510999999996,
+              29.411860000000047
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60270,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796947200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.73511,29.41186],[-94.73835,29.40957],[-94.7379,29.40909],[-94.73466,29.41137],[-94.73511,29.41186]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797000394000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "GIWW - Dredge Staging Area --- From: 2026-12-11 To: 2027-02-09 --- A staging area for dredge equipment, vessels and pipeline will be located along the southern shore of the GIWW near Mile 345.4, WHL.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake. ",
+        "END_DATE": 1802303999000,
+        "ESRI_OID": 60270,
+        "MODIFIED_DATE": 1797004352000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:galbay:bolpen",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60270,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay - Bolivar Peninsula/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Bolivar Peninsula",
+        "WTRW_UID": 100116384812
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.20155999999997,
+              29.74332000000004
+            ],
+            [
+              -95.20283999999998,
+              29.74311000000006
+            ],
+            [
+              -95.20230999999995,
+              29.741480000000024
+            ],
+            [
+              -95.20278999999994,
+              29.741900000000044
+            ],
+            [
+              -95.20530999999994,
+              29.742440000000045
+            ],
+            [
+              -95.20651999999995,
+              29.741970000000038
+            ],
+            [
+              -95.20686999999998,
+              29.74153000000007
+            ],
+            [
+              -95.20442999999995,
+              29.740740000000073
+            ],
+            [
+              -95.20484999999996,
+              29.740060000000028
+            ],
+            [
+              -95.20683999999994,
+              29.741210000000024
+            ],
+            [
+              -95.20938999999998,
+              29.74058000000008
+            ],
+            [
+              -95.20879999999994,
+              29.74016000000006
+            ],
+            [
+              -95.20535999999998,
+              29.738640000000032
+            ],
+            [
+              -95.20576999999997,
+              29.73792000000003
+            ],
+            [
+              -95.20460999999995,
+              29.73729000000003
+            ],
+            [
+              -95.19937999999996,
+              29.741460000000075
+            ],
+            [
+              -95.19986999999998,
+              29.742020000000025
+            ],
+            [
+              -95.20101999999997,
+              29.742020000000025
+            ],
+            [
+              -95.20155999999997,
+              29.74332000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60278,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796947200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.20156,29.74332],[-95.20284,29.74311],[-95.20231,29.74148],[-95.20279,29.7419],[-95.20531,29.74244],[-95.20652,29.74197],[-95.20687,29.74153],[-95.20443,29.74074],[-95.20485,29.74006],[-95.20684,29.74121],[-95.20939,29.74058],[-95.2088,29.74016],[-95.20536,29.73864],[-95.20577,29.73792],[-95.20461,29.73729],[-95.19938,29.74146],[-95.19987,29.74202],[-95.20102,29.74202],[-95.20156,29.74332]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797004003000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: Until Further Notice --- The Dredge EMIL KURTZ is conducting dredging operation along the Houston Ship Channel at the Targa Docks.  The dredge requests 1-hour notice for vessels going to/from Targa Docks 1 and 2.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 79, POC: (361) 487-6471",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 60278,
+        "MODIFIED_DATE": 1797004285000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60278,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     }
