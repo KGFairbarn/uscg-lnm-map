@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T07:59:31.347545+00:00",
+  "updated_utc": "2026-12-12T23:54:04.880997+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -101,6 +101,15 @@
     "Southwest Coast Guard District (dpw)": "USCG BNM"
   },
   "alerts": [
+    {
+      "sector": "Atlantic Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43628ba",
+      "pubDate": "Sat, 12 Dec 2026 11:10:54 -0600",
+      "description": "The latest briefing for the western Atlantic is attached, updated for a complex weather situation with the potential for storm-force winds at times Monday through Wednesday. Mariners should monitor the latest forecasts and make plans for avoidance depending on vessel, cargo, and route. The next scheduled briefing will be Sunday, December 13, by noon EST. If there are any questions email ncep.otc.marine-ops@noaa.gov USCG DEC 12 2026 - Atlantic.pdf",
+      "has_geometry": false
+    },
     {
       "sector": "Atlantic Hazardous Weather Outlook",
       "category": "GPS & Weather",
@@ -315,15 +324,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40b58db",
       "pubDate": "Tue, 24 Feb 2026 11:01:27 -0600",
       "description": "The latest briefing for the western Atlantic is attached. This update covers the departing low pressure and the next gale-force event expected over the offshore waters. The storm-force low that affected the western Atlantic is now moving NE away from the waters. The next system will introduce gale-force winds to the mid-Atlantic waters late Wednesday into Wednesday night. If there are any questions email ncep.opc.idss@noaa.gov This will be the final briefing for this event. The next briefing will be issued when conditions warrant. Thank you! USCG FEB 24 2026 - Atlantic.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Atlantic Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40b29fd",
-      "pubDate": "Mon, 23 Feb 2026 11:18:55 -0600",
-      "description": "The latest briefing for the western Atlantic is attached. This update covers the hurricane-force low affecting the mid-Atlantic and Gulf of Maine waters today into tonight with winds of 65-70 kt gusting to 80-85 kt and seas of 25-40 ft. A 73-knot wind gust was observed on eastern Long Island this morning, so the storm is performing as expected. If there are any questions email ncep.opc.idss@noaa.gov The final update on this system will be Tuesday, FEB 24, by noon EST or 1700 UTC. Thank you! USCG FEB 23 2026 - Atlantic.pdf",
       "has_geometry": false
     },
     {
@@ -554,6 +554,15 @@
     {
       "sector": "East Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "SAFETY/NC-BARNEY SLOUGH CHANNEL/ATON/CGD-E BNM 0563-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362d57",
+      "pubDate": "Sat, 12 Dec 2026 17:30:02 -0600",
+      "description": "1. THE FOLLOWING AIDS TO NAVIGATION HAVE BEEN RELOCATED. A. BARNEY SLOUGH CHANNEL LIGHTED BUOY 1B (LLNR 28721) TO APPROXIMATE POSITION 35-11-37.878N 075-46-59.823W. 2. THE FOLLOWING AIDS HAVE BEEN ESTABLISHED. A. SOUTH DOCK TEMP BUOY R1 IN APROXIMATE POSITION 35-11-37.020N 075-46-53.565W. B. SOUTH DOCK TEMP BUOY G1 IN APROXIMATE POSITION 35-11-28.400N 075-46-54.264W. CANCEL AT//262214Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "East Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "SAFETY/VA-NC-VIRGINIA CAPES OPERATING AREA (VCOA) HAZOPS-WEEK OF 14 - 20 DEC 26/HAZ OPS/CGD-E BNM 0562-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4360953",
       "pubDate": "Fri, 11 Dec 2026 10:07:17 -0600",
@@ -765,15 +774,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350220",
       "pubDate": "Thu, 03 Dec 2026 12:12:48 -0600",
       "description": "1. THE FOLLOWING AID TO NAVIGATION HAS BEEN RELOCATED. A. BIG FOOT SOUGH CHANNEL LIGHTED BUOY 10A (LLNR 29070.1) RELOCATED TO APPROXIMATE POSITION 35-08-54.919NM 076-00-34.472W. CANCEL AT//171540Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "East Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/CGD-E BNM 0539-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434f6ae",
-      "pubDate": "Thu, 03 Dec 2026 08:31:53 -0600",
-      "description": "1. CANCEL CGD-E BNM 0539-26 DTG 302105Z NOV 26. BT",
       "has_geometry": false
     },
     {
@@ -4352,6 +4352,42 @@
     {
       "sector": "Sector Houston/Galveston",
       "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - NECHES RIVER/ATON/SEC SHG BNM 0607-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362bff",
+      "pubDate": "Sat, 12 Dec 2026 15:36:51 -0600",
+      "description": "NECHES RIVER S RANGE REAR LIGHT (LLNR 23370) IS REPORTED LEANING. CANCEL AT//262113Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - BAYPORT SHIP CHANNEL/ATON/SEC SHG BNM 0606-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43629c2",
+      "pubDate": "Sat, 12 Dec 2026 13:10:19 -0600",
+      "description": "BAYPORT SHIP CHANNEL OUTER RANGE FRONT PASSING LIGHT (LLNR 24435) IS REPORTED EXTINGUISHED. CANCEL AT//261859Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - BAYPORT SHIP CHANNEL/ATON/SEC SHG BNM 0605-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43629ba",
+      "pubDate": "Sat, 12 Dec 2026 13:09:54 -0600",
+      "description": "BAYPORT SHIP CHANNEL OUTER RANGE FRONT LIGHT (LLNR 24430) IS REPORTED EXTINGUISHED. CANCEL AT//261858Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0604-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43628bb",
+      "pubDate": "Sat, 12 Dec 2026 11:12:17 -0600",
+      "description": "HOUSTON SHIP CHANNEL LIGHT 112B (LLNR 25350) IS REPORTED DESTROYED CANCEL AT//261524Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
       "title": "SAFETY/LOUISIANA - CALCASIEU CHANNEL/ATON/SEC SHG BNM 0603-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f851",
       "pubDate": "Thu, 10 Dec 2026 20:40:06 -0600",
@@ -4536,42 +4572,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4345af5",
       "pubDate": "Sat, 28 Nov 2026 03:32:42 -0600",
       "description": "HOUSTON SHIP CHANNEL LIGHT 105 (LLNR 25210) IS REPORTED DESTROYED WITH WRECKAGE ON SCENE. CANCEL AT//121800Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "UPDATE/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0573-26 UPDATE-1",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4341066",
-      "pubDate": "Wed, 25 Nov 2026 05:27:28 -0600",
-      "description": "HOUSTON SHIP CHANNEL LIGHT 41 (LLNR 24080) IS REPORTED DESTROYED WITH WRECKAGE ON SCENE. CANCEL AT//091111Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/LOUISIANA - CALCASIEU CHANNEL/ATON/SEC SHG BNM 0582-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433fb40",
-      "pubDate": "Tue, 24 Nov 2026 12:38:20 -0600",
-      "description": "DEVILS ELBOW INDUSTRIAL CANAL LIGHT 8 (LLNR 21845) AID REPORTED DESTROYED. FOUND AID AS REPORTED WITH NO WRECKAGE ON SCENE. SET TRLB. LW. CANCEL AT//081200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "UPDATE/LOUISIANA - CALCASIEU RIVER/ATON/SEC SHG BNM 0579-26 UPDATE-1",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433fb39",
-      "pubDate": "Tue, 24 Nov 2026 12:37:08 -0600",
-      "description": "CALCASIEU RIVER LIGHT 120 (LLNR 22145) DAY BEACON IS REPORTED LEANING, UNIT FOUND AID AS REPORTED WITH WRECKAGE ON SCENE. SET TRLB, LW. CANCEL AT//081200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - DICKINSON BAYOU CHANNEL/ATON/SEC SHG BNM 0581-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e994",
-      "pubDate": "Tue, 24 Nov 2026 05:19:51 -0600",
-      "description": "DICKINSON BAYOU CHANNEL LIGHT 14 (LLNR 26270) IS REPORTED EXTINGUISHED. CANCEL AT//081057Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -6602,6 +6602,15 @@
     {
       "sector": "Sector Mobile",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC MOB BNM 0515-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362b47",
+      "pubDate": "Sat, 12 Dec 2026 15:36:17 -0600",
+      "description": "1. CANCEL SEC MOB BNM 0515-26 DTG 111442Z DEC 26 A. AID NAME: PASCAGOULA CHANNEL A REAR RANGE LIGHT B. LLNR: 7995 C. SUPERCEDED BY: ANT MOBILE D. COMMENTS: UNIT FOUND AID EXTINGUISHED AS REPORTED. UNIT RESET POWER TO DAY TIME OPTICS, TESTED SOLAR, AND BATTERY OUTPUT. VERIFIED DAYTIME OPTIC. ALL SAT. LWP. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Mobile",
+      "category": "USCG BNM",
       "title": "SAFETY/PASCAGOULA HARBOR/ATON/SEC MOB BNM 0515-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43608cb",
       "pubDate": "Fri, 11 Dec 2026 10:08:52 -0600",
@@ -6813,15 +6822,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434bf6b",
       "pubDate": "Tue, 01 Dec 2026 15:12:01 -0600",
       "description": "1. CANCEL SEC MOB BNM 0489-26 DTG 220949Z NOV 26 A. AID NAME: MOBILE CHANNEL LIGHTED BUOY 60 B. LLNR: 6570 C. SUPERCEDED BY: ANT MOBILE D. COMMENTS: UNIT FOUND AID EXTINGUISHED AS REPORTED. REPLACED 01 CARMANAH WITH ADVERTISED CHARACTERISTICS. LWP. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Mobile",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC MOB BNM 0498-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4349d4a",
-      "pubDate": "Mon, 30 Nov 2026 18:09:00 -0600",
-      "description": "1. CANCEL SEC MOB BNM 0498-26 DTG 271700Z NOV 26 A. AID NAME: PENSCOLA-MOBILE BUOY 21A B. LLNR: 33285 C. SUPERCEDED BY: ANT PENSACOLA D. COMMENTS: FOUND AID ONSTATION. BT",
       "has_geometry": false
     },
     {
@@ -7727,6 +7727,42 @@
     {
       "sector": "Sector Northern New England",
       "category": "USCG BNM",
+      "title": "SAFETY/MAINE - PORTLAND HARBOR/ATON/SEC NNE BNM 0152-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362591",
+      "pubDate": "Sat, 12 Dec 2026 08:36:59 -0600",
+      "description": "1. PRIMARY: USCGC IDA LEWIS 2. SECONDARY: COGARD ANT SOUTH PORTLAND ME 3. AID NAME: SEVENTEEN-FOOT SHOAL LIGHTED BUOY 3 4. LLNR: 7675 5. NARRATIVE: GOOD SAM REPORTED LIGHT DIMINISHED / EXTINGUISHED / NOT VERIFIED 6. POC: SNNE SITUATION UNIT CONTROLLER (833) 449-2407 7. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 8. SNNE BNM 152-26 - MAINE - PORTLAND HARBOR - SEVENTEEN-FOOT SHOAL LIGHTED BUOY 3 (LLNR 7675) IS REPORTED TO BE DIMINISHED OR EXTINGUISHED. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC NNE BNM 0151-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362590",
+      "pubDate": "Sat, 12 Dec 2026 08:36:14 -0600",
+      "description": "1. CANCEL SEC NNE BNM 0151-26 DTG 121205Z DEC 26 A. AID NAME: SEVENTEEN-FOOT SHOAL LIGHTED BUOY 4 B. LLNR: 7675 C. SUPERCEDED BY: 152-26 D. COMMENTS: MESSAGE CONTAINED AN ERROR. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
+      "title": "SAFETY/MAINE - PORTLAND HARBOR/ATON/SEC NNE BNM 0151-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436265c",
+      "pubDate": "Sat, 12 Dec 2026 08:34:54 -0600",
+      "description": "1. PRIMARY: USCGC IDA LEWIS 2. SECONDARY: COGARD ANT SOUTH PORTLAND ME 3. AID NAME: SEVENTEEN - FOOT SHOAL LIGHTED BUOY 4 4. LLNR: 7675 5. NARRATIVE: Sea Pilots (207-838-0936) REPORTED LIGHT DIM/EXTINGUISHED / NOT VERIFIED 6. POC: SNNE SITUATION UNIT CONTROLLER (833) 449-2407 7. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 8. SNNE BNM 151-26 - MAINE - PORTLAND HARBOR - SEVENTEEN - FOOT SHOAL LIGHTED BUOY 4 (LLNR 7675) REPORTED EXTINGUISHED. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
+      "title": "SAFETY/VERMONT - LAKE CHAMPLAIN - MAIN PASSAGE /ATON/SEC NNE BNM 0150-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436265b",
+      "pubDate": "Sat, 12 Dec 2026 08:34:22 -0600",
+      "description": "1. PRIMARY: COGARD ANT BURLINGTON VT 2. AID NAME: COLCHESTER SHOAL BUOY 37 3. LLNR: 39570 4. NARRATIVE: Mark Valin 802-598-9330 REPORTED WASHED UP ON STAVE ISLAND ON THE S.E. SIDE OF THE ISLAND / NOT VERIFIED 5. POC: SNNE SITUATION UNIT CONTROLLER (833) 449-2407 6. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 7. SNNE BNM 150-26 - VERMONT - LAKE CHAMPLAIN - MAIN PASSAGE - COLCHESTER SHOAL BUOY 37 (LLNR 39570) IS REPORTED MISSING. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC NNE BNM 0147-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4360957",
       "pubDate": "Fri, 11 Dec 2026 10:07:51 -0600",
@@ -7914,40 +7950,13 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector Northern New England",
+      "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
-      "title": "SAFETY/- MAINE - SOUTHWEST HARBOR -/ATON/SEC NNE BNM 0137-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4316755",
-      "pubDate": "Mon, 02 Nov 2026 15:03:18 -0600",
-      "description": "ANT SOUTHWEST HARBOR DISESTABLISHED THE FOLLOWING SEASONAL AIDS, BAR LEDGE BUOY 7 (LLNR 2210), MYRTLE LEDGE BUOY 6 (LLNR 2200), SARGENTS POINT BUOY 2SP (LLNR 2205). MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
+      "title": "CANCELLATION/SEC OHV BNM 0617-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43628bc",
+      "pubDate": "Sat, 12 Dec 2026 11:13:10 -0600",
+      "description": "1. CANCEL SEC OHV BNM 0617-26 DTG 081727Z DEC 26 BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC NNE BNM 0136-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430ede6",
-      "pubDate": "Thu, 29 Oct 2026 10:18:09 -0500",
-      "description": "1. CANCEL SEC NNE BNM 0136-26 DTG 281926Z OCT 26 A. AID NAME: ROCKLAND HARBOR BREAKWATER LIGHT B. LLNR: 4130 C. SUPERCEDED BY: NONE D. COMMENTS: STATION ROCKLAND ARRIVED ON SCENE, AID WAS FOUND WATCHING PROPERLY. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "SAFETY/MAINE - WEST PENOBSCOT BAY - ROCKLAND HARBOR/ATON/SEC NNE BNM 0136-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430d802",
-      "pubDate": "Wed, 28 Oct 2026 16:08:07 -0500",
-      "description": "SNNE BNM 136-26 - MAINE - WEST PENOBSCOT BAY - ROCKLAND HARBOR - Rockland Harbor Breakwater Light LLNR 4130 HAS BEEN REPORTED EXTINGUISHED. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "SAFETY/VERMONT - LAKE CHAMPLAIN - EAST MISSISQUOI BAY/ATON/SEC NNE BNM 0135-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430ccc8",
-      "pubDate": "Wed, 28 Oct 2026 11:52:58 -0500",
-      "description": "QUOTE: SNNE BNM 135-26 - VERMONT - LAKE CHAMPLAIN - EAST MISSISQUOI BAY - THE COAST GUARD HAS TEMPORARILY DISESTABLISHED THE FOLLOWING AIDS TO NAVIGATION: EAST MISSISQUOI BAY LIGHTED RESEARCH BUOY (LLNR 39348) IN POSN 45-00-47.868N / 073-07-28.388W MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
-      "has_geometry": true
     },
     {
       "sector": "Sector Ohio Valley",
@@ -8166,12 +8175,12 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector Ohio Valley",
+      "sector": "Sector Puget Sound",
       "category": "USCG BNM",
-      "title": "SAFETY/LOWER MISSISSIPPI RIVER/ATON/SEC OHV BNM 0601-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4343a4f",
-      "pubDate": "Thu, 26 Nov 2026 10:51:13 -0600",
-      "description": "A NUN BUOY MM 917.9 LMR IS REPORTED NOT TRANSMITTING ITS LOCATION ON AIS. THE NUN BUOY IS CURRENTLY MARKING ROCKS ON THE LDB. MARINERS ARE ADVISED TO TRANSIT WITH CAUTION. BT",
+      "title": "CANCELLATION/SEC SPS BNM 0121-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362279",
+      "pubDate": "Sat, 12 Dec 2026 04:03:05 -0600",
+      "description": "1. CANCEL SEC SPS BNM 0121-26 DTG 120614Z DEC 26 BT",
       "has_geometry": false
     },
     {
@@ -8388,15 +8397,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432e1b5",
       "pubDate": "Sun, 15 Nov 2026 15:29:22 -0600",
       "description": "THE COAST GUARD RECEIVED A REPORT OF A 6 FT DOCK DRIFTING NORTH FROM APROXIMATE POSN 47\u00b0\u200e 49' 54.00\"N, 122\u00b0\u200e 29' 00.00\"W. CANCEL AT//222053Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Puget Sound",
-      "category": "USCG BNM",
-      "title": "SAFETY/WASHINGTON - PUGET SOUND - LAKE WASHINGTON/BRIDGE/SEC SPS BNM 0101-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432e1ad",
-      "pubDate": "Sun, 15 Nov 2026 15:24:16 -0600",
-      "description": "MONTLAKE STREET BRIDGE (LLNR 18240) IS DISPLAYING IMPROPER CHARACTERISTICS. CANCEL AT//221847Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -9302,6 +9302,24 @@
     {
       "sector": "Sector Southeastern New England",
       "category": "USCG BNM",
+      "title": "SAFETY/IVO CAPE COD CANAL/ATON/SEC SENE BNM 0259-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436258f",
+      "pubDate": "Sat, 12 Dec 2026 08:35:25 -0600",
+      "description": "1. Prime: CG ANT WOODS HOLE 2. Aid Name: Cape Cod Canal Eastern Entrance Range Front Light 3. LLNR: 13080 4. Discrepancy DTG: 111133Z DEC 26 5. Narrative USACOE reported the Cape Cod Canal Eastern Entrance Range Front Light is extinguished. POC: Sector SENE SUC (866) 819-9128 6. Quote: SENE-BNM 0259-26 - MA - Cape Cod Canal- Cape Cod Canal Eastern Entrance Range Rear Light (LLNR 13080) is extinguished . Unquote. CANCEL AT//261246Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Southeastern New England",
+      "category": "USCG BNM",
+      "title": "SAFETY/IVO BLOCK ISLAND/ATON/SEC SENE BNM 0258-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362659",
+      "pubDate": "Sat, 12 Dec 2026 08:33:21 -0600",
+      "description": "1. Prime: CG ANT BRISTOL 2. Aid Name: Block Island Southeast Light 3. LLNR: 640 4. Discrepancy DTG: 120115Z DEC 26 5. Narrative: RPTD by Block Island Harbor Master and POC: Sector SENE SUC (866) 819-9128 6. Quote: SENE-BNM 0258-26 - RI - BLOCK ISLAND - Block Island Southeast Light (LLNR 640) has been reported reported extinguished . Unquote. CANCEL AT//261109Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Southeastern New England",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SENE BNM 0254-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435cc53",
       "pubDate": "Wed, 09 Dec 2026 16:38:04 -0600",
@@ -9504,24 +9522,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430f9e7",
       "pubDate": "Thu, 29 Oct 2026 14:11:00 -0500",
       "description": "The Stage Harbor Lighted Buoy 8 is temporary disestablished due to the dredge project. All mariners are requested to use caution while transiting the area. CANCEL AT//121807Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Southeastern New England",
-      "category": "USCG BNM",
-      "title": "SAFETY/14NM SOUTH OF NANTUCKET/GENERAL/SEC SENE BNM 0241-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430df11",
-      "pubDate": "Wed, 28 Oct 2026 21:31:07 -0500",
-      "description": "1. Quote: SENE-BNM 0241-26 - A temporary lighted red spar buoy has been placed south of Nantucket near position 41-00.943N 070-04.899W, All mariners are requested to use caution while transiting the area. 2. BCST upon receipt and every RMIB until 11/11/2026 11:37:28 PM. then cancel. CANCEL AT//112340Z NOV 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector Southeastern New England",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SENE BNM 0240-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430df10",
-      "pubDate": "Wed, 28 Oct 2026 21:30:49 -0500",
-      "description": "1. CANCEL SEC SENE BNM 0240-26 DTG 281106Z OCT 26 BT",
       "has_geometry": false
     },
     {
