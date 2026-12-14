@@ -3502,6 +3502,124 @@
         "WTRW_UID": 100116381306
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.11582999999996,
+              36.591770000000054
+            ],
+            [
+              -75.96806999999995,
+              36.57537000000008
+            ],
+            [
+              -78.60466999999994,
+              33.819720000000075
+            ],
+            [
+              -74.40183999999994,
+              33.979660000000024
+            ],
+            [
+              -73.43485999999996,
+              35.21841000000006
+            ],
+            [
+              -74.11582999999996,
+              36.591770000000054
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60341,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.11583,36.59177],[-75.96807,36.57537],[-78.60467,33.81972],[-74.40184,33.97966],[-73.43486,35.21841],[-74.11583,36.59177]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797257577000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/MSIB\n\nFrom: 2026-12-14 To: 2026-12-15\n\nMariners are advised that the National Weather Service (NWS) is forecasting gale-force winds and hazardous seas across North Carolina coastal waters from Sunday night through Monday due to a costal disturbance developing offshore of North Carolina.  Sector North Carolina does not anticipate changing port conditions at this time but will continue actively monitoring this weather event.  Please take this as an opportunity to review your severe weather plans and preparations.\n\nBased on this forecast, the Captain of the Port North Carolina and NWS strongly recommend mariners and waterfront facility operators take the following precautions:\n\u2022\tMonitor weather conditions closely\n\u2022\tConsider altering plans to avoid dangerous sea conditions\n\u2022\tSecure vessels for strong winds and high seas\n\u2022\tRemove loose objects or debris that could become projectiles during the storm\n\u2022\tSecure or remove equipment and cargo that could be damaged or pose a hazard during high winds\n\u2022\tEnsure containers, cranes, and other heavy equipment are anchored and stable\n\nPlease visit the NWS at https://www.weather.gov/mhx/ (Morehead City) or https://www.weather.gov/ilm/ (Wilmington) for current warnings and advisories.  For guidance on specific issues, contact the Sector North Carolina Command Center at (833) 732-8628. MSI #60341.\n\n",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 60341,
+        "MODIFIED_DATE": 1797257595000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60341,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector North Carolina, Exclusive Economic Zone (EEZ)/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector North Carolina, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116383155
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -67.23201999999998,
+              45.190600000000074
+            ],
+            [
+              -69.72225999999995,
+              44.48079000000007
+            ],
+            [
+              -71.30916999999994,
+              43.10629000000006
+            ],
+            [
+              -71.30916999999994,
+              42.33504000000005
+            ],
+            [
+              -70.03963999999996,
+              41.99121000000008
+            ],
+            [
+              -66.15779999999995,
+              44.28886000000006
+            ],
+            [
+              -67.23201999999998,
+              45.190600000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60352,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-67.23202,45.1906],[-69.72226,44.48079],[-71.30917,43.10629],[-71.30917,42.33504],[-70.03964,41.99121],[-66.1578,44.28886],[-67.23202,45.1906]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797263644000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Storm and High Wind Advisory\n\nSUMMARY: The National Weather Service has issued a storm and high wind advisory for the coastal waters of New Hampshire and Maine from late Monday evening through Tuesday (December 14-15). The Captain of the Port of Coast Guard Sector Northern New England is urging the public to exercise extreme caution and strongly advising boaters against operating in adverse weather conditions. Maritime stakeholders should review continuity of operations and communication procedures, as well as methods of minimizing storm damage and environmental risk, such as riding out the storm at sea, doubling up mooring lines, securing transfers, ballasting down storage tanks and draining transfer lines.\n\nSITUATION: The National Weather Service has issued a storm and high wind advisory for the coastal waters of New Hampshire and Maine from Monday evening through Tuesday morning. South winds of 30 to 40 knots are expected, with gusts up to 60 knots possible. Mariners should expect hazardous conditions, including seas from 11 to 16 feet. Mariners are advised to closely monitor forecasts, be prepared for rapidly deteriorating conditions, and consider altering plans to avoid possible hazardous conditions. Preparations should be made to remain in port, seek safe harbor, alter course, and/or secure the vessel for severe wind and waves. Marinas, Yacht Clubs, and private residents are encouraged to secure all paddle craft and small boats to prevent unintentional drifting out to sea. Due to the high winds, regional draw bridge operations may be impacted.\n\nMONITORING: Vessels at facilities shall carefully monitor their moorings and cargo operations. Vessels at anchor shall prepare for heavy winds. Additional anchor(s) should be made ready to let go and preparations shall be made to have a continuous anchor watch. Engine(s) should be made immediately available for maneuvering. Mariners should maintain a continuous listening watch on VHF Channel 16 and are advised to monitor the latest forecasts from the National Weather Service or other weather media outlets as conditions and forecasts may change.\n\nCOMMUNICATIONS: For urgent safety of life issues, please contact the Sector Northern New England Command Center on VHF-FM Channel 16 or call (833) 449-2407. Additionally, please check USCG Navigation Center often for updates to the public from the U.S. Coast Guard.\n\nQuestions regarding this bulletin may be addressed to Lieutenant Amanda Barnett, Chief of Waterways Management Division at (833) 449-2407 or email at NNEWaterways@uscg.mil.\n",
+        "END_DATE": 1797465599000,
+        "ESRI_OID": 60352,
+        "MODIFIED_DATE": 1797263671000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60352,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "MSIB",
+        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA)/General/MSIB",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sector Northern New England, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116381693
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

@@ -1118,6 +1118,59 @@
         "WTRW_UID": 100116385490
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.66523999999998,
+              33.42068000000006
+            ],
+            [
+              -117.70194999999995,
+              33.40670000000006
+            ],
+            [
+              -117.65985999999998,
+              33.35018000000008
+            ],
+            [
+              -117.60765999999995,
+              33.352070000000026
+            ],
+            [
+              -117.66523999999998,
+              33.42068000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60378,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797120000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.66524,33.42068],[-117.70195,33.4067],[-117.65986,33.35018],[-117.60766,33.35207],[-117.66524,33.42068]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797270604000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Anduril Industries, through Theory Marine, will conduct unattended autonomous underwater vehicle operations from December 13 through December 14, 2026, in the vicinity of San Clemente. Operations will occur within the area bounded by the following coordinates:\n 33.406700, -117.701950\n 33.420680, -117.665240\n 33.352070, -117.607660\n 33.350180, -117.659860. \nDuring normal operations, no support vessel will be on scene. Mariners are requested to maintain a separation of at least 1 nautical mile from the operational area. Vessel THEORY will monitor VHF-FM Channel 16. For further information or comments, contact Kevin Stoddard at 949-796-0703. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 60378,
+        "MODIFIED_DATE": 1797271850000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60378,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

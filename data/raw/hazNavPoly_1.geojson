@@ -7009,6 +7009,59 @@
         "WTRW_UID": 100116385077
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.60046999999997,
+              30.401270000000068
+            ],
+            [
+              -86.60092999999995,
+              30.401170000000036
+            ],
+            [
+              -86.60050999999999,
+              30.400540000000035
+            ],
+            [
+              -86.59997999999996,
+              30.400630000000035
+            ],
+            [
+              -86.60046999999997,
+              30.401270000000068
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60338,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.60047,30.40127],[-86.60093,30.40117],[-86.60051,30.40054],[-86.59998,30.40063],[-86.60047,30.40127]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797255311000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "GIWW, Mile 223.1, EHL - Unmanned S/V --- Reported: 2026-12-13 --- A 28 ft unmanned white hull S/V has been reported wedged outside the channel under Brooks Bridge, on December 13, 2026.  The unmanned white hull S/V is reportedly not marked.  Mariners are urged to transit this area with extreme caution.",
+        "END_DATE": 1798588799000,
+        "ESRI_OID": 60338,
+        "MODIFIED_DATE": 1797256899000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:giweas:mm220mm221",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60338,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazards To Navigation",
+        "TITLE": "GIWW East mm220-221/General/Hazards To Navigation/Wrecks",
+        "TYPE": "Wrecks",
+        "WATERWAY_NAME": "GIWW East mm220-221",
+        "WTRW_UID": 100119534584
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

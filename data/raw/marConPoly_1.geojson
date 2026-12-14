@@ -7505,71 +7505,6 @@
         "coordinates": [
           [
             [
-              -93.75222999999994,
-              29.558230000000037
-            ],
-            [
-              -93.75633999999997,
-              29.555340000000058
-            ],
-            [
-              -93.73082999999997,
-              29.533880000000067
-            ],
-            [
-              -93.72659999999996,
-              29.52988000000005
-            ],
-            [
-              -93.71565999999996,
-              29.520260000000064
-            ],
-            [
-              -93.71134999999998,
-              29.52412000000004
-            ],
-            [
-              -93.72036999999995,
-              29.531690000000026
-            ],
-            [
-              -93.75222999999994,
-              29.558230000000037
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 53201,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1788825600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.75223,29.55823],[-93.75634,29.55534],[-93.73083,29.53388],[-93.7266,29.52988],[-93.71566,29.52026],[-93.71135,29.52412],[-93.72037,29.53169],[-93.75223,29.55823]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1788877574000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/V PAPPYS PRIDE and the Dredge DODGE ISLAND will be conducting dragging and dredging operations in the Sabine Bank Channel between Sabine Bank Channel Lighted Buoy 17 (LLNR-22370) and Sabine Bank Channel Lighted Buoy 22 (LLNR-22385).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
-        "END_DATE": 1806883199000,
-        "ESRI_OID": 53201,
-        "MODIFIED_DATE": 1796658539000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 53201,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sabine Bank Channel",
-        "WTRW_UID": 100116385188
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -122.15706999999998,
               38.04350000000005
             ],
@@ -9758,10 +9693,10 @@
         "CREATE_DATE": 1790870745000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Survey Operation --- From: 2026-10-15 To: 2026-12-15 --- Geotechnical surveys and vibracore sampling will be conducted in the Gulf of America off the coast of Panama City Beach, FL.  The survey area will be bound by approximate positions:\n30-14-20N 085-56-00W,\n30-05-24N 085-41-41W,\n30-01-11N 085-45-48W and\n30-10-04N 085-59-54W.\nSurvey vessels will be restricted in their ability to maneuver.  Mariners are urged to maintain a wide berth from the survey vessels and transit the area with caution.  VHF-FM Channel: 16",
-        "END_DATE": 1797465599000,
+        "DESCRIPTION": "Gulf of America - Survey Operation --- From: 2026-10-15 To: 2026-12-20 --- Geotechnical surveys and vibracore sampling will be conducted in the Gulf of America off the coast of Panama City Beach, FL.  The survey area will be bound by approximate positions:\n30-14-20N 085-56-00W,\n30-05-24N 085-41-41W,\n30-01-11N 085-45-48W and\n30-10-04N 085-59-54W.\nSurvey vessels will be restricted in their ability to maneuver.  Mariners are urged to maintain a wide berth from the survey vessels and transit the area with caution.  VHF-FM Channel: 16",
+        "END_DATE": 1797897599000,
         "ESRI_OID": 54858,
-        "MODIFIED_DATE": 1790871168000,
+        "MODIFIED_DATE": 1797261529000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact",
         "MSI_GROUP": "General",
         "MSI_UID": 54858,
@@ -11200,10 +11135,10 @@
         "CREATE_DATE": 1792579810000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-09 To: 2027-04-20\n\nManson Construction Co will be conducting dredge operations from 9 December 2026 to 14 April 2027 along six discontinuous reaches on Bogue Banks from Emerald Isle to Atlantic Beach. The operation will be conducted 24 hours per day, 7 days a week and consist of two hopper dredges (Dredge Glenn Edwards and Dredge Frederick Paup), survey vessels (M/V Nancy and M/V Deborah) and tug Capt KG; they will be utilizing submerged pipeline to transfer the beach fill material. All vessels will be monitoring VHF-FM channels 16,13,66, and 67. Mariners are urged to proceed with caution when transiting the area. MSI #56743.\n\n\n",
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-16 To: 2027-04-20\n\nManson Construction Co will be conducting dredge operations from 16 December 2026 to 14 April 2027 along six discontinuous reaches on Bogue Banks from Emerald Isle to Atlantic Beach. The operation will be conducted 24 hours per day, 7 days a week and consist of two hopper dredges (Dredge Glenn Edwards and Dredge Frederick Paup), survey vessels (M/V Nancy and M/V Deborah) and tug Capt KG; they will be utilizing submerged pipeline to transfer the beach fill material. All vessels will be monitoring VHF-FM channels 16,13,66, and 67. Mariners are urged to proceed with caution when transiting the area. MSI #56743.\n\n\n",
         "END_DATE": 1808265599000,
         "ESRI_OID": 56743,
-        "MODIFIED_DATE": 1796756308000,
+        "MODIFIED_DATE": 1797253059000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact",
         "MSI_GROUP": "General",
         "MSI_UID": 56743,
@@ -16924,71 +16859,6 @@
         "coordinates": [
           [
             [
-              -93.79068999999998,
-              29.59033000000005
-            ],
-            [
-              -93.79479999999995,
-              29.587440000000072
-            ],
-            [
-              -93.76928999999996,
-              29.565990000000056
-            ],
-            [
-              -93.76505999999995,
-              29.561990000000037
-            ],
-            [
-              -93.76259999999996,
-              29.559450000000027
-            ],
-            [
-              -93.75789999999995,
-              29.563480000000027
-            ],
-            [
-              -93.77015999999998,
-              29.574100000000044
-            ],
-            [
-              -93.79068999999998,
-              29.59033000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59761,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1788825600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.79069,29.59033],[-93.7948,29.58744],[-93.76929,29.56599],[-93.76506,29.56199],[-93.7626,29.55945],[-93.7579,29.56348],[-93.77016,29.5741],[-93.79069,29.59033]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796395410000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/Vs PAMLICO SOUND and JESSICA MARIE will be conducting dragging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 25 (LLNR-22390).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
-        "END_DATE": 1806883199000,
-        "ESRI_OID": 59761,
-        "MODIFIED_DATE": 1797003498000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59761,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sabine Bank Channel",
-        "WTRW_UID": 100116385188
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -89.82151999999996,
               29.815150000000074
             ],
@@ -17267,59 +17137,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Upper Mississippi River",
         "WTRW_UID": 100116381438
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -93.68542999999994,
-              29.43852000000004
-            ],
-            [
-              -93.68580999999995,
-              29.37372000000005
-            ],
-            [
-              -93.64702999999997,
-              29.374430000000075
-            ],
-            [
-              -93.64754999999997,
-              29.438150000000064
-            ],
-            [
-              -93.68542999999994,
-              29.43852000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59889,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1796601600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.68543,29.43852],[-93.68581,29.37372],[-93.64703,29.37443],[-93.64755,29.43815],[-93.68543,29.43852]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796658017000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Drag Operation --- From: 2026-12-07 To: Until Further Notice --- The M/Vs ANNAMARIA ROSE and MR. TOMMY are conducting trawling/drag operations and the Dredges AMELIA ISLAND and ELLIS ISLAND are dredging near the Sabine Bank Channel entrance, south of Sabine Bank Channel Lighted Buoy SB (LLNR-1085).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, OHIO RIVER, and SUN RAY.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
-        "END_DATE": 1806883199000,
-        "ESRI_OID": 59889,
-        "MODIFIED_DATE": 1797004455000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59889,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sabine Bank Channel",
-        "WTRW_UID": 100116385188
       },
       "type": "Feature"
     },
@@ -18470,10 +18287,10 @@
         "CREATE_DATE": 1796999911000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "GIWW - Point Bolivar - Dredge Operation --- From: 2026-12-11 To: 2027-02-09 --- Maintenance dredging will be conducted at the Bolivar Ferry Landing.  Dredge pipe will be mobilized during the initial two weeks of the project and assembled from the ferry landing, across the GIWW, and along the north bank to a placement area near Mile 345.0, WHL.  The pipeline will cross the channel approximately 400 ft east of Bolivar Peninsula Light 13A (LLNR-35910) and Bolivar Peninsula Light 14 (LLNR-35915).  Two booster barges will be staged on the north bank of the GIWW near the pipeline crossing and near GIWW Mile 346.5, WHL.  On-scene vessels will include the Dredge GENERAL MARSHALL, two booster barges, T/V SEA CAT, and the Survey Vessel CONSTITUTION 4.  No fishing or trolling activities should take place along or within the pipeline areas to avoid damage to nets, vessels, and pipe. Vessels are requested not to anchor, spud down, or drag over the submerged pipelines.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13, 16 and 78,  POC: (409) 739-6508 ",
+        "DESCRIPTION": "GIWW - Point Bolivar - Dredge Operation --- From: 2026-12-11 To: 2027-02-09 --- Maintenance dredging will be conducted at the Bolivar Ferry Landing.  Dredge pipe will be mobilized during the initial two weeks of the project and assembled from the ferry landing, across the GIWW, and along the north bank to a placement area near Mile 345.0, WHL.  The pipeline will cross the channel approximately 400 ft east of Bolivar Peninsula Light 13A (LLNR-35910) and Bolivar Peninsula Light 14 (LLNR-35915).  Two booster barges will be staged on the north bank of the GIWW near the pipeline crossing and near GIWW Mile 346.5, WHL.  On-scene vessels will include the Dredge GENERAL MARSHALL, two booster barges, T/V SEA OTTER, and the Survey Vessel CONSTITUTION 4.  No fishing or trolling activities should take place along or within the pipeline areas to avoid damage to nets, vessels, and pipe. Vessels are requested not to anchor, spud down, or drag over the submerged pipelines.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13, 16 and 78,  POC: (409) 739-6508 ",
         "END_DATE": 1802303999000,
         "ESRI_OID": 60269,
-        "MODIFIED_DATE": 1797004408000,
+        "MODIFIED_DATE": 1797257382000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:galbay:bolpen",
         "MSI_GROUP": "General",
         "MSI_UID": 60269,
@@ -18645,6 +18462,234 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Houston Ship Channel",
         "WTRW_UID": 100116385131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.49113999999997,
+              37.49512000000004
+            ],
+            [
+              -89.49474999999995,
+              37.49452000000008
+            ],
+            [
+              -89.49305999999996,
+              37.48927000000003
+            ],
+            [
+              -89.49130999999994,
+              37.48515000000003
+            ],
+            [
+              -89.48814999999996,
+              37.48616000000004
+            ],
+            [
+              -89.48979999999995,
+              37.48924000000005
+            ],
+            [
+              -89.49048999999997,
+              37.49112000000008
+            ],
+            [
+              -89.49113999999997,
+              37.49512000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60355,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.49114,37.49512],[-89.49475,37.49452],[-89.49306,37.48927],[-89.49131,37.48515],[-89.48815,37.48616],[-89.4898,37.48924],[-89.49049,37.49112],[-89.49114,37.49512]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797263901000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 15, 2026, and continuing until December 17, 2026, the Dredge POTTER will be conducting dredging operations in the vicinity of Mile 69.7.  The dredge and attendant plant will include tender boats, small boats, barges and pipeline.  Work will be conducted 24-hours a day, 7-days a week.  Dredged material will be pumped through a pontoon pipeline or self-floating pipeline, which may cross the channel and will be placed outside of the navigation channel.  Mariners should be on the lookout for tender boats, barges, small survey boats, and pipeline when transiting the dredge project area.  The Dredge POTTER will monitor VHF-FM Channel 13 or 16.  Vessels are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.          ",
+        "END_DATE": 1797638399000,
+        "ESRI_OID": 60355,
+        "MODIFIED_DATE": 1797266952000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60355,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.51501999999994,
+              37.64080000000007
+            ],
+            [
+              -89.51977999999997,
+              37.639950000000056
+            ],
+            [
+              -89.51956999999999,
+              37.63808000000006
+            ],
+            [
+              -89.51719999999995,
+              37.634240000000034
+            ],
+            [
+              -89.51371999999998,
+              37.634840000000054
+            ],
+            [
+              -89.51501999999994,
+              37.64080000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60357,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.51502,37.6408],[-89.51978,37.63995],[-89.51957,37.63808],[-89.5172,37.63424],[-89.51372,37.63484],[-89.51502,37.6408]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797264119000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 18, 2026, and continuing until December 20, 2026, the Dredge POTTER will be conducting dredging operations in the vicinity of Mile 80.2.  The dredge and attendant plant will include tender boats, small boats, barges and pipeline.  Work will be conducted 24-hours a day, 7-days a week.  Dredged material will be pumped through a pontoon pipeline or self-floating pipeline, which may cross the channel and will be placed outside of the navigation channel.  Mariners should be on the lookout for tender boats, barges, small survey boats, and pipeline when transiting the dredge project area.  The Dredge POTTER will monitor VHF-FM Channel 13 or 16.  Vessels are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.         ",
+        "END_DATE": 1797897599000,
+        "ESRI_OID": 60357,
+        "MODIFIED_DATE": 1797266988000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60357,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.78257999999994,
+              37.876640000000066
+            ],
+            [
+              -89.78375999999997,
+              37.87447000000003
+            ],
+            [
+              -89.77810999999997,
+              37.87249000000003
+            ],
+            [
+              -89.77700999999996,
+              37.87512000000004
+            ],
+            [
+              -89.78257999999994,
+              37.876640000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60359,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.78258,37.87664],[-89.78376,37.87447],[-89.77811,37.87249],[-89.77701,37.87512],[-89.78258,37.87664]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797264371000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 21, 2026, and continuing until December 23, 2026, the Dredge POTTER will be conducting dredging operations in the vicinity of Mile 106.2.\u00a0 The dredge and attendant plant will include tender boats, small boats, barges and pipeline.\u00a0 Work will be conducted 24-hours a day, 7-days a week.\u00a0 Dredged material will be pumped through a pontoon pipeline or self-floating pipeline, which may cross the channel and will be placed outside of the navigation channel.\u00a0 Mariners should be on the lookout for tender boats, barges, small survey boats, and pipeline when transiting the dredge project area.\u00a0 The Dredge POTTER will monitor VHF-FM Channel 13 or 16.\u00a0 Vessels are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.",
+        "END_DATE": 1798156799000,
+        "ESRI_OID": 60359,
+        "MODIFIED_DATE": 1797267007000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60359,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.92218999999994,
+              32.29970000000003
+            ],
+            [
+              -90.93001999999996,
+              32.29378000000003
+            ],
+            [
+              -90.92623999999995,
+              32.29001000000005
+            ],
+            [
+              -90.91841999999997,
+              32.296100000000024
+            ],
+            [
+              -90.92218999999994,
+              32.29970000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60360,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.92219,32.2997],[-90.93002,32.29378],[-90.92624,32.29001],[-90.91842,32.2961],[-90.92219,32.2997]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797265424000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing December 15, 2026, and continuing until December 19, 2026, core sample drilling operations will be conducted in the vicinity of Mile 434.0.  Work will be conducted from 7:00 a.m. until 7:00 p.m., daily.  M/V JOHN G MORGAN will be on-scene monitoring VHF-FM Channels 13 and 16.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution after passing arrangements have been made.",
+        "END_DATE": 1797811199000,
+        "ESRI_OID": 60360,
+        "MODIFIED_DATE": 1797267071000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60360,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "New Orleans To Baton Rouge - Lower Mississippi River/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
+        "TYPE": "Boring and Core Samples",
+        "WATERWAY_NAME": "Lower Mississippi River",
+        "WTRW_UID": 100118284592
       },
       "type": "Feature"
     }
