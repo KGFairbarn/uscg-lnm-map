@@ -1711,59 +1711,6 @@
         "coordinates": [
           [
             [
-              -118.25249999999994,
-              33.76707000000005
-            ],
-            [
-              -118.28515999999996,
-              33.75810000000007
-            ],
-            [
-              -118.26720999999998,
-              33.70342000000005
-            ],
-            [
-              -118.23180999999994,
-              33.71457000000004
-            ],
-            [
-              -118.25249999999994,
-              33.76707000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59453,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1796428800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.2525,33.76707],[-118.28516,33.7581],[-118.26721,33.70342],[-118.23181,33.71457],[-118.2525,33.76707]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796163122000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The U.S. Navy will conduct a maritime exercise within the Port of Los Angeles and Long Beach from 5 - 12 December, 2026. Exercise activities may include shore-based training serials, diving operations, small-craft and towing operations, remotely operated vehicle operations, unmanned underwater vehicle operations, and unmanned aerial vehicle operations. The exercise area is bounded by the following coordinates: \n33.758103, -118.285160; 33.703425, -118.267212; 33.714567, -118.231813; and 33.767073, -118.252505. Mariners and airmen operating in or near the exercise area are advised to maintain a safe distance from participating personnel, vessels, equipment, and aircraft; remain alert for exercise-related activity; and comply with all applicable directions issued by port authorities, the U.S. Coast Guard, and on-scene safety personnel. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1797206399000,
-        "ESRI_OID": 59453,
-        "MODIFIED_DATE": 1796163758000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:losangappcha:losangmaicha:losangeasbascha:cercha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59453,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Naval Activity",
-        "TITLE": "Los Angeles East Basin Channel - Cerritos Channel/General/Naval Activity/Military Operations",
-        "TYPE": "Military Operations",
-        "WATERWAY_NAME": "Cerritos Channel",
-        "WTRW_UID": 100116385492
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -119.46119999999996,
               34.20440000000008
             ],
@@ -1951,6 +1898,59 @@
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "PortTownsend",
         "WTRW_UID": 100116385847
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -81.79301999999996,
+              24.601330000000075
+            ],
+            [
+              -81.79272999999995,
+              24.580800000000067
+            ],
+            [
+              -81.77885999999995,
+              24.580790000000036
+            ],
+            [
+              -81.77711999999997,
+              24.60113000000007
+            ],
+            [
+              -81.79301999999996,
+              24.601330000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60309,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1797120000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.79302,24.60133],[-81.79273,24.5808],[-81.77886,24.58079],[-81.77712,24.60113],[-81.79302,24.60133]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797199801000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Naval Activity/Military Operations\n\nA military exercise will be conducted on the waters between Fleming and Dredgers Key north of the Garrison Bight Mooring Field from 9:30 a.m. until 12 p.m. on December 14, 2026. All mariners are advised to heed direction from the on-scene safety vessels and avoid entering, transiting through, anchoring, or remaining in the area for the duration of the exercise.",
+        "END_DATE": 1797379199000,
+        "ESRI_OID": 60309,
+        "MODIFIED_DATE": 1797199837000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon:seckeywestersea:seckeywessublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60309,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Key West, Territorial Sea - Sector Key West, Submerged Land Act (SLA)/General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Sector Key West, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384388
       },
       "type": "Feature"
     }
