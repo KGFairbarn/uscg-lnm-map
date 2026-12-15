@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-14T18:22:20.958336+00:00",
+  "updated_utc": "2026-12-15T14:17:48.689700+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -554,6 +554,24 @@
     {
       "sector": "East Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "CANCELLATION/CGD-E BNM 0561-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366de3",
+      "pubDate": "Tue, 15 Dec 2026 07:49:10 -0600",
+      "description": "1. CANCEL CGD-E BNM 0561-26 DTG 111351Z DEC 26, SUPERCEDED BY CGD-E BNM 0565-26, CHANGE ONE. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "East Coast Guard District (dpw)",
+      "category": "USCG BNM",
+      "title": "SAFETY/NC-CHERRY POINT OPERATING AREA (CPOA)-HAZOPS-WEEK OF 14-20 DEC 26, CHANGE ONE/HAZ OPS/CGD-E BNM 0565-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366da5",
+      "pubDate": "Tue, 15 Dec 2026 07:48:47 -0600",
+      "description": "1. FIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE CPOA DURING THE SUBJECT WEEK: DATE TIME (L) SURFACE GRIDS AREA BOUND BY ------- --------- ---------------- --------------------------------- 19 Dec 0345-0730 W-122(13-14, 33-00N6 077-29W5 20 Dec 0315-0700 20-23) 32-20N7 077-20W6 32-12N8 076-49W6 33-36N5 074-52W8 34-01N8 075-19W2 33-00N6 076-42W9 2. FOR SECTOR NORTH CAROLINA, BROADCAST UNTIL CANCELLED. CANCEL AT//210630Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "East Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "SAFETY/NC-NEW TOPSAIL INLET/ATON/CGD-E BNM 0564-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365002",
       "pubDate": "Mon, 14 Dec 2026 10:57:21 -0600",
@@ -757,24 +775,6 @@
       "pubDate": "Fri, 04 Dec 2026 12:42:46 -0600",
       "description": "1. FIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE CPOA DURING THE SUBJECT WEEK: DATE TIME (LOCAL) SURFACE GRIDS AREA BOUND BY ---- ------------ ------------- ------------- 06-13 DEC 0000-2400 17 34-17N5 076-45W2 33-49N9 076-30W6 33-33N2 076-55W3 34-04N1 077-07W1 2. FOR SECTOR NORTH CAROLINA, BROADCAST UNTIL CANCELLED. CANCEL AT//140630Z DEC 26// BT",
       "has_geometry": false
-    },
-    {
-      "sector": "East Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "SAFETY/NC-NEW TOPSAIL INLET/ATON/CGD-E BNM 0547-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4352a5a",
-      "pubDate": "Fri, 04 Dec 2026 12:28:02 -0600",
-      "description": "1. THE FOLLOWING AID TO NAVIGATION HAS BEEN RELOCATED. A. OLD TOPSAIL CREEK BUOY 1 (LLNR 30032) RELOCATED TO APPROXIMATE POSITION 34-20-48.151N, 077-40-04.42W. CANCEL AT//181811Z DEC 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "East Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "SAFETY/VA-TERRITORIAL SEA/ATON/CGD-E BNM 0546-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4351ddc",
-      "pubDate": "Fri, 04 Dec 2026 08:11:45 -0600",
-      "description": "1. THERE IS A REPORT OF AN OVERTURNED AND ADRIFT NOAA BUOY IN APPROXIMATE POSITION 37-43-08N, 073-55-33W. CANCEL AT//060630Z DEC 26// BT",
-      "has_geometry": true
     },
     {
       "sector": "Forces Micronesia/Sector Guam",
@@ -2777,6 +2777,24 @@
     {
       "sector": "Sector Charleston",
       "category": "USCG BNM",
+      "title": "SAFETY/D7 - SC  CHARLESTON HARBOR - WANDO RIVER/ATON/SEC CHS BNM 0308-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366da1",
+      "pubDate": "Tue, 15 Dec 2026 07:48:19 -0600",
+      "description": "WANDO RIVER TERMINAL LIGHTED BUOY 6 (LLNR 3320) IS REPORTED EXTINGUISHED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//291323Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Charleston",
+      "category": "USCG BNM",
+      "title": "SAFETY/D7 - SC - CHARLESTON HARBOR - COOPER RIVER/ATON/SEC CHS BNM 0307-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43666be",
+      "pubDate": "Mon, 14 Dec 2026 23:27:45 -0600",
+      "description": "COOPER RIVER LIGHT 105 (LLNR (LLNR 3215) IS REPORTED DAMAGED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//290302Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Charleston",
+      "category": "USCG BNM",
       "title": "SAFETY/GA-CUMBERLAND RIVER/ATON/SEC CHS BNM 0306-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43639d2",
       "pubDate": "Sun, 13 Dec 2026 12:37:15 -0600",
@@ -2979,24 +2997,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4343911",
       "pubDate": "Thu, 26 Nov 2026 09:49:29 -0600",
       "description": "1. UPPER FLATS REAR RANGE LIGHT (LLNR 4885) IS REPORTED EXTINGUISHED. ALL MARNIERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//101304Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Charleston",
-      "category": "USCG BNM",
-      "title": "SAFETY/SAVANNAH RIVER GA-D7/ATON/SEC CHS BNM 0290-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43438ff",
-      "pubDate": "Thu, 26 Nov 2026 09:35:45 -0600",
-      "description": "1. ELBA ISLAND LIGHT 49 (LLNR 4965) IS REPORTED EXTINGUISHED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//101236Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Charleston",
-      "category": "USCG BNM",
-      "title": "SAFETY/SC- HILTON HEAD- SKULL CREEK/ATON/SEC CHS BNM 0289-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433f1c4",
-      "pubDate": "Tue, 24 Nov 2026 09:40:48 -0600",
-      "description": "1. SKULL CREEK DAYBEACON 4 (LLNR 35620) HAS BEEN REPORTED OFF STATION. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//081514Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -4352,6 +4352,24 @@
     {
       "sector": "Sector Houston/Galveston",
       "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - PORT ARTHUR CANAL/ATON/SEC SHG BNM 0611-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365f9c",
+      "pubDate": "Mon, 14 Dec 2026 16:49:14 -0600",
+      "description": "PORT ARTHUR CANAL LIGHT 46 (LLNR 22845) IS DESTROYED CANCEL AT//281800Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SHG BNM 0608-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366006",
+      "pubDate": "Mon, 14 Dec 2026 16:48:53 -0600",
+      "description": "CANCEL SEC SHG BNM 0608-26 DTG 130644Z DEC 26, LWP BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
       "title": "UPDATE/LOUISIANA - CALCASIEU CHANNEL/ATON/SEC SHG BNM 0603-26 UPDATE-1",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365088",
       "pubDate": "Mon, 14 Dec 2026 10:57:42 -0600",
@@ -4554,24 +4572,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e8b5",
       "pubDate": "Wed, 02 Dec 2026 16:41:21 -0600",
       "description": "1. SEC SHG BNM 0586-26 DTG 301629Z NOV 26 A. AID NAME: LYNCHBURG OUTBOUND RANGE REAR LIGHT B. LLNR: 25540 C. SUPERCEDED BY: UNIT INSTALLED NEW LIGHT, LWP. D. COMMENTS: N/ A BT CANCEL MESSAGES: {SEC SHG BNM 0586-26 DTG 301629Z NOV 26}",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/LOUISIANA - CALCASIEU CHANNEL/ATON/SEC SHG BNM 0589-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e877",
-      "pubDate": "Wed, 02 Dec 2026 16:32:45 -0600",
-      "description": "DEVILS ELBOW INDUSTRIAL CANAL LIGHT 7 (LLNR 21840) IS REPORTED DESTROYED WITH NO WRECKAGE CANCEL AT//161200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0588-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434c234",
-      "pubDate": "Tue, 01 Dec 2026 16:50:18 -0600",
-      "description": "HOUSTON SHIP CHANNEL LIGHT 111 (LLNR 25275) AID IS MISSING DAYBOARD. CANCEL AT//151200Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -5252,6 +5252,33 @@
     {
       "sector": "Sector LA/LB",
       "category": "USCG BNM",
+      "title": "SAFETY/CA - PORT OF LOS ANGELES/SAFETY ZONE/SEC LALB BNM 0320-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43666bf",
+      "pubDate": "Mon, 14 Dec 2026 23:29:10 -0600",
+      "description": "1. THE COAST GUARD HAS RECEIVED A REPORT OF A HAZARDOUS SUBSTANCE RELEASE OF METHYL BROMIDE IN THE PORT OF LOS ANGELES ABOARD THE MAERSK YOSEMITE, LOCATED AT BERTH 304 AT APPROXIMATE POSITION: 33-44.0N 118-15.4W. 2. METHYL BROMIDE IS A COLORLESS, ODORLESS, TOXIC, AND FLAMMABLE GAS. AN INHALATION HAZARD EXISTS DOWNWIND OF BERTH 304. 3. A SAFETY ZONE HAS BEEN ESTABLISHED ENCOMPASSING A 1000-YARD RADIUS OF THE MAERSK YOSEMITE, EFFECTIVE UNTIL 202300Z DEC 26. 4. VESSELS AND PERSONS ARE PROHIBITED FROM ENTERING, TRANSITING THROUGH, OR LOITERING WITHIN THE SAFETY ZONE WITHOUT PERMISSION FROM THE CAP",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector LA/LB",
+      "category": "USCG BNM",
+      "title": "SAFETY/SOUTHERN CA, PACIFIC OCEAN/HAZ OPS/SEC LALB BNM 0319-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436600a",
+      "pubDate": "Mon, 14 Dec 2026 16:49:57 -0600",
+      "description": "1. OPERATIONS HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED IN NAVAREA XII WITH AREAS BOUNDED BY: NOTMAR A 33:50:36N 122:06:06W 33:38:00N 123:21:30W 33:27:36N 123:58:00W 33:19:48N 123:56:00W 33:22:24N 123:17:36W 33:34:54N 122:02:30W NOTMAR B 32:21:54N 129:36:30W 31:33:48N 132:46:00W 31:09:36N 132:37:06W 31:57:24N 129:28:24W NOTMAR C 29:23:00N 136:09:42W 29:02:12N 137:14:00W 28:34:06N 137:01:54W 28:54:54N 135:57:54W 2. HAZARDOUS OPERATIONS WILL BE CONDUCTED DURING THE FOLLOWING DATES / TIMES / MONTH / YEAR / OP NUMBER: 160200Z - 161000Z DEC 2026 SR949138 (PRIMARY) 190200Z \u2013 191000Z DEC 2026 SR",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector LA/LB",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC LALB BNM 0315-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436557d",
+      "pubDate": "Mon, 14 Dec 2026 12:41:45 -0600",
+      "description": "1. CANCEL SEC LALB BNM 0315-26 DTG 112041Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector LA/LB",
+      "category": "USCG BNM",
       "title": "SAFETY/SOUTHERN CA, PACIFIC OCEAN/HAZ OPS/SEC LALB BNM 0318-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365010",
       "pubDate": "Mon, 14 Dec 2026 10:58:59 -0600",
@@ -5445,33 +5472,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43469f7",
       "pubDate": "Sat, 28 Nov 2026 23:00:16 -0600",
       "description": "1. HUNTINGTON HARBOUR ENTRANCE LIGHT 4 HAS BEEN REPORTED EXTINGUISHED. 2. ALL VESSELS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector LA/LB",
-      "category": "USCG BNM",
-      "title": "SAFETY/ANAHEIM BAY/ATON/SEC LALB BNM 0306-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4345af4",
-      "pubDate": "Sat, 28 Nov 2026 03:31:53 -0600",
-      "description": "1. ANAHEIM BAY LIGHT 14 HAS BEEN REPORTED EXTINGUISHED. 2. ALL VESSELS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector LA/LB",
-      "category": "USCG BNM",
-      "title": "SAFETY/MORRO BAY CHANNEL/ATON/SEC LALB BNM 0305-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43451be",
-      "pubDate": "Fri, 27 Nov 2026 13:35:49 -0600",
-      "description": "1. MORRO BAY CHANNEL LIGHTED BUOY 7 HAS BEEN REPORTED OFF STATION. 2. ALL VESSELS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector LA/LB",
-      "category": "USCG BNM",
-      "title": "SAFETY/SOUTHERN CA - PACIFIC OCEAN/SPACE OPERATIONS/SEC LALB BNM 0304-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4343d13",
-      "pubDate": "Thu, 26 Nov 2026 13:15:41 -0600",
-      "description": "1. HAZARDOUS WINDOW - 1 A. SPACE LAUNCH OPERATIONS CONSIDERED HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED WITHIN THE FOLLOWING OFFSHORE AREAS AS FOLLOWS: HAZARD AREA (MARINE HAZARD AREA - A): 32- 5\u2019 00\u201d N 119- 8\u2019 00\u201d W 32- 30\u2019 00\u201d N 119- 18\u2019 00\u201d W 33- 15\u2019 00\u201d N 119- 38\u2019 00\u201d W 34- 12\u2019 00\u201d N 120- 6\u2019 00\u201d W 34- 31\u2019 00\u201d N 120- 18\u2019 00\u201d W 34- 40\u2019 00\u201d N 120- 38\u2019 00\u201d W 34- 36\u2019 00\u201d N 120- 39\u2019 00\u201d W 34- 27\u2019 00\u201d N 120- 37\u2019 00\u201d W 34- 19\u2019 00\u201d N 120- 34\u2019 00\u201d W 32- 5\u2019 00\u201d N 119- 9\u2019 00\u201d W TO BEGINNING 32.08333333 -119.13333333 32.5 -119.3 33.25 -119.63333333 34.2 -120.1 34.51666667 -120.3 34.66666667 -120.6",
       "has_geometry": false
     },
     {
@@ -7052,6 +7052,15 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0603-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365f93",
+      "pubDate": "Mon, 14 Dec 2026 16:47:09 -0600",
+      "description": "1. CANCEL BNM SEC-0603-26 130244Z DEC 2026 2. AID NAME: BUTTERMILK CHANNEL RANGE FRONT LIGHT LLNR 36975 3. DISCREPANCY CORRECTED. AID TO NAVIGATION IS WATCHING PROPERLY.",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SNY BNM 0552-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43645b1",
       "pubDate": "Mon, 14 Dec 2026 06:57:59 -0600",
@@ -7264,15 +7273,6 @@
       "pubDate": "Sun, 29 Nov 2026 02:10:47 -0600",
       "description": "1. BNM SEC-0584-26 NY - Jamaica Bay. South Channel Subway Bridge is out of service until further notice. 2. Mariners are urged to use caution when transiting the area. BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SAFETY/GRAVESEND BAY, NY/ATON/SEC SNY BNM 0583-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43464bd",
-      "pubDate": "Sat, 28 Nov 2026 15:21:27 -0600",
-      "description": "1. PRIMARY: CGC KATHERINE WALKER 2. SECONDARY: CG ANT NEW YORK 3. AID NAME: SWASH CHANNEL BELL BUOY 6S 4. LLNR: 35055 5. NARRATIVE: REPORT VERIFIED 6. BNM SEC 0583-26: GRAVESEND BAY - NY (LLNR 35055). THE SWASH CHANNEL BELL BUOY 6S IS REPORTED TO BE OFF STATION IN POSITION 40-36.117N 074-0.800W. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. REQUEST PRIMARY UNIT RESPOND VIA MESSAGE WITH DISCREPANCY UPDATE CONTAINING ANTICIPATED DISCREPANCY RESPONSE TIME AND DRF. ALL MARINERS ARE ASKED TO PROCEED WITH CAUTION BT",
-      "has_geometry": true
     },
     {
       "sector": "Sector North Carolina",
@@ -7727,6 +7727,15 @@
     {
       "sector": "Sector Northern New England",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC NNE BNM 0152-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436557a",
+      "pubDate": "Mon, 14 Dec 2026 12:41:20 -0600",
+      "description": "1. CANCEL SEC NNE BNM 0152-26 DTG 121320Z DEC 26 A. AID NAME: SEVENTEEN-FOOT SHOAL LIGHTED BUOY 3 B. LLNR: 7675 C. COMMENTS: ANT SOUTH PORTLAND RESPONDED VIA 49420. REPLACED LANTERN WITH NEW CARMANNAH, BATTERY NUMBER 01-027134. UNABLE TO VERIFY OLD LANTERN NUMBER DUE TO DAMAGE/SCRATCHED BATTERY NUMBER STICKER, SUSPECTED NUMBER 01-027050 VIA USAIMS. AID LWP. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
       "title": "SAFETY/MAINE - PORTLAND HARBOR/ATON/SEC NNE BNM 0152-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4362591",
       "pubDate": "Sat, 12 Dec 2026 08:36:59 -0600",
@@ -7941,12 +7950,12 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector Northern New England",
+      "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
-      "title": "CANCELLATION/SEC NNE BNM 0137-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4316824",
-      "pubDate": "Mon, 02 Nov 2026 15:43:11 -0600",
-      "description": "1. CANCEL SEC NNE BNM 0137-26 DTG 022052Z NOV 26 A. AID NAME: BAR LEDGE BUOY 7, MYRTLE LEDGE BUOY 6, SARGENTS POINT BUOY 2SP B. LLNR: 2210, 2200, 2205 C. SUPERCEDED BY: D. COMMENTS: BT",
+      "title": "SAFETY/TENNESSEE RIVER MM 259/CLOSURE/SEC OHV BNM 0620-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366650",
+      "pubDate": "Mon, 14 Dec 2026 23:26:44 -0600",
+      "description": "THE WILSON LOCK IS CLOSED AT MILE MARKER 259.1 ON THE TENNESSEE RIVER FROM DECEMBER 14, 2026 AT 8 P.M. UNTIL REPAIR IS COMPLETE. MORE INFORMATION WILL FOLLOW ON DECEMBER 15, 2026 ON THE STATUS OF THE LOCK. FOR MORE INFORMATION ON THIS EVENT, PLEASE CONTACT THE LOCK MASTER VIA THE RADIO. CANCEL AT//160400Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43448af",
       "pubDate": "Fri, 27 Nov 2026 06:57:51 -0600",
       "description": "The Captain of the Port Sector Ohio Valley advises all mariners that the Lighted Boat Christmas Parade marine event will take place on the Tennessee River from mile marker 464 to 465 from 7 p.m. to 8 p.m., local time on November 27th, 2026. Mariners are urged to use caution and maintain a proper lookout. For more information on this event please contact the event manager at (615) 878-0176 CANCEL AT//281102Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/OHIO RIVER/MARINE EVENT/SEC OHV BNM 0602-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43448ad",
-      "pubDate": "Fri, 27 Nov 2026 06:57:16 -0600",
-      "description": "CAPTAIN OF THE PORT OHIO VALLEY ADVISES ALL MARINERS OF A DRONE SHOW OCCURRING ON THE OHIO RIVER FROM MILE MARKERS 602.9 TO 604.4 ON NOVEMBER 28 THRU DECEMBER 1, 2026. DRONE OPERATIONS WILL BE CONDUCTED AT 6:30PM AND 9:30PM EACH DAY. VESSELS ARE ALLOWED TO TRANSIT AS NORMAL BUT ARE REQUESTED TO CONTACT DRONE SHOW OPERATOR ON VHF CHANNEL 16 TO ENSURE DRONES ARE CLEAR OF NAVIGABLE CHANNEL BEFORE TRANSITTING. CANCEL AT//020300Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SSP BNM 0392-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436600e",
+      "pubDate": "Mon, 14 Dec 2026 16:50:37 -0600",
+      "description": "1. CANCEL SEC SSP BNM 0391-26 DTG 112110Z DEC 26 A. AID NAME: CATS POINT CHANNEL DAYBEACON 2 B. LLNR: 60590 C. SUPERCEDED BY: ANT ST PETERSBURG D. COMMENTS: LWP BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "SAFETY/TAMPA BAY/ATON/SEC SSP BNM 0392-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4363647",
       "pubDate": "Sun, 13 Dec 2026 08:57:12 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355a49",
       "pubDate": "Sun, 06 Dec 2026 18:34:45 -0600",
       "description": "PIRATE HARBOR DAYBEACON 2 (LLNR 20040) IS REPORTED DAMAGED AND PARTIALLY SUBMERGED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//202359Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SSP BNM 0367-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350b49",
-      "pubDate": "Thu, 03 Dec 2026 15:29:41 -0600",
-      "description": "1. CANCEL SEC SSP BNM 0367-26 DTG 272200Z NOV 26 A. AID NAME: LONGBOAT PASS 2A B. LLNR: 21759 C. SUPERCEDED BY: COGARD ANT ST PETERSBURG FL D. COMMENTS: LWP BT",
       "has_geometry": false
     },
     {
@@ -10652,6 +10652,24 @@
     {
       "sector": "Southwest Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9164-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366d3a",
+      "pubDate": "Tue, 15 Dec 2026 07:02:33 -0600",
+      "description": "1. CANCEL CGD-SW BNM 9164-26 DTG 072117Z DEC 26 2. SPACE X TH-4 LAUNCH OPERATIONS, MISSION COMPLETE. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Southwest Coast Guard District (dpw)",
+      "category": "USCG BNM",
+      "title": "SAFETY/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9166-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43656cb",
+      "pubDate": "Mon, 14 Dec 2026 13:04:18 -0600",
+      "description": "1. SPACE LAUNCH OPERATIONS, WHICH MAY BE HAZARDOUS TO SURFACE VESSELS, WILL BE CONDUCTED WITHIN PORTIONS OF THE FOLLOWING HAZARD AREAS FOR SPACEX STARLINK G15-21 LAUNCH OPERATIONS: A. FROM 032-05-00N/119-08-00W TO 032-30-00N/119-18-00W TO 033-15-00N/119-38-00W TO 034-12-00N/120-06-00W TO 034-31-00N/120-18-00W TO 034-40-00N/120-38-00W TO 034-36-00N/120-39-00W TO 034-27-00N/120-37-00W TO 034-19-00N/120-34-00W TO 032-05-00N/119-09-00W TO BEGINNING B. FROM 030-46-00N/118-15-00W TO 031-23-00N/118-47-00W TO 030-26-00N/118-31-00W TO 029-35-00N/118-12-00W TO 029-52-00N/117-54-00W TO 029-48-00N/117-39-",
+      "has_geometry": true
+    },
+    {
+      "sector": "Southwest Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9162-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436105f",
       "pubDate": "Fri, 11 Dec 2026 12:46:49 -0600",
@@ -10855,24 +10873,6 @@
       "pubDate": "Mon, 23 Nov 2026 06:17:37 -0600",
       "description": "1. CANCEL CGD-SW BNM 9142-26 DTG 102053Z NOV 26 2. SPACEX CRS-35 REENTRY, MISSION COMPLETE . BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Southwest Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9141-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433c54e",
-      "pubDate": "Mon, 23 Nov 2026 06:16:42 -0600",
-      "description": "1. CANCEL CGD-SW BNM 9141-26 DTG 102038Z NOV 26 2. SPACEX CRS-35 REENTRY, MISSION COMPLETE. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Southwest Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9144-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433c54d",
-      "pubDate": "Mon, 23 Nov 2026 06:15:58 -0600",
-      "description": "1. SPACE CAPSULE REENTRY OPERATIONS WHICH MAY BE HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED FOR THE REENTRY OF SPACEX CRS-35 REENTRY WITHIN PORTIONS OF ONE OF THE FOLLOWING REENTRY SITES: A: TRUNK / STAGE SEPARATION HAZARD AREA: FROM 027-33-00N/123-25-00W TO 025-56-00N/124-17-00W TO 023-04-00N/127-02-00W TO 018-48-00N/130-48-00W TO 019-51-00N/132-03-00W TO 024-08-00N/128-18-00W TO 027-02-00N/125-32-00W TO 027-56-00N/123-51-00W TO BEGINNING 2. THE HAZARD PERIODS FOR THE PRIMARY REENTRY OPPORTUNITY AND ANY BACKUP REENTRY OPPORTUNITIES ARE AS FOLLOW (ALL TIMES ARE REPRESENTED AS ZULU TIME UNL",
-      "has_geometry": true
     }
   ]
 }

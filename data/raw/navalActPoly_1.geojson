@@ -49,10 +49,10 @@
         "CREATE_DATE": 1730319979000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The Pyramid Rock / Fort Hase / Kaneohe Bay Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone surrounding Mokapu Peninsula at various coordinates:\n\nKBay: 21.4398 / -157.7844 to 21.4354 / -157.7730\nHale Koa / Pyramid Rock: 21.4459 / -157.7824 to 21.4664 / -157.7689 to 21.46229 / -157.7569\nFort Hase: 21.4402 / -157.7332 to 21.4396 / -157.7332\n\nThe following are hazardous operations to mariners for December 7th, 2026 through December 15th, 2026:\n\nMon, Dec 7-N/A\nTue, Dec 8- 1200-2359 Fort Hase Boat/Swim Ops\nWed, Dec 9- 1500-2200 DZ KBay SAR Ops\n1600-2359 Fort Hase Boat/Swim Ops\nThu, Dec 10- 1600-2359 PRTA Boat/Swim Ops\nFri, Dec 11- N/A \nSat, Dec 12- N/A \nSun, Dec 13- N/A \nMon, Dec 14- N/A \nTue, Dec 15- N/A\n",
+        "DESCRIPTION": "The Pyramid Rock / Fort Hase / Kaneohe Bay Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone surrounding Mokapu Peninsula at various coordinates:\n\nKBay: 21.4398 / -157.7844 to 21.4354 / -157.7730\nHale Koa / Pyramid Rock: 21.4459 / -157.7824 to 21.4664 / -157.7689 to 21.46229 / -157.7569\nFort Hase: 21.4402 / -157.7332 to 21.4396 / -157.7332\n\nThe following are hazardous operations to mariners for December 14th, 2026 through December 25th, 2026:\n\nMon, Dec 14- N/A \nTue, Dec 15- N/A\nWed, Dec 16-   0900-1400   PRTA, SAR Ops\nThu, Dec 17-   N/A\nFri, Dec 18-   N/A\nSat, Dec 19-   N/A\nSun, Dec 20-   N/A\nMon, Dec 21-  N/A\nTue, Dec 22-   N/A\nWed, Dec 23-  N/A\nThu, Dec 24-   N/A\nFri, Dec 25-   N/A",
         "END_DATE": 1845849599000,
         "ESRI_OID": 3943,
-        "MODIFIED_DATE": 1796670103000,
+        "MODIFIED_DATE": 1797280934000,
         "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:kanbay:samcha",
         "MSI_GROUP": "General",
         "MSI_UID": 3943,
@@ -134,10 +134,10 @@
         "CREATE_DATE": 1730320134000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "All vessels/watercraft operating within the Mokapu Peninsula near the Ulupau Crater located on Marine Corps Base Hawaii shall vacate the danger zone at the best speed and by the most direct route.\n\nDanger zone will include areas from (Zone 1 NE) 21\u00b030\u201959.66\u201dN /157\u00b044\u201905.97\u201dW to 21\u00b029\u201916.58\u201dN /157\u00b040\u201930.19\u201dW to (Zone 2 SE) 21\u00b025\u201901.79\u201dN/157\u00b040\u201933.70\u201dW to 21\u00b027\u201911.84\u201dN/157\u00b043\u201953.83\u201dW, forming a triangular figure.\n\nThe following are hazardous operations to mariners for December 6th, 2026 through December 15th, 2026:\n\nZone 1:  \nSun, Dec 6- N/A \nMon, Dec 7- 1500-2359 \nTue, Dec 8- 0000-0200 &amp;amp; 0600-2359 \nWed, Dec 9- 0000-0200 &amp;amp; 0600-1800 \nThu, Dec 10- N/A \nFri, Dec 11- N/A \nSat, Dec 12- N/A \nSun, Dec 13- N/A \nMon, Dec 14- N/A \nTue, Dec 15- 0700-2200 \n\n\nZone 2:\nSun, Dec 6- N/A \nMon, Dec 7- 1500-2359 \nTue, Dec 8- 0000-0200 &amp;amp; 0600-2359 \nWed, Dec 9- 0000-0200 &amp;amp; 0600-1800 \nThu, Dec 10- N/A \nFri, Dec 11- N/A \nSat, Dec 12- N/A \nSun, Dec 13- N/A \nMon, Dec 14- N/A \nTue, Dec 15- 0700-2200 \n",
+        "DESCRIPTION": "All vessels/watercraft operating within the Mokapu Peninsula near the Ulupau Crater located on Marine Corps Base Hawaii shall vacate the danger zone at the best speed and by the most direct route.\n\nDanger zone will include areas from (Zone 1 NE) 21\u00b030\u201959.66\u201dN /157\u00b044\u201905.97\u201dW to 21\u00b029\u201916.58\u201dN /157\u00b040\u201930.19\u201dW to (Zone 2 SE) 21\u00b025\u201901.79\u201dN/157\u00b040\u201933.70\u201dW to 21\u00b027\u201911.84\u201dN/157\u00b043\u201953.83\u201dW, forming a triangular figure.\n\nThe following are hazardous operations to mariners for December 14th, 2026 through December 25th, 2026:\n\nZone 1:   \nMon, Dec 14- N/A \nTue, Dec 15- 0700-2200\nWed, Dec 16-\t0900-1900\nThu, Dec 17-\t0800-1500\nFri, Dec 18-\tN/A\nSat, Dec 19-\tN/A\nSun, Dec 20-\tN/A\nMon, Dec 21-\t0700-2359\nTue, Dec 22-\t0000-0200 &amp;amp; 0600-2300\nWed, Dec 23-\t0600-2000\nThu, Dec 24-\tN/A\nFri, Dec 25-\tN/A \n\nZone 2:\nMon, Dec 14- N/A \nTue, Dec 15- 0700-2200 \nWed, Dec 16-\t0900-1900\nThu, Dec 17-\t0800-1500\nFri, Dec 18-\tN/A\nSat, Dec 19-\tN/A\nSun, Dec 20-\tN/A\nMon, Dec 21-\t0700-2359\nTue, Dec 22-\t0000-0200 &amp;amp; 0600-2300\nWed, Dec 23-\t0600-2000\nThu, Dec 24-\tN/A\nFri, Dec 25-\tN/A",
         "END_DATE": 1848700799000,
         "ESRI_OID": 3944,
-        "MODIFIED_DATE": 1796669544000,
+        "MODIFIED_DATE": 1797280786000,
         "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea",
         "MSI_GROUP": "General",
         "MSI_UID": 3944,
@@ -187,10 +187,10 @@
         "CREATE_DATE": 1730320724000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The Waimanalo Bay Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone is bounded by the following coordinates:\n\n21.3680N / -157.6954W\n21.3559N / -157.6921W\n\nThe following are hazardous operations to mariners for December 6th, 2026 through December 15th, 2026:\n\nSun, Dec 6- N/A \nMon, Dec 7- N/A\nTue, Dec 8- N/A\nWed, Dec 9- N/A\nThu, Dec 10- N/A\nFri, Dec 11- N/A\nSat, Dec 12- N/A \nSun, Dec 13- N/A\nMon, Dec 14- N/A \nTue, Dec 15- N/A\n",
+        "DESCRIPTION": "The Waimanalo Bay Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone is bounded by the following coordinates:\n\n21.3680N / -157.6954W\n21.3559N / -157.6921W\n\nThe following are hazardous operations to mariners for December 14th, 2026 through December 25th, 2026:\n\nMon, Dec 14- N/A \nTue, Dec 15- N/A\nWed, Dec 16-  N/A\nThu, Dec 17-   N/A\nFri, Dec 18-   N/A\nSat, Dec 19-   N/A\nSun, Dec 20-   N/A\nMon, Dec 21-  N/A\nTue, Dec 22-   N/A\nWed, Dec 23-  N/A\nThu, Dec 24-   N/A\nFri, Dec 25-   N/A",
         "END_DATE": 1848700799000,
         "ESRI_OID": 3945,
-        "MODIFIED_DATE": 1796669308000,
+        "MODIFIED_DATE": 1797280995000,
         "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea",
         "MSI_GROUP": "General",
         "MSI_UID": 3945,
@@ -240,10 +240,10 @@
         "CREATE_DATE": 1730322599000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The Puuloa Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone is bound by the following coordinates from Keahi Point to: \n\n21.2622N / -157.9832W\n21.2727N / -157.9526W\n\nThe following are hazardous operations to mariners for December 7th, 2026 through December 15th, 2026:\n\nSun, Dec 6- N/A \nMon, Dec 7- 0700-1700 \nTue, Dec 8- 0700-1700 \nWed, Dec 9- 0700-1700 \nThu, Dec 10- 0700-1700 \nFri, Dec 11- 0700-1700 \nSat, Dec 12- N/A \nSun, Dec 13- 0700-1700 \nMon, Dec 14- N/A \nTue, Dec 15- N/A\n",
+        "DESCRIPTION": "The Puuloa Danger Zone is located in ocean waters as described by the below coordinates and is closed at all times to surface craft, swimmers, and divers, with the exception of authorized personnel. Mark B.J. Edmonson at mark.bj.edmonson@usmc.mil.\n\nThe Danger Zone is bound by the following coordinates from Keahi Point to: \n\n21.2622N / -157.9832W\n21.2727N / -157.9526W\n\nThe following are hazardous operations to mariners for December 14th, 2026 through December 25th, 2026:\n\nMon, Dec 14- N/A \nTue, Dec 15- N/A\nWed, Dec 16-  N/A\nThu, Dec 17-   N/A\nFri, Dec 18-   0700-1700\nSat, Dec 19-   N/A\nSun, Dec 20-   N/A\nMon, Dec 21-  N/A\nTue, Dec 22-   N/A\nWed, Dec 23-  N/A\nThu, Dec 24-   N/A\nFri, Dec 25-   N/A",
         "END_DATE": 1848700799000,
         "ESRI_OID": 3947,
-        "MODIFIED_DATE": 1796669018000,
+        "MODIFIED_DATE": 1797280862000,
         "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:peahar",
         "MSI_GROUP": "General",
         "MSI_UID": 3947,
@@ -1638,79 +1638,6 @@
         "coordinates": [
           [
             [
-              -86.75001999999995,
-              30.39170000000007
-            ],
-            [
-              -86.83825999999993,
-              30.381750000000068
-            ],
-            [
-              -86.82999999999998,
-              30.33319000000006
-            ],
-            [
-              -86.81862999999998,
-              30.12346000000008
-            ],
-            [
-              -86.77525999999995,
-              30.123420000000067
-            ],
-            [
-              -86.77533999999997,
-              30.10137000000003
-            ],
-            [
-              -86.50412999999998,
-              30.10373000000004
-            ],
-            [
-              -86.50653999999997,
-              30.189670000000035
-            ],
-            [
-              -86.58026999999998,
-              30.28349000000003
-            ],
-            [
-              -86.75001999999995,
-              30.39170000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58857,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1795132800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.75002,30.3917],[-86.83826,30.38175],[-86.83,30.33319],[-86.81863,30.12346],[-86.77526,30.12342],[-86.77534,30.10137],[-86.50413,30.10373],[-86.50654,30.18967],[-86.58027,30.28349],[-86.75002,30.3917]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795185232000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - U.S. Air Force Operation --- From: 2026-11-30 To: 2026-12-14 --- The U.S. Air Force will conduct testing operations from Santa Rosa Island, FL, into the Gulf of America.  The hazard area will be active from 6:00 a.m. to 4:00 p.m., daily.  The hazard area will be bound by the following approximate positions: \n30-19-59.51N 086-49-48.18W,\n30-22-54.31N 086-50-17.76W,\n30-23-30.14N 086-45-00.09W,\n30-17-00.58N 086-34-48.98W,\n30-11-22.82N 086-30-23.54W,\n30-06-13.44N 086-30-14.89W,\n30-06-04.96N 086-46-31.25W,\n30-07-24.32N 086-46-30.96W and\n30-07-24.48N 086-49-07.08W.\nAll vessels are required to remain clear of the operation/hazard area during the mission periods.  Hot range advisories and broadcast notice to mariners will be transmitted via VHF-FM Channel 16 and on HF Upper Sideband 2182 KHZ, by the Eglin Joint Test and Training Operations Control Center (call sign: Wolfcall).",
-        "END_DATE": 1797379199000,
-        "ESRI_OID": 58857,
-        "MODIFIED_DATE": 1795186201000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58857,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Naval Activity",
-        "TITLE": "Sector Mobile, Exclusive Economic Zone (EEZ)/General/Naval Activity/Military Operations",
-        "TYPE": "Military Operations",
-        "WATERWAY_NAME": "Sector Mobile, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116384629
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -119.46119999999996,
               34.20440000000008
             ],
@@ -1898,59 +1825,6 @@
         "TYPE": "Military Operations",
         "WATERWAY_NAME": "PortTownsend",
         "WTRW_UID": 100116385847
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -81.79301999999996,
-              24.601330000000075
-            ],
-            [
-              -81.79272999999995,
-              24.580800000000067
-            ],
-            [
-              -81.77885999999995,
-              24.580790000000036
-            ],
-            [
-              -81.77711999999997,
-              24.60113000000007
-            ],
-            [
-              -81.79301999999996,
-              24.601330000000075
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60309,
-      "properties": {
-        "ATU": 7,
-        "BEGIN_DATE": 1797120000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.79302,24.60133],[-81.79273,24.5808],[-81.77886,24.58079],[-81.77712,24.60113],[-81.79302,24.60133]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797199801000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Naval Activity/Military Operations\n\nA military exercise will be conducted on the waters between Fleming and Dredgers Key north of the Garrison Bight Mooring Field from 9:30 a.m. until 12 p.m. on December 14, 2026. All mariners are advised to heed direction from the on-scene safety vessels and avoid entering, transiting through, anchoring, or remaining in the area for the duration of the exercise.",
-        "END_DATE": 1797379199000,
-        "ESRI_OID": 60309,
-        "MODIFIED_DATE": 1797199837000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon:seckeywestersea:seckeywessublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60309,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Naval Activity",
-        "TITLE": "Sector Key West, Territorial Sea - Sector Key West, Submerged Land Act (SLA)/General/Naval Activity/Military Operations",
-        "TYPE": "Military Operations",
-        "WATERWAY_NAME": "Sector Key West, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384388
       },
       "type": "Feature"
     }

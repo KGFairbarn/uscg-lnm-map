@@ -5445,83 +5445,6 @@
         "coordinates": [
           [
             [
-              -90.81369999999998,
-              29.985940000000028
-            ],
-            [
-              -90.81428999999997,
-              29.985370000000046
-            ],
-            [
-              -90.81526999999994,
-              29.984880000000032
-            ],
-            [
-              -90.81620999999996,
-              29.984610000000032
-            ],
-            [
-              -90.81760999999995,
-              29.984000000000037
-            ],
-            [
-              -90.81808999999998,
-              29.983820000000037
-            ],
-            [
-              -90.81834999999995,
-              29.983580000000075
-            ],
-            [
-              -90.81862999999998,
-              29.98350000000005
-            ],
-            [
-              -90.81734999999998,
-              29.98210000000006
-            ],
-            [
-              -90.81214999999997,
-              29.984650000000045
-            ],
-            [
-              -90.81369999999998,
-              29.985940000000028
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 51441,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1786924800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.8137,29.98594],[-90.81429,29.98537],[-90.81527,29.98488],[-90.81621,29.98461],[-90.81761,29.984],[-90.81809,29.98382],[-90.81835,29.98358],[-90.81863,29.9835],[-90.81735,29.9821],[-90.81215,29.98465],[-90.8137,29.98594]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1786989824000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mississippi River - Shoaling --- Reported: 2026-08-17 --- Shoaling due to low water has been reported along the LDB just below College Point, Mile 156.0, AHOP.  The virtual aid to navigation, College Point Shoal (MMSI: 993682269), has been established to mark the shoaled area in approximate position 29-58-59.940N 090-48-54.120W.  Mariners are urged to avoid the area and transit Mile 156.0 with caution. ",
-        "END_DATE": 1797379199000,
-        "ESRI_OID": 51441,
-        "MODIFIED_DATE": 1787051428000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou",
-        "MSI_GROUP": "General",
-        "MSI_UID": 51441,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "New Orleans Harbor - New Orleans To Baton Rouge/General/Hazards To Navigation/Shoaling Reported",
-        "TYPE": "Shoaling Reported",
-        "WATERWAY_NAME": "New Orleans To Baton Rouge",
-        "WTRW_UID": 100119138784
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -74.08806999999996,
               39.75914000000006
             ],
@@ -7060,6 +6983,63 @@
         "TYPE": "Wrecks",
         "WATERWAY_NAME": "GIWW East mm220-221",
         "WTRW_UID": 100119534584
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.51208999999994,
+              39.99374000000006
+            ],
+            [
+              -90.51338999999996,
+              39.99284000000006
+            ],
+            [
+              -90.51417999999995,
+              39.99198000000007
+            ],
+            [
+              -90.51287999999994,
+              39.99153000000007
+            ],
+            [
+              -90.51070999999996,
+              39.99321000000003
+            ],
+            [
+              -90.51208999999994,
+              39.99374000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60418,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.51209,39.99374],[-90.51339,39.99284],[-90.51418,39.99198],[-90.51288,39.99153],[-90.51071,39.99321],[-90.51209,39.99374]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797339574000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Shoaling has been reported in the vicinity of Mile 84.1.  Mariners are urged to exercise caution in the area.",
+        "END_DATE": 1799193599000,
+        "ESRI_OID": 60418,
+        "MODIFIED_DATE": 1797341182000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:illriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60418,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazards To Navigation",
+        "TITLE": "Lower Mississippi River - Illinois River/General/Hazards To Navigation/Shoaling Reported",
+        "TYPE": "Shoaling Reported",
+        "WATERWAY_NAME": "Illinois River",
+        "WTRW_UID": 100116381277
       },
       "type": "Feature"
     }
