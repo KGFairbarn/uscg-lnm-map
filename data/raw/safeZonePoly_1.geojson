@@ -896,6 +896,99 @@
         "coordinates": [
           [
             [
+              -90.06015999999994,
+              29.943290000000047
+            ],
+            [
+              -90.06135999999998,
+              29.943220000000053
+            ],
+            [
+              -90.06100999999995,
+              29.939200000000028
+            ],
+            [
+              -90.06087999999994,
+              29.93598000000003
+            ],
+            [
+              -90.06216999999998,
+              29.93148000000008
+            ],
+            [
+              -90.06310999999994,
+              29.929830000000038
+            ],
+            [
+              -90.06465999999995,
+              29.927370000000053
+            ],
+            [
+              -90.06370999999996,
+              29.92685000000006
+            ],
+            [
+              -90.06265999999994,
+              29.928410000000042
+            ],
+            [
+              -90.06104999999997,
+              29.93083000000007
+            ],
+            [
+              -90.06012999999996,
+              29.933500000000038
+            ],
+            [
+              -90.05964999999998,
+              29.936030000000073
+            ],
+            [
+              -90.05974999999995,
+              29.93784000000005
+            ],
+            [
+              -90.05982999999998,
+              29.939850000000035
+            ],
+            [
+              -90.06015999999994,
+              29.943290000000047
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59867,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1796601600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.06016,29.94329],[-90.06136,29.94322],[-90.06101,29.9392],[-90.06088,29.93598],[-90.06217,29.93148],[-90.06311,29.92983],[-90.06466,29.92737],[-90.06371,29.92685],[-90.06266,29.92841],[-90.06105,29.93083],[-90.06013,29.9335],[-90.05965,29.93603],[-90.05975,29.93784],[-90.05983,29.93985],[-90.06016,29.94329]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796654740000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mississippi River - New Orleans Harbor - Waterway Closure --- Reported: 2026-11-13 --- The U.S. Coast Guard Captain of the Port New Orleans has issued a Safety Zone on the Mississippi River from Mile 95.5 to Mile 96.5, AHOP, extending from the LDB out 500 ft, closing the alternate span of the Crescent City Connection Bridge.  The Safety Zone has been instituted to protect personnel, vessels, and the marine environment from operations involving the sunken cruise ship AMERICAN HERITAGE.  From Mile 95.5 to Mile 96.5, AHOP, in the Lower Mississippi River (LMR), the following vessel traffic restrictions remain in place: \n1.\tAll vessels shall transit at their slowest safe speed.\n2.\tAll vessels shall coordinate with the U.S. Coast Guard VTS LMR prior to transiting the area.\n3.\tTwo-way traffic is authorized outside the Safety Zone with the following restriction: All deep-draft vessels and towing vessels pushing 10 or more barges are restricted to one-way traffic only.\n\nFor additional information, mariners can contact the U.S. Coast Guard VTS Lower Mississippi River at (504) 365-2514.  The U.S. Coast Guard will continue to monitor the situation and provide updates when available.  Updates and/or changes to the waterway status will be broadcast via the Marine Safety Information Bulletin, Broadcast Notice to Mariners (BNM) and/or industry-wide email.",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 59867,
+        "MODIFIED_DATE": 1797424523000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59867,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Head Of Passes To New Orleans - New Orleans Harbor/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "New Orleans Harbor",
+        "WTRW_UID": 100116385060
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -73.56562999999994,
               40.37952000000007
             ],
@@ -1409,6 +1502,59 @@
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Red River",
         "WTRW_UID": 100116381399
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -95.10740999999996,
+              29.76162000000005
+            ],
+            [
+              -95.10809999999998,
+              29.760980000000075
+            ],
+            [
+              -95.10445999999996,
+              29.759360000000072
+            ],
+            [
+              -95.10409999999996,
+              29.760530000000074
+            ],
+            [
+              -95.10740999999996,
+              29.76162000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60449,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.10741,29.76162],[-95.1081,29.76098],[-95.10446,29.75936],[-95.1041,29.76053],[-95.10741,29.76162]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797368001000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Carpenters Bayou - Houston Ship Channel - VTS Waterway Closure --- On: 2026-12-16 --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no vessel movements in Carpenters Bayou near the Powell Industries Terminal, from 7:00 a.m. to 1:00 p.m., due to roll on operations.  Vessels will not be allowed to stop or push-in along the channel during the closure.  For additional information on the closure, mariners can contact the U.S. Coast Guard VTS Houston-Galveston at (281) 464-4837.",
+        "END_DATE": 1797551999000,
+        "ESRI_OID": 60449,
+        "MODIFIED_DATE": 1797424465000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60449,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/LAA/RNA/COTP Restriction",
+        "TYPE": "COTP Restriction",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
       },
       "type": "Feature"
     }
