@@ -2289,6 +2289,79 @@
         "WTRW_UID": 100117271030
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.24928999999997,
+              32.759520000000066
+            ],
+            [
+              -117.25308999999999,
+              32.75909000000007
+            ],
+            [
+              -117.25527999999997,
+              32.75902000000008
+            ],
+            [
+              -117.25894999999997,
+              32.75848000000008
+            ],
+            [
+              -117.25862999999998,
+              32.75344000000007
+            ],
+            [
+              -117.25349999999997,
+              32.75416000000007
+            ],
+            [
+              -117.25246999999996,
+              32.75700000000006
+            ],
+            [
+              -117.24902999999995,
+              32.757570000000044
+            ],
+            [
+              -117.24915999999996,
+              32.75877000000003
+            ],
+            [
+              -117.24928999999997,
+              32.759520000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60433,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797206400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.24929,32.75952],[-117.25309,32.75909],[-117.25528,32.75902],[-117.25895,32.75848],[-117.25863,32.75344],[-117.2535,32.75416],[-117.25247,32.757],[-117.24903,32.75757],[-117.24916,32.75877],[-117.24929,32.75952]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797352896000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Damage has occurred to the middle jetty at the Mission Bay entrance channel, in the vicinity of 32.756000, -117.258000. Displaced armor stone and associated submerged or partially submerged debris may be present within or adjacent to the navigable channel near the breach. Mariners are advised to exercise extreme caution, transit at reduced speed, maintain a sharp lookout, and avoid the affected area when practicable. This condition will remain in effect until further notice. For further information, contact Blake Horita, Project Manager, Navigation Branch, Los Angeles District, U.S. Army Corps of Engineers, at Blake.M.Horita@usace.army.mil or 213-440-5099. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1828828799000,
+        "ESRI_OID": 60433,
+        "MODIFIED_DATE": 1797353035000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact:misbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60433,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Sector San Diego, Submerged Lands Act (SLA) - Mission Bay/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Mission Bay",
+        "WTRW_UID": 100116385495
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

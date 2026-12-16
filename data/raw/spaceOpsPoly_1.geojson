@@ -971,6 +971,83 @@
         "WTRW_UID": 100116384647
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -120.63332999999994,
+              34.66667000000007
+            ],
+            [
+              -120.64999999999998,
+              34.60000000000008
+            ],
+            [
+              -120.61666999999994,
+              34.450000000000045
+            ],
+            [
+              -120.56666999999999,
+              34.316670000000045
+            ],
+            [
+              -117.98332999999997,
+              29.033330000000035
+            ],
+            [
+              -117.34999999999997,
+              28.266670000000033
+            ],
+            [
+              -117.31666999999999,
+              28.250000000000057
+            ],
+            [
+              -117.26666999999998,
+              29.60000000000008
+            ],
+            [
+              -120.09999999999997,
+              34.200000000000045
+            ],
+            [
+              -120.29999999999995,
+              34.51667000000003
+            ],
+            [
+              -120.63332999999994,
+              34.66667000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60452,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-120.63333,34.66667],[-120.65,34.6],[-120.61667,34.45],[-120.56667,34.31667],[-117.98333,29.03333],[-117.35,28.26667],[-117.31667,28.25],[-117.26667,29.6],[-120.1,34.2],[-120.3,34.51667],[-120.63333,34.66667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797369203000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Hazardous operations will be conducted for Space X, Starlink g15-19 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N,  -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Time:            \n222016Z DEC TO 230039Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240025Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250010Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252356Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 262342Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272327Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282313Z DEC 2026---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n \nHazard Time:            \n222016Z DEC TO 230040Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240026Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250011Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 252357Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 262343Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272328Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282314Z DEC 2026---- (BACKUP DAY) \n\nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Time: \n222016Z DEC TO 230059Z DEC 2026---- (PRIMARY) \n232002Z DEC TO 240045Z DEC 2026---- (BACKUP DAY) \n241947Z DEC TO 250030Z DEC 2026---- (BACKUP DAY) \n251933Z DEC TO 260016Z DEC 2026---- (BACKUP DAY) \n261919Z DEC TO 270002Z DEC 2026---- (BACKUP DAY) \n271904Z DEC TO 272347Z DEC 2026---- (BACKUP DAY) \n281850Z DEC TO 282333Z DEC 2026---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
+        "END_DATE": 1798588799000,
+        "ESRI_OID": 60452,
+        "MODIFIED_DATE": 1797369240000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 60452,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazardous Warning Area",
+        "TITLE": "Sector San Diego, Exclusive Economic Zone (EEZ)/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
+        "TYPE": "Commercial (Hazardous)",
+        "WATERWAY_NAME": "Sector San Diego, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116385526
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

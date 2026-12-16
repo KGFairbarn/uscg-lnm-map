@@ -5457,79 +5457,6 @@
         "coordinates": [
           [
             [
-              -90.18694999999997,
-              29.68551000000008
-            ],
-            [
-              -90.19018999999997,
-              29.681320000000028
-            ],
-            [
-              -90.18949999999995,
-              29.680940000000078
-            ],
-            [
-              -90.18925999999999,
-              29.680590000000052
-            ],
-            [
-              -90.18752999999998,
-              29.680250000000058
-            ],
-            [
-              -90.18376999999998,
-              29.679710000000057
-            ],
-            [
-              -90.18282999999997,
-              29.67992000000004
-            ],
-            [
-              -90.18228999999997,
-              29.68023000000005
-            ],
-            [
-              -90.18376999999998,
-              29.683110000000056
-            ],
-            [
-              -90.18694999999997,
-              29.68551000000008
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 50922,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1786406400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.18695,29.68551],[-90.19019,29.68132],[-90.1895,29.68094],[-90.18926,29.68059],[-90.18753,29.68025],[-90.18377,29.67971],[-90.18283,29.67992],[-90.18229,29.68023],[-90.18377,29.68311],[-90.18695,29.68551]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1786454254000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Bayou Perot - GIWW - Rock Barge Loading and Fleeting Area --- From: 2026-08-11 To: 2027-07-30 --- A rock barge fleeting area and light-loading operation will take place inside the entrance of Bayou Perot near GIWW Mile 20.0, WHL.  The fleet and light-loading operation will be set up on the south bank.  On-scene vessels will include the M/V LIL AL CENAC and barges.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 72, POC: (504) 628-0846\n",
-        "END_DATE": 1817078399000,
-        "ESRI_OID": 50922,
-        "MODIFIED_DATE": 1786454500000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:barpas:bayrig:barwat:dupcut:laksal:bayper",
-        "MSI_GROUP": "General",
-        "MSI_UID": 50922,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Lake Salvador - Bayou Perot/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Bayou Perot",
-        "WTRW_UID": 100119174377
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -94.95939999999996,
               29.688720000000046
             ],
@@ -7497,6 +7424,71 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "James River",
         "WTRW_UID": 100116382605
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -93.75222999999994,
+              29.558230000000037
+            ],
+            [
+              -93.75633999999997,
+              29.555340000000058
+            ],
+            [
+              -93.73082999999997,
+              29.533880000000067
+            ],
+            [
+              -93.72659999999996,
+              29.52988000000005
+            ],
+            [
+              -93.71565999999996,
+              29.520260000000064
+            ],
+            [
+              -93.71134999999998,
+              29.52412000000004
+            ],
+            [
+              -93.72036999999995,
+              29.531690000000026
+            ],
+            [
+              -93.75222999999994,
+              29.558230000000037
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 53201,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1788825600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.75223,29.55823],[-93.75634,29.55534],[-93.73083,29.53388],[-93.7266,29.52988],[-93.71566,29.52026],[-93.71135,29.52412],[-93.72037,29.53169],[-93.75223,29.55823]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1788877574000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/V PAPPYS PRIDE, M/V PAMLICO SOUND and the Dredge DODGE ISLAND will be conducting dragging and dredging operations in the Sabine Bank Channel between Sabine Bank Channel Lighted Buoy 17 (LLNR-22370) and Sabine Bank Channel Lighted Buoy 22 (LLNR-22385).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "END_DATE": 1806883199000,
+        "ESRI_OID": 53201,
+        "MODIFIED_DATE": 1797351919000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 53201,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sabine Bank Channel",
+        "WTRW_UID": 100116385188
       },
       "type": "Feature"
     },
@@ -16859,6 +16851,71 @@
         "coordinates": [
           [
             [
+              -93.79068999999998,
+              29.59033000000005
+            ],
+            [
+              -93.79479999999995,
+              29.587440000000072
+            ],
+            [
+              -93.76928999999996,
+              29.565990000000056
+            ],
+            [
+              -93.76505999999995,
+              29.561990000000037
+            ],
+            [
+              -93.76259999999996,
+              29.559450000000027
+            ],
+            [
+              -93.75789999999995,
+              29.563480000000027
+            ],
+            [
+              -93.77015999999998,
+              29.574100000000044
+            ],
+            [
+              -93.79068999999998,
+              29.59033000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59761,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1788825600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.79069,29.59033],[-93.7948,29.58744],[-93.76929,29.56599],[-93.76506,29.56199],[-93.7626,29.55945],[-93.7579,29.56348],[-93.77016,29.5741],[-93.79069,29.59033]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796395410000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/Vs MR. TOMMY, ANNAMARIA ROSE, and JESSICA MARIE and the Dredges ELLIS ISALND and AMELIA ISLAND are conducting dragging/dredging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 25 (LLNR-22390).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "END_DATE": 1806883199000,
+        "ESRI_OID": 59761,
+        "MODIFIED_DATE": 1797352005000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59761,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Bank Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sabine Bank Channel",
+        "WTRW_UID": 100116385188
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -89.82151999999996,
               29.815150000000074
             ],
@@ -19043,6 +19100,59 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sacramento River",
         "WTRW_UID": 100116385523
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.64429999999999,
+              39.29962000000006
+            ],
+            [
+              -74.75248999999997,
+              39.298830000000066
+            ],
+            [
+              -74.75222999999994,
+              39.288290000000075
+            ],
+            [
+              -74.64233999999993,
+              39.28770000000003
+            ],
+            [
+              -74.64429999999999,
+              39.29962000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60438,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.6443,39.29962],[-74.75249,39.29883],[-74.75223,39.28829],[-74.64234,39.2877],[-74.6443,39.29962]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797359074000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-15 To: 2027-04-09\n\nMariners are advised that H &amp;amp; L Contracting will conduct dredging operations in Tuckahoe River from December 20, 2026, through March 31, 2027. Operations will be conducted continuously, 24 hours a day, 7 days a week.\nDredging operations will be conducted using the cutter-suction dredge Scrod, with a dredge pipeline extending from the stern of the dredge to the designated disposal sites along the river. Additional equipment operating in the area will include booster pump stations, multiple tugboats, a 30\u2019 x 80\u2019 excavator barge, and an unnamed skiff.\nThe channel will remain open for navigation during the dredging operations; however, the navigable channel width will be reduced. Submerged pipeline crossings will be present and will be marked with red/green buoys.\nAll mariners transiting the vicinity of the dredging operations are advised to exercise caution when meeting, overtaking, or passing dredging equipment and associated work vessels.\nThe dredge pipeline will be marked with regulatory buoys and flashing yellow lights. The dredge and associated work vessels will monitor VHF-FM Channels 65 and 16.\nMariners requiring special arrangements are advised to contact the dredge at least 30 minutes in advance of transiting the area.\nOn-site Superintendent: Keith Johnson: 631-553-1034. MSI #60438.\n\n\n\n",
+        "END_DATE": 1807315199000,
+        "ESRI_OID": 60438,
+        "MODIFIED_DATE": 1797359097000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secdelbayexcecozon:secdelbaytersea:secdelbaysublanact:greeggharinl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60438,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Delaware Bay, Submerged Land Act (SLA) - Great Egg Harbor Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Great Egg Harbor Inlet",
+        "WTRW_UID": 100116382912
       },
       "type": "Feature"
     }

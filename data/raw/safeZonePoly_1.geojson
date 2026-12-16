@@ -896,99 +896,6 @@
         "coordinates": [
           [
             [
-              -90.06015999999994,
-              29.943290000000047
-            ],
-            [
-              -90.06135999999998,
-              29.943220000000053
-            ],
-            [
-              -90.06100999999995,
-              29.939200000000028
-            ],
-            [
-              -90.06087999999994,
-              29.93598000000003
-            ],
-            [
-              -90.06216999999998,
-              29.93148000000008
-            ],
-            [
-              -90.06310999999994,
-              29.929830000000038
-            ],
-            [
-              -90.06465999999995,
-              29.927370000000053
-            ],
-            [
-              -90.06370999999996,
-              29.92685000000006
-            ],
-            [
-              -90.06265999999994,
-              29.928410000000042
-            ],
-            [
-              -90.06104999999997,
-              29.93083000000007
-            ],
-            [
-              -90.06012999999996,
-              29.933500000000038
-            ],
-            [
-              -90.05964999999998,
-              29.936030000000073
-            ],
-            [
-              -90.05974999999995,
-              29.93784000000005
-            ],
-            [
-              -90.05982999999998,
-              29.939850000000035
-            ],
-            [
-              -90.06015999999994,
-              29.943290000000047
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59867,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1796601600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.06016,29.94329],[-90.06136,29.94322],[-90.06101,29.9392],[-90.06088,29.93598],[-90.06217,29.93148],[-90.06311,29.92983],[-90.06466,29.92737],[-90.06371,29.92685],[-90.06266,29.92841],[-90.06105,29.93083],[-90.06013,29.9335],[-90.05965,29.93603],[-90.05975,29.93784],[-90.05983,29.93985],[-90.06016,29.94329]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796654740000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mississippi River - New Orleans Harbor - Waterway Closure --- Reported: 2026-11-13 --- The U.S. Coast Guard Captain of the Port New Orleans has issued a Safety Zone on the Mississippi River from Mile 95.5 to Mile 96.5, AHOP, extending from the LDB out 500 ft, closing the alternate span of the Crescent City Connection Bridge.  The Safety Zone has been instituted to protect personnel, vessels, and the marine environment from operations involving the sunken cruise ship AMERICAN HERITAGE.  Two-way traffic is authorized outside the Safety Zone.  For additional information, mariners can contact the U.S. Coast Guard VTS Lower Mississippi River at (504) 365-2514.",
-        "END_DATE": 1806537599000,
-        "ESRI_OID": 59867,
-        "MODIFIED_DATE": 1796839590000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59867,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Head Of Passes To New Orleans - New Orleans Harbor/General/LAA/RNA/Safety Zone",
-        "TYPE": "Safety Zone",
-        "WATERWAY_NAME": "New Orleans Harbor",
-        "WTRW_UID": 100116385060
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -73.56562999999994,
               40.37952000000007
             ],
@@ -1179,6 +1086,329 @@
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
         "WTRW_UID": 100116382374
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ],
+            [
+              -71.17839999999995,
+              41.22912000000008
+            ],
+            [
+              -71.26582999999994,
+              41.16092000000003
+            ],
+            [
+              -71.26536999999996,
+              41.15265000000005
+            ],
+            [
+              -71.12025999999997,
+              41.15575000000007
+            ],
+            [
+              -71.11064999999996,
+              41.14541000000003
+            ],
+            [
+              -71.08729999999997,
+              41.13713000000007
+            ],
+            [
+              -71.08775999999995,
+              41.12403000000006
+            ],
+            [
+              -71.06944999999996,
+              41.12300000000005
+            ],
+            [
+              -71.06623999999994,
+              41.07298000000003
+            ],
+            [
+              -70.94126999999997,
+              41.07436000000007
+            ],
+            [
+              -70.94126999999997,
+              41.09678000000008
+            ],
+            [
+              -70.92845999999997,
+              41.10713000000004
+            ],
+            [
+              -70.83277999999996,
+              41.10955000000007
+            ],
+            [
+              -70.83460999999994,
+              41.135410000000036
+            ],
+            [
+              -70.91334999999998,
+              41.136790000000076
+            ],
+            [
+              -70.92524999999995,
+              41.132310000000075
+            ],
+            [
+              -70.94996999999995,
+              41.11507000000006
+            ],
+            [
+              -70.94950999999998,
+              41.10230000000007
+            ],
+            [
+              -70.98612999999995,
+              41.10161000000005
+            ],
+            [
+              -70.98704999999995,
+              41.11713000000003
+            ],
+            [
+              -71.03099999999995,
+              41.11782000000005
+            ],
+            [
+              -71.03236999999996,
+              41.156780000000026
+            ],
+            [
+              -70.96690999999998,
+              41.15644000000003
+            ],
+            [
+              -70.96736999999996,
+              41.16747000000004
+            ],
+            [
+              -71.05799999999994,
+              41.16781000000003
+            ],
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60425,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797379200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.058,41.23325],[-71.1784,41.22912],[-71.26583,41.16092],[-71.26537,41.15265],[-71.12026,41.15575],[-71.11065,41.14541],[-71.0873,41.13713],[-71.08776,41.12403],[-71.06945,41.123],[-71.06624,41.07298],[-70.94127,41.07436],[-70.94127,41.09678],[-70.92846,41.10713],[-70.83278,41.10955],[-70.83461,41.13541],[-70.91335,41.13679],[-70.92525,41.13231],[-70.94997,41.11507],[-70.94951,41.1023],[-70.98613,41.10161],[-70.98705,41.11713],[-71.031,41.11782],[-71.03237,41.15678],[-70.96691,41.15644],[-70.96737,41.16747],[-71.058,41.16781],[-71.058,41.23325]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797348286000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-12-16 To: 2026-12-24\n\nA 500-meter Safety Zone may be enforced around \u00d8rsted Northeast Program operations from 8:00am, December 16, 2026, to 8:00am, December 23, 2026, Mariners are to avoid transiting within 500-meters of the following positions:\n\nSunrise Wind Lease Area 487 Offshore Converter Station (OCS):\nAU08: 40-59-36.262N, 071-07-16.954W.\n\nSunrise Wind Lease Area 487 Wind Turbine Generator (WTG)\nAV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W,\nAS13: 41-01-43.145N, 71-00-43.977W, AS14: 41-01-44.201N, 70-59-24.872 W\n\nNortheast Program\nSCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip.\n\nLEVIATHAN is stationed at AU08 for offshore converter station commissioning.\n\nNDEAVOR has completed cable burial activities and will be demobilizing this week.\nARIES RAM XII is conducting maintenance at Block Island Wind Farm.\n\n\n\n",
+        "END_DATE": 1798156799000,
+        "ESRI_OID": 60425,
+        "MODIFIED_DATE": 1797348292000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60425,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116382374
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -91.40937999999994,
+              31.576780000000042
+            ],
+            [
+              -91.41288999999995,
+              31.570140000000038
+            ],
+            [
+              -91.41638999999998,
+              31.565170000000023
+            ],
+            [
+              -91.41982999999999,
+              31.561540000000036
+            ],
+            [
+              -91.42203999999998,
+              31.559810000000027
+            ],
+            [
+              -91.42473999999999,
+              31.55768000000006
+            ],
+            [
+              -91.42158999999998,
+              31.554320000000075
+            ],
+            [
+              -91.41886999999997,
+              31.557740000000024
+            ],
+            [
+              -91.41137999999995,
+              31.562550000000044
+            ],
+            [
+              -91.40702999999996,
+              31.566640000000064
+            ],
+            [
+              -91.40344999999996,
+              31.576410000000067
+            ],
+            [
+              -91.40937999999994,
+              31.576780000000042
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60431,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-91.40938,31.57678],[-91.41289,31.57014],[-91.41639,31.56517],[-91.41983,31.56154],[-91.42204,31.55981],[-91.42474,31.55768],[-91.42159,31.55432],[-91.41887,31.55774],[-91.41138,31.56255],[-91.40703,31.56664],[-91.40345,31.57641],[-91.40938,31.57678]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797351766000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 31, 2026, the U.S. Coast Guard COTP Lower Mississippi River has issued a Safety Zone, closing the river between approximate Miles 364.5 and 363.5.  The closure will be from 6:15 p.m. until 7:00 p.m.  Vessels are prohibited from transiting this area unless specifically authorized by the U.S. Coast Guard COTP Lower Mississippi River or a designated representative.  U.S. Coast Guard Sector Lower Mississippi River will monitor VHF-FM Channel 16.  ",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60431,
+        "MODIFIED_DATE": 1797352007000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60431,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "New Orleans To Baton Rouge - Lower Mississippi River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Lower Mississippi River",
+        "WTRW_UID": 100118284592
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -93.74884999999995,
+              32.525460000000066
+            ],
+            [
+              -93.74972999999994,
+              32.52540000000005
+            ],
+            [
+              -93.74855999999994,
+              32.523250000000075
+            ],
+            [
+              -93.74648999999994,
+              32.52046000000007
+            ],
+            [
+              -93.74442999999997,
+              32.51899000000003
+            ],
+            [
+              -93.74211999999994,
+              32.51690000000008
+            ],
+            [
+              -93.74109999999996,
+              32.514770000000055
+            ],
+            [
+              -93.73952999999995,
+              32.51297000000005
+            ],
+            [
+              -93.73894999999999,
+              32.51338000000004
+            ],
+            [
+              -93.73966999999999,
+              32.51443000000006
+            ],
+            [
+              -93.73999999999995,
+              32.515810000000045
+            ],
+            [
+              -93.74152999999995,
+              32.51794000000007
+            ],
+            [
+              -93.74252999999999,
+              32.51885000000004
+            ],
+            [
+              -93.74500999999998,
+              32.52064000000007
+            ],
+            [
+              -93.74748999999997,
+              32.523010000000056
+            ],
+            [
+              -93.74822999999998,
+              32.52410000000003
+            ],
+            [
+              -93.74884999999995,
+              32.525460000000066
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60434,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.74885,32.52546],[-93.74973,32.5254],[-93.74856,32.52325],[-93.74649,32.52046],[-93.74443,32.51899],[-93.74212,32.5169],[-93.7411,32.51477],[-93.73953,32.51297],[-93.73895,32.51338],[-93.73967,32.51443],[-93.74,32.51581],[-93.74153,32.51794],[-93.74253,32.51885],[-93.74501,32.52064],[-93.74749,32.52301],[-93.74823,32.5241],[-93.74885,32.52546]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797354194000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 19, 2026, the U.S. Coast Guard COTP Lower Mississippi River has issued a Safety Zone for a fireworks display and drone show, closing the river between approximate Miles 229.0 and 228.0.  The closure will be from 6:30 p.m. until 8:15 p.m.  Vessels are prohibited from transiting this area unless specifically authorized by the U.S. Coast Guard COTP Lower Mississippi River or a designated representative.  U.S. Coast Guard Sector Lower Mississippi River will monitor VHF-FM Channel 16.  ",
+        "END_DATE": 1797811199000,
+        "ESRI_OID": 60434,
+        "MODIFIED_DATE": 1797355604000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:lowoldriv:redriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60434,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Lower Old River - Red River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Red River",
+        "WTRW_UID": 100116381399
       },
       "type": "Feature"
     }
