@@ -7391,59 +7391,6 @@
         "coordinates": [
           [
             [
-              -122.15706999999998,
-              38.04350000000005
-            ],
-            [
-              -122.15767999999997,
-              38.043480000000045
-            ],
-            [
-              -122.15783999999996,
-              38.041690000000074
-            ],
-            [
-              -122.15716999999995,
-              38.04171000000008
-            ],
-            [
-              -122.15706999999998,
-              38.04350000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 53450,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1790553600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.15707,38.0435],[-122.15768,38.04348],[-122.15784,38.04169],[-122.15717,38.04171],[-122.15707,38.0435]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1789052562000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Construction operations will be conducted at the Benicia Marina Breakwater, Benicia, from September 28, 2026, to December 17, 2026, in the vicinity of 38.04381, -122.15739. Vessels involved in the operation include DB Pacific and DB Alameda. DB Pacific will monitor VHF-FM Channel 69, and DB Alameda will monitor VHF-FM Channel 71. Mariners are requested to transit the area with caution. For more information, contact Bennett Clegg at (415) 559-0089. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1797551999000,
-        "ESRI_OID": 53450,
-        "MODIFIED_DATE": 1789139648000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr",
-        "MSI_GROUP": "General",
-        "MSI_UID": 53450,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Carquinez Strait",
-        "WTRW_UID": 100116385512
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -76.42757999999998,
               36.96886000000006
             ],
@@ -9067,59 +9014,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
         "WTRW_UID": 100116382911
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -91.46623999999997,
-              29.28147000000007
-            ],
-            [
-              -91.55205999999998,
-              29.184250000000077
-            ],
-            [
-              -91.54940999999997,
-              29.182450000000074
-            ],
-            [
-              -91.46312999999998,
-              29.27955000000003
-            ],
-            [
-              -91.46623999999997,
-              29.28147000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 54225,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1790121600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-91.46624,29.28147],[-91.55206,29.18425],[-91.54941,29.18245],[-91.46313,29.27955],[-91.46624,29.28147]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1790165785000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Atchafalaya Bar Channel - Dredge Operation --- From: 2026-09-23 To: 2026-12-16 --- The U.S. Government Contract Hopper Dredge NEWPORT will be working between Mile 152.0 and Mile 167.0 of the Atchafalaya Bar Channel.  Operations will be conducted 24-hours a day, 7-days a week.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16, POC: USACE (504) 862-2360 or (504) 862-2153",
-        "END_DATE": 1797551999000,
-        "ESRI_OID": 54225,
-        "MODIFIED_DATE": 1792088661000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:atccha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 54225,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector New Orleans, Submerged Land Act (SLA) - Atchafalaya Channel/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Atchafalaya Channel",
-        "WTRW_UID": 100116384918
       },
       "type": "Feature"
     },

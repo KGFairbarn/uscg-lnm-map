@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T06:24:41.118789+00:00",
+  "updated_utc": "2026-12-17T13:37:09.992918+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -779,6 +779,15 @@
     {
       "sector": "Forces Micronesia/Sector Guam",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC FMSG BNM 0597-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b72d",
+      "pubDate": "Thu, 17 Dec 2026 00:41:33 -0600",
+      "description": "1. CANCEL SEC FMSG BNM 0597-26 DTG 160506Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Forces Micronesia/Sector Guam",
+      "category": "USCG BNM",
       "title": "UPDATE/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - ARSON & ICEBOX/HAZ OPS/SEC FMSG BNM 0598-26 UPDATE-1",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b53f",
       "pubDate": "Wed, 16 Dec 2026 20:54:44 -0600",
@@ -991,15 +1000,6 @@
       "pubDate": "Mon, 23 Nov 2026 23:23:27 -0600",
       "description": "MILITARY UNITS WILL BE CONDUCTING TRAINING IN THE OUTER APRA HARBOR AND AGAT BAY SURFACE LEVEL TO 1,000FT ON THE FOLLOWING DATES: 01 DEC / 1100K-2300K 02 DEC / 1100K-2300K AGAT BAY LATITUDE LONGITUDE 13 23 54.06 N 144 39 16.85 E ALL MARINERS ARE ADVISED TO OPERATE WITH CAUTION. CANCEL AT//021300Z DEC 26// BT",
       "has_geometry": true
-    },
-    {
-      "sector": "Forces Micronesia/Sector Guam",
-      "category": "USCG BNM",
-      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - OROTE POINT/HAZ OPS/SEC FMSG BNM 0573-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4337e0d",
-      "pubDate": "Fri, 20 Nov 2026 00:01:30 -0600",
-      "description": "MILITARY UNITS WILL BE CONDUCTING LIVE WEAPONS TRAINING AT THE SMALL ARMS RANGE LOCATED AT OROTE POINT GUAM ON THE FOLLOWING DATES: 23 NOV / 0600K-1800K WHILE THE RANGE IS ACTIVE NO PERSON OR VESSEL MAY ENTER FIRING DANGERZONE 334.1420 AS MARKED ON ISLANDS OF GUAM CHART 81048 EXCEPT WHEN AUTHORIZED BY COMMANDING OFFICER U.S. NAVAL STATION GUAM. CANCEL AT//230800Z NOV 26// BT",
-      "has_geometry": false
     },
     {
       "sector": "GPS Notice Advisories to Navstar Users (NANUs)",
@@ -3227,6 +3227,24 @@
     {
       "sector": "Sector Corpus Christi",
       "category": "USCG BNM",
+      "title": "SAFETY/TX - BROWNSVILLE/ATON/SEC SCC BNM 0458-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b74a",
+      "pubDate": "Thu, 17 Dec 2026 00:42:49 -0600",
+      "description": "BROWNSVILLE CHANNEL E OUTBOUND DIRECTIONAL LIGHT (LLNR: 29892) AID WAS REPORTED EXTINGUISHED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//301800Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Corpus Christi",
+      "category": "USCG BNM",
+      "title": "CANCELLATION - MULTIPLE/SEC SCC",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b72c",
+      "pubDate": "Thu, 17 Dec 2026 00:40:40 -0600",
+      "description": "1. SEC SCC BNM 0453-26 DTG 162059Z DEC 26 A. AID NAME: BROWNSVILLE CHANNEL LIGHT 30 B. LLNR: 29855 C. SUPERCEDED BY: N/A D. COMMENTS: CORRECTED 2. SEC SCC BNM 0451-26 DTG 161059Z DEC 26 A. AID NAME: LAGUNA MADRE CHANNEL RANGE REAR LIGHT B. LLNR: 29560 C. SUPERCEDED BY: N/A D. COMMENTS: CORRECTED BT CANCEL MESSAGES: {SEC SCC BNM 0451-26 DTG 161059Z DEC 26}",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Corpus Christi",
+      "category": "USCG BNM",
       "title": "SAFETY/TX - LAGUNA MADRE/ATON/SEC SCC BNM 0451-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43695f4",
       "pubDate": "Wed, 16 Dec 2026 06:40:50 -0600",
@@ -3429,24 +3447,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4340c29",
       "pubDate": "Tue, 24 Nov 2026 23:26:27 -0600",
       "description": "Aransas Bay Alternate Route LT 55 (LLNR: 39665.01) has been reported destroyed. All mariners are advised to transit the area with caution. CANCEL AT//090347Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Corpus Christi",
-      "category": "USCG BNM",
-      "title": "SAFETY/TX- MATAGORDA /ATON/SEC SCC BNM 0423-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433dd35",
-      "pubDate": "Mon, 23 Nov 2026 15:22:08 -0600",
-      "description": "MATAGORDA SHIP CHANNEL LIGHTED BUOY 3 (LLNR 27145) HAS BEEN REPORTED AS MISSING. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//022000Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Corpus Christi",
-      "category": "USCG BNM",
-      "title": "SAFETY/TX- MATAGORDA BAY /ATON/SEC SCC BNM 0422-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d945",
-      "pubDate": "Mon, 23 Nov 2026 13:57:26 -0600",
-      "description": "MATAGORDA BAY BUOY 60 (LLNR: 37660) HAS BEEN REPORTED AS MISSING. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//021900Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -8177,6 +8177,15 @@
     {
       "sector": "Sector Puget Sound",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SPS BNM 0122-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b72a",
+      "pubDate": "Thu, 17 Dec 2026 00:39:05 -0600",
+      "description": "1. CANCEL SEC SPS BNM 0122-26 DTG 151945Z DEC 26 A. AID NAME: B. LLNR: C. SUPERCEDED BY: D. COMMENTS: BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Puget Sound",
+      "category": "USCG BNM",
       "title": "SAFETY/WASHINGTON - PUGET SOUND - SEATTLE TO OLYMPIA/ATON/SEC SPS BNM 0122-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43682d7",
       "pubDate": "Tue, 15 Dec 2026 14:50:56 -0600",
@@ -8388,15 +8397,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432fc26",
       "pubDate": "Mon, 16 Nov 2026 12:56:58 -0600",
       "description": "BLAKELY ISLAND SHOAL ISOLATED DANGER LIGHTED BUOY DS (LLNR 19430) RESET ON STATION. CANCEL AT//231813Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Puget Sound",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SPS BNM 0094-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432e57f",
-      "pubDate": "Sun, 15 Nov 2026 20:40:52 -0600",
-      "description": "1. CANCEL SEC SPS BNM 0094-26 DTG 081753Z NOV 26 BT",
       "has_geometry": false
     },
     {

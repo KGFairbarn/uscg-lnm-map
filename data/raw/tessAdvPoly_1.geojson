@@ -317,6 +317,112 @@
         "WTRW_UID": 100116383169
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.94999999999999,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              39.833330000000046
+            ],
+            [
+              -73.28332999999998,
+              40.35000000000008
+            ],
+            [
+              -73.94999999999999,
+              40.35000000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60579,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797465600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.95,40.35],[-73.95,39.83333],[-73.28333,39.83333],[-73.28333,40.35],[-73.95,40.35]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797507448000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-17 To: 2027-01-01\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT SOUTH OF NEW YORK, NEW YORK TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 31, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. \n\nTHE SOUTH OF NEW YORK SLOW ZONE AREA IS BOUNDED BY: 40 DEGREES 21 MINUTES NORTH, 39 DEGREES 50 MINUTES NORTH, 073 DEGREES 17 MINUTES WEST, 073 DEGREES 57 MINUTES WEST. \n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES. \n \n",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60579,
+        "MODIFIED_DATE": 1797507668000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60579,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.31666999999999,
+              38.566670000000045
+            ],
+            [
+              -74.96666999999997,
+              38.566670000000045
+            ],
+            [
+              -74.96666999999997,
+              38.05000000000007
+            ],
+            [
+              -74.31666999999999,
+              38.05000000000007
+            ],
+            [
+              -74.31666999999999,
+              38.566670000000045
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60593,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1797465600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.31667,38.56667],[-74.96667,38.56667],[-74.96667,38.05],[-74.31667,38.05],[-74.31667,38.56667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797512468000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-17 To: 2027-01-01\n\nLocation:\n38-34-00.012N/074-19-00.012W\n38-02-60.000N/074-19-00.012W\n38-02-60.000N/074-58-00.012W\n38-34-00.012N/074-58-00.012W\n38-34-00.012N/074-19-00.012W\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT EAST OF OCEAN CITY, MARYLAND TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 31, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. \n\nTHE EAST OF OCEAN CITY, MARYLAND SLOW ZONE AREA IS BOUNDED BY: 38 DEGREES 34 MINUTES NORTH, 38 DEGREES 03 MINUTES NORTH, 074 DEGREES 19 MINUTES WEST, 074 DEGREES 58 MINUTES WEST. \n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\nMSI #60593.\n",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60593,
+        "MODIFIED_DATE": 1797512489000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secdelbayexcecozon:secdelbaytersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60593,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector Delaware Bay, Exclusive Economic Zone (EEZ)  - Sector Delaware Bay, Terrorial Sea/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector Delaware Bay, Terrorial Sea",
+        "WTRW_UID": 100116383158
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
