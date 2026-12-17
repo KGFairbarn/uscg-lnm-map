@@ -8132,103 +8132,6 @@
         "coordinates": [
           [
             [
-              -88.53073999999998,
-              33.952960000000076
-            ],
-            [
-              -88.53147999999999,
-              33.95088000000004
-            ],
-            [
-              -88.53161999999998,
-              33.95001000000008
-            ],
-            [
-              -88.53228999999999,
-              33.94829000000004
-            ],
-            [
-              -88.53226999999998,
-              33.947700000000054
-            ],
-            [
-              -88.53257999999994,
-              33.94697000000008
-            ],
-            [
-              -88.53292999999996,
-              33.944810000000075
-            ],
-            [
-              -88.53145999999998,
-              33.94469000000004
-            ],
-            [
-              -88.53080999999997,
-              33.947640000000035
-            ],
-            [
-              -88.53030999999999,
-              33.94914000000006
-            ],
-            [
-              -88.52997999999997,
-              33.95084000000003
-            ],
-            [
-              -88.52963999999997,
-              33.95098000000007
-            ],
-            [
-              -88.52940999999998,
-              33.951580000000035
-            ],
-            [
-              -88.52947999999998,
-              33.952090000000055
-            ],
-            [
-              -88.52928999999995,
-              33.952800000000025
-            ],
-            [
-              -88.53073999999998,
-              33.952960000000076
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 54045,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1789948800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.53074,33.95296],[-88.53148,33.95088],[-88.53162,33.95001],[-88.53229,33.94829],[-88.53227,33.9477],[-88.53258,33.94697],[-88.53293,33.94481],[-88.53146,33.94469],[-88.53081,33.94764],[-88.53031,33.94914],[-88.52998,33.95084],[-88.52964,33.95098],[-88.52941,33.95158],[-88.52948,33.95209],[-88.52929,33.9528],[-88.53074,33.95296]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1790000659000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Tennessee Tombigbee River - Dredge Operation --- from: 2026-09-24 To: 2027-01-02 --- The Dredge E. STROUD will conduct dredging and disposal operations in the Tennessee Tombigbee River, between Miles 365.5 and 366.5 (Aberdeen Lake).  Operations will take place 24-hours a day, 7-days a week.  Pontoon lines connecting to shore connectors will be located in the project area leading to various disposal sites.  The dredge requests 1-hour advance notice for vessels transiting the area.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 13 and 16, POC: (337) 529-2081",
-        "END_DATE": 1799020799000,
-        "ESRI_OID": 54045,
-        "MODIFIED_DATE": 1790000911000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:mobriv:tomriv:tentomriv:mm327mm328",
-        "MSI_GROUP": "General",
-        "MSI_UID": 54045,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Tennessee Tombigbee River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Tennessee Tombigbee River",
-        "WTRW_UID": 100116385074
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -72.08407999999997,
               41.34719000000007
             ],
@@ -15117,231 +15020,6 @@
         "coordinates": [
           [
             [
-              -91.27212999999995,
-              29.765030000000024
-            ],
-            [
-              -91.27705999999995,
-              29.76350000000008
-            ],
-            [
-              -91.28283999999996,
-              29.761190000000056
-            ],
-            [
-              -91.28621999999996,
-              29.76054000000005
-            ],
-            [
-              -91.30227999999994,
-              29.758800000000065
-            ],
-            [
-              -91.30184999999994,
-              29.756940000000043
-            ],
-            [
-              -91.28629999999998,
-              29.759330000000034
-            ],
-            [
-              -91.27748999999994,
-              29.762460000000033
-            ],
-            [
-              -91.27233999999999,
-              29.764410000000055
-            ],
-            [
-              -91.26566999999994,
-              29.764090000000067
-            ],
-            [
-              -91.26003999999995,
-              29.76323000000008
-            ],
-            [
-              -91.25354999999996,
-              29.76222000000007
-            ],
-            [
-              -91.25057999999996,
-              29.761520000000075
-            ],
-            [
-              -91.24906999999996,
-              29.76096000000007
-            ],
-            [
-              -91.24737999999996,
-              29.76012000000003
-            ],
-            [
-              -91.24540999999994,
-              29.759040000000027
-            ],
-            [
-              -91.24320999999998,
-              29.757630000000063
-            ],
-            [
-              -91.24092999999993,
-              29.755750000000035
-            ],
-            [
-              -91.23834999999997,
-              29.753870000000063
-            ],
-            [
-              -91.23627999999997,
-              29.75377000000003
-            ],
-            [
-              -91.23543999999998,
-              29.753390000000024
-            ],
-            [
-              -91.23247999999995,
-              29.75171000000006
-            ],
-            [
-              -91.23079999999999,
-              29.75061000000005
-            ],
-            [
-              -91.22974999999997,
-              29.74959000000007
-            ],
-            [
-              -91.22841999999997,
-              29.74831000000006
-            ],
-            [
-              -91.22791999999998,
-              29.74700000000007
-            ],
-            [
-              -91.22763999999995,
-              29.745700000000056
-            ],
-            [
-              -91.22683999999998,
-              29.745810000000063
-            ],
-            [
-              -91.22726999999998,
-              29.74676000000005
-            ],
-            [
-              -91.22799999999995,
-              29.748610000000042
-            ],
-            [
-              -91.22928999999993,
-              29.75007000000005
-            ],
-            [
-              -91.23017999999996,
-              29.751070000000027
-            ],
-            [
-              -91.23143999999996,
-              29.751960000000054
-            ],
-            [
-              -91.23368999999997,
-              29.752950000000055
-            ],
-            [
-              -91.23524999999995,
-              29.753690000000063
-            ],
-            [
-              -91.23653999999999,
-              29.75415000000004
-            ],
-            [
-              -91.23788999999994,
-              29.754720000000077
-            ],
-            [
-              -91.24085999999994,
-              29.75660000000005
-            ],
-            [
-              -91.24437999999998,
-              29.758680000000027
-            ],
-            [
-              -91.24708999999996,
-              29.760430000000042
-            ],
-            [
-              -91.24894999999998,
-              29.76132000000007
-            ],
-            [
-              -91.25022999999999,
-              29.761810000000025
-            ],
-            [
-              -91.25282999999996,
-              29.762600000000077
-            ],
-            [
-              -91.25652999999994,
-              29.763360000000034
-            ],
-            [
-              -91.26190999999994,
-              29.76433000000003
-            ],
-            [
-              -91.26602999999994,
-              29.764850000000024
-            ],
-            [
-              -91.26871999999997,
-              29.76502000000005
-            ],
-            [
-              -91.27212999999995,
-              29.765030000000024
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59019,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1795478400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-91.27213,29.76503],[-91.27706,29.7635],[-91.28284,29.76119],[-91.28622,29.76054],[-91.30228,29.7588],[-91.30185,29.75694],[-91.2863,29.75933],[-91.27749,29.76246],[-91.27234,29.76441],[-91.26567,29.76409],[-91.26004,29.76323],[-91.25355,29.76222],[-91.25058,29.76152],[-91.24907,29.76096],[-91.24738,29.76012],[-91.24541,29.75904],[-91.24321,29.75763],[-91.24093,29.75575],[-91.23835,29.75387],[-91.23628,29.75377],[-91.23544,29.75339],[-91.23248,29.75171],[-91.2308,29.75061],[-91.22975,29.74959],[-91.22842,29.74831],[-91.22792,29.747],[-91.22764,29.7457],[-91.22684,29.74581],[-91.22727,29.74676],[-91.228,29.74861],[-91.22929,29.75007],[-91.23018,29.75107],[-91.23144,29.75196],[-91.23369,29.75295],[-91.23525,29.75369],[-91.23654,29.75415],[-91.23789,29.75472],[-91.24086,29.7566],[-91.24438,29.75868],[-91.24709,29.76043],[-91.24895,29.76132],[-91.25023,29.76181],[-91.25283,29.7626],[-91.25653,29.76336],[-91.26191,29.76433],[-91.26603,29.76485],[-91.26872,29.76502],[-91.27213,29.76503]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1795525785000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Atchafalaya River \u2013 Stouts Pass \u2013 Dredge Operation --- From: 2026-11-24 To: 2026-12-24 --- U.S. Government Contract Cutterhead Dredge ROBERT M. WHITE is conducting dredging operations in the Atchafalaya River Channel between Miles 112.0 and 117.0, Stouts Pass.  Work will take place 24-hours a day, 7-days a week.  Dredged material will be deposited through a combination of floating and submerged pipelines into the disposal sites located in Little Island Pass and on the right and left side of the Atchafalaya River.  Besides dredging equipment, there are numerous work and support vessels associated with this dredging operation.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16, POC: USACE (504) 862-2360, (504) 862-2153 or (504) 862-2366",
-        "END_DATE": 1798415999000,
-        "ESRI_OID": 59019,
-        "MODIFIED_DATE": 1796758319000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:lowoldriv:atcriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59019,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Lower Old River - Atchafalaya River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Atchafalaya River",
-        "WTRW_UID": 100118247228
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -117.70655999999997,
               33.460500000000025
             ],
@@ -16929,10 +16607,10 @@
         "CREATE_DATE": 1796671380000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-09 To: 2026-12-23 --- The Dredge MBI-05 will be conducting maintenance dredging operations along the Houston Ship Channel at the Vopak Deer Park Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 30-minutes notice for vessels bound for the Vopak Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (228) 224-7395",
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-09 To: 2026-12-23 --- The Dredge MBI-05 will be conducting maintenance dredging operations along the Houston Ship Channel at the Vopak Deer Park Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 1-hour notice for vessels bound for the Vopak Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (228) 224-7395",
         "END_DATE": 1798156799000,
         "ESRI_OID": 59911,
-        "MODIFIED_DATE": 1796672249000,
+        "MODIFIED_DATE": 1797525507000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 59911,
@@ -17010,10 +16688,10 @@
         "CREATE_DATE": 1796671742000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: 2027-01-01 --- The Dredge MBI-012 will be conducting maintenance dredging operations along the Houston Ship Channel at the Quickrete Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 30-minutes notice for vessels bound for the Quickrete Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (409) 277-5775",
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: 2027-01-01 --- The Dredge MBI-012 will be conducting maintenance dredging operations along the Houston Ship Channel at the Quickrete/South Central Cement Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 30-minutes notice for Greens Bayou vessel traffic and vessels bound for the BULK Ship Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (409) 277-5775",
         "END_DATE": 1798934399000,
         "ESRI_OID": 59915,
-        "MODIFIED_DATE": 1796672220000,
+        "MODIFIED_DATE": 1797526814000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 59915,
@@ -18181,10 +17859,10 @@
         "CREATE_DATE": 1797004003000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: Until Further Notice --- The Dredge EMIL KURTZ is conducting dredging operation along the Houston Ship Channel at the Targa Docks.  The dredge requests 1-hour notice for vessels going to/from Targa Docks 1 and 2.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 79, POC: (361) 487-6471",
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: Until Further Notice --- The Dredge EMIL KURTZ is conducting dredging operation along the Houston Ship Channel at the Targa Docks.  The dredge requests 1-hour notice for vessels going to/from Targa Docks 1 and 2.  Equipment is staged on the green side of the channel across from Targa Resources.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 79, POC: (361) 487-6471",
         "END_DATE": 1806623999000,
         "ESRI_OID": 60278,
-        "MODIFIED_DATE": 1797004285000,
+        "MODIFIED_DATE": 1797524711000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 60278,
@@ -18881,6 +18559,229 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "East River Main Channel",
         "WTRW_UID": 100116382291
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -75.52530999999993,
+              39.51738000000006
+            ],
+            [
+              -75.58659999999998,
+              39.51081000000005
+            ],
+            [
+              -75.58404999999993,
+              39.45523000000003
+            ],
+            [
+              -75.49332999999996,
+              39.352670000000046
+            ],
+            [
+              -75.42862999999994,
+              39.388690000000054
+            ],
+            [
+              -75.51424999999995,
+              39.45563000000004
+            ],
+            [
+              -75.52530999999993,
+              39.51738000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60600,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1798761600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.52531,39.51738],[-75.5866,39.51081],[-75.58405,39.45523],[-75.49333,39.35267],[-75.42863,39.38869],[-75.51425,39.45563],[-75.52531,39.51738]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797516288000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n\nFrom: 2027-01-01 To: 2027-04-07\n\nBeginning 01 January thru 30 March 2027, S. T. Hudson will have the M/V Bella Marie, a 40-ft aluminum hull survey vessel, deploy seabed frames outside of the designated shipping channels between Delaware Riv LB 9 and Delaware Bay Main Channel LB 44.  Each seabed frame will be marked with a surface buoy. The M/V Bella Marie will be assisted by the M/V Ginny B, a 25-ft Safeboat, while conducting environmental monitoring operations while towing survey equipment approximately 200 feet astern of the vessel and below the water's surface. The M/V Bella Marie may be restricted in their ability to maneuver during operations. Monitoring operations will be conducted 12 hours a day/seven days a week. Both vessels will be monitoring VHF-FM channels 13 &amp;amp; 16. Mariners are advised to exercise caution when navigating near the survey vessels, maintain a safe distance, and proceed at reduced speed. MSI #60600.\n\n\n\n",
+        "END_DATE": 1807142399000,
+        "ESRI_OID": 60600,
+        "MODIFIED_DATE": 1797516524000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secdelbayexcecozon:secdelbaytersea:secdelbaysublanact:delbay:delbaymaicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60600,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Delaware Bay - Delaware Bay Main Channel/General/Marine Construction (Excluding Bridges)/Survey Operations",
+        "TYPE": "Survey Operations",
+        "WATERWAY_NAME": "Delaware Bay Main Channel",
+        "WTRW_UID": 100116382937
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -88.10446999999994,
+              32.79860000000008
+            ],
+            [
+              -88.10605999999996,
+              32.79772000000003
+            ],
+            [
+              -88.10548999999997,
+              32.797070000000076
+            ],
+            [
+              -88.10420999999997,
+              32.795920000000024
+            ],
+            [
+              -88.10350999999997,
+              32.79544000000004
+            ],
+            [
+              -88.10242999999997,
+              32.79504000000003
+            ],
+            [
+              -88.10124999999994,
+              32.79472000000004
+            ],
+            [
+              -88.10055999999997,
+              32.79481000000004
+            ],
+            [
+              -88.09883999999994,
+              32.79499000000004
+            ],
+            [
+              -88.09690999999998,
+              32.795870000000036
+            ],
+            [
+              -88.09529999999995,
+              32.79650000000004
+            ],
+            [
+              -88.09591999999998,
+              32.79781000000003
+            ],
+            [
+              -88.09738999999996,
+              32.79743000000008
+            ],
+            [
+              -88.09921999999995,
+              32.79684000000003
+            ],
+            [
+              -88.10060999999996,
+              32.796710000000076
+            ],
+            [
+              -88.10181999999998,
+              32.79695000000004
+            ],
+            [
+              -88.10318999999998,
+              32.79774000000003
+            ],
+            [
+              -88.10446999999994,
+              32.79860000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60603,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797465600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.10447,32.7986],[-88.10606,32.79772],[-88.10549,32.79707],[-88.10421,32.79592],[-88.10351,32.79544],[-88.10243,32.79504],[-88.10125,32.79472],[-88.10056,32.79481],[-88.09884,32.79499],[-88.09691,32.79587],[-88.0953,32.7965],[-88.09592,32.79781],[-88.09739,32.79743],[-88.09922,32.79684],[-88.10061,32.79671],[-88.10182,32.79695],[-88.10319,32.79774],[-88.10447,32.7986]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797518522000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Tennessee Tombigbee River - Dredge Operation --- from: 2026-12-22 To: 2026-12-29 --- The Dredge E. STROUD will conduct dredging operations in the Tennessee Tombigbee River near Mile 262.5 (Demopolis Lake).  Operations will take place 24-hours a day, 7-days a week.  Dredged material will be placed in the permitted upland disposal area D-33.  The dredge requests 1-hour advance notice for vessels transiting the area.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channel: 16, POC: USACE (662) 245-5500",
+        "END_DATE": 1798675199000,
+        "ESRI_OID": 60603,
+        "MODIFIED_DATE": 1797519152000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:mobriv:tomriv:tentomriv:mm327mm328",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60603,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Tennessee Tombigbee River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Tennessee Tombigbee River",
+        "WTRW_UID": 100116385074
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.95216999999997,
+              29.925470000000075
+            ],
+            [
+              -89.95435999999995,
+              29.925200000000075
+            ],
+            [
+              -89.95657999999997,
+              29.92530000000005
+            ],
+            [
+              -89.95687999999996,
+              29.92354000000006
+            ],
+            [
+              -89.95209999999997,
+              29.92357000000004
+            ],
+            [
+              -89.95216999999997,
+              29.925470000000075
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60616,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797465600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.95217,29.92547],[-89.95436,29.9252],[-89.95658,29.9253],[-89.95688,29.92354],[-89.9521,29.92357],[-89.95217,29.92547]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797521029000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mississippi River - Dredge Operation --- From: 2026-12-17 To: 2027-01-18 --- The Dredge BELLA ROSE will be conducting dredging along the LDB at Mile 87.6, AHOP.  Operations will be conducted 24-hours a day, 7-days a week.  Mariners are requested to transit the area with caution.  VHF-FM Channels: 67 and 71,  POC: (504) 225-2036 or (504) 858-2925",
+        "END_DATE": 1800403199000,
+        "ESRI_OID": 60616,
+        "MODIFIED_DATE": 1797521702000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60616,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "South Pass - Head Of Passes To New Orleans/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Head Of Passes To New Orleans",
+        "WTRW_UID": 100116385067
       },
       "type": "Feature"
     }

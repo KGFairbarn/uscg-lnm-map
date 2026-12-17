@@ -2019,6 +2019,67 @@
         "WTRW_UID": 100116383356
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -84.51494999999994,
+              39.09322000000003
+            ],
+            [
+              -84.51755999999995,
+              39.09274000000005
+            ],
+            [
+              -84.52143999999998,
+              39.09236000000004
+            ],
+            [
+              -84.52098999999998,
+              39.089890000000025
+            ],
+            [
+              -84.51814999999993,
+              39.08994000000007
+            ],
+            [
+              -84.51395999999994,
+              39.09077000000008
+            ],
+            [
+              -84.51494999999994,
+              39.09322000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60592,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797465600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.51495,39.09322],[-84.51756,39.09274],[-84.52144,39.09236],[-84.52099,39.08989],[-84.51815,39.08994],[-84.51396,39.09077],[-84.51495,39.09322]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797512114000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 18, 2026, from 9:15 p.m. until 9:45 p.m., a fireworks display will be held on the RDB, in the vicinity of Mile 471.0.  Mariners are urged to exercise caution in the area and maintain a proper lookout.  Mariners may contact the event manager at (513) 683-0620, for further information.  ",
+        "END_DATE": 1797724799000,
+        "ESRI_OID": 60592,
+        "MODIFIED_DATE": 1797514940000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60592,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
