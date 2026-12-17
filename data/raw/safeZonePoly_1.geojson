@@ -1557,6 +1557,59 @@
         "WTRW_UID": 100116385131
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -121.69799999999998,
+              38.12979000000007
+            ],
+            [
+              -121.70383999999996,
+              38.12190000000004
+            ],
+            [
+              -121.69514999999996,
+              38.118660000000034
+            ],
+            [
+              -121.69013999999999,
+              38.127440000000036
+            ],
+            [
+              -121.69799999999998,
+              38.12979000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60453,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797292800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.698,38.12979],[-121.70384,38.1219],[-121.69515,38.11866],[-121.69014,38.12744],[-121.698,38.12979]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797371283000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "A 300 YARD SAFETY ZONE IS IN EFFECT FROM POSITION:\n\n38-07-28.608N\n121-41-57.474W. \n\nSAFETY ZONE WILL BE IN EFFECT UNTIL 0900 LOCAL 16DEC2026. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. ",
+        "END_DATE": 1797551999000,
+        "ESRI_OID": 60453,
+        "MODIFIED_DATE": 1797452599000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay:sacrivdeewatshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60453,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Suisun Bay - Sacramento River Deep Water Ship Channel/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sacramento River Deep Water Ship Channel",
+        "WTRW_UID": 100116385448
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

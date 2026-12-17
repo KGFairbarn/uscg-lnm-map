@@ -2204,6 +2204,59 @@
         "WTRW_UID": 100116385847
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.19943999999998,
+              33.13444000000004
+            ],
+            [
+              -119.19943999999998,
+              31.916670000000067
+            ],
+            [
+              -117.66666999999995,
+              31.916670000000067
+            ],
+            [
+              -117.66666999999995,
+              33.13444000000004
+            ],
+            [
+              -119.19943999999998,
+              33.13444000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60564,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797379200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.19944,33.13444],[-119.19944,31.91667],[-117.66667,31.91667],[-117.66667,33.13444],[-119.19944,33.13444]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797449722000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Hazardous operations, including live-fire exercises, will be conducted in Fleet Training Areas FLETA HOT, SOAR, and SHOBA, including both extensions, through January 1, 2028. FLETA HOT is bounded by the following coordinates: 32.550000, -118.416667; 32.583333, -118.266667; 32.583333, -117.666667; 31.916667, -117.666667; and 31.916667, -118.416667. SOAR is bounded by the following coordinates: 32.878333, -119.199444; 33.134444, -118.868056; 33.134444, -118.767222; 33.064444, -118.696667; 33.042222, -118.725833; 32.981389, -118.725278; 32.794444, -118.539167; 32.615278, -118.750000; and 32.615278, -118.949167. SHOBA, including both extensions, is bounded by the following coordinates: 32.916667, -118.416667; 32.916667, -118.250000; 32.666667, -118.250000; 32.666667, -118.583333; and 32.750000, -118.583333. Mariners are requested to transit these areas with caution.\n\nMoored buoys will also be located in Pyramid Cove at the following approximate anchor positions: 32.792500, -118.426389; 32.790000, -118.418056; 32.794167, -118.414722; 32.787222, -118.423056; 32.786389, -118.416667; 32.785000, -118.412778; 32.791111, -118.407500; and 32.790000, -118.433056. For further information or comments, contact Darrel Rumsey at 619-545-1744 or Henry Rogel at 619-545-1757. Charts: 18700, 18720, and 18740. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1830383999000,
+        "ESRI_OID": 60564,
+        "MODIFIED_DATE": 1797452540000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60564,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Naval Activity/Naval Gunnery Exercises",
+        "TYPE": "Naval Gunnery Exercises",
+        "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116385453
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
