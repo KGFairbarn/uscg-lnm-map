@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T18:49:03.669009+00:00",
+  "updated_utc": "2026-12-17T22:39:04.256525+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3227,6 +3227,15 @@
     {
       "sector": "Sector Corpus Christi",
       "category": "USCG BNM",
+      "title": "SAFETY/TX - HARLINGEN-PORT ISABEL/ATON/SEC SCC BNM 0459-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436cf95",
+      "pubDate": "Thu, 17 Dec 2026 14:08:53 -0600",
+      "description": "HARLIGEN-PORT ISABEL LIGHT 75 (LLNR: 42850) AID WAS FOUND OFF STATION IN PASSING OUTSIDE THE CHANNEL. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//301200Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Corpus Christi",
+      "category": "USCG BNM",
       "title": "SAFETY/TX - BROWNSVILLE/ATON/SEC SCC BNM 0458-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b74a",
       "pubDate": "Thu, 17 Dec 2026 00:42:49 -0600",
@@ -3438,15 +3447,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43438fd",
       "pubDate": "Thu, 26 Nov 2026 09:35:16 -0600",
       "description": "Corpus Christi Channel Light 43 (LLNR: 28690) has been reported missing or extinguished. All mariners are advised to transit the area with caution. CANCEL AT//091200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Corpus Christi",
-      "category": "USCG BNM",
-      "title": "SAFETY/TX - LYDIA ANN CHANNEL/ATON/SEC SCC BNM 0424-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4340c29",
-      "pubDate": "Tue, 24 Nov 2026 23:26:27 -0600",
-      "description": "Aransas Bay Alternate Route LT 55 (LLNR: 39665.01) has been reported destroyed. All mariners are advised to transit the area with caution. CANCEL AT//090347Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -6827,6 +6827,15 @@
     {
       "sector": "Sector New Orleans",
       "category": "USCG BNM",
+      "title": "SAFETY/LA - GULF OF AMERICA - SHIP SHOAL BLOCK 117 PLATFORM #7/ATON/SEC NOLA BNM 0702-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d0d0",
+      "pubDate": "Thu, 17 Dec 2026 14:36:49 -0600",
+      "description": "THE CG RECIEVED NOTIFICATION THAT SHIP SHOAL BLOCK 117 PLATFORM 7 FOG HORN IS INOPERABLE IN POSITION 28-49-28.1N 090-50-21.7W. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//311930Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector New Orleans",
+      "category": "USCG BNM",
       "title": "SAFETY/LA - SOUTHWEST PASS LIGHT 18/ATON/SEC NOLA BNM 0701-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436ca80",
       "pubDate": "Thu, 17 Dec 2026 12:19:40 -0600",
@@ -7038,15 +7047,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4353d10",
       "pubDate": "Sat, 05 Dec 2026 04:03:46 -0600",
       "description": "THE CG RECIEVED REPORT THAT BELLE PASS ENTRANCE LIGHT 8 (LLNR 17010) IS DETROYED WITH NO WRECKAGE IN ASSIGNED POSITION. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//190320Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New Orleans",
-      "category": "USCG BNM",
-      "title": "SAFETY/LA \u2013 MISSISSIPPI RIVER \u2013 BELLA ROSE /DREDGING/SEC NOLA BNM 0679-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4352513",
-      "pubDate": "Fri, 04 Dec 2026 10:44:49 -0600",
-      "description": "THE CG RCVD A REPORT THAT BEGINNING ON NOVEMBER 30TH, 2026, AND CONTINUING UNTIL DECEMBER 7TH, 2026, THE DREDGE BELLA ROSE WILL BE WORKING AT MM 124.50 AHP APPROXIMATELY 500\u2019 FROM THE RIGHT DESCENDING BANK. THE DREDGE WILL WORK 24 HOURS A DAY, 7 DAYS A WEEK, AND CAN BE CONTACTED ON VHF CHANNEL 67. MARINERS ARE URGED TO PROCEED WITH CAUTION. THE POINTS OF CONTACT WITH BEVERLY INDUSTRIES, LLC ARE CAPT. JUSTIN PAJEAUD AT (504) 225-2036 AND BRAD TASSIN AT (504) 858-2925. MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//080600Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7277,6 +7277,15 @@
     {
       "sector": "Sector North Carolina",
       "category": "USCG BNM",
+      "title": "CANCELLATION - MULTIPLE/SEC SNC",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436cd73",
+      "pubDate": "Thu, 17 Dec 2026 13:17:04 -0600",
+      "description": "1. SEC SNC BNM 0499-26 DTG 110503Z DEC 26 A. AID NAME: CAPE FEAR RIVER CHANNEL LIGHTED BUOY 35 B. LLNR: 30695 C. SUPERCEDED BY: ANT OAK ISLAND D. COMMENTS: AID FOUND EXTINGUISHED AS RPTD. REPLACED WITH NEW GREEN LIGHT. LWP. 2. SEC SNC BNM 0502-26 DTG 141305Z DEC 26 A. AID NAME: SUNNY POINT TERMINAL SOUTH ENTRANCE LIGHTED BUOY 10S B. LLNR: 30588 C. SUPERCEDED BY: ANT OAK ISLAND D. COMMENTS: AID FOUND EXTINGUISHED AS RPTD. REPLACED WITH NEW RED LIGHT AND FOUND ON STATION VIA MANUAL METHOD. LWP. 3. SEC SNC BNM 0510-26 DTG 170009Z DEC 26 A. AID NAME: SNOWS MARSH CHANNEL RANGE REAR LIGHT B. LLNR: 3",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector North Carolina",
+      "category": "USCG BNM",
       "title": "SAFETY/CAPE FEAR RIVER/ATON/SEC SNC BNM 0510-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b310",
       "pubDate": "Wed, 16 Dec 2026 18:20:12 -0600",
@@ -7488,15 +7497,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43542ed",
       "pubDate": "Sat, 05 Dec 2026 10:53:19 -0600",
       "description": "MANTEO CHANNEL DAYBEACON 3 (LLNR 28537) MISSING. SET TRUB. CANCEL AT//121635Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector North Carolina",
-      "category": "USCG BNM",
-      "title": "SAFETY/ROANOKE SOUND/ATON/SEC SNC BNM 0491-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4353463",
-      "pubDate": "Fri, 04 Dec 2026 16:49:43 -0600",
-      "description": "THE MANTEO CHANNEL DAYBEACON 3 (LLNR 28537) HAS BEEN REPORTED MISSING CANCEL AT//112243Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC OHV BNM 0625-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436cf8f",
+      "pubDate": "Thu, 17 Dec 2026 14:07:52 -0600",
+      "description": "1. CANCEL SEC OHV BNM 0625-26 DTG 161914Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC OHV BNM 0626-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436cb3c",
       "pubDate": "Thu, 17 Dec 2026 12:45:58 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4353d3c",
       "pubDate": "Sat, 05 Dec 2026 04:03:10 -0600",
       "description": "THE U.S. COAST GUARD CAPTAIN OF THE PORT OHIO VALLEY ADVISES ALL MARINERS THAT A SAFETY ZONE WILL BE ESTABLISHED ON THE OHIO RIVER BETWEEN MM 264.5 TO MM 265.5 FROM 7:00PM TO 9:00PM FOR THE POINT PLEASANT CHRISTMAS CELEBRATION FIREWORKS DISPLAY ON DECEMBER 5, 2026. ENTRY INTO THIS ZONE IS PROHIBITED UNLESS AUTHORIZED BY THE CAPTAIN OF THE PORT SECTOR OHIO VALLEY. U.S. COAST GUARD WILL BE STANDING BY ON VHF-FM CHANNEL 16. FOR QUESTIONS REGARDING THIS EVENT CONTACT THE EVENT SPONSOR AT 330-650-1776. CANCEL AT//060330Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/MM 264.5-265.5/SAFETY ZONE/SEC OHV BNM 0611-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435250e",
-      "pubDate": "Fri, 04 Dec 2026 10:44:12 -0600",
-      "description": "FOR BROADCAST NOTICE TO MARINERS POINT PLEASANT CHRISTMAS CELEBRATION FIREWORKS- DECEMBER 5TH, 2026 REQUEST FOR LNM, OHIO RIVER, MM 264.5 TO 265.5 QUOTE: THE U.S. COAST GUARD CAPTAIN OF THE PORT OHIO VALLEY ADVISES ALL MARINERS THAT A SAFETY ZONE WILL BE ESTABLISHED ON THE OHIO RIVER BETWEEN MM 264.5 TO MM 265.5 FROM 7:00 PM TO 9:00 PM FOR THE POINT PLEASANT CHRISTMAS CELEBRATION FIREWORKS DISPLAY ON DECEMBER 5, 2026. ENTRY INTO THIS SAFETY ZONE IS PROHIBITED UNLESS AUTHORIZED BY COTP SECTOR OHIO VALLEY. U.S. COAST GUARD SECTOR OHIO VALLEY WILL BE STANDING BY ON VHF-FM CHANNEL 16. FOR QUESTION",
       "has_geometry": false
     },
     {
