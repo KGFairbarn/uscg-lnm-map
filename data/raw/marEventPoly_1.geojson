@@ -2003,6 +2003,59 @@
         "WTRW_UID": 100116381306
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -86.55950999999999,
+              34.57153000000005
+            ],
+            [
+              -86.56157999999994,
+              34.569830000000024
+            ],
+            [
+              -86.55831999999998,
+              34.56733000000003
+            ],
+            [
+              -86.55606999999998,
+              34.56946000000005
+            ],
+            [
+              -86.55950999999999,
+              34.57153000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60688,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1797552000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-86.55951,34.57153],[-86.56158,34.56983],[-86.55832,34.56733],[-86.55607,34.56946],[-86.55951,34.57153]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797597403000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 19, 2026, from 6:30 p.m. until 7:30 p.m., the Christmas on the River fireworks display will be held in the vicinity of Mile 334.0.  Mariners are urged to transit the area with caution and maintain a proper lookout.  Mariners may contact the event manager at (423) 494-5805, for additional information.",
+        "END_DATE": 1797811199000,
+        "ESRI_OID": 60688,
+        "MODIFIED_DATE": 1797605397000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv:tenriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60688,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Ohio River - Tennessee River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Tennessee River",
+        "WTRW_UID": 100116381408
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
