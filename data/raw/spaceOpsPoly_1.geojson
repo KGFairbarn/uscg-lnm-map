@@ -700,10 +700,10 @@
         "CREATE_DATE": 1797276136000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Laguna Madre - Hazardous Space Operations --- Space reentry operations, which may be hazardous to surface vessels, may take place within portions of the following hazard area for Starship Flight 16:\nA.  Reentry Hazard Area:\n25-56-00N 097-09-00W,\n25-56-00N 097-05-00W,\n25-57-00N 096-28-00W,\n25-59-00N 096-25-00W,\n26-10-00N 096-22-00W,\n26-20-00N 096-52-00W,\n26-46-00N 097-28-00W,\n26-36-00N 097-27-00W,\n26-22-00N 097-13-00W,\n26-14-00N 097-09-00W,\n26-06-00N 097-08-00W,\n26-04-00N 097-09-00W,\n26-03-00N 097-11-00W,\n26-01-00N 097-13-00W and\n25-58-00N 097-12-00W.\nPrimary and backup reentry day hazard periods include:\n \u2022 21/1923Z Dec 26 to 21/2229Z Dec 26\n \u2022 22/1923Z Dec 26 to 22/2229Z Dec 26\n \u2022 23/1923Z Dec 26 to 23/2229Z Dec 26\n \u2022 05/1923Z Jan 27 to 05/2229Z Jan 27\n \u2022 06/1923Z Jan 27 to 06/2229Z Jan 27\n \u2022 07/1923Z Jan 27 to 07/2229Z Jan 27\n \u2022 08/1923Z Jan 27 to 08/2229Z Jan 27\n\u2022  The primary Starship vehicle landing area is Starbase Tower 2, located at approximate position 25-59-49.1N 097-09-29.2W.  The alternate landing includes a splashdown within portions of the Reentry Hazard Area.  Navigation hazards within the Reentry Hazard Area may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined Reentry Hazard Area during the scheduled reentry window. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "DESCRIPTION": "Gulf of America - Laguna Madre - Hazardous Space Operations --- Space reentry operations, which may be hazardous to surface vessels, may take place within portions of the following hazard area for Starship Flight 16:\nA.  Reentry Hazard Area:\n25-56-00N 097-09-00W,\n25-56-00N 097-05-00W,\n25-57-00N 096-28-00W,\n25-59-00N 096-25-00W,\n26-10-00N 096-22-00W,\n26-20-00N 096-52-00W,\n26-46-00N 097-28-00W,\n26-36-00N 097-27-00W,\n26-22-00N 097-13-00W,\n26-14-00N 097-09-00W,\n26-06-00N 097-08-00W,\n26-04-00N 097-09-00W,\n26-03-00N 097-11-00W,\n26-01-00N 097-13-00W and\n25-58-00N 097-12-00W.\nThe reentry and landing of Starship Flight 16 will take place approximately 22.5 hours after the initial launch.  Primary and backup reentry day hazard periods include:\n \u2022 21/1923Z Dec 26 to 21/2229Z Dec 26\n \u2022 22/1923Z Dec 26 to 22/2229Z Dec 26\n \u2022 23/1923Z Dec 26 to 23/2229Z Dec 26\n \u2022 05/1923Z Jan 27 to 05/2229Z Jan 27\n \u2022 06/1923Z Jan 27 to 06/2229Z Jan 27\n \u2022 07/1923Z Jan 27 to 07/2229Z Jan 27\n \u2022 08/1923Z Jan 27 to 08/2229Z Jan 27\n\u2022  The primary Starship vehicle landing area is Starbase Tower 2, located at approximate position 25-59-49.1N 097-09-29.2W.  The alternate landing includes a splashdown within portions of the Reentry Hazard Area.  Navigation hazards within the Reentry Hazard Area may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined Reentry Hazard Area during the scheduled reentry window. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
         "END_DATE": 1799539199000,
         "ESRI_OID": 60401,
-        "MODIFIED_DATE": 1797340042000,
+        "MODIFIED_DATE": 1797617074000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60401,
@@ -916,6 +916,413 @@
         "TYPE": "Commercial (Hazardous)",
         "WATERWAY_NAME": "Sector Charleston, Exclusive Economic Zone (EEZ)",
         "WTRW_UID": 100116384309
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -96.93393999999995,
+              26.130000000000052
+            ],
+            [
+              -97.11665999999997,
+              26.050000000000068
+            ],
+            [
+              -97.15221999999994,
+              26.043330000000026
+            ],
+            [
+              -97.14693999999997,
+              25.956720000000075
+            ],
+            [
+              -96.92336999999998,
+              25.975960000000043
+            ],
+            [
+              -96.92816999999997,
+              26.017310000000066
+            ],
+            [
+              -96.92679999999996,
+              26.022550000000024
+            ],
+            [
+              -96.92198999999994,
+              26.057100000000048
+            ],
+            [
+              -96.92301999999995,
+              26.086550000000045
+            ],
+            [
+              -96.92988999999994,
+              26.118000000000052
+            ],
+            [
+              -96.93393999999995,
+              26.130000000000052
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60714,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797552000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-96.93394,26.13],[-97.11666,26.05],[-97.15222,26.04333],[-97.14694,25.95672],[-96.92337,25.97596],[-96.92817,26.01731],[-96.9268,26.02255],[-96.92199,26.0571],[-96.92302,26.08655],[-96.92989,26.118],[-96.93394,26.13]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797614745000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America \u2013 Safety Zone \u2013 Space Launch --- From: 2026-12-20 To: 2027-01-07 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in the near shore region of the space launch hazard area in the Gulf of America.  The Safety Zone will be active on December 20, 2026, from 12:30 p.m. to 5:00 p.m., local time.  Back-up dates include December 21 - 22, 2026, and January 4 - 7, 2027, from 12:30 p.m. to 5:00 p.m., each day.  The Safety Zone consists of all navigable waters of the Gulf of America, from the surface to bottom, and is bound by the following positions: 26-02-36N 097-09-08W, 26-03-00N 097-07-00W, 26-07-48.0N 096-56-02.2W, then following the 12 nautical mile Territorial Sea Line to the United States of America/Mexico Maritime Boundary Line, following the United States of America/Mexico Maritime Boundary Line to position 25-57-24.2N 097-08-49.0W, and following the coast back to 26-02-36N 097-09-08W.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "END_DATE": 1799452799000,
+        "ESRI_OID": 60714,
+        "MODIFIED_DATE": 1797616958000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 60714,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "Sector Corpus Christi, Exclusive Economic Zone (EEZ) - Sector Corpus Christi, Territorial Sea/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "Sector Corpus Christi, Territorial Sea",
+        "WTRW_UID": 100119481166
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -97.17124999999999,
+              26.04723000000007
+            ],
+            [
+              -97.17879999999997,
+              26.042910000000063
+            ],
+            [
+              -97.18149999999997,
+              26.045830000000024
+            ],
+            [
+              -97.18507999999997,
+              26.045830000000024
+            ],
+            [
+              -97.19527999999997,
+              26.035820000000058
+            ],
+            [
+              -97.21055999999999,
+              26.024790000000053
+            ],
+            [
+              -97.21072999999996,
+              26.009600000000034
+            ],
+            [
+              -97.18978999999996,
+              26.01114000000007
+            ],
+            [
+              -97.18840999999998,
+              26.01669000000004
+            ],
+            [
+              -97.17613999999998,
+              26.013460000000066
+            ],
+            [
+              -97.17640999999998,
+              26.008530000000064
+            ],
+            [
+              -97.17505999999997,
+              26.011790000000076
+            ],
+            [
+              -97.16960999999998,
+              26.01461000000006
+            ],
+            [
+              -97.15716999999995,
+              26.002500000000055
+            ],
+            [
+              -97.15510999999998,
+              26.004660000000058
+            ],
+            [
+              -97.17124999999999,
+              26.04723000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60715,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797552000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-97.17125,26.04723],[-97.1788,26.04291],[-97.1815,26.04583],[-97.18508,26.04583],[-97.19528,26.03582],[-97.21056,26.02479],[-97.21073,26.0096],[-97.18979,26.01114],[-97.18841,26.01669],[-97.17614,26.01346],[-97.17641,26.00853],[-97.17506,26.01179],[-97.16961,26.01461],[-97.15717,26.0025],[-97.15511,26.00466],[-97.17125,26.04723]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797614990000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "South Bay \u2013 Safety Zone \u2013 Space Launch --- From: 2026-12-20 To: 2027-01-07 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in South Bay.  The Safety Zone will be active on December 20, 2026, from 12:30 p.m. to 5:00 p.m., local time.  Back-up dates include December 21 - 22, 2026, and January 4 - 7, 2027, from 12:30 p.m. to 5:00 p.m., each day.  The Safety Zone consists of all navigable waters of South Bay, from the surface to bottom, and is bound by the following positions: 26-02-45.0N 097-11-06.3W, 26-02-45.0N 097-10-53.4W, and following the South Bay internal coastline to the point of origin.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "END_DATE": 1799452799000,
+        "ESRI_OID": 60715,
+        "MODIFIED_DATE": 1797616929000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 60715,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "Sector Corpus Christi, Territorial Sea - Sector Corpus Christi, Submerged Land Act (SLA)/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384647
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -97.29999999999995,
+              26.650000000000034
+            ],
+            [
+              -97.30661999999995,
+              26.648970000000077
+            ],
+            [
+              -97.29771999999997,
+              26.62077000000005
+            ],
+            [
+              -97.28794999999997,
+              26.592280000000073
+            ],
+            [
+              -97.28151999999994,
+              26.57597000000004
+            ],
+            [
+              -97.27925999999997,
+              26.569440000000043
+            ],
+            [
+              -97.27689999999996,
+              26.565030000000036
+            ],
+            [
+              -97.27046999999999,
+              26.56215000000003
+            ],
+            [
+              -97.27056999999996,
+              26.55659000000003
+            ],
+            [
+              -97.26863999999995,
+              26.547660000000064
+            ],
+            [
+              -97.25372999999996,
+              26.50197000000003
+            ],
+            [
+              -97.24117999999999,
+              26.464320000000043
+            ],
+            [
+              -97.23956999999996,
+              26.458560000000034
+            ],
+            [
+              -97.23055999999997,
+              26.43070000000006
+            ],
+            [
+              -97.22261999999995,
+              26.404760000000067
+            ],
+            [
+              -97.21713999999997,
+              26.385830000000055
+            ],
+            [
+              -97.21038999999996,
+              26.359390000000076
+            ],
+            [
+              -97.20587999999998,
+              26.341510000000028
+            ],
+            [
+              -97.19999999999999,
+              26.316670000000045
+            ],
+            [
+              -97.14999999999998,
+              26.233330000000024
+            ],
+            [
+              -97.13332999999994,
+              26.100000000000023
+            ],
+            [
+              -97.14999999999998,
+              26.066670000000045
+            ],
+            [
+              -97.18332999999996,
+              26.050000000000068
+            ],
+            [
+              -97.21666999999997,
+              26.016670000000033
+            ],
+            [
+              -97.19999999999999,
+              25.96667000000008
+            ],
+            [
+              -97.18166999999994,
+              25.950000000000045
+            ],
+            [
+              -97.14698999999996,
+              25.956690000000037
+            ],
+            [
+              -97.14054999999996,
+              25.956540000000075
+            ],
+            [
+              -97.13571999999999,
+              25.956830000000025
+            ],
+            [
+              -97.07268999999997,
+              25.96240000000006
+            ],
+            [
+              -96.94168999999994,
+              25.973970000000065
+            ],
+            [
+              -96.92377999999997,
+              25.97571000000005
+            ],
+            [
+              -96.92666999999994,
+              25.999630000000025
+            ],
+            [
+              -96.92870999999997,
+              26.01746000000003
+            ],
+            [
+              -96.92741999999998,
+              26.023340000000076
+            ],
+            [
+              -96.92398999999995,
+              26.04128000000003
+            ],
+            [
+              -96.92291999999998,
+              26.05776000000003
+            ],
+            [
+              -96.92267999999996,
+              26.06848000000008
+            ],
+            [
+              -96.92407999999995,
+              26.08746000000008
+            ],
+            [
+              -96.92610999999994,
+              26.101240000000075
+            ],
+            [
+              -96.93018999999998,
+              26.118870000000072
+            ],
+            [
+              -96.93619999999999,
+              26.136300000000062
+            ],
+            [
+              -96.94660999999996,
+              26.158550000000048
+            ],
+            [
+              -96.95797999999996,
+              26.248460000000023
+            ],
+            [
+              -96.96355999999997,
+              26.278860000000066
+            ],
+            [
+              -96.97552999999999,
+              26.33516000000003
+            ],
+            [
+              -96.98754999999994,
+              26.38477000000006
+            ],
+            [
+              -96.99108999999999,
+              26.39611000000008
+            ],
+            [
+              -96.99999999999994,
+              26.43333000000007
+            ],
+            [
+              -97.29999999999995,
+              26.650000000000034
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60718,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797552000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-97.3,26.65],[-97.30662,26.64897],[-97.29772,26.62077],[-97.28795,26.59228],[-97.28152,26.57597],[-97.27926,26.56944],[-97.2769,26.56503],[-97.27047,26.56215],[-97.27057,26.55659],[-97.26864,26.54766],[-97.25373,26.50197],[-97.24118,26.46432],[-97.23957,26.45856],[-97.23056,26.4307],[-97.22262,26.40476],[-97.21714,26.38583],[-97.21039,26.35939],[-97.20588,26.34151],[-97.2,26.31667],[-97.15,26.23333],[-97.13333,26.1],[-97.15,26.06667],[-97.18333,26.05],[-97.21667,26.01667],[-97.2,25.96667],[-97.18167,25.95],[-97.14699,25.95669],[-97.14055,25.95654],[-97.13572,25.95683],[-97.07269,25.9624],[-96.94169,25.97397],[-96.92378,25.97571],[-96.92667,25.99963],[-96.92871,26.01746],[-96.92742,26.02334],[-96.92399,26.04128],[-96.92292,26.05776],[-96.92268,26.06848],[-96.92408,26.08746],[-96.92611,26.10124],[-96.93019,26.11887],[-96.9362,26.1363],[-96.94661,26.15855],[-96.95798,26.24846],[-96.96356,26.27886],[-96.97553,26.33516],[-96.98755,26.38477],[-96.99109,26.39611],[-97,26.43333],[-97.3,26.65]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797616295000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Gulf of America - South Bay - Space Reentry Operation Safety Zone --- From: 2026-12-21 To: 2027-01-08 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in portions of the Gulf of America and South Bay for space vehicle reentry operations.  The reentry and landing of Starship Flight 16 will take place approximately 22.5 hours after the initial launch.  The Safety Zone will be active for the reentry and landing on December 21, 2026, from 12:00 p.m. to 4:30 p.m., local time.  Back-up dates include December 22 - 23, 2026, and January 5 - 8, 2027, from 12:00 p.m. to 4:30 p.m., each day.  The Safety Zone will cover all navigable waters in the Gulf of America and South Bay within the following points: \n25-57-00N 097-10-54W, 25-58-00N 097-12-00W, 26-01-00N 097-13-00W, 26-03-00N 097-11-00W, 26-04-00N 097-09-00W, 26-06-00N 097-08-00W, 26-14-00N 097-09-00W, 26-19-00N 097-12-00W, \nfollowing the shoreline to 26-39-00N 097-18-00W, then to 26-26-00N 097-00-00W, following the 12 nautical mile/TTS line to the United States of America/Mexico Maritime Boundary Line, following the United States of America/Mexico Maritime Boundary Line to the shoreline, and back to the beginning point.  \nAll vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners should monitor all marine radio broadcasts and avoid the area during the specified reentry times.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "END_DATE": 1799539199000,
+        "ESRI_OID": 60718,
+        "MODIFIED_DATE": 1797616916000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 60718,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Safety Zone",
+        "TITLE": "Sector Corpus Christi, Territorial Sea - Sector Corpus Christi, Submerged Land Act (SLA)/Space Operations/Safety Zone/Commercial (Safety)",
+        "TYPE": "Commercial (Safety)",
+        "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384647
       },
       "type": "Feature"
     }
