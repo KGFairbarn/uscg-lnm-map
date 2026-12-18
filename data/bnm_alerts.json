@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T22:39:04.256525+00:00",
+  "updated_utc": "2026-12-18T01:54:29.256995+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -5702,6 +5702,15 @@
     {
       "sector": "Sector Long Island Sound",
       "category": "USCG BNM",
+      "title": "SAFETY/NEW YORK-FIRST DISTRICT-SHINNECOCK BAY TO EAST ROCKAWAY INLET-FIRE ISLAND INLET/ATON/SEC LIS BNM 0313-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d7e2",
+      "pubDate": "Thu, 17 Dec 2026 17:50:34 -0600",
+      "description": "1. PRIMARY: COGARD ANT MORICHES NY 2. AID NAME: FIRE ISLAND INLET BUOY 5 3. LLNR: 29140 4. NARRATIVE: COAST GUARD - VERIFIED - SECTOR LONG ISLAND SOUND RCVD A FIRE ISLAND INLET BUOY 5 WAS SIGHTED OFF STATION. 5. SEC LIS BNM 0313-26 - NEW YORK-FIRST DISTRICT-SHINNECOCK BAY TO EAST ROCKAWAY INLET-FIRE ISLAND INLET - FIRE ISLAND INLET BUOY 5 (LLNR 29140) WAS REPORTED OFF STATION. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//202343Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Long Island Sound",
+      "category": "USCG BNM",
       "title": "SAFETY/LONG ISLAND SOUND - DUCK ISLAND TO MADISON REEF - CLINTON HARBOR/ATON/SEC LIS BNM 0312-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436ca9c",
       "pubDate": "Thu, 17 Dec 2026 12:24:18 -0600",
@@ -5913,15 +5922,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d93b",
       "pubDate": "Mon, 23 Nov 2026 13:55:27 -0600",
       "description": "1. PRIMARY: CGC KATHERINE WALKER / SECONDARY: ANT LONG ISLAND SOUND 2. AID NAME: BRIDGEPORT HARBOR CHANEL LIGHTED BUOY 13 3. LLNR: 24640 4. NARRATIVE: GOOD SAM - UNVERIFIED - SECTOR LONG ISLAND SOUND RCVD A UNVERIFIED REPORT THAT THE BRIDGEPORT HARBOR CHANNEL LIGHTED BUOY 13 WAS SIGHTED EXTINGUISHED. 5. SEC LIS BNM 0292-26 - LONG ISLAND SOUND - STRATFORD POINT TO SHERWOOD POINT - BRIDGEPORT HARBOR - THE BRIDGEPORT HARBOR CHANNEL LIGHTED BUOY 13 (LLNR 24640) IS EXTINGUISHED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//261901Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Long Island Sound",
-      "category": "USCG BNM",
-      "title": "SAFETY/LONG ISLAND SOUND - STRATFORD POINT TO SHERWOOD POINT - BRIDGEPORT HARBOR/ATON/SEC LIS BNM 0291-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d58d",
-      "pubDate": "Mon, 23 Nov 2026 12:56:26 -0600",
-      "description": "1. PRIMARY: CGC PENOBSCOT BAY / SECONDARY: ANT LONG ISLAND SOUND 2. AID NAME: BRIDGEPORT HARBOR LIGHT 7 3. LLNR: 24605 4. NARRATIVE: GOOD SAM - UNVERIFIED - SECTOR LONG ISLAND SOUND RCVD A UNVERIFIED REPORT THAT BRIDGEPORT HARBOR LIGHT 7 WAS SIGHTED EXTINGUISHED. 5. SEC LIS BNM 0291-26 - LONG ISLAND SOUND - STRATFORD POINT TO SHERWOOD POINT - BRIDGEPORT HARBOR - THE BRIDGEPORT HARBOR LIGHT 7 (LLNR 24605) IS EXTINGUISHED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//261829Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -6602,6 +6602,33 @@
     {
       "sector": "Sector Mobile",
       "category": "USCG BNM",
+      "title": "SAFETY/WEST BAY TO SANTA ROSA SOUND/ATON/SEC MOB BNM 0527-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d6bc",
+      "pubDate": "Thu, 17 Dec 2026 17:16:17 -0600",
+      "description": "FL - WEST BAY TO SANTA ROSA SOUND \u2013 CHOCTAWATCHEE BAY 1. ENTRANCE BUOY 10 (LLNR 4580) AID REPORTED OFF STATION AND EAST OF CRAB ISLAND. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310600Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Mobile",
+      "category": "USCG BNM",
+      "title": "SAFETY/WEST BAY TO SANTA ROSA SOUND /ATON/SEC MOB BNM 0526-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d789",
+      "pubDate": "Thu, 17 Dec 2026 17:16:00 -0600",
+      "description": "FL - WEST BAY TO SANTA ROSA SOUND \u2013 CHOCTAWATCHEE BAY 1. ENTRANCE BUOY 7 (LLNR 4565) AID REPORTED OFF STATION AND UNDER DESTIN BRIDGE. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310600Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Mobile",
+      "category": "USCG BNM",
+      "title": "SAFETY/WEST BAY TO SANTA ROSA SOUND /ATON/SEC MOB BNM 0525-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d788",
+      "pubDate": "Thu, 17 Dec 2026 17:15:43 -0600",
+      "description": "FL - WEST BAY TO SANTA ROSA SOUND \u2013 CHOCTAWATCHEE BAY 1. ENTRANCE BUOY 5A (LLNR 4560) AID REPORTED OFF STATION AND UNDER DESTIN BRIDGE. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310600Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Mobile",
+      "category": "USCG BNM",
       "title": "SAFETY/SANTA ROSA SOUND TO DAUPHIN ISLAND/ATON/SEC MOB BNM 0518-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436ca7b",
       "pubDate": "Thu, 17 Dec 2026 12:19:02 -0600",
@@ -6795,33 +6822,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43501fb",
       "pubDate": "Thu, 03 Dec 2026 12:07:13 -0600",
       "description": "PASS AUX HERONS BUOY 6 (LLNR 34000) AID IS OFF STATION. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//170600Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Mobile",
-      "category": "USCG BNM",
-      "title": "SAFETY/THEODORE SHIP CHANNEL/ATON/SEC MOB BNM 0505-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435029d",
-      "pubDate": "Thu, 03 Dec 2026 12:06:19 -0600",
-      "description": "THEODORE SHIP CHANNEL LIGHT 1 (LLNR 6535) AID IS EXTINGUISHED. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//170600Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Mobile",
-      "category": "USCG BNM",
-      "title": "SAFETY/MOBILE BAY/ATON/SEC MOB BNM 0504-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43501f6",
-      "pubDate": "Thu, 03 Dec 2026 12:05:10 -0600",
-      "description": "MOBILE CHANNEL LIGHTED BUOY 29 (LLNR 6295) AID IS EXTINGUISHED. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//170600Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Mobile",
-      "category": "USCG BNM",
-      "title": "SAFETY/MOBILE BAY/ATON/SEC MOB BNM 0503-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435028d",
-      "pubDate": "Thu, 03 Dec 2026 12:03:21 -0600",
-      "description": "MOBILE CHANNEL LIGHTED BUOY 60 (LLNR 6570) AID IS EXTINGUISHED. MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//170600Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7502,6 +7502,15 @@
     {
       "sector": "Sector Northern Great Lakes",
       "category": "USCG BNM",
+      "title": "SAFETY/SAINT MARYS RIVER /ATON/SEC NGL BNM 0180-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d8dc",
+      "pubDate": "Thu, 17 Dec 2026 18:00:20 -0600",
+      "description": "1. MOON ISLAND LIGHTED BUOY 13 (LLNR 13695) EXTINGUISHED 2. REPORTING SOURCE - USCGC BUCKTHORN 3. BNM TO FOLLOW CANCEL AT//312354Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern Great Lakes",
+      "category": "USCG BNM",
       "title": "SAFETY/MI - ST MARYS RIVER/ATON/SEC NGL BNM 0179-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436c16b",
       "pubDate": "Thu, 17 Dec 2026 09:18:47 -0600",
@@ -7713,15 +7722,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4321d1e",
       "pubDate": "Sun, 08 Nov 2026 20:22:19 -0600",
       "description": "1. MUNUSCONG CHANNEL LB 8 (LLNR 13065) IS REPORTED EXTINGUSIHED. 2. ALL MARINEERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//222340Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern Great Lakes",
-      "category": "USCG BNM",
-      "title": "SAFETY/MI- LAKE MICHIGAN - LANSING SHOAL/ATON/SEC NGL BNM 0163-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/431dce5",
-      "pubDate": "Thu, 05 Nov 2026 20:59:48 -0600",
-      "description": "1. LANSING SHOAL LIGHT (LLNR 21535) SOUND SIGNAL REPORTED INOPERABLE. 2. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//200254Z NOV 26// BT",
       "has_geometry": false
     },
     {
@@ -9977,6 +9977,15 @@
     {
       "sector": "Sector Virginia",
       "category": "USCG BNM",
+      "title": "CANCELLATION - MULTIPLE/SEC SVA",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d787",
+      "pubDate": "Thu, 17 Dec 2026 17:15:23 -0600",
+      "description": "1. SEC SVA BNM 0397-26 DTG 102050Z DEC 26 A. AID NAME: CHESAPEAKE CHANNEL LIGHTED BUOY 44 B. LLNR: 7305 C. COMMENTS: REPLACED M860 WITH NEW BATTERY NUMBER 05-201631, SOC 100%, 12.87V, SET TO FLSH 2.5S @ 65 CANDELA. AID LWP. 2. SEC SVA BNM 0404-26 DTG 161128Z DEC 26 A. AID NAME: LYNNHAVEN INLET LIGHT 1L B. LLNR: 10130 C. COMMENTS: FALSE REPORT, FOUND AID WATCHING PROPERLY WITH NO NEW DAMAGE. VERIFED LIGHT, ALL SAT LWP. BT CANCEL MESSAGES: {SEC SVA BNM 0397-26 DTG 102050Z DEC 26, SEC SVA BNM 0404-26 DTG 161128Z DEC 26}",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
       "title": "SAFETY/LYNNHAVENT INLET- CHESAPEAKE BAY- VA /ATON/SEC SVA BNM 0404-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4369546",
       "pubDate": "Wed, 16 Dec 2026 06:41:16 -0600",
@@ -10188,15 +10197,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e8f1",
       "pubDate": "Wed, 02 Dec 2026 16:53:54 -0600",
       "description": "SUBJ: ATON DISCREPANCY 1.ANTIPOISON CREEK LT 4 (LLNR 16010) AID RPTD MISING DAYBOARD A. RPTD PARTY, CG AUXILIARY B. NOTIFIED PRIMARY UNIT ANT MILFORD HAVEN c. SEC VA ISSUED BNM 0387-26 CANCEL AT//162246Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "SAFETY/DYMER CREEK/ATON/SEC SVA BNM 0386-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e985",
-      "pubDate": "Wed, 02 Dec 2026 16:52:02 -0600",
-      "description": "SUBJ: ATON DISCREPANCY 1.DYMER CREEK ENTRANCE LIGHT 2 (LLNR 16035) AID RPTD WITH DAMAGED DAYBOARDS A. RPTD PARTY, CG AUXILIARY B. NOTIFIED PRIMARY UNIT ANT MILFORD HAVEN c. SEC VA ISSUED BNM 0386-26 CANCEL AT//162241Z DEC 26// BT",
       "has_geometry": false
     },
     {
