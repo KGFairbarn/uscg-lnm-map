@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T07:40:43.064648+00:00",
+  "updated_utc": "2026-12-18T14:38:14.114424+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -9977,6 +9977,15 @@
     {
       "sector": "Sector Virginia",
       "category": "USCG BNM",
+      "title": "SAFETY/HAMPTON ROADS - ELIZABETH RIVER/ATON/SEC SVA BNM 0405-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436df89",
+      "pubDate": "Fri, 18 Dec 2026 04:23:35 -0600",
+      "description": "ELIZABETH RIVER LIGHTED BUOY 8 (LLNR 9500) IS RPTD EXTINGUISHED CANCEL AT//010947Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
       "title": "CANCELLATION - MULTIPLE/SEC SVA",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436d787",
       "pubDate": "Thu, 17 Dec 2026 17:15:23 -0600",
@@ -10188,15 +10197,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434f98f",
       "pubDate": "Thu, 03 Dec 2026 09:09:20 -0600",
       "description": "SUBJ: ATON DISCREPANCY 1. LYNNHAVEN INLET LIGHT 4 (LLNR 10138) RPTD EXTINGUISHED. A. RPTD BY MARYLAND PILOTS. B. NOTIFIED PRIMARY SERVICING UNIT, ANT HAMPTON ROADS C. ISSUED SEC SVA BNM 0388-26 CANCEL AT//171700Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "SAFETY/ ANTIPOISON CREEK/ATON/SEC SVA BNM 0387-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e8f1",
-      "pubDate": "Wed, 02 Dec 2026 16:53:54 -0600",
-      "description": "SUBJ: ATON DISCREPANCY 1.ANTIPOISON CREEK LT 4 (LLNR 16010) AID RPTD MISING DAYBOARD A. RPTD PARTY, CG AUXILIARY B. NOTIFIED PRIMARY UNIT ANT MILFORD HAVEN c. SEC VA ISSUED BNM 0387-26 CANCEL AT//162246Z DEC 26// BT",
       "has_geometry": false
     },
     {

@@ -1638,55 +1638,6 @@
         "coordinates": [
           [
             [
-              -119.46119999999996,
-              34.20440000000008
-            ],
-            [
-              -119.95589999999999,
-              33.669800000000066
-            ],
-            [
-              -119.19219999999996,
-              33.620400000000075
-            ],
-            [
-              -119.46119999999996,
-              34.20440000000008
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59501,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1796256000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.4612,34.2044],[-119.9559,33.6698],[-119.1922,33.6204],[-119.4612,34.2044]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796233425000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Motor Vessel INDEPENDENCE will conduct submerged gear operations off the coast of California from December 3 through December 17, 2026. The specific operating location each day will be selected based on weather and sea-state conditions. On December 3, operations will occur within 3 nautical miles of 34.2044, -119.4612. From December 4 through December 17, operations will occur within 3 nautical miles of either 33.6698, -119.9559, or 33.6204, -119.1922, depending on weather conditions. M/V INDEPENDENCE will monitor VHF-FM Channels 16 and 13. For further information or comments, contact LCDR Pete Schmillen at 805-982-1185. All mariners are advised to transit the area with caution. ENC: US3CA69M. Chart: 18720.",
-        "END_DATE": 1797638399000,
-        "ESRI_OID": 59501,
-        "MODIFIED_DATE": 1796235778000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59501,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Naval Activity",
-        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Naval Activity/Naval Testing (Surface/Underwater)",
-        "TYPE": "Naval Testing (Surface/Underwater)",
-        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385490
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -123.06980999999996,
               48.193350000000066
             ],

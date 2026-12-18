@@ -2242,59 +2242,6 @@
         "coordinates": [
           [
             [
-              -114.33499999999998,
-              33.481670000000065
-            ],
-            [
-              -114.47459999999995,
-              33.365000000000066
-            ],
-            [
-              -114.33499999999998,
-              33.24833000000007
-            ],
-            [
-              -114.19539999999995,
-              33.365000000000066
-            ],
-            [
-              -114.33499999999998,
-              33.481670000000065
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60380,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1797206400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-114.335,33.48167],[-114.4746,33.365],[-114.335,33.24833],[-114.1954,33.365],[-114.335,33.48167]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797272107000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mariners should be aware of possible short-term degradation or temporary outage of Global Positioning System (GPS) information. This degradation may occur while operating near Yuma Proving Ground, AZ. The testing will be centered at approximately 33.36500, -114.33500, with potential impacts extending out to 7 nautical miles at 50 feet Above Ground Level (AGL).\n\nThe testing is scheduled for the following dates and times:\n\nDecember 14\u201317, 2026 (MST - Arizona Local): 10:01 a.m. \u2013 1:59 p.m. daily\n\nDecember 14\u201317, 2026 (PST - California Local): 9:01 a.m. \u2013 12:59 p.m. daily\n\nIn the unlikely event that mariners experience an anomaly with GPS or AIS, mariners are advised to notify their local Coast Guard Sector Command Center immediately. For more details or comments, contact the NAVCEN NIS Watch at (866) 944-5748 or NAVCENwatch@uscg.mil. All mariners are advised to maintain an increased awareness in the area.",
-        "END_DATE": 1797638399000,
-        "ESRI_OID": 60380,
-        "MODIFIED_DATE": 1797284056000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60380,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Miscellaneous",
-        "TITLE": "NAVAREA XII/General/Miscellaneous",
-        "TYPE": null,
-        "WATERWAY_NAME": "NAVAREA XII",
-        "WTRW_UID": 100117271030
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -117.24928999999997,
               32.759520000000066
             ],
