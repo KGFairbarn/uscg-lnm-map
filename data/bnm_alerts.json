@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18T22:59:22.886713+00:00",
+  "updated_utc": "2026-12-19T01:57:13.368502+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3002,6 +3002,33 @@
     {
       "sector": "Sector Columbia River",
       "category": "USCG BNM",
+      "title": "SAFETY/COLUMBIA RIVER-VANCOUVER TO BONNEVILLE- LADY ISLAND/ATON/SEC SCR BNM 0221-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436faf6",
+      "pubDate": "Fri, 18 Dec 2026 17:48:47 -0600",
+      "description": "LADY ISLAND UPPER RANGE REAR LIGHT LLNR: 11515 MAY NOT BE DISPLAYING PROPER CHARACTERISTICS CANCEL AT//252337Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
+      "title": "SAFETY/COLUMBIA RIVER-VANCOUVER TO BONEVILLE-LADY ISLAND/ATON/SEC SCR BNM 0220-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fb4c",
+      "pubDate": "Fri, 18 Dec 2026 17:30:38 -0600",
+      "description": "LADY ISLAND UPPER RANGE FRONT LIGHT LLNR:11510 MAY NOT BE DISPLAYING PROPER CHARACTERISTICS CANCEL AT//252324Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SCR BNM 0210-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fb48",
+      "pubDate": "Fri, 18 Dec 2026 17:29:50 -0600",
+      "description": "1. CANCEL SEC SCR BNM 0210-26 DTG 141914Z DEC 26 2. UMPQUA RIVER REGULATED BOATTING AREA WARNING SIGN LLNR: 9250 LWP BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SCR BNM 0205-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436f80c",
       "pubDate": "Fri, 18 Dec 2026 16:10:11 -0600",
@@ -3195,33 +3222,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435e45d",
       "pubDate": "Thu, 10 Dec 2026 11:30:04 -0600",
       "description": "EUREKA CHANNEL LIGHTED BUOY 73 (LLNR 10575) IS WATCHING PROPERLY. CANCEL AT//171651Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "SAFETY/OREGON - SIUSLAW RIVER /ATON/SEC SCR BNM 0200-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43579c1",
-      "pubDate": "Mon, 07 Dec 2026 14:54:10 -0600",
-      "description": "SIUSLAW RIVER CHANNEL BUOY 11 (LLNR: 9501) IS OFF STATION. CANCEL AT//141902Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SCR BNM 0199-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43570cb",
-      "pubDate": "Mon, 07 Dec 2026 11:54:58 -0600",
-      "description": "1. CANCEL SEC SCR BNM 0199-26 DTG 071404Z DEC 26. 2. COLUMBIA RIVER ENTRANCE RANGE REAR LIGHT (LLNR: 9900) IS WATCHING PROPERLY. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "SAFETY/COLUMBIA RIVER - PACIFIC OCEAN TO HARRINGTON POINT/ATON/SEC SCR BNM 0199-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4356582",
-      "pubDate": "Mon, 07 Dec 2026 08:14:30 -0600",
-      "description": "1. COLUMBIA RIVER ENTRANCE RANGE REAR LIGHT (LLNR 9900) IS REPORTED EXTINGUISHED. CANCEL AT//141406Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -8177,6 +8177,15 @@
     {
       "sector": "Sector Puget Sound",
       "category": "USCG BNM",
+      "title": "SAFETY/WASHINGTON - PUGET SOUND - DUWAMISH WATERWAY/BRIDGE/SEC SPS BNM 0124-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fbdc",
+      "pubDate": "Fri, 18 Dec 2026 18:20:16 -0600",
+      "description": "THE SPOKANE STREET BRIDGE, LIGHT LIST NUMBER 16870.1, IS RESTRICTED IN ITS ABILITY TO OPEN. CANCEL AT//260002Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Puget Sound",
+      "category": "USCG BNM",
       "title": "SAFETY/WASHINGTON - LAKE WASHINGTON SHIP CANAL - LAKE UNION/ATON/SEC SPS BNM 0123-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436f031",
       "pubDate": "Fri, 18 Dec 2026 12:38:51 -0600",
@@ -8388,15 +8397,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43308d8",
       "pubDate": "Mon, 16 Nov 2026 19:32:53 -0600",
       "description": "INTERSTATE 5 HIGHWAY BRIDGE (LLNR 18230) LIGHT REPORTED AS FACING 180 DEGREES IN THE WRONG DIRECTION IVO LAKE WASHINGTON CANAL. CANCEL AT//231848Z NOV 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Puget Sound",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SPS BNM 0099-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432fc28",
-      "pubDate": "Mon, 16 Nov 2026 12:57:22 -0600",
-      "description": "1. CANCEL SEC SPS BNM 0099-26 DTG 151809Z NOV 26 BT",
       "has_geometry": false
     },
     {
@@ -9077,6 +9077,15 @@
     {
       "sector": "Sector Southeast Alaska",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SEAK BNM 0207-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fb4b",
+      "pubDate": "Fri, 18 Dec 2026 17:30:17 -0600",
+      "description": "1. CANCEL SEC SEAK BNM 0207-26 DTG 120021Z DEC 26 A. AID NAME: SHEEP CREEK LIGHT 2 B. LLNR: 23665 C. SUPERCEDED BY: BNM 210-26 D. COMMENTS: USCGC ELDERBERRY/STA JUNEAU FIXED ATON, WATCHING PROPERLY NOW. CANCEL AT TIME // 202359Z DEC 26 // BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Southeast Alaska",
+      "category": "USCG BNM",
       "title": "SAFETY/TONGASS NARROWS/ATON/SEC SEAK BNM 0208-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4363f42",
       "pubDate": "Sun, 13 Dec 2026 21:06:55 -0600",
@@ -9289,15 +9298,6 @@
       "pubDate": "Mon, 12 Oct 2026 04:43:53 -0500",
       "description": "SUBJ/SAFETY BROADCAST NOTICE TO MARINERS//A// BROADCAST AT J, X COMMUNICATIONS COMMAND CHESAPEAKE BROADCAST ONCE UPON RECEIPT ON 4426KHZ SECTOR BROADCAST UPON RECEIPT AND ON SCHEDULED UNTIL CANCELLED// SECTOR SOUTHEAST BNM 185-26 ALASKA - SOUTHEAST - SITKA SOUND THE HARRIS ISLAND LIGHT 2 (LLNR 22000) IS REPORTED AS MISSING 01 6TR DAYBOARD. CANCEL AT//250800Z OCT 26// BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Sector Southeast Alaska",
-      "category": "USCG BNM",
-      "title": "SAFETY/ALASKA - SOUTHEAST - TLEVAK STRAIT - DALL ISLAND/ATON/SEC SEAK BNM 0184-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42e42c3",
-      "pubDate": "Tue, 06 Oct 2026 23:47:10 -0500",
-      "description": "THE VIEW COVE ENTRANCE LIGHT (LLNR 24430) PREVIOUSLY REPORTED AS HAVING MISSING DAYBOARDS IN POSN 55-03.165N 132-57.866W, HAS BEEN REPAIRED AND IS NOW WATCHING PROPERLY. CANCEL SECTOR SOUTHEAST ALASKA BNM 114-26, DTG 031550Z JUN 26. CANCEL AT//080957Z OCT 26// BT",
-      "has_geometry": true
     },
     {
       "sector": "Sector Southeastern New England",
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "SAFETY/TAMPA BAY ENTRANCE/ATON/SEC SSP BNM 0396-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fb46",
+      "pubDate": "Fri, 18 Dec 2026 17:29:20 -0600",
+      "description": "MANATEE RIVER DAYBEACON 22 (LLNR 22055) IS REPORTED OFFSTATION AND A HAZNAV. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//012359Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SSP BNM 0381-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436f413",
       "pubDate": "Fri, 18 Dec 2026 14:14:34 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4357e0f",
       "pubDate": "Mon, 07 Dec 2026 16:36:44 -0600",
       "description": "HOMOSASSA RIVER DBN 63 (LLNR 28600) IS MISSING. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//212359Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "SAFETY/TAMPA BAY ENTRANCE/ATON/SEC SSP BNM 0382-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4357e0c",
-      "pubDate": "Mon, 07 Dec 2026 16:36:16 -0600",
-      "description": "MANATEE RIVER LT 24A (LLNR 22080) IS DAMAGED WITH BOARD UPSIDE DOWN. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//212359Z DEC 26// BT",
       "has_geometry": false
     },
     {
