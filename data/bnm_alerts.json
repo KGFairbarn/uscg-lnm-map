@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T17:49:10.081816+00:00",
+  "updated_utc": "2026-12-19T20:48:48.072336+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -101,6 +101,15 @@
     "Southwest Coast Guard District (dpw)": "USCG BNM"
   },
   "alerts": [
+    {
+      "sector": "Atlantic Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437083f",
+      "pubDate": "Sat, 19 Dec 2026 12:24:54 -0600",
+      "description": "The latest briefing for the western Atlantic is attached, updated for rapidly intensifying low pressure that will bring areas of storm- and hurricane-force conditions well offshore of the east coast. Mariners should exercise avoidance now! As the system will be moving well out into the north Atlantic, this will be the only briefing on the system. Looking ahead, mariners should monitor later forecasts as a strong cold front will bring the potential of storm-force winds once again off of the east coast as early as Thursday. If there are any questions email ncep.otc.marine-ops@noaa.gov USCG DEC 1",
+      "has_geometry": false
+    },
     {
       "sector": "Atlantic Hazardous Weather Outlook",
       "category": "GPS & Weather",
@@ -315,15 +324,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42bdfb5",
       "pubDate": "Mon, 21 Sep 2026 17:39:08 -0500",
       "description": "The latest briefing for the western Atlantic is attached, updated for low pressure that will develop and intensify off of the East Coast, with areas of storm-force sustained winds Thursday afternoon. The next scheduled briefing will be an update on Tuesday, September 22 by noon EDT. If there are any questions email ncep.opc.idss@noaa.gov USCG SEP 21 2026 - Atlantic.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Atlantic Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "NWS Tropical Atlantic Marine Weather Briefing",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/415aa3f",
-      "pubDate": "Sun, 03 May 2026 19:20:26 -0500",
-      "description": "Greetings, Blue Water Mariners, The Sunday edition of the Tropical Marine Weather Briefing is now available at: https://www.youtube.com/watch?v=HTbfqZ6Wcuk No significant wind and wave related hazards are expected through Fri. However, active thunderstorms are expected early Monday through Wednesday, along a west Atlantic cold front and an associated low pressure center, that is forecast to develop across the NW Bahamas tonight and ride northeastward along the front, before lifting N of 31N on Wednesday. Remember to check for the latest marine forecasts at hurricanes.gov/marine. Fair winds and",
       "has_geometry": false
     },
     {
@@ -2328,6 +2328,15 @@
       "sector": "Pacific Hazardous Weather Outlook",
       "category": "GPS & Weather",
       "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43708cc",
+      "pubDate": "Sat, 19 Dec 2026 12:26:33 -0600",
+      "description": "The latest briefing for the Pacific Coast is attached, updated for low pressure well out in the north Pacific that will move east-northeast, rapidly intensifying as it approaches 41N131W Sunday morning. An area of hurricane-force sustained winds will occur along and near the track of the low, near 40N132W, Sunday morning. Storm-force winds are expected offshore of the Pacific coast, especially between Point Arena and Cape Blanco, Sunday into early Sunday evening. Mariners should execute avoidance plans now! The next scheduled briefing will be an update Sunday, December 20, by noon PST. If ther",
+      "has_geometry": false
+    },
+    {
+      "sector": "Pacific Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434f41b",
       "pubDate": "Thu, 03 Dec 2026 06:57:51 -0600",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the storm-force low affecting the outer Washington and Oregon waters today with winds up to 50 kt gusting to 60 kt and seas building to 18-27 ft. Conditions will improve from W-E tonight as the low moves inland and weakens. If there are any questions email ncep.opc.idss@noaa.gov This will be the final briefing on this system. The next briefing will be issued when storm-force or greater conditions are expected. Thank you! USCG DEC 3 2026 - Pacific.pdf",
@@ -2538,15 +2547,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40aa503",
       "pubDate": "Thu, 19 Feb 2026 13:44:36 -0600",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the developing storm-force low pressure system that will affect the waters from Northern California to Washington this weekend, bringing winds of 45-50 kt gusting to 60 kt and seas building to 20-25 ft. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Friday, FEB 20, by noon PST or 2000 UTC. Thank you! USCG FEB 19 2026 - Pacific.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Pacific Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Hazardous Weather Outlook for the Pacific Coast",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/3e17ce5",
-      "pubDate": "Wed, 21 May 2025 12:04:38 -0500",
-      "description": "The latest briefing for the Pacific Coast is attached. Please note that due to staffing constraints, routine Wednesday briefings will be temporarily suspended. Situational updates for significant events, normally tropical systems, or systems with storm- or hurricane-force winds, will continue. We apologize for the inconvenience and will return to routine Wednesday briefings as soon as possible. If there are any questions email ncep.opc.idss@noaa.gov Darin USCG MAY 21 2025 - Pacific.pdf",
       "has_geometry": false
     },
     {
@@ -6152,6 +6152,15 @@
     {
       "sector": "Sector Maryland-National Capital Region",
       "category": "USCG BNM",
+      "title": "SAFETY/MD - CHESAPEAKE BAY - SOUTH RIVER (CHART US5MD1MB)/ATON/SEC MNCR BNM 0419-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370825",
+      "pubDate": "Sat, 19 Dec 2026 12:05:35 -0600",
+      "description": "A. SOUTH RIVER LT 11 (LLNR 19625) SUBMERGED. CANCEL AT//262000Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Maryland-National Capital Region",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC MNCR BNM 0416-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435d919",
       "pubDate": "Thu, 10 Dec 2026 07:20:29 -0600",
@@ -6363,15 +6372,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433f666",
       "pubDate": "Tue, 24 Nov 2026 11:04:39 -0600",
       "description": "1. CHESAPEAKE CHANNEL LIGHTED BUOY 64 (LLNR 7495) IMPROPER CHARACTERISTICS. CANCEL AT//012000Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Maryland-National Capital Region",
-      "category": "USCG BNM",
-      "title": "SAFETY/CHESAPEAKE BAY - ROCK HALL HARBOR (CHART US5BALAF)./ATON/SEC MNCR BNM 0393-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433f1ef",
-      "pubDate": "Tue, 24 Nov 2026 09:38:37 -0600",
-      "description": "1. SWAN CREEK ENTRANCE LIGHT 6 (LLNR 26870) RPTD SHOWING IMPROPER CHARACTERISTICS. CANCEL AT//012000Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC OHV BNM 0629-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370820",
+      "pubDate": "Sat, 19 Dec 2026 12:04:40 -0600",
+      "description": "1. CANCEL SEC OHV BNM 0629-26 DTG 181302Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "SAFETY/TENNESSEE RIVER MM 647-647.3/MARINE EVENT/SEC OHV BNM 0630-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370135",
       "pubDate": "Sat, 19 Dec 2026 03:04:59 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355140",
       "pubDate": "Sun, 06 Dec 2026 07:41:23 -0600",
       "description": "CAPTAIN OF THE PORT OHIO VALLEY ADVISES ALL MARINERS OF A SAFETY ZONE AT GREEN RIVER MILE MARKER 49.0 ON DECEMBER 7 THRU DECEMBER 10, 2026, FROM 7 A.M TO 5 P.M EACH DAY. AERIAL POWER LINES AND CABLES WILL BE REPLACED AND THE RIVER WILL BE OPEN TO NAVIGATIONAL TRAFFIC EXCEPT FOR BRIEF DELAYS WHICH MAY BE NECESSARY WHERE TRAFFIC NEEDS TO STOP. ALL TRAFFIC SHALL MAKE CONTACT WITH SAFETY BOATS ON SCENE ON MARINE RADIO FOR PASSING INSTRUCTIONS. ALTERNATE MEANS FOR COMMUNICATION WILL BE BY PHONE 270-836-3389 AND 270-526-7089 CANCEL AT//110300Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/GREEN RIVER/SAFETY ZONE/SEC OHV BNM 0614-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4354ed1",
-      "pubDate": "Sun, 06 Dec 2026 05:02:46 -0600",
-      "description": "CAPTAIN OF THE POWER OHIO VALLEY ADVISES ALL MARINERS OF A SAFETY ZONE AT GREEN RIVER MILE MARKER 49.0 ON DECEMBER 7 THRU DECEMBER 10, 2026, FROM 7 A.M TO 5 P.M EACH DAY. AERIAL POWER LINES AND CABLES WILL BE REPLACED AND THE RIVER WILL BE OPEN TO NAVIGATIONAL TRAFFIC EXCEPT FOR BRIEF DELAYS WHICH MAY BE NECESSARY WHERE TRAFFIC NEEDS TO STOP. ALL TRAFFIC SHALL MAKE CONTACT WITH SAFETY BOATS ON SCENE ON MARINE RADIO FOR PASSING INSTRUCTIONS. ALTERNATE MEANS FOR COMMUNICATION WILL BE BY PHONE 270-836-3389 AND 270-526-7089 CANCEL AT//102200Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SSP BNM 0400-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370827",
+      "pubDate": "Sat, 19 Dec 2026 12:06:24 -0600",
+      "description": "1. CANCEL SEC SSP BNM 0400-26 DTG 190545Z DEC 26 A. AID NAME: TAMPA BAY F CH OUTBOUND RANGE FRONT LIGHT B. LLNR: 22795 C. SUPERCEDED BY: ANT ST PETE D. COMMENTS: LWP BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "SAFETY/TAMPA BAY/ATON/SEC SSP BNM 0400-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370025",
       "pubDate": "Fri, 18 Dec 2026 23:52:24 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435a609",
       "pubDate": "Tue, 08 Dec 2026 18:39:09 -0600",
       "description": "HARNEY PT RIM CHN DBN 21 (LLRN 53620) IS RPTD DESTROYED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//222359Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "SAFETY/CALOOSAHATCHEE RIVER/ATON/SEC SSP BNM 0386-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435a5fe",
-      "pubDate": "Tue, 08 Dec 2026 18:34:00 -0600",
-      "description": "PLATO CANAL DBN 12 (LLRN 53470) IS RPTD TRUB WITH NO NUMBERS. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//222359Z DEC 26// BT",
       "has_geometry": false
     },
     {
