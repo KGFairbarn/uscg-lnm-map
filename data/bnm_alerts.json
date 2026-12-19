@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T13:30:13.021465+00:00",
+  "updated_utc": "2026-12-19T17:49:10.081816+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -554,10 +554,10 @@
     {
       "sector": "East Coast Guard District (dpw)",
       "category": "USCG BNM",
-      "title": "SAFETY/BEAUFORT HARBOR /ATON/SEC SNC BNM 0511-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fe58",
-      "pubDate": "Fri, 18 Dec 2026 20:38:49 -0600",
-      "description": "THE BEAUFORT HARBOR CHANNEL LIGHTED BUOY 1 (LLNR 34804) HAS BEEN REPORTED OFFSTATION. CANCEL AT//260115Z DEC 26// BT",
+      "title": "CANCELLATION/CGD-E BNM 0569-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43705bf",
+      "pubDate": "Sat, 19 Dec 2026 09:33:52 -0600",
+      "description": "1. CANCEL CGD-E BNM 0569-26 DTG 161431Z DEC 26 BT",
       "has_geometry": false
     },
     {
@@ -7277,6 +7277,15 @@
     {
       "sector": "Sector North Carolina",
       "category": "USCG BNM",
+      "title": "SAFETY/BEAUFORT HARBOR /ATON/SEC SNC BNM 0511-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370539",
+      "pubDate": "Sat, 19 Dec 2026 08:52:51 -0600",
+      "description": "THE BEAUFORT HARBOR CHANNEL LIGHTED BUOY 1 (LLNR 34804) HAS BEEN REPORTED OFFSTATION. CANCEL AT//260115Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector North Carolina",
+      "category": "USCG BNM",
       "title": "CANCELLATION - MULTIPLE/SEC SNC",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436cd73",
       "pubDate": "Thu, 17 Dec 2026 13:17:04 -0600",
@@ -7488,15 +7497,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355983",
       "pubDate": "Sun, 06 Dec 2026 16:41:38 -0600",
       "description": "MCB CAMP LEJEUNE NOTICE OF LIVE FIRE TRAINING AND EXERCISES FOR 07-13 DECEMBER 2026. THE RESTRICTED AREAS IN THE NEW RIVER, AS SHOWN ON NATIONAL OCEAN SERVICE CHART 11542 THAT WILL BE CLOSED TO NAVIGATION BECAUSE OF STONE BAY RIFLE RANGE FIRING EXERCISES DURING THE FOLLOWING PERIODS: STONE CREEK SECTOR 12:01 A.M. TO MIDNIGHT \u2013 DAILY STONE BAY SECTOR 12:01 A.M. TO MIDNIGHT \u2013 DAILY WEST OF THE 77 (DEG) 26 (MIN) LONGITUDE LINE. THE RESTRICTED AREAS THAT MAY BE CLOSED TO NAVIGATION BECAUSE OF FIRING EXERCISES DURING THE FOLLOWING PERIODS: TRAPS BAY SECTOR 12:01 A.M. TO MIDNIGHT \u2013 DAILY COURTHOUSE ",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector North Carolina",
-      "category": "USCG BNM",
-      "title": "UPDATE/ROANOKE SOUND/ATON/SEC SNC BNM 0491-26 UPDATE-1",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43542ed",
-      "pubDate": "Sat, 05 Dec 2026 10:53:19 -0600",
-      "description": "MANTEO CHANNEL DAYBEACON 3 (LLNR 28537) MISSING. SET TRUB. CANCEL AT//121635Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -9977,6 +9977,15 @@
     {
       "sector": "Sector Virginia",
       "category": "USCG BNM",
+      "title": "SAFETY/JAMES RIVER/ATON/SEC SVA BNM 0406-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437065a",
+      "pubDate": "Sat, 19 Dec 2026 09:34:33 -0600",
+      "description": "SUBJ: ATON DISCREPANCY 1. JAMES RIVER CHANNEL LIGHTED BUOY 76 (LLNR 12320) A. RPTD BY CAPE HENRY PILOT TOWER / 757-233-3020 B. SINKING C. SVA ISSUED BNM 0406-26 CANCEL AT//021328Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
       "title": "SAFETY/HAMPTON ROADS - ELIZABETH RIVER/ATON/SEC SVA BNM 0405-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436df89",
       "pubDate": "Fri, 18 Dec 2026 04:23:35 -0600",
@@ -10188,15 +10197,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350234",
       "pubDate": "Thu, 03 Dec 2026 12:16:05 -0600",
       "description": "1. MARINERS ARE ADVISED THAT A BATTLE REENACTMENT WILL TAKE PLACE ON THE INTRACOASTAL CANAL NEAR THE GREAT BRIDGE LOCKS ON DECEMBER 5TH AND 6TH, FROM 1 P.M. TO 1:45 P.M. EACH DAY. MARINERS SHOULD EXERCISE CAUTION WHEN TRANSITING THE AREA. CANCEL AT//061900Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "SAFETY/VA - CHESAPEAKE BAY - LYNNHAVEN INLET/ATON/SEC SVA BNM 0388-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434f98f",
-      "pubDate": "Thu, 03 Dec 2026 09:09:20 -0600",
-      "description": "SUBJ: ATON DISCREPANCY 1. LYNNHAVEN INLET LIGHT 4 (LLNR 10138) RPTD EXTINGUISHED. A. RPTD BY MARYLAND PILOTS. B. NOTIFIED PRIMARY SERVICING UNIT, ANT HAMPTON ROADS C. ISSUED SEC SVA BNM 0388-26 CANCEL AT//171700Z DEC 26// BT",
       "has_geometry": false
     },
     {
