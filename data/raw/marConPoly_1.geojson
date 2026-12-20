@@ -958,6 +958,127 @@
         "coordinates": [
           [
             [
+              -81.40296999999998,
+              31.129590000000064
+            ],
+            [
+              -81.41231999999997,
+              31.12695000000008
+            ],
+            [
+              -81.42120999999997,
+              31.116790000000037
+            ],
+            [
+              -81.42234999999994,
+              31.11728000000005
+            ],
+            [
+              -81.42623999999995,
+              31.112970000000075
+            ],
+            [
+              -81.43321999999995,
+              31.10862000000003
+            ],
+            [
+              -81.45118999999994,
+              31.105000000000075
+            ],
+            [
+              -81.45126999999997,
+              31.10346000000004
+            ],
+            [
+              -81.42799999999994,
+              31.108720000000062
+            ],
+            [
+              -81.41215999999997,
+              31.126780000000053
+            ],
+            [
+              -81.40300999999994,
+              31.12946000000005
+            ],
+            [
+              -81.37607999999994,
+              31.123350000000073
+            ],
+            [
+              -81.27276999999998,
+              31.064890000000048
+            ],
+            [
+              -81.29458999999997,
+              31.043580000000077
+            ],
+            [
+              -81.29412999999994,
+              31.008670000000052
+            ],
+            [
+              -81.27551999999997,
+              31.008410000000026
+            ],
+            [
+              -81.27566999999993,
+              31.043710000000033
+            ],
+            [
+              -81.27200999999997,
+              31.066160000000025
+            ],
+            [
+              -81.34662999999995,
+              31.108400000000074
+            ],
+            [
+              -81.37458999999996,
+              31.124070000000074
+            ],
+            [
+              -81.39560999999998,
+              31.129030000000057
+            ],
+            [
+              -81.40296999999998,
+              31.129590000000064
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60738,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1797724800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.40297,31.12959],[-81.41232,31.12695],[-81.42121,31.11679],[-81.42235,31.11728],[-81.42624,31.11297],[-81.43322,31.10862],[-81.45119,31.105],[-81.45127,31.10346],[-81.428,31.10872],[-81.41216,31.12678],[-81.40301,31.12946],[-81.37608,31.12335],[-81.27277,31.06489],[-81.29459,31.04358],[-81.29413,31.00867],[-81.27552,31.00841],[-81.27567,31.04371],[-81.27201,31.06616],[-81.34663,31.1084],[-81.37459,31.12407],[-81.39561,31.12903],[-81.40297,31.12959]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797803472000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n60738\nGreat Lakes Dredge &amp; Dock Company will commence maintenance dredging. This project includes maintenance dredging of approximately 1,600,000 cubic yards of material in Brunswick Harbor:nCedar Hammock and St. Simons. Material will be disposed of inside the ODMDS.\n\nThe PADRE ISLAND is anticipated to arrive and commence dredging operations on or around December 15th. Please note the ODMDS is currently an active construction site, and material may temporarily stack higher than -25\u2019 MLLW. Mariners are urged to avoid this area until theproject is complete.\n\nOperations are expected to commence on or about December 15, 2026, with an estimated completion date of March 31, 2027. The other vessel operating with this project is the survey/crew boat EAST RIVER.",
+        "END_DATE": 1813363199000,
+        "ESRI_OID": 60738,
+        "MODIFIED_DATE": 1797803491000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secchaexcecozon:secchatersea:secchasublanact:stsimsou:bruriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60738,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "St Simons Sound - Brunswick River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Brunswick River",
+        "WTRW_UID": 100116383692
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -69.76771999999994,
               43.74299000000008
             ],
