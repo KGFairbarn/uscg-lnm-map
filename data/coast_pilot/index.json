@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08T14:49:22.533647+00:00",
+  "updated_utc": "2026-12-20T11:54:37.638954+00:00",
   "source": "https://nauticalcharts.noaa.gov/publications/coast-pilot/index.html",
   "books": [
     {
@@ -45,8 +45,8 @@
     {
       "book": 3,
       "title": "Coast Pilot 3",
-      "edition": "59th",
-      "year": "2026",
+      "edition": "60th",
+      "year": "2027",
       "description": "covers the Atlantic coast from Sandy Hook, NJ to Cape Henry, VA, including Delaware Bay and Chesapeake Bay.",
       "color": "#00a984",
       "pdf_url": "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp3/CPB3_WEB.pdf",
