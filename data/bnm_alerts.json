@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T20:48:48.072336+00:00",
+  "updated_utc": "2026-12-20T03:17:30.444432+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -2777,6 +2777,15 @@
     {
       "sector": "Sector Charleston",
       "category": "USCG BNM",
+      "title": "SAFETY/D7 - SC - PORT ROYAL SOUND/ATON/SEC CHS BNM 0311-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370de8",
+      "pubDate": "Sat, 19 Dec 2026 20:31:44 -0600",
+      "description": "PORT ROYAL LIGHTED BUOY 1 (LLNR 35605) IS REPORTED OFF STATION. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//030126Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Charleston",
+      "category": "USCG BNM",
       "title": "SAFETY/SAPELO SOUND, GEORGIA/ATON/SEC CHS BNM 0310-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436f45b",
       "pubDate": "Fri, 18 Dec 2026 14:14:00 -0600",
@@ -2988,15 +2997,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43486cf",
       "pubDate": "Mon, 30 Nov 2026 09:58:28 -0600",
       "description": "1. WINYAH BAY-CHARLESTON HARBOR LIGHT 127 (LLNR 34550) IS REPORTED MISSING. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//141542Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Charleston",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC CHS BNM 0287-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4345471",
-      "pubDate": "Fri, 27 Nov 2026 15:52:40 -0600",
-      "description": "1. CANCEL SEC CHS BNM 0287-26 DTG 241234Z NOV 26 A. AID NAME: CEDAR HAMMOCK RANGE FRONT LIGHT B. LLNR: 6195 C. SUPERCEDED BY: ANT JAX D. COMMENTS: AID LWP BT",
       "has_geometry": false
     },
     {
@@ -8627,6 +8627,24 @@
     {
       "sector": "Sector San Francisco",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SSF BNM 0139-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370e0a",
+      "pubDate": "Sat, 19 Dec 2026 20:32:46 -0600",
+      "description": "1. CANCEL SEC SSF BNM 0139-26 DTG 101723Z DEC 26 A. AID NAME: OAKLAND BAR CHANNEL LIHTED BELL BUOY 2 B. LLNR: 4606 C. COMMENTS: REPLACEMENT HULL HAS BEEN SET ON STATION, LEFT WATCHING PROPERLY. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector San Francisco",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SSF BNM 0138-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4370de9",
+      "pubDate": "Sat, 19 Dec 2026 20:32:21 -0600",
+      "description": "1. CANCEL SEC SSF BNM 0138-26 DTG 071627Z DEC 26 A. AID NAME: I-680 BENICIA-MARTINEZ HIGHWAY LIGHTS B. LLNR: N/A C. COMMENTS: THE LIGHTS ARE NOW OPERATIONAL. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector San Francisco",
+      "category": "USCG BNM",
       "title": "UPDATE/SACRAMENTO RIVER DEEP WATER SHIP CHANNEL/ATON/SEC SSF BNM 0141-26 UPDATE-1",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b304",
       "pubDate": "Wed, 16 Dec 2026 18:18:18 -0600",
@@ -8829,24 +8847,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433f80d",
       "pubDate": "Tue, 24 Nov 2026 11:39:53 -0600",
       "description": "1. BODEGA HEAD LIGHTED WHISTLE BUOY 30 (LLNR 395) WAS REPORTED AS EXTINGUISHED. 2. REPORTED BY COAST GUARD STATION BODEGA BAY. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector San Francisco",
-      "category": "USCG BNM",
-      "title": "SAFETY/OAKLAND OUTER HARBOR/ATON/SEC SSF BNM 0132-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e909",
-      "pubDate": "Tue, 24 Nov 2026 04:13:44 -0600",
-      "description": "1. THE OAKLAND OUTER HARBOR FORWARD RANGE LIGHT WAS REPORTED EXTINGUISHED. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector San Francisco",
-      "category": "USCG BNM",
-      "title": "SAFETY/CALIFORNIA-SAN FRANCISCO BAY/ATON/SEC SSF BNM 0131-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433cef7",
-      "pubDate": "Mon, 23 Nov 2026 10:23:24 -0600",
-      "description": "1. THE SOUTH SIDE RED PIER LIGHTS AT PIERS 35, 47 AND 48 ON THE RICHMOND/SAN RAFAEL BRIDGE, ARE EXTINGUISHED. ESTIMATED TIME OF REPAIR IS UNKNOWN. BT",
       "has_geometry": false
     },
     {
