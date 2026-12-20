@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T09:39:38.991995+00:00",
+  "updated_utc": "2026-12-20T15:30:53.911339+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -2328,6 +2328,15 @@
       "sector": "Pacific Hazardous Weather Outlook",
       "category": "GPS & Weather",
       "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4371304",
+      "pubDate": "Sun, 20 Dec 2026 06:48:06 -0600",
+      "description": "The latest briefing for the Pacific Coast is attached. This update covers the intensifying low pressure system moving toward the northern California and southern Oregon waters today into tonight. A small area of hurricane-force winds is expected just west of the waters this morning, but these winds will diminish to storm-force over the central waters with winds up to 55 kt gusting to 65 kt and seas building to 24-27 ft. Conditions will gradually improve tonight into Monday. If there are any questions email ncep.otc.marine-ops@noaa.gov This will be the final briefing for this system. The next b",
+      "has_geometry": false
+    },
+    {
+      "sector": "Pacific Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43708cc",
       "pubDate": "Sat, 19 Dec 2026 12:26:33 -0600",
       "description": "The latest briefing for the Pacific Coast is attached, updated for low pressure well out in the north Pacific that will move east-northeast, rapidly intensifying as it approaches 41N131W Sunday morning. An area of hurricane-force sustained winds will occur along and near the track of the low, near 40N132W, Sunday morning. Storm-force winds are expected offshore of the Pacific coast, especially between Point Arena and Cape Blanco, Sunday into early Sunday evening. Mariners should execute avoidance plans now! The next scheduled briefing will be an update Sunday, December 20, by noon PST. If ther",
@@ -2537,15 +2546,6 @@
       "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40aaa36",
       "pubDate": "Thu, 19 Feb 2026 15:08:31 -0600",
-      "description": "The latest briefing for the Pacific Coast is attached. This update covers the developing storm-force low pressure system that will affect the waters from Northern California to Washington this weekend, bringing winds of 45-50 kt gusting to 60 kt and seas building to 20-25 ft. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Friday, FEB 20, by noon PST or 2000 UTC. Thank you! USCG FEB 19 2026 - Pacific.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Pacific Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40aa503",
-      "pubDate": "Thu, 19 Feb 2026 13:44:36 -0600",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the developing storm-force low pressure system that will affect the waters from Northern California to Washington this weekend, bringing winds of 45-50 kt gusting to 60 kt and seas building to 20-25 ft. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Friday, FEB 20, by noon PST or 2000 UTC. Thank you! USCG FEB 19 2026 - Pacific.pdf",
       "has_geometry": false
     },
@@ -6827,6 +6827,15 @@
     {
       "sector": "Sector New Orleans",
       "category": "USCG BNM",
+      "title": "SAFETY/LA - DULAC/HAZARD/SEC NOLA BNM 0709-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437130f",
+      "pubDate": "Sun, 20 Dec 2026 06:51:30 -0600",
+      "description": "THE CG RECEIVED REPORT OF A STATIONARY RUST METAL PIPE APPROXIMATELY 03 FEET ABOVE THE WATERLINE AT AN ANGLE IN THE MIDDLE OF DULAC WATERWAY IN APPROXIMATE POSN 29-23-20.0400N 090-42-55.7400W. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//031151Z JAN 27// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector New Orleans",
+      "category": "USCG BNM",
       "title": "SAFETY/LA - GULF OF MEXICO - SOUTH MARSH ISLAND/ATON/SEC NOLA BNM 0708-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436edd3",
       "pubDate": "Fri, 18 Dec 2026 11:54:41 -0600",
@@ -7038,15 +7047,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435a89f",
       "pubDate": "Tue, 08 Dec 2026 19:29:15 -0600",
       "description": "THE COAST GUARD HAS RECEIVED A REPORT THAT THE LOCKPORT COMPANY CANAL BRIDGE IS INOPERATIONAL IN POSN 29-38.813N 090-32.208W DUE TO A MECHANICAL FAILURE. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//222314Z DEC 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector New Orleans",
-      "category": "USCG BNM",
-      "title": "SAFETY/LA - GOA - MISSISSIPPI CANYON BLOCK 311 PLATFORM A /ATON/SEC NOLA BNM 0686-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43590d6",
-      "pubDate": "Tue, 08 Dec 2026 09:41:26 -0600",
-      "description": "COAST GUARD RECIEVED A REPORT THAT THE FOGHORN ON MISSISSIPPI CANYON BLOCK 311 PLATFORM A IN POSITION 28-38-33.489N 089-47-39.267W, WAS FOUND TO BE INOPERABLE. ALL MARINERS ARE REQUESTED TO EXERCISE CAUTION WHEN TRANSITTING IN THIS AREA. CANCEL AT//221520Z DEC 26// BT",
       "has_geometry": true
     },
     {
@@ -7727,6 +7727,15 @@
     {
       "sector": "Sector Northern New England",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC NNE BNM 0154-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4371395",
+      "pubDate": "Sun, 20 Dec 2026 06:52:02 -0600",
+      "description": "1. SUBJ: ATON / SAFETY BROADCAST NOTICE TO MARINERS CANCELLATION 1. CANCEL BNM:154-26 2. DTG OF THE BNM: 171518Z DEC 26 3. AID NAME: WOOD ISLAND LIGHT BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
       "title": "SAFETY/MAINE - BAY OF FUNDY TO CAPE COD/ATON/SEC NNE BNM 0154-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436c234",
       "pubDate": "Thu, 17 Dec 2026 09:21:11 -0600",
@@ -7938,15 +7947,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43308d7",
       "pubDate": "Mon, 16 Nov 2026 19:31:59 -0600",
       "description": "1. CANCEL BNM: 141-26 2. DTG OF THE BNM: 151419Z NOV 26 3. AID NAME: ROCKLAND HARBOR BREAKWATER LIGHT 4. LLNR: 4130 5. NARRATIVE: UNIT TECHS FOUND OPTIC MISALIGNED, LEVELED AND REALIGNED OPTIC. AID LWP.",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "SAFETY/ MAINE - ROCKLAND HARBOR/ATON/SEC NNE BNM 0141-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432df12",
-      "pubDate": "Sun, 15 Nov 2026 10:31:22 -0600",
-      "description": "1. PRIMARY: CG ANT SOUTHWEST HARBOR 2. AID NAME: Rockland Harbor Breakwater Light 3. LLNR: 4130 4. NARRATIVE: GOOD SAM REPORTED AID MISDIRECTED / NOT VERIFIED 5. POC: SNNE SITUATION UNIT CONTROLLER (833) 449-2407 6. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 7. SNNE BNM 141-26 - MAINE - ROCKLAND HARBOR - Rockland Harbor Breakwater Light LLNR #4130 HAS BEEN REPORTED MISDIRECTED. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
       "has_geometry": false
     },
     {

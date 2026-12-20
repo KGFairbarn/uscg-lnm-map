@@ -10102,59 +10102,6 @@
         "coordinates": [
           [
             [
-              -90.92218999999994,
-              32.29970000000003
-            ],
-            [
-              -90.93001999999996,
-              32.29378000000003
-            ],
-            [
-              -90.92623999999995,
-              32.29001000000005
-            ],
-            [
-              -90.91841999999997,
-              32.296100000000024
-            ],
-            [
-              -90.92218999999994,
-              32.29970000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60360,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1797206400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.92219,32.2997],[-90.93002,32.29378],[-90.92624,32.29001],[-90.91842,32.2961],[-90.92219,32.2997]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797265424000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Commencing December 15, 2026, and continuing until December 19, 2026, core sample drilling operations will be conducted in the vicinity of Mile 434.0.  Work will be conducted from 7:00 a.m. until 7:00 p.m., daily.  M/V JOHN G MORGAN will be on-scene monitoring VHF-FM Channels 13 and 16.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution after passing arrangements have been made.",
-        "END_DATE": 1797811199000,
-        "ESRI_OID": 60360,
-        "MODIFIED_DATE": 1797267071000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60360,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "New Orleans To Baton Rouge - Lower Mississippi River/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
-        "TYPE": "Boring and Core Samples",
-        "WATERWAY_NAME": "Lower Mississippi River",
-        "WTRW_UID": 100118284592
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -85.95712999999995,
               36.25345000000004
             ],
@@ -11166,59 +11113,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Tennessee Tombigbee River",
         "WTRW_UID": 100116385074
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -71.07517999999999,
-              42.39513000000005
-            ],
-            [
-              -71.07554999999996,
-              42.39503000000008
-            ],
-            [
-              -71.07506999999998,
-              42.39417000000003
-            ],
-            [
-              -71.07469999999995,
-              42.39429000000007
-            ],
-            [
-              -71.07517999999999,
-              42.39513000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 57253,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1794700800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.07518,42.39513],[-71.07555,42.39503],[-71.07507,42.39417],[-71.0747,42.39429],[-71.07518,42.39513]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1793192264000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes\n\nFrom: 2026-11-15 To: 2026-12-20\n\nLocation:\n42-23-42.468N/071-04-30.648W\n42-23-39.444N/071-04-28.920W\n42-23-39.012N/071-04-30.252W\n42-23-42.108N/071-04-31.980W\n42-23-42.468N/071-04-30.648W\nMASSACHUSETTS \u2013 BOSTON INNER HARBOR \u2013 MYSTIC RIVER \u2013 AMELIA EAHART DAM COMMERCIAL LOCK - Lock Closure \n\nMariners are advised that the Amelia Earhart Dam Commercial Lock is undergoing repairs and will be unavailable to vessel traffic from November 16th, 2026, at 6:00 a.m. until December 19th, 2026, at 6:00 p.m. Both Recreational Locks will remain fully operational and available for passage by vessels with a beam of less than 22-feet. For more information mariners may contact the Department of Conservation and Recreation (DCR) Mr. William Gode at (617) 828-1629 or Mr. Theodore Bien-Aime at 617/938-4628.  Mariners are advised to plan accordingly and use caution when transiting the area.\n\n",
-        "END_DATE": 1797811199000,
-        "ESRI_OID": 57253,
-        "MODIFIED_DATE": 1793192278000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:bossoucha:bosnorcha:preroa:mysriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 57253,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "President Roads - Mystic River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Mystic River",
-        "WTRW_UID": 100116381898
       },
       "type": "Feature"
     },

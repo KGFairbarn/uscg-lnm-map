@@ -1524,59 +1524,6 @@
         "coordinates": [
           [
             [
-              -78.96600999999998,
-              26.50747000000007
-            ],
-            [
-              -80.03450999999995,
-              26.480540000000076
-            ],
-            [
-              -80.07795999999996,
-              25.90536000000003
-            ],
-            [
-              -78.97277999999994,
-              26.213370000000054
-            ],
-            [
-              -78.96600999999998,
-              26.50747000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 57418,
-      "properties": {
-        "ATU": 7,
-        "BEGIN_DATE": 1793232000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-78.96601,26.50747],[-80.03451,26.48054],[-80.07796,25.90536],[-78.97278,26.21337],[-78.96601,26.50747]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1793290103000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Naval Activity/Military Operations\n\nThe US Navy will be conducting underwater surveys onboard the HOS ROSEBUD from December 8, 2026 to December 19, 2026 in the area involving restrictions to maneuverability. HOS ROSEBUD will be monitoring VHF-FM channel 16.",
-        "END_DATE": 1797811199000,
-        "ESRI_OID": 57418,
-        "MODIFIED_DATE": 1795624387000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secmiaexcecozon:secmiatersea:secmiasublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 57418,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Naval Activity",
-        "TITLE": "Sector Miami, Territorial Sea - Sector Miami, Submerged Land Act (SLA)/General/Naval Activity/Military Operations",
-        "TYPE": "Military Operations",
-        "WATERWAY_NAME": "Sector Miami, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116383813
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -122.75279999999998,
               48.082550000000026
             ],

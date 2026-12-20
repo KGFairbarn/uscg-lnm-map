@@ -5,59 +5,6 @@
         "coordinates": [
           [
             [
-              -70.61665999999997,
-              42.116660000000024
-            ],
-            [
-              -70.61665999999997,
-              41.56666000000007
-            ],
-            [
-              -69.88332999999994,
-              41.56666000000007
-            ],
-            [
-              -69.88332999999994,
-              42.116660000000024
-            ],
-            [
-              -70.61665999999997,
-              42.116660000000024
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59811,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1796601600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.61666,42.11666],[-70.61666,41.56666],[-69.88333,41.56666],[-69.88333,42.11666],[-70.61666,42.11666]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796644313000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-07 To: 2026-12-20\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT IN CAPE COD BAY, MASSACHUSETTS TO PROTECT RIGHT WHALES. THE RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 19, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. \n\nTHE CAPE COD BAY SLOW ZONE AREA IS BOUNDED BY: 42 DEGREES 07 MINUTES NORTH, 41 DEGREES 34 MINUTES NORTH, 069 DEGREES 53 MINUTES WEST, 070 DEGREES 37 MINUTES WEST. \n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n\n\n\n\n",
-        "END_DATE": 1797811199000,
-        "ESRI_OID": 59811,
-        "MODIFIED_DATE": 1796644321000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:buzbaymaicha:hogislcha:capcodcaneasent",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59811,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
-        "TITLE": "Hog Island Channel - Cape Cod Canal Eastern Entrance/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
-        "TYPE": "Marine Wildlife Migration",
-        "WATERWAY_NAME": "Cape Cod Canal Eastern Entrance",
-        "WTRW_UID": 100116381922
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -73.28332999999998,
               40.35000000000008
             ],
