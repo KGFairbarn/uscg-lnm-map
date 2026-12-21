@@ -5,59 +5,6 @@
         "coordinates": [
           [
             [
-              -44.96999999999997,
-              15.460000000000036
-            ],
-            [
-              -47.87999999999994,
-              13.020000000000039
-            ],
-            [
-              -38.01999999999998,
-              2.9400000000000546
-            ],
-            [
-              -35.45999999999998,
-              5.250000000000057
-            ],
-            [
-              -44.96999999999997,
-              15.460000000000036
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59435,
-      "properties": {
-        "ATU": 7,
-        "BEGIN_DATE": 1797206400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-44.97,15.46],[-47.88,13.02],[-38.02,2.94],[-35.46,5.25],[-44.97,15.46]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796150041000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Space Operations/Safety Zone/Commercial (Safety)\n\nFrom: 2026-12-14 To: 2026-12-21\n\nLocation:\n15-27-36.000N/044-58-12.000W\n05-15-00.000N/035-27-36.000W\n02-56-24.000N/038-01-12.000W\n13-01-12.000N/047-52-48.000W\n15-27-36.000N/044-58-12.000W\nWallops Flight Facility, Wallops Island, Virginia, has advised that the areas in the Atlantic Ocean including the existing Danger Zone off Wallops Island and Chincoteague Inlet will be hazardous to navigation because of a rocket launch on 14 DEC with backup launch dates between 15 and 17 DEC. Contact Wallops Plot via Marine Band VHF-FM channels 12 and 22 or at (757) 824-1685. MSI #59435.\n",
-        "END_DATE": 1797897599000,
-        "ESRI_OID": 59435,
-        "MODIFIED_DATE": 1796150547000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7",
-        "MSI_GROUP": "Space Operations",
-        "MSI_UID": 59435,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Safety Zone",
-        "TITLE": "NAVAREA IV - District 7, Oceanic boundary to EEZ/Space Operations/Safety Zone/Commercial (Safety)",
-        "TYPE": "Commercial (Safety)",
-        "WATERWAY_NAME": "District 7, Oceanic boundary to EEZ",
-        "WTRW_UID": 100116384413
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               179.2500000000001,
               22.716660000000047
             ],
@@ -228,83 +175,6 @@
         "coordinates": [
           [
             [
-              -123.99999999999994,
-              35.816670000000045
-            ],
-            [
-              -124.11666999999994,
-              35.63333000000006
-            ],
-            [
-              -123.21666999999997,
-              34.783330000000035
-            ],
-            [
-              -121.38332999999994,
-              33.55000000000007
-            ],
-            [
-              -120.81666999999999,
-              33.96667000000008
-            ],
-            [
-              -120.56666999999999,
-              34.816670000000045
-            ],
-            [
-              -120.98332999999997,
-              35.200000000000045
-            ],
-            [
-              -121.29999999999995,
-              35.200000000000045
-            ],
-            [
-              -122.53332999999998,
-              34.96667000000008
-            ],
-            [
-              -123.56666999999999,
-              35.68333000000007
-            ],
-            [
-              -123.99999999999994,
-              35.816670000000045
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59905,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1796601600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-124,35.81667],[-124.11667,35.63333],[-123.21667,34.78333],[-121.38333,33.55],[-120.81667,33.96667],[-120.56667,34.81667],[-120.98333,35.2],[-121.3,35.2],[-122.53333,34.96667],[-123.56667,35.68333],[-124,35.81667]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796668882000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Hazardous operations will be conducted for STRATOLAUNCH, Operation Gaia Hazardous operation areas are bounded by the following coordinates and times:\n\nHazard Area A:\n33.55N, -121.3833333W\n34.78333333N, -123.2166667W\n35.63333333N, -124.1166667W\n35.81666667N, -124W\n35.68333333N, -123.5666667W\n34.96666667N, -122.5333333W\n35.2N, -121.3W\n35.2N, -120.9833333W\n34.81666667N, -120.5666667W\n33.96666667N, -120.8166667W\n\nHazard Times:                           \n131400Z DEC TO 132000Z DEC 26\n200000Z DEC TO 200300Z DEC 26\n210000Z DEC TO 210300Z DEC 26\n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Stratolaunch at RangeOps@stratolaunch.com, 661-584-2365, or on VHF-FM Chan. 06 or 16.",
-        "END_DATE": 1797983999000,
-        "ESRI_OID": 59905,
-        "MODIFIED_DATE": 1796668903000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea",
-        "MSI_GROUP": "Space Operations",
-        "MSI_UID": 59905,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazardous Warning Area",
-        "TITLE": "Sector Los Angeles, Territorial Sea/Space Operations/Hazardous Warning Area/Government Supported (Hazardous)",
-        "TYPE": "Government Supported (Hazardous)",
-        "WATERWAY_NAME": "Sector Los Angeles, Territorial Sea",
-        "WTRW_UID": 100116385454
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -120.63332999999994,
               34.66667000000007
             ],
@@ -458,10 +328,10 @@
         "CREATE_DATE": 1797274186000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Hazardous Space Operations --- On December 20, 2026, between 2100Z and 2255Z, rocket launching operations are scheduled to take place near Boca Chica, TX.  Back-up launch dates and times include the following: \u2022 212100Z DEC 26 to 212255Z DEC 26 \u2022 222100Z DEC 26 to 222255Z DEC 26  \u2022 042100Z JAN 27 to 042255Z JAN 27  \u2022 052100Z JAN 27 to 052255Z JAN 27 \u2022 062100Z JAN 27 to 062255Z JAN 27 \u2022 072100Z JAN 27 to 072255Z JAN 27 \u2022 Navigation hazards from rocket launching activity may include, free falling debris and/or descending vehicles or vehicle components, under various means of control.  Vessels should operate in a heightened state of awareness during the launch time and avoid all waters within rocket flight trajectories originating from the launch site near Boca Chica/Starbase, Texas, and extending across the Gulf.  To ensure range clearance, mariners are requested to avoid the high-risk hazard area three hours prior to the launch window.  For additional information regarding the launch, mariners can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143 or access: www.navcen.uscg.gov/msi",
+        "DESCRIPTION": "Gulf of America - Hazardous Space Operations --- On December 21, 2026, between 2100Z and 2255Z, rocket launching operations are scheduled to take place near Boca Chica, TX.  Back-up launch dates and times include the following: \u2022 222100Z DEC 26 to 222255Z DEC 26  \u2022 042100Z JAN 27 to 042255Z JAN 27  \u2022 052100Z JAN 27 to 052255Z JAN 27 \u2022 062100Z JAN 27 to 062255Z JAN 27 \u2022 072100Z JAN 27 to 072255Z JAN 27 \u2022 Navigation hazards from rocket launching activity may include, free falling debris and/or descending vehicles or vehicle components, under various means of control.  Vessels should operate in a heightened state of awareness during the launch time and avoid all waters within rocket flight trajectories originating from the launch site near Boca Chica/Starbase, Texas, and extending across the Gulf.  To ensure range clearance, mariners are requested to avoid the high-risk hazard area three hours prior to the launch window.  For additional information regarding the launch, mariners can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143 or access: www.navcen.uscg.gov/msi",
         "END_DATE": 1799452799000,
         "ESRI_OID": 60391,
-        "MODIFIED_DATE": 1797339952000,
+        "MODIFIED_DATE": 1797859254000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60391,
@@ -603,10 +473,10 @@
         "CREATE_DATE": 1797275132000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Caribbean Sea --- Space launch operations, which may be hazardous to surface vessels, will be conducted within portions of the following hazard areas for Starship Flight 16:\nA.  High Risk Hazard Area:\n25-12-00N 092-58-00W,\n25-31-00N 093-52-00W,\n25-42-00N 095-24-00W,\n26-02-00N 096-32-00W,\n26-04-00N 096-49-00W,\n26-06-00N 097-04-00W,\n26-01-00N 097-13-00W,\n25-58-00N 097-13-00W,\n25-48-00N 097-05-00W,\n25-41-00N 096-47-00W,\n25-02-00N 095-05-00W,\n24-29-00N 094-08-00W,\n24-20-00N 093-32-00W,\n24-25-00N 092-52-00W and\n24-45-00N 092-43-00W.\nB.  Hazard Area:\n25-58-00N 097-13-00W,\n26-01-00N 097-13-00W,\n26-06-00N 097-04-00W,\n26-06-00N 096-49-00W,\n26-01-00N 095-12-00W,\n25-41-00N 093-29-00W,\n25-11-00N 091-59-00W,\n23-32-00N 088-52-00W,\n23-21-00N 088-29-00W,\n22-31-00N 086-29-00W,\n21-41-00N 085-07-00W,\n21-38-00N 084-59-00W,\n21-33-00N 084-32-00W,\n21-26-00N 083-49-00W,\n20-59-00N 082-38-00W,\n20-43-00N 081-42-00W,\n20-36-00N 083-14-00W,\n21-06-00N 084-54-00W,\n21-43-00N 086-42-00W,\n21-59-00N 087-26-00W,\n22-16-00N 089-19-00W,\n22-16-00N 089-44-00W,\n22-21-00N 091-41-00W,\n23-16-00N 093-29-00W,\n24-36-00N 095-19-00W,\n25-38-00N 096-49-00W and\n25-48-00N 097-05-00W.\nPrimary and backup launch day hazard periods include:\n \u2022 20/2100Z Dec 26 to 20/2255Z Dec 26\n \u2022 21/2100Z Dec 26 to 21/2255Z Dec 26\n \u2022 22/2100Z Dec 26 to 22/2255Z Dec 26\n \u2022 04/2100Z Jan 27 to 04/2255Z Jan 27\n \u2022 05/2100Z Jan 27 to 05/2255Z Jan 27\n \u2022 06/2100Z Jan 27 to 06/2255Z Jan 27\n \u2022 07/2100Z Jan 27 to 07/2255Z Jan 27\n\u2022  Navigation hazards within the hazard areas may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined hazard areas during the scheduled launch window. The high risk hazard area should be avoided three hours prior to the earliest launch to ensure range clearance. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "DESCRIPTION": "Gulf of America - Caribbean Sea --- Space launch operations, which may be hazardous to surface vessels, will be conducted within portions of the following hazard areas for Starship Flight 16:\nA.  High Risk Hazard Area:\n25-12-00N 092-58-00W,\n25-31-00N 093-52-00W,\n25-42-00N 095-24-00W,\n26-02-00N 096-32-00W,\n26-04-00N 096-49-00W,\n26-06-00N 097-04-00W,\n26-01-00N 097-13-00W,\n25-58-00N 097-13-00W,\n25-48-00N 097-05-00W,\n25-41-00N 096-47-00W,\n25-02-00N 095-05-00W,\n24-29-00N 094-08-00W,\n24-20-00N 093-32-00W,\n24-25-00N 092-52-00W and\n24-45-00N 092-43-00W.\nB.  Hazard Area:\n25-58-00N 097-13-00W,\n26-01-00N 097-13-00W,\n26-06-00N 097-04-00W,\n26-06-00N 096-49-00W,\n26-01-00N 095-12-00W,\n25-41-00N 093-29-00W,\n25-11-00N 091-59-00W,\n23-32-00N 088-52-00W,\n23-21-00N 088-29-00W,\n22-31-00N 086-29-00W,\n21-41-00N 085-07-00W,\n21-38-00N 084-59-00W,\n21-33-00N 084-32-00W,\n21-26-00N 083-49-00W,\n20-59-00N 082-38-00W,\n20-43-00N 081-42-00W,\n20-36-00N 083-14-00W,\n21-06-00N 084-54-00W,\n21-43-00N 086-42-00W,\n21-59-00N 087-26-00W,\n22-16-00N 089-19-00W,\n22-16-00N 089-44-00W,\n22-21-00N 091-41-00W,\n23-16-00N 093-29-00W,\n24-36-00N 095-19-00W,\n25-38-00N 096-49-00W and\n25-48-00N 097-05-00W.\nPrimary and backup launch day hazard periods include:\n \u2022 21/2100Z Dec 26 to 21/2255Z Dec 26\n \u2022 22/2100Z Dec 26 to 22/2255Z Dec 26\n \u2022 04/2100Z Jan 27 to 04/2255Z Jan 27\n \u2022 05/2100Z Jan 27 to 05/2255Z Jan 27\n \u2022 06/2100Z Jan 27 to 06/2255Z Jan 27\n \u2022 07/2100Z Jan 27 to 07/2255Z Jan 27\n\u2022  Navigation hazards within the hazard areas may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined hazard areas during the scheduled launch window. The high risk hazard area should be avoided three hours prior to the earliest launch to ensure range clearance. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
         "END_DATE": 1799452799000,
         "ESRI_OID": 60396,
-        "MODIFIED_DATE": 1797339984000,
+        "MODIFIED_DATE": 1797859198000,
         "MRN": "urn:mrn:iala:wwy:us:navIV",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60396,
@@ -700,10 +570,10 @@
         "CREATE_DATE": 1797276136000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Laguna Madre - Hazardous Space Operations --- Space reentry operations, which may be hazardous to surface vessels, may take place within portions of the following hazard area for Starship Flight 16:\nA.  Reentry Hazard Area:\n25-56-00N 097-09-00W,\n25-56-00N 097-05-00W,\n25-57-00N 096-28-00W,\n25-59-00N 096-25-00W,\n26-10-00N 096-22-00W,\n26-20-00N 096-52-00W,\n26-46-00N 097-28-00W,\n26-36-00N 097-27-00W,\n26-22-00N 097-13-00W,\n26-14-00N 097-09-00W,\n26-06-00N 097-08-00W,\n26-04-00N 097-09-00W,\n26-03-00N 097-11-00W,\n26-01-00N 097-13-00W and\n25-58-00N 097-12-00W.\nThe reentry and landing of Starship Flight 16 will take place approximately 22.5 hours after the initial launch.  Primary and backup reentry day hazard periods include:\n \u2022 21/1923Z Dec 26 to 21/2229Z Dec 26\n \u2022 22/1923Z Dec 26 to 22/2229Z Dec 26\n \u2022 23/1923Z Dec 26 to 23/2229Z Dec 26\n \u2022 05/1923Z Jan 27 to 05/2229Z Jan 27\n \u2022 06/1923Z Jan 27 to 06/2229Z Jan 27\n \u2022 07/1923Z Jan 27 to 07/2229Z Jan 27\n \u2022 08/1923Z Jan 27 to 08/2229Z Jan 27\n\u2022  The primary Starship vehicle landing area is Starbase Tower 2, located at approximate position 25-59-49.1N 097-09-29.2W.  The alternate landing includes a splashdown within portions of the Reentry Hazard Area.  Navigation hazards within the Reentry Hazard Area may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined Reentry Hazard Area during the scheduled reentry window. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "DESCRIPTION": "Gulf of America - Laguna Madre - Hazardous Space Operations --- Space reentry operations, which may be hazardous to surface vessels, may take place within portions of the following hazard area for Starship Flight 16:\nA.  Reentry Hazard Area:\n25-56-00N 097-09-00W,\n25-56-00N 097-05-00W,\n25-57-00N 096-28-00W,\n25-59-00N 096-25-00W,\n26-10-00N 096-22-00W,\n26-20-00N 096-52-00W,\n26-46-00N 097-28-00W,\n26-36-00N 097-27-00W,\n26-22-00N 097-13-00W,\n26-14-00N 097-09-00W,\n26-06-00N 097-08-00W,\n26-04-00N 097-09-00W,\n26-03-00N 097-11-00W,\n26-01-00N 097-13-00W and\n25-58-00N 097-12-00W.\nThe reentry and landing of Starship Flight 16 will take place approximately 22.5 hours after the initial launch.  Primary and backup reentry day hazard periods include:\n \u2022 22/1923Z Dec 26 to 22/2229Z Dec 26\n \u2022 23/1923Z Dec 26 to 23/2229Z Dec 26\n \u2022 05/1923Z Jan 27 to 05/2229Z Jan 27\n \u2022 06/1923Z Jan 27 to 06/2229Z Jan 27\n \u2022 07/1923Z Jan 27 to 07/2229Z Jan 27\n \u2022 08/1923Z Jan 27 to 08/2229Z Jan 27\n\u2022  The primary Starship vehicle landing area is Starbase Tower 2, located at approximate position 25-59-49.1N 097-09-29.2W.  The alternate landing includes a splashdown within portions of the Reentry Hazard Area.  Navigation hazards within the Reentry Hazard Area may include free falling debris and/or descending vehicles or vehicle components under various means of control. Mariners should avoid waters within the defined Reentry Hazard Area during the scheduled reentry window. For additional information, contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
         "END_DATE": 1799539199000,
         "ESRI_OID": 60401,
-        "MODIFIED_DATE": 1797617074000,
+        "MODIFIED_DATE": 1797859148000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60401,
@@ -854,10 +724,10 @@
         "CREATE_DATE": 1797614745000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America \u2013 Safety Zone \u2013 Space Launch --- From: 2026-12-20 To: 2027-01-07 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in the near shore region of the space launch hazard area in the Gulf of America.  The Safety Zone will be active on December 20, 2026, from 12:30 p.m. to 5:00 p.m., local time.  Back-up dates include December 21 - 22, 2026, and January 4 - 7, 2027, from 12:30 p.m. to 5:00 p.m., each day.  The Safety Zone consists of all navigable waters of the Gulf of America, from the surface to bottom, and is bound by the following positions: 26-02-36N 097-09-08W, 26-03-00N 097-07-00W, 26-07-48.0N 096-56-02.2W, then following the 12 nautical mile Territorial Sea Line to the United States of America/Mexico Maritime Boundary Line, following the United States of America/Mexico Maritime Boundary Line to position 25-57-24.2N 097-08-49.0W, and following the coast back to 26-02-36N 097-09-08W.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "DESCRIPTION": "Gulf of America \u2013 Safety Zone \u2013 Space Launch --- From: 2026-12-21 To: 2027-01-07 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in the near shore region of the space launch hazard area in the Gulf of America.  The Safety Zone will be active on December 21, 2026, from 12:30 p.m. to 5:00 p.m., local time.  Back-up dates include December 22, 2026, and January 4 - 7, 2027, from 12:30 p.m. to 5:00 p.m., each day.  The Safety Zone consists of all navigable waters of the Gulf of America, from the surface to bottom, and is bound by the following positions: 26-02-36N 097-09-08W, 26-03-00N 097-07-00W, 26-07-48.0N 096-56-02.2W, then following the 12 nautical mile Territorial Sea Line to the United States of America/Mexico Maritime Boundary Line, following the United States of America/Mexico Maritime Boundary Line to position 25-57-24.2N 097-08-49.0W, and following the coast back to 26-02-36N 097-09-08W.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
         "END_DATE": 1799452799000,
         "ESRI_OID": 60714,
-        "MODIFIED_DATE": 1797616958000,
+        "MODIFIED_DATE": 1797865486000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60714,
@@ -951,10 +821,10 @@
         "CREATE_DATE": 1797614990000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "South Bay \u2013 Safety Zone \u2013 Space Launch --- From: 2026-12-20 To: 2027-01-07 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in South Bay.  The Safety Zone will be active on December 20, 2026, from 12:30 p.m. to 5:00 p.m., local time.  Back-up dates include December 21 - 22, 2026, and January 4 - 7, 2027, from 12:30 p.m. to 5:00 p.m., each day.  The Safety Zone consists of all navigable waters of South Bay, from the surface to bottom, and is bound by the following positions: 26-02-45.0N 097-11-06.3W, 26-02-45.0N 097-10-53.4W, and following the South Bay internal coastline to the point of origin.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "DESCRIPTION": "South Bay \u2013 Safety Zone \u2013 Space Launch --- From: 2026-12-21 To: 2027-01-07 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in South Bay.  The Safety Zone will be active on December 21, 2026, from 12:30 p.m. to 5:00 p.m., local time.  Back-up dates include December 22, 2026, and January 4 - 7, 2027, from 12:30 p.m. to 5:00 p.m., each day.  The Safety Zone consists of all navigable waters of South Bay, from the surface to bottom, and is bound by the following positions: 26-02-45.0N 097-11-06.3W, 26-02-45.0N 097-10-53.4W, and following the South Bay internal coastline to the point of origin.  All vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
         "END_DATE": 1799452799000,
         "ESRI_OID": 60715,
-        "MODIFIED_DATE": 1797616929000,
+        "MODIFIED_DATE": 1797865492000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60715,
@@ -1184,10 +1054,10 @@
         "CREATE_DATE": 1797616295000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - South Bay - Space Reentry Operation Safety Zone --- From: 2026-12-21 To: 2027-01-08 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in portions of the Gulf of America and South Bay for space vehicle reentry operations.  The reentry and landing of Starship Flight 16 will take place approximately 22.5 hours after the initial launch.  The Safety Zone will be active for the reentry and landing on December 21, 2026, from 12:00 p.m. to 4:30 p.m., local time.  Back-up dates include December 22 - 23, 2026, and January 5 - 8, 2027, from 12:00 p.m. to 4:30 p.m., each day.  The Safety Zone will cover all navigable waters in the Gulf of America and South Bay within the following points: \n25-57-00N 097-10-54W, 25-58-00N 097-12-00W, 26-01-00N 097-13-00W, 26-03-00N 097-11-00W, 26-04-00N 097-09-00W, 26-06-00N 097-08-00W, 26-14-00N 097-09-00W, 26-19-00N 097-12-00W, \nfollowing the shoreline to 26-39-00N 097-18-00W, then to 26-26-00N 097-00-00W, following the 12 nautical mile/TTS line to the United States of America/Mexico Maritime Boundary Line, following the United States of America/Mexico Maritime Boundary Line to the shoreline, and back to the beginning point.  \nAll vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners should monitor all marine radio broadcasts and avoid the area during the specified reentry times.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
+        "DESCRIPTION": "Gulf of America - South Bay - Space Reentry Operation Safety Zone --- From: 2026-12-22 To: 2027-01-08 --- The U.S. Coast Guard Captain of the Port Corpus Christi is establishing a Safety Zone in portions of the Gulf of America and South Bay for space vehicle reentry operations.  The reentry and landing of Starship Flight 16 will take place approximately 22.5 hours after the initial launch.  The Safety Zone will be active for the reentry and landing on December 22, 2026, from 12:00 p.m. to 4:30 p.m., local time.  Back-up dates include December 23, 2026, and January 5 - 8, 2027, from 12:00 p.m. to 4:30 p.m., each day.  The Safety Zone will cover all navigable waters in the Gulf of America and South Bay within the following points: \n25-57-00N 097-10-54W, 25-58-00N 097-12-00W, 26-01-00N 097-13-00W, 26-03-00N 097-11-00W, 26-04-00N 097-09-00W, 26-06-00N 097-08-00W, 26-14-00N 097-09-00W, 26-19-00N 097-12-00W, \nfollowing the shoreline to 26-39-00N 097-18-00W, then to 26-26-00N 097-00-00W, following the 12 nautical mile/TTS line to the United States of America/Mexico Maritime Boundary Line, following the United States of America/Mexico Maritime Boundary Line to the shoreline, and back to the beginning point.  \nAll vessels are prohibited from entering the Safety Zone, unless granted permission by the U.S. Coast Guard.  Mariners should monitor all marine radio broadcasts and avoid the area during the specified reentry times.  Mariners with urgent concerns can contact the U.S. Coast Guard Sector Corpus Christi Command Center at (800) 874-2143.",
         "END_DATE": 1799539199000,
         "ESRI_OID": 60718,
-        "MODIFIED_DATE": 1797616916000,
+        "MODIFIED_DATE": 1797865500000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
         "MSI_GROUP": "Space Operations",
         "MSI_UID": 60718,
@@ -1197,6 +1067,83 @@
         "TYPE": "Commercial (Safety)",
         "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
         "WTRW_UID": 100116384647
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -120.63332999999994,
+              34.66667000000007
+            ],
+            [
+              -120.64999999999998,
+              34.60000000000008
+            ],
+            [
+              -120.61666999999994,
+              34.450000000000045
+            ],
+            [
+              -120.56666999999999,
+              34.316670000000045
+            ],
+            [
+              -117.98332999999997,
+              29.033330000000035
+            ],
+            [
+              -117.34999999999997,
+              28.266670000000033
+            ],
+            [
+              -117.31666999999999,
+              28.250000000000057
+            ],
+            [
+              -117.26666999999998,
+              29.60000000000008
+            ],
+            [
+              -120.09999999999997,
+              34.200000000000045
+            ],
+            [
+              -120.29999999999995,
+              34.51667000000003
+            ],
+            [
+              -120.63332999999994,
+              34.66667000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60824,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797811200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-120.63333,34.66667],[-120.65,34.6],[-120.61667,34.45],[-120.56667,34.31667],[-117.98333,29.03333],[-117.35,28.26667],[-117.31667,28.25],[-117.26667,29.6],[-120.1,34.2],[-120.3,34.51667],[-120.63333,34.66667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797875525000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Hazardous operations will be conducted for Space X, Starlink R-9 Launch Operations. Hazardous operation areas are bounded by the following coordinates and times:\nHazard Area A: \n32.08333333N, -119.13333333W\n32.5N, -119.3W\n33.25N, -119.63333333W\n34.2N, -120.1W\n34.51666667N, -120.3W\n34.66666667N, -120.63333333W\n34.6N, -120.65W\n34.45N, -120.61666667W\n34.31666667N, -120.56666667W\n32.08333333N, -119.15W (TO BEGINNING)\n\nHazard Times:             \n280148Z DEC TO 280611Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290557Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300543Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310529Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010515Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020502Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030448Z JAN 2027---- (BACKUP DAY) \n\nHazard Area B:\n30.76666667N, -118.25W\n31.38333333N, -118.78333333W\n30.43333333N, -118.51666667W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W (TO BEGINNING)\n \nHazard Times:                        \n280148Z DEC TO 280612Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290558Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300544Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310530Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010516Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020503Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030449Z JAN 2027---- (BACKUP DAY) \n     \nHazard Area C:\n29.03333333N, -117.98333333W\n29.25N, -118.03333333W\n29.4N, -118.13333333W\n29.58333333N, -118.2W\n29.86666667N, -117.9W\n29.8N, -117.65W\n29.6N, -117.26666667W\n28.83333333N, -117.31666667W\n28.25N, -117.31666667W\n28.26666667N, -117.35W\n28.83333333N, -117.81666667W (TO BEGINNING)\n\nHazard Times:             \n280148Z DEC TO 280631Z DEC 2026---- (PRIMARY) \n290134Z DEC TO 290617Z DEC 2026---- (BACKUP DAY) \n300120Z DEC TO 300603Z DEC 2026---- (BACKUP DAY) \n310106Z DEC TO 310549Z DEC 2026---- (BACKUP DAY) \n010052Z JAN TO 010535Z JAN 2027---- (BACKUP DAY) \n020039Z JAN TO 020522Z JAN 2027---- (BACKUP DAY) \n030025Z JAN TO 030508Z JAN 2027---- (BACKUP DAY) \n\nMariners are advised to remain clear of these areas for the duration of operations. For more details or comments contact Space X at regulatory@spacex.com or on VHF-FM Chan. 05, 06 or 16.",
+        "END_DATE": 1799193599000,
+        "ESRI_OID": 60824,
+        "MODIFIED_DATE": 1797875536000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon",
+        "MSI_GROUP": "Space Operations",
+        "MSI_UID": 60824,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazardous Warning Area",
+        "TITLE": "Sector San Diego, Exclusive Economic Zone (EEZ)/Space Operations/Hazardous Warning Area/Commercial (Hazardous)",
+        "TYPE": "Commercial (Hazardous)",
+        "WATERWAY_NAME": "Sector San Diego, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116385526
       },
       "type": "Feature"
     }

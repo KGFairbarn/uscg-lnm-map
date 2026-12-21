@@ -2544,6 +2544,59 @@
         "coordinates": [
           [
             [
+              -73.97649999999999,
+              40.51547000000005
+            ],
+            [
+              -73.98072999999994,
+              40.510680000000036
+            ],
+            [
+              -73.89446999999996,
+              40.47727000000003
+            ],
+            [
+              -73.89074999999997,
+              40.48192000000006
+            ],
+            [
+              -73.97649999999999,
+              40.51547000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60814,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797811200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.9765,40.51547],[-73.98073,40.51068],[-73.89447,40.47727],[-73.89075,40.48192],[-73.9765,40.51547]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797871899000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n\nFrom: 2026-12-21 To: 2027-01-15\n\nMariners are advised that Hydrographic Surveys will conduct hydrographic surveys to measure water depths and prepare maps for North American Aggregates in Ambrose Channel, New York and New Jersey, within the area bounded by 40\u00b030\u203211.3932\u2033N, 73\u00b056\u203243.3673\u2033W; 40\u00b028\u203255.8288\u2033N, 73\u00b053\u203229.6826\u2033W; 40\u00b029\u203253.9192\u2033N, 73\u00b056\u203255.5851\u2033W; and 40\u00b028\u203235.8498\u2033N, 73\u00b053\u203243.0354\u2033W. Operations are scheduled during a weather window from December 27, 2026, through January 14, 2027, for approximately 6 to 8 hours per day on 1 to 2 days. The 25.9-foot survey vessel Christina will display three sets of yellow and red safety strobe lights and a large, highly visible ball-diamond-ball day shape. Mariners should exercise caution when transiting the area, maintain a safe distance from the survey vessel, and monitor VHF-FM Channels 13, 14, and 16 for passing arrangements.\n",
+        "END_DATE": 1800057599000,
+        "ESRI_OID": 60814,
+        "MODIFIED_DATE": 1797871906000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60814,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA) - Ambrose Channel/General/Marine Construction (Excluding Bridges)/Survey Operations",
+        "TYPE": "Survey Operations",
+        "WATERWAY_NAME": "Ambrose Channel",
+        "WTRW_UID": 100116382165
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -73.97141999999997,
               40.72676000000007
             ],
@@ -2808,6 +2861,83 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "South Ferry Terminal",
         "WTRW_UID": 100117225397
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -77.78270999999995,
+              34.25121000000007
+            ],
+            [
+              -77.78410999999994,
+              34.24920000000003
+            ],
+            [
+              -77.78099999999995,
+              34.247870000000034
+            ],
+            [
+              -77.77448999999996,
+              34.245610000000056
+            ],
+            [
+              -77.77248999999995,
+              34.24301000000003
+            ],
+            [
+              -77.76657999999998,
+              34.238860000000045
+            ],
+            [
+              -77.76273999999995,
+              34.242800000000045
+            ],
+            [
+              -77.77167999999995,
+              34.24389000000008
+            ],
+            [
+              -77.77167999999995,
+              34.246110000000044
+            ],
+            [
+              -77.78023999999994,
+              34.24825000000004
+            ],
+            [
+              -77.78270999999995,
+              34.25121000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60829,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1799020800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.78271,34.25121],[-77.78411,34.2492],[-77.781,34.24787],[-77.77449,34.24561],[-77.77249,34.24301],[-77.76658,34.23886],[-77.76274,34.2428],[-77.77168,34.24389],[-77.77168,34.24611],[-77.78024,34.24825],[-77.78271,34.25121]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797878442000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2027-01-04 To: 2027-04-08\n\nCottrell Contracting advises that the Dredge Lexington will be conducting dredging operations at Mason Inlet in New Hanover County, North Carolina. Dredging will begin around New River Cape Fear River Buoy 121 on the Intracoastal Waterway and proceed outbound through Mason Inlet. Dredge and attendant plant will be arriving onsite January 4, 2027 and all work will be complete by April 1, 2027; operations will be conducted twenty-four hours a day, seven days a week. Mariners are requested to stay clear of the dredge, pipelines, barge, derricks and operating wires about the dredge. All operators should be aware that the dredge and pontoon lines are held in place by cables, which are attached to anchors some distance from the dredge and pontoons. Buoys are attached to the anchors so that they may be moved as the dredge moves. Submerged lines should be avoided. Mariners are requested to exercise extreme caution when approaching, passing and leaving the dredging plant. The Dredge Lexington will be monitoring VHF-FM channels 13 and 16. The dredge can be contacted at (757) 635-2578. MSI #60829.\n\n\n",
+        "END_DATE": 1807228799000,
+        "ESRI_OID": 60829,
+        "MODIFIED_DATE": 1797878468000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:newrivinl:newriv:newrivcapfeariv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60829,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "New River - New River Cape Fear River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "New River Cape Fear River",
+        "WTRW_UID": 100119260597
       },
       "type": "Feature"
     },
@@ -5918,6 +6048,71 @@
         "coordinates": [
           [
             [
+              -92.87596999999994,
+              29.83976000000007
+            ],
+            [
+              -92.87621999999999,
+              29.836770000000058
+            ],
+            [
+              -92.87529999999998,
+              29.836740000000077
+            ],
+            [
+              -92.87523999999996,
+              29.837290000000053
+            ],
+            [
+              -92.87495999999999,
+              29.83791000000008
+            ],
+            [
+              -92.87446999999997,
+              29.838510000000042
+            ],
+            [
+              -92.87376999999998,
+              29.839620000000025
+            ],
+            [
+              -92.87596999999994,
+              29.83976000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60780,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1797811200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-92.87597,29.83976],[-92.87622,29.83677],[-92.8753,29.83674],[-92.87524,29.83729],[-92.87496,29.83791],[-92.87447,29.83851],[-92.87377,29.83962],[-92.87597,29.83976]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797865198000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mermentau River - Marine Construction and Restoration --- From: 2027-01-04 To: 2027-02-28 --- Marine construction activities associated with the Humble Canal Hydrologic Restoration Project will take place along the Mermentau River near the Humble Canal intersection in the vicinity of 29-50-13.2N 092-52-33.6W.  Work will include the removal of the existing water control structure, excavation, earthen berm construction, and the placement of geotextile and riprap.  Work will take place 12-hours a day, 7-days a week.  Barges will be staged near the entrance to Humble Canal.  Additional on-scene vessels will include the Spud Barge KELLY, the Deck Barge RICOHOC, a crew boat, and either the T/V CARTER RAY SETOON, AUDRINA LEE SETOON, or JOHN \"POPS\" SETOON.  Mariners are urged to exercise caution, transit the area at their slowest safe speed to minimize wake, and coordinate passing arrangements with the project vessels in advance.  VHF-FM Channels: 13 and 16, POC: (985) 498-2447",
+        "END_DATE": 1803945599000,
+        "ESRI_OID": 60780,
+        "MODIFIED_DATE": 1797865457000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:mercha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60780,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Mermentau Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Mermentau Channel",
+        "WTRW_UID": 100116384878
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -76.53819999999996,
               39.22461000000004
             ],
@@ -6575,151 +6770,6 @@
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Long Beach Channel/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
-        "WATERWAY_NAME": "Long Beach Channel",
-        "WTRW_UID": 100116385482
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -118.21144999999996,
-              33.776470000000074
-            ],
-            [
-              -118.21250999999995,
-              33.776080000000036
-            ],
-            [
-              -118.21243999999996,
-              33.77591000000007
-            ],
-            [
-              -118.21329999999995,
-              33.77561000000003
-            ],
-            [
-              -118.21338999999995,
-              33.775690000000054
-            ],
-            [
-              -118.21455999999995,
-              33.775270000000035
-            ],
-            [
-              -118.21448999999996,
-              33.77515000000005
-            ],
-            [
-              -118.21533,
-              33.77481000000006
-            ],
-            [
-              -118.21545999999995,
-              33.77493000000004
-            ],
-            [
-              -118.21650999999997,
-              33.774500000000046
-            ],
-            [
-              -118.21683999999999,
-              33.77486000000005
-            ],
-            [
-              -118.22172999999998,
-              33.772470000000055
-            ],
-            [
-              -118.22044999999997,
-              33.77131000000003
-            ],
-            [
-              -118.21950999999996,
-              33.77183000000008
-            ],
-            [
-              -118.21810999999997,
-              33.77263000000005
-            ],
-            [
-              -118.21806999999995,
-              33.77279000000004
-            ],
-            [
-              -118.21718999999996,
-              33.77313000000004
-            ],
-            [
-              -118.21712999999994,
-              33.77303000000006
-            ],
-            [
-              -118.21399999999994,
-              33.77425000000005
-            ],
-            [
-              -118.21390999999994,
-              33.77421000000004
-            ],
-            [
-              -118.21295999999995,
-              33.77458000000007
-            ],
-            [
-              -118.21307999999999,
-              33.774770000000046
-            ],
-            [
-              -118.21288999999996,
-              33.774820000000034
-            ],
-            [
-              -118.21278999999998,
-              33.77466000000004
-            ],
-            [
-              -118.21235999999999,
-              33.77484000000004
-            ],
-            [
-              -118.21210999999994,
-              33.77503000000007
-            ],
-            [
-              -118.21105999999997,
-              33.77549000000005
-            ],
-            [
-              -118.21144999999996,
-              33.776470000000074
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58401,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1792713600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.21145,33.77647],[-118.21251,33.77608],[-118.21244,33.77591],[-118.2133,33.77561],[-118.21339,33.77569],[-118.21456,33.77527],[-118.21449,33.77515],[-118.21533,33.77481],[-118.21546,33.77493],[-118.21651,33.7745],[-118.21684,33.77486],[-118.22173,33.77247],[-118.22045,33.77131],[-118.21951,33.77183],[-118.21811,33.77263],[-118.21807,33.77279],[-118.21719,33.77313],[-118.21713,33.77303],[-118.214,33.77425],[-118.21391,33.77421],[-118.21296,33.77458],[-118.21308,33.77477],[-118.21289,33.77482],[-118.21279,33.77466],[-118.21236,33.77484],[-118.21211,33.77503],[-118.21106,33.77549],[-118.21145,33.77647]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1794602656000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Marathon Petroleum will conduct fender pile and waler maintenance operations at its Long Beach Terminal within Los Cerritos Channel, Port of Long Beach, at 1300 Pier B Street, Long Beach, California. Work commenced on October 23, 2026, and will continue through December 20, 2026. Operations include the removal and installation of six piles at Berth B76, four piles at Berth B77, and removal of four piles at Berth B84. A barge will be used for access and staging. The project area is located between approximately:\n33.776395, -118.212143, and 33.773192, -118.220217. \nProject vessels include DB LOS ANGELES BARGE, R/V POCO LOCO, and R/V SCORPAENA. Vessels on scene will monitor VHF-FM Channels 12 and 16. Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. For further information, contact Jill Bembenek at 925-597-5049, the Port of Long Beach 24-hour contact number at 562-283-7820, or Vincenzo Vultaggio at 419-701-9491 or vvultaggio@marathonpetroleum.com. Chart: 18751. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1797897599000,
-        "ESRI_OID": 58401,
-        "MODIFIED_DATE": 1794603212000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:lonbeacha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58401,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Long Beach Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Long Beach Channel",
         "WTRW_UID": 100116385482
       },
@@ -10829,10 +10879,10 @@
         "CREATE_DATE": 1796671380000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-09 To: 2026-12-23 --- The Dredge MBI-05 will be conducting maintenance dredging operations along the Houston Ship Channel at the Vopak Deer Park Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 1-hour notice for vessels bound for the Vopak Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (228) 224-7395",
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-09 To: 2026-12-23 --- The Dredge MBI-12 will be conducting maintenance dredging operations along the Houston Ship Channel at the Vopak Deer Park Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 1-hour notice for vessels bound for the Vopak Docks and the Intercontinental Terminals Deer Park Ship Dock 8.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (228) 224-7395",
         "END_DATE": 1798156799000,
         "ESRI_OID": 59911,
-        "MODIFIED_DATE": 1797525507000,
+        "MODIFIED_DATE": 1797870535000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 59911,
@@ -10850,161 +10900,44 @@
         "coordinates": [
           [
             [
-              -95.16561999999999,
-              29.751510000000053
+              -95.08930999999995,
+              29.76389000000006
             ],
             [
-              -95.16564999999997,
-              29.750820000000033
+              -95.09004999999996,
+              29.763190000000066
             ],
             [
-              -95.16934999999995,
-              29.748410000000035
+              -95.09104999999994,
+              29.762270000000058
             ],
             [
-              -95.16994999999997,
-              29.749040000000036
+              -95.09166999999997,
+              29.761790000000076
             ],
             [
-              -95.17309999999998,
-              29.747210000000052
+              -95.09203999999994,
+              29.761430000000075
             ],
             [
-              -95.16972999999996,
-              29.745820000000037
+              -95.09175999999997,
+              29.759700000000066
             ],
             [
-              -95.16806999999994,
-              29.747030000000052
+              -95.09050999999994,
+              29.761430000000075
             ],
             [
-              -95.16567999999995,
-              29.74917000000005
+              -95.08936999999997,
+              29.762470000000064
             ],
             [
-              -95.16501999999997,
-              29.749750000000063
+              -95.08837999999997,
+              29.763150000000053
             ],
             [
-              -95.16425999999996,
-              29.750360000000057
-            ],
-            [
-              -95.16483999999997,
-              29.750860000000046
-            ],
-            [
-              -95.16561999999999,
-              29.751510000000053
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59915,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1796601600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.16562,29.75151],[-95.16565,29.75082],[-95.16935,29.74841],[-95.16995,29.74904],[-95.1731,29.74721],[-95.16973,29.74582],[-95.16807,29.74703],[-95.16568,29.74917],[-95.16502,29.74975],[-95.16426,29.75036],[-95.16484,29.75086],[-95.16562,29.75151]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796671742000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: 2027-01-01 --- The Dredge MBI-012 will be conducting maintenance dredging operations along the Houston Ship Channel at the Quickrete/South Central Cement Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located on the Houston Ship Channel.  On-scene support vessels will include the T/Vs GRAND ANN, JACKSON FOSTER, WALKER BOONE, CHUCK BOONE, and TOWNES JEFFERY.  The dredge requests 30-minutes notice for Greens Bayou vessel traffic and vessels bound for the BULK Ship Docks.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channels: 76 or 78, POC: (409) 277-5775",
-        "END_DATE": 1798934399000,
-        "ESRI_OID": 59915,
-        "MODIFIED_DATE": 1797526814000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59915,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -95.20155999999997,
-              29.74332000000004
-            ],
-            [
-              -95.20283999999998,
-              29.74311000000006
-            ],
-            [
-              -95.20230999999995,
-              29.741480000000024
-            ],
-            [
-              -95.20278999999994,
-              29.741900000000044
-            ],
-            [
-              -95.20530999999994,
-              29.742440000000045
-            ],
-            [
-              -95.20651999999995,
-              29.741970000000038
-            ],
-            [
-              -95.20686999999998,
-              29.74153000000007
-            ],
-            [
-              -95.20442999999995,
-              29.740740000000073
-            ],
-            [
-              -95.20484999999996,
-              29.740060000000028
-            ],
-            [
-              -95.20683999999994,
-              29.741210000000024
-            ],
-            [
-              -95.20938999999998,
-              29.74058000000008
-            ],
-            [
-              -95.20879999999994,
-              29.74016000000006
-            ],
-            [
-              -95.20535999999998,
-              29.738640000000032
-            ],
-            [
-              -95.20576999999997,
-              29.73792000000003
-            ],
-            [
-              -95.20460999999995,
-              29.73729000000003
-            ],
-            [
-              -95.19937999999996,
-              29.741460000000075
-            ],
-            [
-              -95.19986999999998,
-              29.742020000000025
-            ],
-            [
-              -95.20101999999997,
-              29.742020000000025
-            ],
-            [
-              -95.20155999999997,
-              29.74332000000004
+              -95.08930999999995,
+              29.76389000000006
             ]
           ]
         ],
@@ -11014,15 +10947,15 @@
       "properties": {
         "ATU": 8,
         "BEGIN_DATE": 1796947200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.20156,29.74332],[-95.20284,29.74311],[-95.20231,29.74148],[-95.20279,29.7419],[-95.20531,29.74244],[-95.20652,29.74197],[-95.20687,29.74153],[-95.20443,29.74074],[-95.20485,29.74006],[-95.20684,29.74121],[-95.20939,29.74058],[-95.2088,29.74016],[-95.20536,29.73864],[-95.20577,29.73792],[-95.20461,29.73729],[-95.19938,29.74146],[-95.19987,29.74202],[-95.20102,29.74202],[-95.20156,29.74332]]]}",
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.08931,29.76389],[-95.09005,29.76319],[-95.09105,29.76227],[-95.09167,29.76179],[-95.09204,29.76143],[-95.09176,29.7597],[-95.09051,29.76143],[-95.08937,29.76247],[-95.08838,29.76315],[-95.08931,29.76389]]]}",
         "COORDINATES_TYPE": "Polygon",
         "CREATE_DATE": 1797004003000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-11 To: Until Further Notice --- The Dredge EMIL KURTZ is conducting dredging operation along the Houston Ship Channel at the Targa Docks.  The dredge requests 1-hour notice for vessels going to/from Targa Docks 1 and 2.  Equipment is staged on the green side of the channel across from Targa Resources.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 79, POC: (361) 487-6471",
-        "END_DATE": 1806623999000,
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-23 To: Until Further Notice --- The Dredge EMIL KURTZ will be conducting dredging operation along the Houston Ship Channel at the Cemex Docks.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 80, POC: (361) 487-6471",
+        "END_DATE": 1800143999000,
         "ESRI_OID": 60278,
-        "MODIFIED_DATE": 1797524711000,
+        "MODIFIED_DATE": 1797870540000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 60278,
@@ -16724,59 +16657,6 @@
         "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector New Orleans, Exclusive Economic Zone (EEZ)",
         "WTRW_UID": 100116384641
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -85.93332999999996,
-              30.223880000000065
-            ],
-            [
-              -85.99832999999995,
-              30.167770000000075
-            ],
-            [
-              -85.76332999999994,
-              30.019720000000063
-            ],
-            [
-              -85.69471999999996,
-              30.090000000000032
-            ],
-            [
-              -85.93332999999996,
-              30.223880000000065
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 54858,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1790812800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-85.93333,30.22388],[-85.99833,30.16777],[-85.76333,30.01972],[-85.69472,30.09],[-85.93333,30.22388]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1790870745000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Survey Operation --- From: 2026-10-15 To: 2026-12-20 --- Geotechnical surveys and vibracore sampling will be conducted in the Gulf of America off the coast of Panama City Beach, FL.  The survey area will be bound by approximate positions:\n30-14-20N 085-56-00W,\n30-05-24N 085-41-41W,\n30-01-11N 085-45-48W and\n30-10-04N 085-59-54W.\nSurvey vessels will be restricted in their ability to maneuver.  Mariners are urged to maintain a wide berth from the survey vessels and transit the area with caution.  VHF-FM Channel: 16",
-        "END_DATE": 1797897599000,
-        "ESRI_OID": 54858,
-        "MODIFIED_DATE": 1797261529000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 54858,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Mobile, Territorial Sea - Sector Mobile, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
-        "TYPE": "Boring and Core Samples",
-        "WATERWAY_NAME": "Sector Mobile, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384736
       },
       "type": "Feature"
     },

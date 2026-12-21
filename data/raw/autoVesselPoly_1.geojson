@@ -1118,6 +1118,59 @@
         "WTRW_UID": 100116385490
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.31800999999996,
+              41.67104000000006
+            ],
+            [
+              -71.45922999999993,
+              41.66984000000008
+            ],
+            [
+              -71.45899999999995,
+              41.31823000000003
+            ],
+            [
+              -71.32304999999997,
+              41.32149000000004
+            ],
+            [
+              -71.31800999999996,
+              41.67104000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60785,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797811200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.31801,41.67104],[-71.45923,41.66984],[-71.459,41.31823],[-71.32305,41.32149],[-71.31801,41.67104]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797867748000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations/RNA (AVO)\n\nFrom: 2027-01-01 To: 2027-12-31\n\nMariners are advised that Anduril Industries will conduct autonomous underwater vehicle (AUV) testing in Narragansett Bay and Rhode Island Sound, west of Prudence Island, Rhode Island, from January 1 through December 31, 2027, daily from 0600 to 1800. Operations will occur within the area bounded by 41\u00b039'43.1994\"N, 71\u00b024'07.2\"W; 41\u00b039'43.1994\"N, 71\u00b018'25.2\"W; 41\u00b020'20.3994\"N, 71\u00b027'43.2\"W; and 41\u00b020'20.3994\"N, 71\u00b019'33.5994\"W. A 19-foot AUV will operate with support from the F/V Voyager. Once submerged and on mission, the AUV will have limited maneuverability until reaching its preset destination. Mariners should monitor VHF-FM Channels 16 and 13 and exercise caution when transiting the area.\n\n",
+        "END_DATE": 1830297599000,
+        "ESRI_OID": 60785,
+        "MODIFIED_DATE": 1797867786000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:wespas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60785,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - West Passage/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "West Passage",
+        "WTRW_UID": 100116382337
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
