@@ -903,6 +903,112 @@
         "coordinates": [
           [
             [
+              -71.40410999999995,
+              41.81952000000007
+            ],
+            [
+              -71.40495999999996,
+              41.81919000000005
+            ],
+            [
+              -71.40446999999995,
+              41.81847000000005
+            ],
+            [
+              -71.40355999999997,
+              41.81877000000003
+            ],
+            [
+              -71.40410999999995,
+              41.81952000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59988,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.40411,41.81952],[-71.40496,41.81919],[-71.40447,41.81847],[-71.40356,41.81877],[-71.40411,41.81952]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796748082000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "RI \u2013 PROVIDENCE RIVER \u2013 CITY OF PROVIDENCE FIREWORKS DISPLAY \u2013 FIREWORKS\u202f \n\nMariners are advised that the City of Providence Fireworks Display is scheduled to be held from a barge off Providence River Walk in the vicinity of Providence River, Providence, RI. The event will take place on Thursday December 31, 2026 from 8:30 p.m. to 9:00 p.m. Mariners are required to maintain a minimum distance of 300 yards from the fireworks launch site.\u202fMariners may contact the person in charge by phone at (603) 235-4656. (Rain Date: January 1) ",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 59988,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:easapp:easpas:prorivapp:proriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59988,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Providence River Approach - Providence River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Providence River",
+        "WTRW_UID": 100116382348
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.91046999999998,
+              41.63330000000008
+            ],
+            [
+              -70.91297999999995,
+              41.633140000000026
+            ],
+            [
+              -70.91275999999993,
+              41.63173000000006
+            ],
+            [
+              -70.91020999999995,
+              41.631800000000055
+            ],
+            [
+              -70.91046999999998,
+              41.63330000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59989,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.91047,41.6333],[-70.91298,41.63314],[-70.91276,41.63173],[-70.91021,41.6318],[-70.91047,41.6333]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796748154000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013 NEW BEDFORD HARBOR \u2013 CITY OF NEW BEDFORD NYE \u2013 FIREWORKS\u202f \n\nMariners are advised that the City of New Bedford NYE is scheduled to be held from a barge in the vicinity of New Bedford Habor, New Bedford, MA. The event will take place on Thursday December 31, 2026 from 8:00 p.m. to 9:00 p.m. Mariners are required to maintain a minimum distance of 300 yards from the fireworks launch site.\u202fMariners may contact the person in charge by phone at (978) 340-3237. (Rain Date: January 1) ",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 59989,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:buzbaymaicha:newbedcha:newbedharcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59989,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "New Bedford Channel - New Bedford Harbor Channel/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "New Bedford Harbor Channel",
+        "WTRW_UID": 100116382059
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -82.45926999999995,
               27.941730000000064
             ],
