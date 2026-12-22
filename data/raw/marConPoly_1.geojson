@@ -6561,59 +6561,6 @@
         "coordinates": [
           [
             [
-              -96.24270999999999,
-              42.007510000000025
-            ],
-            [
-              -96.24335999999994,
-              42.00604000000004
-            ],
-            [
-              -96.24121999999994,
-              42.005840000000035
-            ],
-            [
-              -96.24091999999996,
-              42.007130000000075
-            ],
-            [
-              -96.24270999999999,
-              42.007510000000025
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60268,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1796947200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-96.24271,42.00751],[-96.24336,42.00604],[-96.24122,42.00584],[-96.24092,42.00713],[-96.24271,42.00751]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796997057000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Commencing December 14, 2026, and continuing until December 21, 2026, Sunflower Enterprises Inc., will be conducting geotechnical soil boring near the center pier of the Burt County Missouri River Bridge at Mile 691.0.  Depending on final positioning at the center pier, the spudded drill platform could extend approximately 35\u201345 feet into the channel.  The M/V WOODRUFF will monitor VHF-FM Channels 13.  Mariners may contact Brandon Robinson, at (608) 723-8016, for further information.  Mariners are urged to pass at the slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.",
-        "END_DATE": 1797983999000,
-        "ESRI_OID": 60268,
-        "MODIFIED_DATE": 1796997819000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:misriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60268,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Lower Mississippi River - Missouri River/General/Marine Construction (Excluding Bridges)/Boring and Core Samples",
-        "TYPE": "Boring and Core Samples",
-        "WATERWAY_NAME": "Missouri River",
-        "WTRW_UID": 100116381331
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -74.02699999999999,
               40.44814000000008
             ],

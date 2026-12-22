@@ -1171,6 +1171,67 @@
         "WTRW_UID": 100116382337
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -70.44055999999995,
+              41.88256000000007
+            ],
+            [
+              -70.45837999999998,
+              41.841090000000065
+            ],
+            [
+              -70.47555999999997,
+              41.78033000000005
+            ],
+            [
+              -70.27859999999998,
+              41.74815000000007
+            ],
+            [
+              -70.23992999999996,
+              41.80580000000003
+            ],
+            [
+              -70.26013999999998,
+              41.86119000000008
+            ],
+            [
+              -70.44055999999995,
+              41.88256000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60870,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798761600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.44056,41.88256],[-70.45838,41.84109],[-70.47556,41.78033],[-70.2786,41.74815],[-70.23993,41.8058],[-70.26014,41.86119],[-70.44056,41.88256]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797948706000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Anduril Industries will be conducting testing of an autonomous underwater vehicle and subsea acoustic buoy mesh network testing.\nThe AUV has an all-around white flashing light on an orange mast and is grey in color, subsea buoys will not be visible, but will be set to one half of the charted water depth.\nSpecial precautions for mariners: Mariners are asked not to approach the AUV if it is seen on the surface.\nPrimary/24-Hour Emergency Contact: Kami Bucholz\nPhone: C: +1 949-416-1993\nEmail: kbucholz@anduril.com\nVHF Channel Monitored: 16/13\n\n",
+        "END_DATE": 1801439999000,
+        "ESRI_OID": 60870,
+        "MODIFIED_DATE": 1797950278000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengtersea:secbossublanact:secsounewengsublanact:capcodcanapp",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60870,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Cape Cod Canal Approach/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "Cape Cod Canal Approach",
+        "WTRW_UID": 100116381928
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
