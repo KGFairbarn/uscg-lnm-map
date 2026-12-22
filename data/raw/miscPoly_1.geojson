@@ -2309,6 +2309,83 @@
         "WTRW_UID": 100116385495
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -121.84960999999998,
+              38.069360000000074
+            ],
+            [
+              -121.85149999999999,
+              38.06844000000007
+            ],
+            [
+              -121.85479999999995,
+              38.06770000000006
+            ],
+            [
+              -121.85634999999996,
+              38.067900000000066
+            ],
+            [
+              -121.85792999999995,
+              38.06814000000003
+            ],
+            [
+              -121.85990999999996,
+              38.06723000000005
+            ],
+            [
+              -121.85925999999995,
+              38.066790000000026
+            ],
+            [
+              -121.85535999999996,
+              38.06662000000006
+            ],
+            [
+              -121.85101999999995,
+              38.06740000000008
+            ],
+            [
+              -121.84853999999996,
+              38.06854000000004
+            ],
+            [
+              -121.84960999999998,
+              38.069360000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60915,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797897600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.84961,38.06936],[-121.8515,38.06844],[-121.8548,38.0677],[-121.85635,38.0679],[-121.85793,38.06814],[-121.85991,38.06723],[-121.85926,38.06679],[-121.85536,38.06662],[-121.85102,38.0674],[-121.84854,38.06854],[-121.84961,38.06936]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797955720000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Sailing vessel \"Witch of Wood\" has been reported partially submerged in the vicinity of the south side of Chain Island in the Sacramento Deep Water Ship Channel. Vessel Traffic Services is monitoring marine channel 14. All vessels are request to keep a sharp lookout and transit the area with caution. ",
+        "END_DATE": 1813535999000,
+        "ESRI_OID": 60915,
+        "MODIFIED_DATE": 1797955735000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay:sacrivdeewatshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60915,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Suisun Bay - Sacramento River Deep Water Ship Channel/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Sacramento River Deep Water Ship Channel",
+        "WTRW_UID": 100116385448
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

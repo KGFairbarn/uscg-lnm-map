@@ -5777,10 +5777,10 @@
         "CREATE_DATE": 1796999911000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "GIWW - Point Bolivar - Dredge Operation --- From: 2026-12-11 To: 2027-02-09 --- Maintenance dredging will be conducted at the Bolivar Ferry Landing.  Dredge pipe will be mobilized during the initial two weeks of the project and assembled from the ferry landing, across the GIWW, and along the north bank to a placement area near Mile 345.0, WHL.  The pipeline will cross the channel approximately 400 ft east of Bolivar Peninsula Light 13A (LLNR-35910) and Bolivar Peninsula Light 14 (LLNR-35915).  Two booster barges will be staged on the north bank of the GIWW near the pipeline crossing and near GIWW Mile 346.5, WHL.  On-scene vessels will include the Dredge GENERAL MARSHALL, two booster barges, T/V SEA OTTER, and the Survey Vessel CONSTITUTION 4.  No fishing or trolling activities should take place along or within the pipeline areas to avoid damage to nets, vessels, and pipe. Vessels are requested not to anchor, spud down, or drag over the submerged pipelines.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13, 16 and 78,  POC: (409) 739-6508 ",
+        "DESCRIPTION": "GIWW - Point Bolivar - Dredge Operation --- From: 2026-12-11 To: 2027-02-09 --- Maintenance dredging will be conducted at the Bolivar Ferry Landing.  Dredge pipe will be mobilized during the initial two weeks of the project and assembled from the ferry landing, across the GIWW, and along the north bank to a placement area near Mile 345.0, WHL.  The pipeline will cross the channel approximately 400 ft east of Bolivar Peninsula Light 13A (LLNR-35910) and Bolivar Peninsula Light 14 (LLNR-35915).  Two booster barges will be staged on the north bank of the GIWW near the pipeline crossing and near GIWW Mile 346.5, WHL.  On-scene vessels will include the Dredge GENERAL MARSHALL, two booster barges, T/V SEA OTTER, and the Survey Vessel CONSTITUTION 4.  No fishing or trawling activities should take place along or within the pipeline areas to avoid damage to nets, vessels, and pipe. Vessels are requested not to anchor, spud down, or drag over the submerged pipelines.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13, 16 and 78,  POC: (409) 739-6508 ",
         "END_DATE": 1802303999000,
         "ESRI_OID": 60269,
-        "MODIFIED_DATE": 1797257382000,
+        "MODIFIED_DATE": 1797970237000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:galbay:bolpen",
         "MSI_GROUP": "General",
         "MSI_UID": 60269,
@@ -8611,10 +8611,10 @@
         "CREATE_DATE": 1787329075000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Galveston Bay \u2013 Houston Ship Channel \u2013 Pipeline Operation --- From: 2026-08-21 To: 2027-03-01 --- Approximately 22 miles of 24 inch pipeline is being installed in Galveston Bay from Beach City to Texas City.  Crews and vessels will be on-site 24-hrs a day, with work conducted between approximately 6:00 a.m. and 6:00 p.m.  Operations will include pipe laying, jetting, and dredging.  Work will move closer to the Houston Ship Channel during certain phases, with equipment operating as close as 1,800 ft outside of the channel.  On-scene vessels may include some or all of the following vessels, depending on the stage of the project: Barges BB-90, BB-60, BB-80, BB-70 and BB-40, water barges, material barges, and the M/Vs MISS ANNE, MISS MICHELLE, GRACIE CLAIRE, CAPT TIMMY, VANESSA RAE, LINDA C, LA SUNSET, JACKIE, JACOB MATTHEWS, SEA TIGER, and MILA KATE.  Mariners are requested to transit the area at their slowest safe speed to minimize wake. ",
+        "DESCRIPTION": "Galveston Bay \u2013 Houston Ship Channel \u2013 Pipeline Operation --- From: 2026-08-21 To: 2027-03-01 --- Approximately twenty two miles of 24-inch pipeline is being installed in Galveston Bay, from Beach City to Texas City.  Crews and vessels will be on-site 24-hours a day, with work conducted between approximately 6:00 a.m. and 6:00 p.m.  Operations will include pipe laying, jetting, and dredging.  Work will move closer to the Houston Ship Channel during certain phases, with equipment operating as close as 1,800 ft outside of the channel.  On-scene vessels may include some or all of the following vessels, depending on the stage of the project: Barges BB-90, BB-60, BB-80, BB-70 and BB-40, water barges, material barges, and the M/Vs MISS ANNE, MISS MICHELLE, GRACIE CLAIRE, CAPT TIMMY, VANESSA RAE, LINDA C, LA SUNSET, JACKIE, JACOB MATTHEWS, SEA TIGER, and MILA KATE.  Mariners are requested to transit the area at their slowest safe speed to minimize wake. ",
         "END_DATE": 1804031999000,
         "ESRI_OID": 51842,
-        "MODIFIED_DATE": 1791563846000,
+        "MODIFIED_DATE": 1797972448000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:galbay",
         "MSI_GROUP": "General",
         "MSI_UID": 51842,
@@ -15280,6 +15280,75 @@
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.67873999999995,
+              33.87471000000005
+            ],
+            [
+              -119.68293999999997,
+              33.609560000000045
+            ],
+            [
+              -120.10562999999996,
+              33.46375000000006
+            ],
+            [
+              -120.55580999999995,
+              33.31743000000006
+            ],
+            [
+              -121.26357999999999,
+              33.09435000000008
+            ],
+            [
+              -122.49539999999996,
+              32.70121000000006
+            ],
+            [
+              -122.43196999999998,
+              32.38270000000006
+            ],
+            [
+              -118.41020999999995,
+              33.75070000000005
+            ],
+            [
+              -118.67873999999995,
+              33.87471000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60923,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1799625600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.67874,33.87471],[-119.68294,33.60956],[-120.10563,33.46375],[-120.55581,33.31743],[-121.26358,33.09435],[-122.4954,32.70121],[-122.43197,32.3827],[-118.41021,33.7507],[-118.67874,33.87471]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797957261000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "ubCom LLC will be conducting a shallow-water geophysical cable route feasibility survey along the California coast from January 18, 2027, to February 22, 2027. Operations will be conducted by the survey vessel Ocean Invincible (Call Sign: C6ZI6; Flag: Bahamas).\nThe survey lines (Segment S2) will be run along and parallel to the cable route corridor within the area defined by the following coordinates (WGS-84):\n31.97075, -123.57592; (Enter US EEZ from high seas)\n\n32.25943, -123.08568;\n\n32.32278, -122.94438;\n\n32.60313, -122.31325;\n\n32.75012, -122.08320;\n\n32.92838, -121.44908;\n\n33.24032, -120.96712;\n\n33.46303, -120.64300;\n\n33.52193, -120.14922;\n\n33.75467, -119.77013; (Enter US Territorial Sea (12 NM) from US EEZ)\n\n33.89903, -119.33202;\n\n33.87998, -119.17903; (Enter US EEZ from US Territorial Sea (12 NM))\n\n33.81572, -118.90633; (Enter US Territorial Sea (12 NM) from US EEZ)\n\n33.82072, -118.87660; and\n\n33.93175, -118.45380. (Water depth less than 15 m \u2014 survey ends)\n\nThe Ocean Invincible is restricted in her ability to maneuver while towing geophysical survey equipment (side-scan sonar, sub-bottom profiler, and magnetometer) astern on a cable up to 300 meters long. Mariners are requested to maintain a Closest Point of Approach (CPA) of at least 2 nautical miles and are advised not to pass astern within 1.5 nautical miles of the vessel while gear is deployed. No seabed sampling, ROV, or AUV work will be conducted.\nThe vessel will monitor VHF-FM Channels 13 and 16.\nFor more details or comments, contact Gideon de Villiers at 347-751-7015 or gdevilliers@subcom.com. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1803427199000,
+        "ESRI_OID": 60923,
+        "MODIFIED_DATE": 1797957280000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60923,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Survey Operations",
+        "TYPE": "Survey Operations",
         "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
         "WTRW_UID": 100116385490
       },
