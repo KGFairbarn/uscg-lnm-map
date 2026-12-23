@@ -903,6 +903,59 @@
         "coordinates": [
           [
             [
+              -70.18027999999998,
+              42.04940000000005
+            ],
+            [
+              -70.18212999999997,
+              42.04720000000003
+            ],
+            [
+              -70.17856999999998,
+              42.045570000000055
+            ],
+            [
+              -70.17646999999994,
+              42.04790000000003
+            ],
+            [
+              -70.18027999999998,
+              42.04940000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59987,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.18028,42.0494],[-70.18213,42.0472],[-70.17857,42.04557],[-70.17647,42.0479],[-70.18028,42.0494]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796747923000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "MA \u2013PROVINCETOWN HARBOR \u2013 NEW YEAR DRONE SHOW \u2013 DRONE SHOW\u202f \n\nMariners are advised that the New Years Drone Show is scheduled to be held in the vicinity of the Provincetown Marina in Provincetown, MA. The event will take place on December 31, 2026, from 5:30 p.m. to 6:30 p.m. Mariners are advised to transit the area with extreme caution and to maintain a minimum distance of one hundred (100) yards from the drone exhibition area.\u202f Interested parties may contact the person in charge by phone at (508)487-7074. ",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 59987,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:proharapp",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59987,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Southeastern New England, Submerged Lands Act (SLA) - Provincetown Harbor Approach/General/Marine Events/Other",
+        "TYPE": "Other",
+        "WATERWAY_NAME": "Provincetown Harbor Approach",
+        "WTRW_UID": 100116381919
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -71.40410999999995,
               41.81952000000007
             ],
@@ -1009,6 +1062,59 @@
         "coordinates": [
           [
             [
+              -71.36374999999998,
+              41.690090000000055
+            ],
+            [
+              -71.36452999999995,
+              41.689730000000054
+            ],
+            [
+              -71.36465999999996,
+              41.68927000000008
+            ],
+            [
+              -71.36368999999996,
+              41.689670000000035
+            ],
+            [
+              -71.36374999999998,
+              41.690090000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59990,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.36375,41.69009],[-71.36453,41.68973],[-71.36466,41.68927],[-71.36369,41.68967],[-71.36375,41.69009]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796748269000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "RI \u2013 NARRAGANSETT BAY \u2013 WARWICK RI NYE \u2013 FIREWORKS\u202f \n\nMariners are advised that the Warwick RI NYE Fireworks Display is scheduled to be held from land in the vicinity of Rocky Point State Park Fishing Pier, Warwick, RI. The event will take place on Thursday December 31, 2026 from 6:00 p.m. to 6:30 p.m. Mariners are requested to maintain a minimum distance of 300 yards from the fireworks launch site.\u202fMariners may contact the person in charge by VHF Channel 16.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 59990,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:easapp:easpas:prorivapp:proriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59990,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Providence River Approach - Providence River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Providence River",
+        "WTRW_UID": 100116382348
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -82.45926999999995,
               27.941730000000064
             ],
@@ -1106,6 +1212,164 @@
         "TYPE": "Boat Parade",
         "WATERWAY_NAME": "Hillsborough Cut D Channel",
         "WTRW_UID": 100116383356
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.45782999999994,
+              47.925320000000056
+            ],
+            [
+              -122.47670999999997,
+              47.92464000000007
+            ],
+            [
+              -122.42036999999999,
+              47.764680000000055
+            ],
+            [
+              -122.43650999999994,
+              47.70303000000007
+            ],
+            [
+              -122.40920999999997,
+              47.69829000000004
+            ],
+            [
+              -122.38877999999994,
+              47.70822000000004
+            ],
+            [
+              -122.37847999999997,
+              47.72890000000007
+            ],
+            [
+              -122.40096999999997,
+              47.77691000000004
+            ],
+            [
+              -122.40010999999998,
+              47.805390000000045
+            ],
+            [
+              -122.39293999999995,
+              47.81132000000008
+            ],
+            [
+              -122.39155999999997,
+              47.89080000000007
+            ],
+            [
+              -122.44116999999994,
+              47.91037000000006
+            ],
+            [
+              -122.45782999999994,
+              47.925320000000056
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60939,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1800403200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.45783,47.92532],[-122.47671,47.92464],[-122.42037,47.76468],[-122.43651,47.70303],[-122.40921,47.69829],[-122.38878,47.70822],[-122.37848,47.7289],[-122.40097,47.77691],[-122.40011,47.80539],[-122.39294,47.81132],[-122.39156,47.8908],[-122.44117,47.91037],[-122.45783,47.92532]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797975687000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "21 FEB - 02 MAY 2027, 1200-1700 every other Sunday. Annual biweekly sailing series in Shilshole Bay between Meadow Point and Scatchet Head.",
+        "END_DATE": 1809388799000,
+        "ESRI_OID": 60939,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:shibay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60939,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Puget Sound - Shilshole Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Shilshole Bay",
+        "WTRW_UID": 100116385918
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.43859999999995,
+              47.69868000000008
+            ],
+            [
+              -122.44803999999999,
+              47.660660000000064
+            ],
+            [
+              -122.44056999999998,
+              47.65970000000004
+            ],
+            [
+              -122.43696999999997,
+              47.66280000000006
+            ],
+            [
+              -122.42722999999995,
+              47.666120000000035
+            ],
+            [
+              -122.41889999999995,
+              47.671290000000056
+            ],
+            [
+              -122.41683999999998,
+              47.67774000000003
+            ],
+            [
+              -122.40718999999996,
+              47.687820000000045
+            ],
+            [
+              -122.41095999999999,
+              47.69718000000006
+            ],
+            [
+              -122.43859999999995,
+              47.69868000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60941,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1797897600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.4386,47.69868],[-122.44804,47.66066],[-122.44057,47.6597],[-122.43697,47.6628],[-122.42723,47.66612],[-122.4189,47.67129],[-122.41684,47.67774],[-122.40719,47.68782],[-122.41096,47.69718],[-122.4386,47.69868]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797978976000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "23-24 JAN 2027, 1000-1600 each day. Annual two day sailing regatta in Shilshole Bay. The buoy course will remain East of all shipping lanes with race courses set between West Point and Meadow Point.",
+        "END_DATE": 1800921599000,
+        "ESRI_OID": 60941,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:shibay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60941,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Puget Sound - Shilshole Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Shilshole Bay",
+        "WTRW_UID": 100116385918
       },
       "type": "Feature"
     }
