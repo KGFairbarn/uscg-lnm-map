@@ -1372,6 +1372,91 @@
         "WTRW_UID": 100116385918
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.27411999999998,
+              47.742260000000044
+            ],
+            [
+              -122.28038999999995,
+              47.73205000000007
+            ],
+            [
+              -122.26946999999996,
+              47.69479000000007
+            ],
+            [
+              -122.24482999999998,
+              47.68514000000005
+            ],
+            [
+              -122.24362999999994,
+              47.680630000000065
+            ],
+            [
+              -122.27585999999997,
+              47.64730000000003
+            ],
+            [
+              -122.22985999999997,
+              47.65285000000006
+            ],
+            [
+              -122.21032999999994,
+              47.67334000000005
+            ],
+            [
+              -122.22908999999999,
+              47.69646000000006
+            ],
+            [
+              -122.24556999999999,
+              47.69972000000007
+            ],
+            [
+              -122.25952999999998,
+              47.71484000000004
+            ],
+            [
+              -122.26845999999995,
+              47.73857000000004
+            ],
+            [
+              -122.27411999999998,
+              47.742260000000044
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61004,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1797984000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.27412,47.74226],[-122.28039,47.73205],[-122.26947,47.69479],[-122.24483,47.68514],[-122.24363,47.68063],[-122.27586,47.6473],[-122.22986,47.65285],[-122.21033,47.67334],[-122.22909,47.69646],[-122.24557,47.69972],[-122.25953,47.71484],[-122.26846,47.73857],[-122.27412,47.74226]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798049881000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "13 FEB 2027, 1100-1700. Sailing regatta in Lake Washington. The possible race course mark locations are bounded to the south by SR-520, to the west by the entrance to the ship canal, and to the north and east by shoreline.",
+        "END_DATE": 1802649599000,
+        "ESRI_OID": 61004,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:secpugsouexcecozon:secpugsoutersea:secpugsousublanact:strofjuadefuc:adminl:pugsou:shibay:lakuni:unibayrea:lakwas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61004,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Union Bay Reach - Lake Washington/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Lake Washington",
+        "WTRW_UID": 100116385917
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

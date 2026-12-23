@@ -5009,67 +5009,6 @@
         "coordinates": [
           [
             [
-              -89.31270999999998,
-              29.447430000000054
-            ],
-            [
-              -89.32599999999996,
-              29.423560000000066
-            ],
-            [
-              -89.32278999999994,
-              29.371590000000026
-            ],
-            [
-              -89.30449999999996,
-              29.37453000000005
-            ],
-            [
-              -89.31035999999995,
-              29.41534000000007
-            ],
-            [
-              -89.29765999999995,
-              29.44196000000005
-            ],
-            [
-              -89.31270999999998,
-              29.447430000000054
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 53525,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1789084800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.31271,29.44743],[-89.326,29.42356],[-89.32279,29.37159],[-89.3045,29.37453],[-89.31036,29.41534],[-89.29766,29.44196],[-89.31271,29.44743]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1789137924000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Baptiste Collette Bayou \u2013 Dredge Operation --- From: 2026-09-14 To: 2026-12-25 --- The Dredge CAPTAIN FRANK and attendant plant will be demobilizing dredge equipment and pipeline from the project area in Baptiste Collette Channel between Mile 5.0 and Mile 12.0.  Demobilization will take place in an area bound by approximate positions:\n29-22-28.31N 089-18-16.20W,\n29-24-54.71N 089-18-37.74W,\n29-26-31.08N 089-17-51.60W, \n29-26-50.76N 089-18-45.78W,\n29-25-24.85N 089-19-33.08W and\n29-22-17.73N 089-19-22.05W.\nOperations will be conducted 24-hours a day, 7-days a week.  Mariners are urged to use extreme caution and transit the area at their slowest safe speed to create minimum wake after passing arrangements have been made.  VHF-FM Channels: 13, 16 and 67, POC: (337) 852-4066 or (224) 221-3753",
-        "END_DATE": 1798329599000,
-        "ESRI_OID": 53525,
-        "MODIFIED_DATE": 1797614332000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:breicwaltrou:bapcolbay",
-        "MSI_GROUP": "General",
-        "MSI_UID": 53525,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Breton/Chandeleur Icw Alternate Route - Baptiste Collette Bayou/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Baptiste Collette Bayou",
-        "WTRW_UID": 100116384884
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -89.30189999999999,
               29.35946000000007
             ],
@@ -6789,6 +6728,67 @@
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
+        "WATERWAY_NAME": "Carquinez Strait",
+        "WTRW_UID": 100116385512
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.15701999999999,
+              38.04398000000003
+            ],
+            [
+              -122.15774999999996,
+              38.04395000000005
+            ],
+            [
+              -122.15808999999996,
+              38.04283000000004
+            ],
+            [
+              -122.15817999999996,
+              38.04022000000003
+            ],
+            [
+              -122.15670999999998,
+              38.04030000000006
+            ],
+            [
+              -122.1565,
+              38.04280000000006
+            ],
+            [
+              -122.15701999999999,
+              38.04398000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60997,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1790553600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.15702,38.04398],[-122.15775,38.04395],[-122.15809,38.04283],[-122.15818,38.04022],[-122.15671,38.0403],[-122.1565,38.0428],[-122.15702,38.04398]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798043388000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Construction operations will be conducted at the Benicia Marina Breakwater, Benicia, from September 28, 2026, to January 29, 2027, in the vicinity of 38.04381, -122.15739. Vessels involved in the operation include DB Pacific and DB Alameda. DB Pacific will monitor VHF-FM Channel 69, and DB Alameda will monitor VHF-FM Channel 71. Mariners are requested to transit the area with caution. For more information, contact Bennett Clegg at (415) 559-0089. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1801267199000,
+        "ESRI_OID": 60997,
+        "MODIFIED_DATE": 1798045629000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60997,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "San Pablo Bay - Carquinez Strait/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Carquinez Strait",
         "WTRW_UID": 100116385512
       },
@@ -11240,6 +11240,264 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "San Francisco Oakland Bay Bridge West Crossing",
         "WTRW_UID": 100116385440
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.37548999999996,
+              37.92479000000003
+            ],
+            [
+              -122.37685999999997,
+              37.923470000000066
+            ],
+            [
+              -122.37445999999994,
+              37.922150000000045
+            ],
+            [
+              -122.37389999999999,
+              37.92232000000007
+            ],
+            [
+              -122.37286999999998,
+              37.922120000000064
+            ],
+            [
+              -122.36574999999999,
+              37.91738000000004
+            ],
+            [
+              -122.36471999999998,
+              37.910240000000044
+            ],
+            [
+              -122.36432999999994,
+              37.90976000000006
+            ],
+            [
+              -122.36385999999999,
+              37.90834000000007
+            ],
+            [
+              -122.35917999999998,
+              37.909020000000055
+            ],
+            [
+              -122.36050999999998,
+              37.90952000000004
+            ],
+            [
+              -122.36093999999997,
+              37.91196000000008
+            ],
+            [
+              -122.36132999999995,
+              37.912000000000035
+            ],
+            [
+              -122.36136999999997,
+              37.91504000000003
+            ],
+            [
+              -122.36153999999999,
+              37.916630000000055
+            ],
+            [
+              -122.36200999999994,
+              37.91748000000007
+            ],
+            [
+              -122.36368999999996,
+              37.91826000000003
+            ],
+            [
+              -122.36548999999997,
+              37.91873000000004
+            ],
+            [
+              -122.36831999999998,
+              37.92056000000008
+            ],
+            [
+              -122.37140999999997,
+              37.922690000000046
+            ],
+            [
+              -122.37548999999996,
+              37.92479000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60919,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1797897600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.37549,37.92479],[-122.37686,37.92347],[-122.37446,37.92215],[-122.3739,37.92232],[-122.37287,37.92212],[-122.36575,37.91738],[-122.36472,37.91024],[-122.36433,37.90976],[-122.36386,37.90834],[-122.35918,37.90902],[-122.36051,37.90952],[-122.36094,37.91196],[-122.36133,37.912],[-122.36137,37.91504],[-122.36154,37.91663],[-122.36201,37.91748],[-122.36369,37.91826],[-122.36549,37.91873],[-122.36832,37.92056],[-122.37141,37.92269],[-122.37549,37.92479]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797956685000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Manson Construction Co., under contract with the U.S. Army Corps of Engineers, San Francisco District, will conduct clamshell maintenance dredging of the Richmond Inner Harbor Channel, with upland disposal at Montezuma Wetlands via unloader, under Contract No. W912P726CA026. Dredging will occur from station 0+00 to station 217+02, between approximately 37.91640, -122.41344 and 37.91764, -122.36469. Operations are expected to begin on or about January 3, 2027, and continue through approximately March 31, 2027, 24 hours a day, 7 days a week. Vessels involved include dredge DB Njord (Call Sign WCZ5435), tugboat Jeffery M (Call Sign WSX6846), survey boat Wahoo (Call Sign WAB4086), crew boat Grace (Call Sign WDN9911), tugboat Sagittarian (Call Sign WCY5210), and tugboat Solana (Call Sign WCY5602). Vessels will monitor VHF-FM channels 13, 14, 16, and 67. Applicable NOAA ENC charts are US5OAKGG and US5OAKGH. For more information, contact Project Manager Alex Kolessar at (904) 568-0213, QC Manager August Lamen at (510) 246-2036, Alternate QC Manager and Engineer Will Ferrell at (904) 477-2060, or Dredge Captain Steve Penick at (510) 829-0470. Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 60919,
+        "MODIFIED_DATE": 1798045676000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:richarcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60919,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "San Francisco Bay - Richmond Harbor Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Richmond Harbor Channel",
+        "WTRW_UID": 100116385415
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.37249999999995,
+              37.92318000000006
+            ],
+            [
+              -122.37318999999997,
+              37.922360000000026
+            ],
+            [
+              -122.36665999999997,
+              37.91864000000004
+            ],
+            [
+              -122.36477999999994,
+              37.91620000000006
+            ],
+            [
+              -122.36425999999994,
+              37.91092000000003
+            ],
+            [
+              -122.36322999999999,
+              37.90638000000007
+            ],
+            [
+              -122.36331999999999,
+              37.90462000000008
+            ],
+            [
+              -122.36863999999997,
+              37.903950000000066
+            ],
+            [
+              -122.38906999999995,
+              37.90862000000004
+            ],
+            [
+              -122.39129999999994,
+              37.90970000000004
+            ],
+            [
+              -122.38888999999995,
+              37.911460000000034
+            ],
+            [
+              -122.38691999999998,
+              37.91972000000004
+            ],
+            [
+              -122.39034999999996,
+              37.92203000000006
+            ],
+            [
+              -122.40863999999999,
+              37.92304000000007
+            ],
+            [
+              -122.41618999999997,
+              37.919520000000034
+            ],
+            [
+              -122.41841999999997,
+              37.91769000000005
+            ],
+            [
+              -122.41197999999997,
+              37.90300000000008
+            ],
+            [
+              -122.40133999999995,
+              37.89880000000005
+            ],
+            [
+              -122.39043999999996,
+              37.90198000000004
+            ],
+            [
+              -122.37773999999996,
+              37.90191000000004
+            ],
+            [
+              -122.36082999999996,
+              37.90130000000005
+            ],
+            [
+              -122.35747999999995,
+              37.902390000000025
+            ],
+            [
+              -122.36099999999999,
+              37.90943000000004
+            ],
+            [
+              -122.36176999999998,
+              37.91756000000004
+            ],
+            [
+              -122.36528999999996,
+              37.91850000000005
+            ],
+            [
+              -122.36829999999998,
+              37.920870000000036
+            ],
+            [
+              -122.37249999999995,
+              37.92318000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61000,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798934400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.3725,37.92318],[-122.37319,37.92236],[-122.36666,37.91864],[-122.36478,37.9162],[-122.36426,37.91092],[-122.36323,37.90638],[-122.36332,37.90462],[-122.36864,37.90395],[-122.38907,37.90862],[-122.3913,37.9097],[-122.38889,37.91146],[-122.38692,37.91972],[-122.39035,37.92203],[-122.40864,37.92304],[-122.41619,37.91952],[-122.41842,37.91769],[-122.41198,37.903],[-122.40134,37.8988],[-122.39044,37.90198],[-122.37774,37.90191],[-122.36083,37.9013],[-122.35748,37.90239],[-122.361,37.90943],[-122.36177,37.91756],[-122.36529,37.9185],[-122.3683,37.92087],[-122.3725,37.92318]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798044151000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Manson Construction Co. will conduct clamshell maintenance dredging in the Richmond Inner Harbor Channel from January 3 through March 31, 2027, 24 hours a day, seven days a week. Dredged material will be transported for upland disposal at the Montezuma Wetlands via the Montezuma Unloader in Collinsville, California. The dredging area extends from approximately 37.916403, -122.413440, to 37.917637, -122.364694. Project vessels include dredge DB NJORD; tugboat JEFFERY M; survey boat WAHOO; crew boat GRACE; and tugboats SAGITTARIAN and SOLANA. Project vessels will monitor VHF-FM Channels 13, 14, 16, and 67. Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. For further information or comments, contact Project Manager Alex Kolessar at 904-568-0213, QC Manager August Lamen at 510-246-2036, Alternate QC Manager and Engineer Will Ferrell at 904-477-2060, or Dredge Captain Steve Penick at 510-829-0470. Charts: US5OAKGG and US5OAKGH. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 61000,
+        "MODIFIED_DATE": 1798047649000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:richarcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61000,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "San Francisco Bay - Richmond Harbor Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Richmond Harbor Channel",
+        "WTRW_UID": 100116385415
       },
       "type": "Feature"
     },
@@ -16435,6 +16693,59 @@
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.69082999999995,
+              39.00625000000008
+            ],
+            [
+              -90.69150999999994,
+              39.005810000000054
+            ],
+            [
+              -90.68754999999999,
+              39.000860000000046
+            ],
+            [
+              -90.68661999999995,
+              39.00126000000006
+            ],
+            [
+              -90.69082999999995,
+              39.00625000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60975,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1791331200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.69083,39.00625],[-90.69151,39.00581],[-90.68755,39.00086],[-90.68662,39.00126],[-90.69083,39.00625]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798034809000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Continuing through May 2027, construction will be conducted for a new 50 ft diameter guide cell downstream of Lock and Dam 25.  The new guide cell will be constructed approximately 340 ft downstream of the existing guide cell.  Intermittent periods of active construction will take place adjacent to the navigation channel throughout the duration of the project.  L/D 25 will be closed from 7:00 a.m. to 7:00 p.m., on January 5,6,8 and 9, 2027.  Additional Lock closures may be required as construction of the guide cell continues.  Mariners should be on the lookout for construction activities and related equipment to include barges, cranes, and work boats that will be operating in the area.  All vessels should be alert for, and abide by, any special instructions that may be issued by the Lockmaster.  Mariners may contact the Lockmaster via VHF-FM Channel 14, or at (636) 566-8120, for further information.",
+        "END_DATE": 1809215999000,
+        "ESRI_OID": 60975,
+        "MODIFIED_DATE": 1798041733000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60975,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Upper Mississippi River",
         "WTRW_UID": 100116381438
       },

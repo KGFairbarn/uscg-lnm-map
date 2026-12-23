@@ -2386,6 +2386,59 @@
         "WTRW_UID": 100116385448
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -122.8046,
+              45.91125000000005
+            ],
+            [
+              -122.80530999999996,
+              45.91124000000008
+            ],
+            [
+              -122.80530999999996,
+              45.90995000000004
+            ],
+            [
+              -122.80458999999996,
+              45.90996000000007
+            ],
+            [
+              -122.8046,
+              45.91125000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61010,
+      "properties": {
+        "ATU": 13,
+        "BEGIN_DATE": 1797984000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.8046,45.91125],[-122.80531,45.91124],[-122.80531,45.90995],[-122.80459,45.90996],[-122.8046,45.91125]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798057357000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Advanced American Construction will be performing maintenance and general millwright work on the Columbia River Carbonates (CRC) Marine Terminal tower structure on the Washington side of the Columbia River near River Mile 82.5, Woodland, WA (45\u00b054'38.16\"N, 122\u00b048'19.16\"W). The Barge MCR 9 with a 70-ton crawler crane will be on station from 21 Dec 26 through 15 Jan 27. Crews will be working from man-lifts approximately 90 feet above the water in conjunction with crane operations off the barge. Working days are planned for Monday through Friday 0700 \u2013 1700 HRS. Mariners are requested to stay clear of the work area. Large vessels are requested to reduce speed and minimize wake when transiting past the terminal. Onsite equipment will monitor VHF-FM channels 13 &amp; 16 during working hours. During non-working hours, the barge will remain on station with steady white lights on all four corners. Please call Tyler Gaunt at 971-378-4398 or email tylerg@callaac.com for more information.",
+        "END_DATE": 1800143999000,
+        "ESRI_OID": 61010,
+        "MODIFIED_DATE": 1798057370000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis13:seccolrivexcecozon:seccolrivtersea:seccolrivsublanact:colriv:criisltosthel:marisl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61010,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Miscellaneous",
+        "TITLE": "Crims Island To St Helens - Martin Island/General/Miscellaneous",
+        "TYPE": null,
+        "WATERWAY_NAME": "Martin Island",
+        "WTRW_UID": 100116385612
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
