@@ -904,59 +904,6 @@
         "coordinates": [
           [
             [
-              -70.63548999999995,
-              42.30729000000008
-            ],
-            [
-              -70.60355999999996,
-              42.26182000000006
-            ],
-            [
-              -70.50158999999996,
-              42.24784000000005
-            ],
-            [
-              -70.50913999999995,
-              42.298910000000035
-            ],
-            [
-              -70.63548999999995,
-              42.30729000000008
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58391,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1794528000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.63549,42.30729],[-70.60356,42.26182],[-70.50159,42.24784],[-70.50914,42.29891],[-70.63549,42.30729]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1794586511000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Autonomous Vessel Operations\n\nFrom: 2026-11-13 To: 2026-12-13\n\nLocation:\n42-18-26.244N/070-38-07.764W\n42-17-56.076N/070-30-32.904W\n42-14-52.224N/070-30-05.724W\n42-15-42.552N/070-36-12.816W\n42-18-26.244N/070-38-07.764W\nMASSACHUSETTS \u2013 MASS BAY \u2013\nAutonomous Underwater Vehicle Operations\no\tMariners are advised that Anduril Maritime intends to deploy an Autonomous Underwater Vehicle (UAV) for sensor testing in a grid pattern five NM East of Minots Ledge Light bound by the following positions. 42\u00b0.304335N / 070\u00b0.616692W 42.304335N 070 .551359W/ 42 .252982N / 070 .551359W / 42 .269020N /070 .616692W. The vehicle will be deployed daily from November 13, 2026, through December 23, 2026. The UAV will be deployed, recovered daily, and monitored via the on-scene support vessels M/V Encourager, and Quincy Harbor Master. Mariners are requested to maintain a safe distance from the vehicle while on the surface. Mariners may contact the on-scene support vessels via VHF-FM CH 13/16. For more information, mariners may contact Mr. Steve Torpey at (949) 486-1263 or Ms. Kami Bucholz at (949) 392-9216. Mariners are advised to use caution when transiting the area.\n\n",
-        "END_DATE": 1798070399000,
-        "ESRI_OID": 58391,
-        "MODIFIED_DATE": 1795616804000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58391,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Autonomous Vessel Operations",
-        "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Autonomous Vessel Operations/RNA (AVO)",
-        "TYPE": "RNA (AVO)",
-        "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -119.99999999999994,
               24.000000000000057
             ],
@@ -1006,63 +953,6 @@
         "TYPE": "RNA (AVO)",
         "WATERWAY_NAME": "NAVAREA XII",
         "WTRW_UID": 100117271030
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -70.87460999999996,
-              42.45881000000003
-            ],
-            [
-              -70.89589999999998,
-              42.44969000000003
-            ],
-            [
-              -70.89881999999994,
-              42.43652000000003
-            ],
-            [
-              -70.88627999999994,
-              42.428660000000036
-            ],
-            [
-              -70.84748999999994,
-              42.44906000000003
-            ],
-            [
-              -70.87460999999996,
-              42.45881000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59399,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1796515200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.87461,42.45881],[-70.8959,42.44969],[-70.89882,42.43652],[-70.88628,42.42866],[-70.84749,42.44906],[-70.87461,42.45881]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796136970000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Autonomous Vessel Operations/Safety Zone (AVO)\n\nFrom: 2026-12-06 To: 2026-12-23\n\nLocation:\n42-27-31.716N/070-52-28.596W\n42-26-56.616N/070-50-50.964W\n42-25-43.176N/070-53-10.608W\n42-26-11.472N/070-53-55.752W\n42-26-58.884N/070-53-45.240W\n42-27-31.716N/070-52-28.596W\nMASSACHUSETTS \u2013 MASS BAY \u2013NAHANT BAY\nAutonomous Underwater Vehicle Operations\no\tMariners are advised that Anduril Maritime intends to deploy an Autonomous Underwater Vehicle (UAV) for sensor testing in a grid pattern East of Nahant Harbor bound by the following positions. 42\u00b0.4584610N / 070\u00b0.8768030W 42. 4490038N 070.8484082W/ 42 4261935N / 070.8770559W / 42.4379460N /070.8988883W / 42.4505989N / 70.8934581W The vehicle will be deployed daily weather pending from December 7, 2026, through December 23, 2026. The testing will be from 8:00 a.m. to 5:00 p.m. The UAV will be deployed, recovered, and monitored via the on-scene support vessels Warren Jr, M/V Encourager. Mariners may contact the on-scene support vessels via VHF-FM CH 13/16. For more information, mariners may contact Mr. Steve Torpey at (949) 486-1263 or Ms. Kami Bucholz at (949) 392-9216. Mariners are advised to use caution when transiting the area.\n\n",
-        "END_DATE": 1798070399000,
-        "ESRI_OID": 59399,
-        "MODIFIED_DATE": 1796136982000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon:secbostersea:secbossublanact:nahbayapp",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59399,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Autonomous Vessel Operations",
-        "TITLE": "Sector Boston, Submerged Land Act (SLA) - Nahant Bay Approach/General/Autonomous Vessel Operations/Safety Zone (AVO)",
-        "TYPE": "Safety Zone (AVO)",
-        "WATERWAY_NAME": "Nahant Bay Approach",
-        "WTRW_UID": 100116382025
       },
       "type": "Feature"
     },

@@ -2812,63 +2812,6 @@
         "coordinates": [
           [
             [
-              -75.77990999999997,
-              35.19645000000003
-            ],
-            [
-              -75.78253999999998,
-              35.195970000000045
-            ],
-            [
-              -75.78123999999997,
-              35.191140000000075
-            ],
-            [
-              -75.77758999999998,
-              35.189490000000035
-            ],
-            [
-              -75.77418999999998,
-              35.190690000000075
-            ],
-            [
-              -75.77990999999997,
-              35.19645000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60238,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1796860800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.77991,35.19645],[-75.78254,35.19597],[-75.78124,35.19114],[-75.77759,35.18949],[-75.77419,35.19069],[-75.77991,35.19645]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796931189000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-10 To: 2026-12-23\n \nThe \"MISS KATIE\" dredge vessel is providing dredging services in the Hatteras Sloop Channel outside of the Ocracoke-South Dock Ferry Terminal, dependent upon weather conditions, maintenance, etc. Dredging operations will be performed on a schedule of 12 hours and/or 24 hours a day, seven (7) days a week. All mariners are requested to use caution in the area. MISS KATIE can be reached on VHF-FM CH 16 and 13. For more information, contact Jordan Hennessy at jhennessy@ejedredgng.com or (252) 597-5752. MSI #60238.\n\n\n\n",
-        "END_DATE": 1798070399000,
-        "ESRI_OID": 60238,
-        "MODIFIED_DATE": 1796931210000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:hatinl:barslocha:souferter",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60238,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Barney Slough Channel - South Ferry Terminal/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "South Ferry Terminal",
-        "WTRW_UID": 100117225397
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -77.78270999999995,
               34.25121000000007
             ],
@@ -2938,59 +2881,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "New River Cape Fear River",
         "WTRW_UID": 100119260597
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -77.21973999999994,
-              34.616280000000074
-            ],
-            [
-              -77.24738999999994,
-              34.593290000000025
-            ],
-            [
-              -77.24743999999998,
-              34.59286000000003
-            ],
-            [
-              -77.21945999999997,
-              34.615890000000036
-            ],
-            [
-              -77.21973999999994,
-              34.616280000000074
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 57853,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1794441600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-77.21974,34.61628],[-77.24739,34.59329],[-77.24744,34.59286],[-77.21946,34.61589],[-77.21974,34.61628]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1793887567000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-11-12 To: 2026-12-23\n\nLocation:\n34-36-58.968N/077-13-12.432W\n34-36-57.060N/077-13-10.164W\n34-35-29.436N/077-14-51.288W\n34-35-33.216N/077-14-51.288W\n34-36-58.968N/077-13-12.432W\n\nSouthwind Construction Corp. will be conducting dredging operations in Brown's Inlet Crossing near Camp Lejeune in Onslow Co, NC. Dredging is expected to run 24 hours a day beginning 12 November until 20 December. The project will have submerged and floating pipelines. Mariners are requested to use extreme caution in the area and to transit at the slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. Pipeline and vessels will be visibly lit and marked pursuant to Coast Guard regulations. Submerged pipelines will be positioned parallel along the east shoreline of the AIWW then traversing southerly then easterly to the Onslow Beach Placement Area. Operations include the Dredge Wilko, work boats Danny Joe, Ann Kay and Elle Renea; they can be contacted on VHF-FM channels 13,16 &amp; 78. The project manager is Darrell Stewart, (812) 868-7006. MSI #57853.\n",
-        "END_DATE": 1798070399000,
-        "ESRI_OID": 57853,
-        "MODIFIED_DATE": 1793902869000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:bogsou:beainl:morcitcha:bogsou:bogsounewriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 57853,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Bogue Sound - Bogue Sound New River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Bogue Sound New River",
-        "WTRW_UID": 100116382860
       },
       "type": "Feature"
     },

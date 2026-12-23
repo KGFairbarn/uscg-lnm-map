@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T08:16:36.959834+00:00",
+  "updated_utc": "2026-12-23T15:55:23.802384+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -101,6 +101,15 @@
     "Southwest Coast Guard District (dpw)": "USCG BNM"
   },
   "alerts": [
+    {
+      "sector": "Atlantic Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437763b",
+      "pubDate": "Wed, 23 Dec 2026 08:52:03 -0600",
+      "description": "The latest briefing for the western Atlantic is attached, another update for a strong cold front that will impact the east coast and help bring areas of storm-force conditions Thursday and Friday, along with hurricane-force wind gusts and areas of seas to 35 feet. Mariners should monitor later forecasts and begin any preparations for avoidance. The next briefing will be an update on Thursday, December 24 by noon EST. If there are any questions email ncep.otc.marine-ops@noaa.gov USCG DEC 23 2026 - Atlantic.pdf",
+      "has_geometry": false
+    },
     {
       "sector": "Atlantic Hazardous Weather Outlook",
       "category": "GPS & Weather",
@@ -315,15 +324,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42ca837",
       "pubDate": "Sat, 26 Sep 2026 09:11:07 -0500",
       "description": "The latest briefing for the western Atlantic is attached, updated for strong low pressure that will continue to meander off of the mid-Atlantic coast with areas of storm-force winds, wind gusts to hurricane force, and seas 25 to 30 feet in the strongest winds. Coastal interests should continue to monitor the latest information from National Weather Service offices for coastal impacts, heeding advice from local officials. Mariners should continue to be practicing avoidance from this long-duration weather event. The next scheduled briefing will be a final update on the event Sunday, September 27",
-      "has_geometry": false
-    },
-    {
-      "sector": "Atlantic Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42c7c59",
-      "pubDate": "Fri, 25 Sep 2026 09:28:45 -0500",
-      "description": "The latest briefing for the western Atlantic is attached, updated for strong low pressure that will meander off of the mid-Atlantic coast with areas of storm-force winds, wind gusts to hurricane force, and seas 25 to 30 feet in the strongest winds. Coastal interests should also monitor the latest information from National Weather Service offices for coastal impacts. Mariners should be practicing avoidance from this upcoming long-duration weather event. The next scheduled briefing will be an update on Saturday, September 26 by noon EDT. USCG SEP 25 2026 - Atlantic.pdf",
       "has_geometry": false
     },
     {
@@ -554,6 +554,15 @@
     {
       "sector": "East Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "SAFETY/VA-NC-VIRGINIA CAPES OPERATING AREA (VCOA)-HAZOPS-WEEK OF 28 DEC 26 - 03 JAN 27/HAZ OPS/CGD-E BNM 0577-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437746c",
+      "pubDate": "Wed, 23 Dec 2026 07:27:55 -0600",
+      "description": "1. FIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE VCOA DURING THE SUBJECT WEEK: A. CONTINUOUSLY IN THE DAM NECK FIRING AREA (DANGER AREA D-334.390), WARNING AREAS 50 A-C, AND RESTRICTED AREA R-6606. B. CONTINUOUSLY IN THE DAM NECK RIFLE IMPACT AREA (DANGER AREA D-334.380). C. CONTINUOUSLY IN D-334.410 (HARVEY POINT R-5301). D. 0700-2000 LOCAL MON-FRI BEGINNING AT 37-30.00N 075-34.50W TO 37-30.00N 075-30.00W TO 37-00.00N 075-30.00W TO 37-00.00N 075-54.00W TO 37-03.00N 075-54.00W THEN 3 NM FROM AND PARALLEL TO THE SHORELINE THEN TO",
+      "has_geometry": true
+    },
+    {
+      "sector": "East Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "CANCELLATION/CGD-E BNM 0569-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43705bf",
       "pubDate": "Sat, 19 Dec 2026 09:33:52 -0600",
@@ -765,15 +774,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435ee25",
       "pubDate": "Thu, 10 Dec 2026 14:59:44 -0600",
       "description": "1. THE FOLLOWING AIDS TO NAVIGATION HAVE CHANGED. A. NEAVITT HARBOR JUNCTION DAYBEACON (LLNR 25565) HAS BEEN DISCONTINUED. B. NEAVITT HARBOR DAYBEACON 2 (LLNR 25570) HAS CHANGED TO NEAVITT HARBOR DAYBEACON 2NH (LLNR 25570). CANCEL AT//242004Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "East Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "SAFETY/MD-BROAD CREEK-BALLS CREEK/ATON/CGD-E BNM 0558-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435de0b",
-      "pubDate": "Thu, 10 Dec 2026 09:11:14 -0600",
-      "description": "1. THE FOLLOWING AID TO NAVIGATION HAS BEEN DISCONTINUED. A. BALLS CREEK JUNCTION DAYBEACON (LLNR 25560). CANCEL AT//241405Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -3452,6 +3452,33 @@
     {
       "sector": "Sector Delaware Bay",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SDB BNM 0319-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43772c4",
+      "pubDate": "Wed, 23 Dec 2026 05:56:41 -0600",
+      "description": "1. CANCEL SEC SDB BNM 0319-26 DTG 211539Z DEC 26 A. AID NAME: BRANDY WINE SHOAL LIGHT B. LLNR: 1555 C. SUPERCEDED BY: ANT CAPE MAY D. COMMENTS: LWP BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Delaware Bay",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SDB BNM 0318-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43772c3",
+      "pubDate": "Wed, 23 Dec 2026 05:56:09 -0600",
+      "description": "1. CANCEL SEC SDB BNM 0318-26 DTG 171708Z DEC 26 A. AID NAME: NEW CASTLE RANGE FRONT LIGHT B. LLNR: 2730 C. SUPERCEDED BY: ANT PHILADELPHIA D. COMMENTS: LWP BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Delaware Bay",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SDB BNM 0320-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43772c2",
+      "pubDate": "Wed, 23 Dec 2026 05:55:27 -0600",
+      "description": "1. CANCEL SEC SDB BNM 0320-26 DTG 211821Z DEC 26 A. AID NAME: LISTON RANGE FRONT/REAR LIGHT B. LLNR: 2445/2450 C. SUPERCEDED BY: ANT PHILADELPHIA D. COMMENTS: LWP/FALSE RPT BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Delaware Bay",
+      "category": "USCG BNM",
       "title": "SAFETY/LISTON RANGE/ATON/SEC SDB BNM 0320-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43737a6",
       "pubDate": "Mon, 21 Dec 2026 12:37:52 -0600",
@@ -3645,33 +3672,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434c57d",
       "pubDate": "Tue, 01 Dec 2026 19:04:47 -0600",
       "description": "1. NEW JERSEY INTRACOASTAL WATERWAY BUOY 376 (LLNR 36393) REPORTED OFFSTATION. CANCEL AT//090100Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Delaware Bay",
-      "category": "USCG BNM",
-      "title": "SAFETY/NEW JERSEY INTRACOASTAL WATERWAY/ATON/SEC SDB BNM 0302-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434c57a",
-      "pubDate": "Tue, 01 Dec 2026 19:04:31 -0600",
-      "description": "1. NEW JERSEY INTRACOASTAL WATERWAY LIGHT 392 (LLNR 36450) AID REPORTED WITH DAY BOARD MISSING. CANCEL AT//090100Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Delaware Bay",
-      "category": "USCG BNM",
-      "title": "SAFETY/TOWNSENDS INLET/ATON/SEC SDB BNM 0301-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434c4ae",
-      "pubDate": "Tue, 01 Dec 2026 19:03:40 -0600",
-      "description": "1. TOWNSENDS INLET LIGHTED BUOY 3 (LLNR 1407) AID REPORTED MISSING. CANCEL AT//090100Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Delaware Bay",
-      "category": "USCG BNM",
-      "title": "SAFETY/DELAWARE BAY/ATON/SEC SDB BNM 0300-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434addc",
-      "pubDate": "Tue, 01 Dec 2026 09:07:38 -0600",
-      "description": "1. HARBOR OF REFUGE (LLNR 1530) REPORTED SHOWING IMPROPER RED SEGMENT CHARACTERISTICS. CANCEL AT//082200Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7052,6 +7052,33 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0606-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437741a",
+      "pubDate": "Wed, 23 Dec 2026 07:29:09 -0600",
+      "description": "1. CANCEL SEC SNY BNM 0606-26 DTG 182124Z DEC 26 A. AID NAME: HUDSON RIVER LIGHTED BUOY 80 B. LLNR: 38310 C. SUPERCEDED BY: CG ANT SAUGERTIES D. COMMENTS: IMPROPER CHARACTERISTICS NO LONGER WITNESSED. LIGHT HAS BEEN RECTIFIED. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0605-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4377419",
+      "pubDate": "Wed, 23 Dec 2026 07:28:34 -0600",
+      "description": "1. CANCEL SEC SNY BNM 0605-26 DTG 181859Z DEC 26 A. AID NAME: HUDSON RIVER LIGHT 93 B. LLNR: 38370 C. SUPERCEDED BY: CG ANT SAUGERTIES D. COMMENTS: LIGHT HAS BEEN RECTIFIED. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
+      "title": "SAFETY/HUDSON RIVER/MARINE EVENT/SEC SNY BNM 0609-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4377393",
+      "pubDate": "Wed, 23 Dec 2026 06:25:43 -0600",
+      "description": "NEW YORK, NY - HUDSON RIVER \u2013 FIREWORKS SAFETY ZONE \u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED A BARGE-BASED FIREWORKS DISPLAY, ON DECEMBER 31, 2026, FROM 11:59 PM UNTIL 12:30 AM. THE FIREWORK BARGE WILL BE IN APPROXIMATE POSITION 40\u00b0 44\u2019 39\u201d N, 74\u00b0 1\u2019 17\u201d W (NAD 83) AND THE SAFETY ZONE ENCOMPASS ALL WATERS WITHIN A 720 YARD RADIUS FROM THE BARGE, IN THE VICINITY OF SOUTHEAST OF CHELSA PIERS. VESSELS MAY NOT ENTER, REMAIN IN, OR TRANSIT THROUGH THE SAFETY ZONE DURING THE ENFORCEMENT PERIOD UNLESS AUTHORIZED BY THE COAST GUARD CAPTAIN OF THE PORT. 3. SECNY BROADCAST 30 MINUTES P",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "URGENT/NEWTOWN CREEK/ATON/SEC SNY BNM 0608-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4376a82",
       "pubDate": "Tue, 22 Dec 2026 17:21:08 -0600",
@@ -7245,33 +7272,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434bf6d",
       "pubDate": "Tue, 01 Dec 2026 15:12:31 -0600",
       "description": "1. CANCEL SEC SNY BNM 0587-26 DTG 300614Z NOV 26 2. AID NAME: EXECUTION ROCKS LIGHT LLNR: 21440 3. DISCREPANCY CORRECTED. AID TO NAVIGATION WATCHING PROPERLY. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SCHEDULED/JERSEY CITY, NJ \u2013 HUDSON RIVER/MARINE EVENT/SEC SNY BNM 0590-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434b8bf",
-      "pubDate": "Tue, 01 Dec 2026 12:52:25 -0600",
-      "description": "1. NARRATIVE: FIREWORKS SAFETY ZONE ENFORCEMENT IN THE VICINITY OF 2ND STREET, JERSEY CITY, NJ. 2. JERSEY CITY, NJ \u2013 HUDSON RIVER \u2013 FIREWORKS SAFETY ZONE \u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED FOR A BARGE-BASED FIREWORKS DISPLAY ON THE HUDSON RIVER IN THE VICINITY OF 2ND STREET, JERSEY CITY, NJ ON DECEMBER 5, 2026, FROM 8:45 PM UNTIL 10:00 PM. THE FIREWORKS BARGE WILL BE LOCATED IN APPROXIMATE POSITION 40\u00b0 43\u2019 19\u201dN, 74\u00b0 01\u2019 24\u201dW AND THE SAFETY ZONE ENCOMPASSES ALL WATERS WITHIN A 540-FOOT RADIUS OF THE BARGE. VESSELS MAY NOT ENTER, REMAIN IN, OR TRANSIT THROUGH THE SAFETY Z",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SCHEDULED/EXECUTION ROCKS - LONG ISLAND SOUND, NY/HAZARD/SEC SNY BNM 0589-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434b912",
-      "pubDate": "Tue, 01 Dec 2026 12:46:54 -0600",
-      "description": "1. STA KINGS POINT GUNNERY EXERCISE 2. WX PERMITTING, CONDUCTING LA-51 LIVE FIRE TRAINING EXERCISE COMMENCING AT APPROX 0900 LOCAL UNTIL APPROX 1300 LOCAL ON 03DECEMBER2026. THE GUNEX WILL BE CONDUCTED IN THE FOLLOWING POSITION: 40\u00b0 52' 48\" N, 73\u00b0 40' 48\" W, IVO EXECUTION ROCKS, LONG ISLAND SOUND. 3. REQUEST SECTOR NEW YORK COMMAND CENTER RELEASE SAFETY BROADCAST NOTICE TO MARINERS 2 HRS PRIOR TO GUNEX, EVERY 30 MIN UP UNTIL COMEX, EVERY 15 MINS DURING, AND AT COMPLETION OF EXERCISE. 4. POC: BM1 KYLE BELL, 516.474.5900 OR Kyle.Bell@uscg.mil CANCEL AT//032000Z DEC 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SCHEDULED/HUDSON RIVER, NEW YORK/MARINE EVENT/SEC SNY BNM 0588-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434addf",
-      "pubDate": "Tue, 01 Dec 2026 09:08:29 -0600",
-      "description": "1. NARRATIVE: SAFETY ZONE ENFORCEMENT, HUDSON RIVER IN THE VICINITY OF LINCOLN TUNNEL 2. NEW YORK, NY - HUDSON RIVER \u2013 FIREWORKS SAFETY ZONE \u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED A BARGE-BASED FIREWORKS DISPLAY, ON DECEMBER 17, 2026, FROM 9:00 PM UNTIL 9:45 PM. THE FIREWORK BARGE WILL BE IN APPROXIMATE POSITION 40\u00b0 45\u201934.50\u201d N, 74\u00b0 0\u201939.50\u201d W (NAD 83) AND THE SAFETY ZONE ENCOMPASS ALL WATERS WITHIN A 1000 FOOT RADIUS FROM THE BARGE, IN THE VICINITY OF THE LINCOLN TUNNEL. VESSELS MAY NOT ENTER, REMAIN IN, OR TRANSIT THROUGH THE SAFETY ZONE DURING THE ENFORCEMENT PERIOD UNLE",
       "has_geometry": false
     },
     {

@@ -3454,87 +3454,103 @@
         "coordinates": [
           [
             [
-              -76.31180999999998,
-              36.992180000000076
+              -73.28289999999998,
+              42.59307000000007
             ],
             [
-              -76.33917999999994,
-              36.971880000000056
+              -67.57655999999997,
+              42.769400000000076
             ],
             [
-              -76.34220999999997,
-              36.91932000000003
+              -66.68905999999998,
+              44.796260000000075
             ],
             [
-              -76.33470999999997,
-              36.872520000000065
+              -67.26133999999996,
+              45.328340000000026
             ],
             [
-              -76.32156999999995,
-              36.862730000000056
+              -67.24781999999993,
+              45.667080000000055
             ],
             [
-              -76.32869999999997,
-              36.85741000000007
+              -67.59746999999999,
+              45.79622000000006
             ],
             [
-              -76.31682999999998,
-              36.85818000000006
+              -67.59495999999996,
+              47.14214000000004
             ],
             [
-              -76.31422999999995,
-              36.85996000000006
+              -68.20258999999999,
+              47.502680000000055
             ],
             [
-              -76.33124999999995,
-              36.873830000000055
+              -68.82815999999997,
+              47.36624000000006
             ],
             [
-              -76.33784999999995,
-              36.912010000000066
+              -69.28985999999998,
+              47.59638000000007
             ],
             [
-              -76.33534999999995,
-              36.943970000000036
+              -70.19756999999998,
+              46.76192000000003
             ],
             [
-              -76.33148999999997,
-              36.96999000000005
+              -70.94338999999997,
+              45.405320000000074
             ],
             [
-              -76.30839999999995,
-              36.989580000000046
+              -71.38836999999995,
+              45.43775000000005
             ],
             [
-              -76.31180999999998,
-              36.992180000000076
+              -71.63386999999994,
+              45.16700000000003
+            ],
+            [
+              -74.82126999999997,
+              45.09791000000007
+            ],
+            [
+              -74.84522999999996,
+              43.51547000000005
+            ],
+            [
+              -73.46493999999996,
+              43.40253000000007
+            ],
+            [
+              -73.28289999999998,
+              42.59307000000007
             ]
           ]
         ],
         "type": "Polygon"
       },
-      "id": 60809,
+      "id": 60995,
       "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1797897600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.31181,36.99218],[-76.33918,36.97188],[-76.34221,36.91932],[-76.33471,36.87252],[-76.32157,36.86273],[-76.3287,36.85741],[-76.31683,36.85818],[-76.31423,36.85996],[-76.33125,36.87383],[-76.33785,36.91201],[-76.33535,36.94397],[-76.33149,36.96999],[-76.3084,36.98958],[-76.31181,36.99218]]]}",
+        "ATU": 1,
+        "BEGIN_DATE": 1797984000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.2829,42.59307],[-67.57656,42.7694],[-66.68906,44.79626],[-67.26134,45.32834],[-67.24782,45.66708],[-67.59747,45.79622],[-67.59496,47.14214],[-68.20259,47.50268],[-68.82816,47.36624],[-69.28986,47.59638],[-70.19757,46.76192],[-70.94339,45.40532],[-71.38837,45.43775],[-71.63387,45.167],[-74.82127,45.09791],[-74.84523,43.51547],[-73.46494,43.40253],[-73.2829,42.59307]]]}",
         "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797871702000,
+        "CREATE_DATE": 1798040656000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mariners be advised that the M/V CHARYBDIS will arrive at the \"CH\" buoy, inbound for Portsmouth Marine Terminal (PMT), at 6:00 a.m. on December 22, 2026.\nDue to the vessel's dimensions, the Captain of the Port Sector Virginia will [in accordance with 33 CFR 165.501(f)(1)] impose one-way traffic restrictions during the vessel's transit from Sewells Point Jetty to PMT, including Norfolk Harbor Reach, Craney Island Reach, Lambert Bend, and Pinner Point, for up to two hours beginning at 8:00 a.m. and ending at 10:00 a.m. on December 22, 2026. ",
-        "END_DATE": 1798070399000,
-        "ESRI_OID": 60809,
-        "MODIFIED_DATE": 1797871711000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv:eliriv:pormarter",
+        "DESCRIPTION": "Storm and High Wind Advisory\n\nSUMMARY: The National Weather Service has issued a storm and high wind advisory for coastal New Hampshire and Maine from Thursday afternoon through Friday (December 24-25). The Captain of the Port of Coast Guard Sector Northern New England urges the public to exercise caution when considering operation in adverse weather conditions. Maritime stakeholders should review continuity of operations and communication procedures, as well as methods of minimizing storm damage and environmental risk, such as riding out the storm at sea, doubling up mooring lines, securing transfers, ballasting down storage tanks and draining transfer lines. \n\nSITUATION: The National Weather Service has issued a high wind advisory for coastal New Hampshire and Maine from Thursday afternoon through Friday. Sustained South-Southeast winds of 35 to 45 knots are expected, with gusts up to 60 knots possible. Hazardous seas of 20-25 ft are expected, and a Friday morning astronomical King Tide and storm surge may cause coastal flooding. Mariners are advised to closely monitor forecasts, be prepared for rapidly deteriorating conditions, and consider altering plans to avoid possible hazardous conditions. Preparations should be made to remain in port, seek safe harbor, alter course, and/or secure the vessel for severe wind and waves. Marinas, Yacht Clubs, and private residents are encouraged to secure all paddle craft and small boats to prevent unintentional drifting out to sea. Due to the high winds, regional draw bridge operations may be impacted. \n\nMONITORING: Vessels at facilities should carefully monitor their moorings and cargo operations. Vessels at anchor should prepare for heavy winds. Additional anchor(s) should be made ready to let go and preparations should be made to have a continuous anchor watch. Engine(s) should be made immediately available for maneuvering. Mariners should maintain a continuous listening watch on VHF Channel 16 and are advised to monitor the latest forecasts from the National Weather Service or other weather media outlets as conditions and forecasts may change.\n\nCOMMUNICATIONS: For urgent safety of life issues, please contact the Sector Northern New England Command Center on VHF-FM Channel 16 or call (833) 449-2407. Additionally, please check USCG Navigation Center often for updates to the public from the U.S. Coast Guard.\n\nQuestions regarding this bulletin may be addressed to Lieutenant Amanda Barnett, Chief of Waterways Management Division at (833) 449-2407 or email at NNEWaterways@uscg.mil.\n",
+        "END_DATE": 1798329599000,
+        "ESRI_OID": 60995,
+        "MODIFIED_DATE": 1798040682000,
+        "MRN": null,
         "MSI_GROUP": "General",
-        "MSI_UID": 60809,
+        "MSI_UID": 60995,
         "STATUS": "Approved",
         "SUB_CATEGORY": "MSIB",
-        "TITLE": "Elizabeth River - Portsmouth Marine Terminal/General/MSIB",
+        "TITLE": "Sector Northern New England MSI/General/MSIB",
         "TYPE": null,
-        "WATERWAY_NAME": "Portsmouth Marine Terminal",
-        "WTRW_UID": 100116382753
+        "WATERWAY_NAME": null,
+        "WTRW_UID": null
       },
       "type": "Feature"
     }

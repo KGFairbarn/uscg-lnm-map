@@ -1343,6 +1343,63 @@
         "WTRW_UID": 100116385131
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ],
+            [
+              -73.56928999999997,
+              40.358940000000075
+            ],
+            [
+              -73.34773999999999,
+              40.261900000000026
+            ],
+            [
+              -73.26991999999996,
+              40.301360000000045
+            ],
+            [
+              -73.26899999999995,
+              40.320910000000026
+            ],
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60948,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1797984000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.56563,40.37952],[-73.56929,40.35894],[-73.34774,40.2619],[-73.26992,40.30136],[-73.269,40.32091],[-73.56563,40.37952]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798027703000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-12-16 To: 2026-12-24\n\nA 500-meter Safety Zone will be enforced around Empire Wind operations from 8:00am, December 23, 2026, to 8:00am, December 30, 2026, Mariners are to avoid transiting within 500 meters of the following positions:\n\nC09: 40\u00b020\u203225.307N, 073\u00b026\u203250.160W; E08: 40\u00b018\u203257.671N, 73\u00b027\u203243.888W; \nB06: 40\u00b021\u203235.981N, 73\u00b029\u203223.800W; B19: 40\u00b019\u203225.511N, 73\u00b018\u203214.273W; \nF09: 40\u00b018\u203235.116N, 73\u00b026\u203252.685W; E11: 40\u00b018\u203243.946N, 73\u00b025\u203209.048W;\nD10: 40\u00b019\u203234.629N, 73\u00b025\u203259.594W; D11: 40\u00b019\u203224.606N, 73\u00b025\u203208.100W;\nC12: 40\u00b019\u203255.236N; 73\u00b024\u203215.652W; E10: 40\u00b018\u203253.969N, 73\u00b026\u203200.534W.\n\n\nOffshore vessels include: ECO LIBERTY, C PIONEER, CROSSWAY EAGLE, PERSISTENCE LAB, BRAVENES and PATRIOT LEADER. Local fishing vessels will also support this work to promote communication and safety on the waterway. Potential vessels include: PAMELA ANN, GABRIELLE ELIZABETH, TRIUNFO, BARBARA ANN, ITALIAN PRINCESS, REDEMPTION, ENFORCER, FLEET KING, FLEET QUEEN, OCEAN QUEEN, NEW HORIZON, OCEAN PRIDE, MISTER MARCO, MADISON KATE and JO ANN V.\n\n\n\n",
+        "END_DATE": 1798761599000,
+        "ESRI_OID": 60948,
+        "MODIFIED_DATE": 1798027710000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60948,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
