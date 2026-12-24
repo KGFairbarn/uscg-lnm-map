@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T07:39:50.145781+00:00",
+  "updated_utc": "2026-12-24T15:21:12.680747+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -2552,6 +2552,15 @@
     {
       "sector": "Sector Boston",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC BOS BNM 0139-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43791d6",
+      "pubDate": "Thu, 24 Dec 2026 07:15:33 -0600",
+      "description": "1. CANCEL SEC BOS BNM 0139-26 DTG 111246Z DEC 26 A. AID NAME: DEER ISLAND LT B. LLNR: 10795 C. SUPERCEDED BY: LNM 051-26 D. COMMENTS: AID IS ON LNM 051-26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Boston",
+      "category": "USCG BNM",
       "title": "SAFETY/SECTOR BOSTON AOR/ATON/SEC BOS BNM 0140-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4363f03",
       "pubDate": "Sun, 13 Dec 2026 20:15:12 -0600",
@@ -2763,15 +2772,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/430cd85",
       "pubDate": "Wed, 28 Oct 2026 11:53:39 -0500",
       "description": "SUBJ: ATON SAFETY/BROADCAST NOTICE TO MARINERS 1. PRIMARY: USCG ANT BOSTON / SECONDARY: NONE 2. AID NAME: ANNISQUAM RIVER CHANNEL BUOY 6 3. LLNR: 9620 4. POC: SECTOR BOSTON COMMAND CENTER (833) 449-0539 5. NARRATIVE: ANNISQUAM RIVER CHANNEL BUOY 6 HAS BEEN REPORTED OFF STATION. NOT VERIFIED. 6. BNM SEC BOS 126-26 - CAPE ANN - ANNISQUAM RIVER - ANNISQUAM RIVER CHANNEL BUOY 6 (LLNR 9620) HAS BEEN REPORTED OFF STATION. ALL MARINERS ARE URGED TO USE CAUTION WHEN TRANSITING THE AREA. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Boston",
-      "category": "USCG BNM",
-      "title": "SAFETY/BOSTON INNER HARBOR - CHELSEA RIVER /ATON/SEC BOS BNM 0125-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4309aa0",
-      "pubDate": "Tue, 27 Oct 2026 06:51:08 -0500",
-      "description": "1. PRIMARY: USCGC THUNDER BAY / SECONDARY: USCG ANT BOSTON 2. AID NAME: CHELSEA RIVER LIGHT 2 3. LLNR: 10967 4. POC: SECTOR BOSTON COMMAND CENTER (833) 449-0539 5. NARRATIVE: AID REPORTED EXTINGUISHED BY BOSTON PILOTS. NOT VERIFIED. 6. BNM SEC BOS 0125-26 - BOSTON INNER HARBOR - CHELSEA RIVER - CHELSEA RIVER LIGHT 2 (LLNR 10967) HAS BEEN REPORTED EXTINGUISHED. ALL MARINERS ARE URGED TO USE CAUTION WHEN TRANSITING THE AREA. BT",
       "has_geometry": false
     },
     {
@@ -3902,6 +3902,15 @@
     {
       "sector": "Sector Eastern Great Lakes",
       "category": "USCG BNM",
+      "title": "SAFETY/NY - ST LAWRENCE SEAWAY - OAK POINT/ATON/SEC EGL BNM 0275-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4378f19",
+      "pubDate": "Thu, 24 Dec 2026 01:45:37 -0600",
+      "description": "1. THE SAINT LAWRENCE SEAWAY LIGHTED BUOY 153 (LLNR 1170) HAS BEEN REPORTED EXTINGUISHED. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//130735Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Eastern Great Lakes",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC EGL BNM 0274-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4368fef",
       "pubDate": "Wed, 16 Dec 2026 03:30:29 -0600",
@@ -4113,15 +4122,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/432dc5f",
       "pubDate": "Sun, 15 Nov 2026 07:58:56 -0600",
       "description": "1. THE ST. LAWRENCE SEAWAY LIGHTED BOUY 99 (LLNR 655) HAS BEEN REPORTED EXTINGUISHED. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//030459Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Eastern Great Lakes",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC EGL BNM 0260-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43224f7",
-      "pubDate": "Mon, 09 Nov 2026 07:13:49 -0600",
-      "description": "1. CANCEL SEC EGL BNM 0260-26 DTG 080724Z NOV 26 BT",
       "has_geometry": false
     },
     {
@@ -5027,6 +5027,24 @@
     {
       "sector": "Sector Key West",
       "category": "USCG BNM",
+      "title": "SAFETY/ALLIGATOR REEF/ATON/SEC SKW BNM 0114-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43792a1",
+      "pubDate": "Thu, 24 Dec 2026 07:16:10 -0600",
+      "description": "UPPER MATECUMBE DAYBEACON 41 (LLNR 12800) HAS BEEN REPORTED AS DESTROYED IN POSN 24-53.336N 080-36.255W. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//071250Z JAN 27// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Key West",
+      "category": "USCG BNM",
+      "title": "SAFETY/ALLIGATOR REEF /ATON/SEC SKW BNM 0113-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437929e",
+      "pubDate": "Thu, 24 Dec 2026 07:14:57 -0600",
+      "description": "ALLIGATOR REEF MARKER 41 (LLNR 12800) HAS BEEN REPORTED AS DESTROYED IN POSN 24-53.336N 080-36.255W. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//071236Z JAN 27// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Key West",
+      "category": "USCG BNM",
       "title": "SAFETY/FORT JEFFERSON EAST CHANNEL/ATON/SEC SKW BNM 0112-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436500b",
       "pubDate": "Mon, 14 Dec 2026 10:58:06 -0600",
@@ -5230,24 +5248,6 @@
       "pubDate": "Tue, 18 Aug 2026 16:36:21 -0500",
       "description": "1. CANCEL SEC JAX BNM 0033-26 DTG 261230Z FEB 26 A. AID NAME: INDIAN COVE MARINA DAYBEACON 1 B. LLNR: 42130 C. SUPERCEDED BY: N/A D. COMMENTS: CNX AFTER 2 WEEKS , ADD TO LNM BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Sector Key West",
-      "category": "USCG BNM",
-      "title": "SAFETY/KEY WEST SHIP CHANNEL/ATON/SEC SKW BNM 0096-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42599f6",
-      "pubDate": "Tue, 18 Aug 2026 16:35:49 -0500",
-      "description": "KEY WEST MAIN SHIP CHANNEL CUT A RANGE REAR LIGHT (LLNR 14850) HAS BEEN REPORTED AS EXTINGUISHED IN POSN 24-33.35N 081-50.20W. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//012047Z SEP 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "Sector Key West",
-      "category": "USCG BNM",
-      "title": "SAFETY/MOSER CHANNEL/ATON/SEC SKW BNM 0095-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/425358b",
-      "pubDate": "Sun, 16 Aug 2026 04:42:13 -0500",
-      "description": "MOSER CHANNEL LIGHT 17 (LLNR 12545) HAS BEEN REPORTED AS EXTINGUISHED IN POSN 24-48.94N 081-09.15W. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//300922Z AUG 26// BT",
-      "has_geometry": true
     },
     {
       "sector": "Sector LA/LB",
