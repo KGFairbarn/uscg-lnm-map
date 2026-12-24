@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23T21:00:50.841552+00:00",
+  "updated_utc": "2026-12-24T01:19:27.897890+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3002,6 +3002,24 @@
     {
       "sector": "Sector Columbia River",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SCR BNM 0223-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437860a",
+      "pubDate": "Wed, 23 Dec 2026 15:20:01 -0600",
+      "description": "1. CANCEL SEC SCR BNM 0223-26 DTG 210939Z DEC 26 2. ST. HELENS JUNCTION LIGHTED BUOY (LLNR 11045) IS WATCHING PROPERLY.",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
+      "title": "SAFETY/COLUMBIA RIVER - VANCOUVER TO BONNEVILLE - LADY ISLAND/ATON/SEC SCR BNM 0229-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437869d",
+      "pubDate": "Wed, 23 Dec 2026 15:19:43 -0600",
+      "description": "LADY ISLAND UPPER RANGE FRONT LIGHT (LLNR 11510) WAS REBUILT AND MOVED TO APPROXIMATE POSITION 45-34-26.79 N, 122-23-53.56 W. THERE IS A NEW PASSING LIGHT ON THE FRONT RANGE, QUICK FLASHING WHITE LIGHT. CANCEL AT//302101Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SCR BNM 0220-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43785a3",
       "pubDate": "Wed, 23 Dec 2026 14:58:23 -0600",
@@ -3204,24 +3222,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b111",
       "pubDate": "Wed, 16 Dec 2026 16:56:21 -0600",
       "description": "1. CANCEL SEC SCR BNM 0207-26 DTG 140426Z DEC 26 2. GRAYS HARBOR CHANNEL LIGHTED WHISTLE BUOY 13 (LLNR-15600) IS WATCHING PROPERLY. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SCR BNM 0208-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43682eb",
-      "pubDate": "Tue, 15 Dec 2026 14:46:51 -0600",
-      "description": "1. CANCEL SEC SCR BNM 0208-26 DTG 141438Z DEC 26 A. AID NAME: LADY ISLAND UPPER RANGE REAR LIGHT B. LLNR: 11515 C. COMMENTS: LWP BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "SAFETY/COLUMBIA RIVER - HARRINGTON POINT TO CRIMS ISLAND - EUREKA/ATON/SEC SCR BNM 0213-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4367826",
-      "pubDate": "Tue, 15 Dec 2026 11:11:50 -0600",
-      "description": "EUREKA CHANNEL LIGHTED BUOY 73 LLNR-10575 22 FT OFFSTATION CANCEL AT//221705Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7052,6 +7052,24 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "SAFETY/NEW YORK CITY, NY/ATON/SEC SNY BNM 0610-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4378a6d",
+      "pubDate": "Wed, 23 Dec 2026 18:51:58 -0600",
+      "description": "1. Due to forecasted high winds and coastal flooding, the Coast Guard has issued a temporary deviation from the regulation governing the operation of the Spuyten Duyvil Railroad Bridge, mile 7.9, over the Harlem River in Manhattan, NY and the Pelham Bay Railroad Bridge, mile 0.5, over the Hutchinson River in Bronx, NY. Under this temporary deviation, the bridges will remain in the closed position from 1:00 a.m. to 8:00 p.m. on December 24, 2026. Vessels that are able to pass under the bridges in the closed position will be allowed to do so. CANCEL AT//242359Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0608-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4378af2",
+      "pubDate": "Wed, 23 Dec 2026 18:51:38 -0600",
+      "description": "1. CANCEL SEC SNY BNM 0608-26 DTG 222300Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SNY BNM 0606-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437741a",
       "pubDate": "Wed, 23 Dec 2026 07:29:09 -0600",
@@ -7257,21 +7275,12 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector New York",
+      "sector": "Sector North Carolina",
       "category": "USCG BNM",
-      "title": "SAFETY/NAVESINK RIVER - NEW YORK/ATON/SEC SNY BNM 0591-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434c208",
-      "pubDate": "Tue, 01 Dec 2026 16:36:25 -0600",
-      "description": "1. SEC NY BNM 0591-26 NAVESINK RIVER - NEW JERSEY 2. PRIMARY: CG ANT NEW YORK 3. SECONDARY: N/A 4. AID NAMES: NAVESINK RIVER CHANNEL LIGHTED BUOY 11, NAVESINK RIVER CHANNEL LIGHTED BUOY 13, NAVESINK RIVER CHANNEL LIGHTED BUOY 14, NAVESINK RIVER CHANNEL BUOY 15, NAVESINK RIVER CHANNEL LIGHTED BUOY 15A, NAVESINK RIVER CHANNEL BUOY 16, NAVESINK RIVER CHANNEL LIGHTED BUOY 17, NAVESINK RIVER LIGHTED BUOY 18, NAVESINK RIVER CHANNEL BUOY 19, NAVESINK RIVER LIGHTED BUOY 20, NAVESINK RIVER LIGHTED BUOY 21, NAVESINK RIVER CHANNEL BUOY 22, NAVESINK RIVER CHANNEL BUOY 23, NAVESINK RIVER CHANNEL BUOY 24 5.",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SNY BNM 0587-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434bf6d",
-      "pubDate": "Tue, 01 Dec 2026 15:12:31 -0600",
-      "description": "1. CANCEL SEC SNY BNM 0587-26 DTG 300614Z NOV 26 2. AID NAME: EXECUTION ROCKS LIGHT LLNR: 21440 3. DISCREPANCY CORRECTED. AID TO NAVIGATION WATCHING PROPERLY. BT",
+      "title": "SAFETY/MOREHEAD CITY/ATON/SEC SNC BNM 0516-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4378a6c",
+      "pubDate": "Wed, 23 Dec 2026 18:50:58 -0600",
+      "description": "THE MOREHEAD CITY CHANNEL LIGHTED BUOY 23 (LLNR 29445) IS BEACHED. CANCEL AT//302127Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7488,15 +7497,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435970d",
       "pubDate": "Tue, 08 Dec 2026 11:58:53 -0600",
       "description": "BIG FOOT SLOUGH CHANNEL LIGHTED BUOY 11 (LLNR 29070.3) IS OFF STATION. CANCEL AT//151648Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector North Carolina",
-      "category": "USCG BNM",
-      "title": "SAFETY/BIG FOOT SLOUGH CHANNEL/ATON/SEC SNC BNM 0494-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43596bc",
-      "pubDate": "Tue, 08 Dec 2026 11:58:24 -0600",
-      "description": "BIG FOOT SLOUGH CHANNEL LIGHTED BUOY 10A (LLNR 29070.1) IS OFF-STATION. CANCEL AT//151646Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "SAFETY/OHIO RIVER/BRIDGE/SEC OHV BNM 0631-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4378a70",
+      "pubDate": "Wed, 23 Dec 2026 18:52:36 -0600",
+      "description": "ON THE IRVIN S. COBB MEMORIAL BRIDGE, MM 937.1 OHIO RIVER, LIGHTS ON THE LEFT AND RIGHT PIER DOWNBOUND ARE REPORTED EXTINGUISHED. UPBOUND AND DOWBOUND GREEN LIGHT ARE ALSO REPORTED EXTINGUISHED. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC OHV BNM 0622-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43721cb",
       "pubDate": "Mon, 21 Dec 2026 01:57:30 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4356d56",
       "pubDate": "Mon, 07 Dec 2026 10:38:59 -0600",
       "description": "CAPTAIN OF THE POWER OHIO VALLEY ADVISES ALL MARINERS OF A SAFETY ZONE AT GREEN RIVER MILE MARKER 49.0 ON DECEMBER 8 THRU DECEMBER 11, 2026, FROM 7 A.M TO 5 P.M EACH DAY. AERIAL POWER LINES AND CABLES WILL BE REPLACED AND THE RIVER WILL BE OPEN TO NAVIGATIONAL TRAFFIC EXCEPT FOR BRIEF DELAYS WHICH MAY BE NECESSARY WHERE TRAFFIC NEEDS TO STOP. ALL TRAFFIC SHALL MAKE CONTACT WITH SAFETY BOATS ON SCENE ON MARINE RADIO FOR PASSING INSTRUCTIONS. ALTERNATE MEANS FOR COMMUNICATION WILL BE BY PHONE 270-836-3389 AND 270-526-7089. CANCEL AT//112300Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC OHV BNM 0614-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4356d51",
-      "pubDate": "Mon, 07 Dec 2026 10:38:22 -0600",
-      "description": "1. CANCEL SEC OHV BNM 0614-26 DTG 061036Z DEC 26 BT",
       "has_geometry": false
     },
     {
