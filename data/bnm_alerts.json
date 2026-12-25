@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T20:46:31.529090+00:00",
+  "updated_utc": "2026-12-25T01:00:51.942901+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3227,6 +3227,15 @@
     {
       "sector": "Sector Corpus Christi",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SCC BNM 0461-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379df1",
+      "pubDate": "Thu, 24 Dec 2026 18:39:33 -0600",
+      "description": "1. CANCEL SEC SCC BNM 0461-26 DTG 240143Z DEC 26 A. AID NAME: HARBOR ISLAND RANGE FRONT LIGHT B. LLNR: 28145.00 C. SUPERCEDED BY: N/A D. COMMENTS: CORRECTED. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Corpus Christi",
+      "category": "USCG BNM",
       "title": "SAFETY/TX - LA QUINTA CHANNEL/ATON/SEC SCC BNM 0463-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437973c",
       "pubDate": "Thu, 24 Dec 2026 11:35:46 -0600",
@@ -3438,15 +3447,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4347d23",
       "pubDate": "Mon, 30 Nov 2026 05:00:36 -0600",
       "description": "Aransas-Corpus Christi Bay Cutoff Channel Daybeacon 21 (LLNR: 39190.00) has been reported destroyed with no wreckage on scene. All mariners are advised to transit the area with caution. CANCEL AT//140604Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Corpus Christi",
-      "category": "USCG BNM",
-      "title": "SAFETY/TX - MATAGORDA/ATON/SEC SCC BNM 0428-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4346796",
-      "pubDate": "Sat, 28 Nov 2026 20:25:22 -0600",
-      "description": "MATAGORDA SHIP CHANNEL LIGHTED BUOY 2 (LLNR: 27140) REPORTED EXTINGUISHED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//091800Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7052,6 +7052,15 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0611-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379bab",
+      "pubDate": "Thu, 24 Dec 2026 16:00:06 -0600",
+      "description": "1.SCC rcvd a notification from NJ Transit that the Raritan River Drawbridge is back in service. 2. CANCEL SEC SNY BNM 0611-26 DTG 241418Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "SAFETY/RARITAN /BRIDGE/SEC SNY BNM 0611-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437948f",
       "pubDate": "Thu, 24 Dec 2026 09:42:31 -0600",
@@ -7263,15 +7272,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435031f",
       "pubDate": "Thu, 03 Dec 2026 12:34:13 -0600",
       "description": "1. NARRATIVE: SAFETY ZONE ENFORCEMENT, HUDSON RIVER IN THE VICINITY OF WEEHAWKEN WATERFRONT PARK, WEEHAWKEN, NJ. 2. NEW JERSEY \u2013 WEEHAWKEN, NJ - HUDSON RIVER \u2013 DRONE DISPLAY\u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED ON THE HUDSON RIVER FOR A 10-MINUTE DRONE DISPLAY CONSISTING OF APRROXIMATELY 600 DRONES FLYING IN THE VICINITY OF WEEHAWKEN WATERFRONT PARK IN WEEHAWKEN, NJ, ON December 2026, FROM 5:15 P.M. UNTIL 06:00 P.M. THE SAFETY ZONE ENCOMPASSES ALL WATERS WITHIN A 600-FOOT RADIUS AROUND APPROXIMATE POSITION 40\u00b0\u200e 45' 53\"N, 074\u00b0\u200e 00' 58\"W. VESSELS MAY NOT ENTER, REMAIN IN, OR",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SAFETY/SHREWSBURY RIVER - NEW JERSEY/ATON/SEC SNY BNM 0593-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e7e2",
-      "pubDate": "Wed, 02 Dec 2026 16:39:01 -0600",
-      "description": "1. PRIMARY: CG ANT NEW YORK 2. SECONDARY: N/A 3. AID NAME: SHREWSBURY RIVER CHANNEL LIGHTED BUOY 18 4. LLNR: 35830 5. NARRATIVE: REPORT VERIFIED 6. BNM SEC 0593-26: SHREWSBURY RIVER - NJ (LLNR 35830). SHREWSBURY RIVER CHANNEL LIGHTED BUOY 18 CONFIRMED MISSING. ALL MARINERS ARE ASKED TO PROCEED WITH CAUTION. ANT NEW YORK ANTICIPATES RESPONDING AS WX/OPS ALLOW. BT",
       "has_geometry": false
     },
     {
@@ -8627,6 +8627,15 @@
     {
       "sector": "Sector San Francisco",
       "category": "USCG BNM",
+      "title": "SUMMARY/SEC SSF",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379df3",
+      "pubDate": "Thu, 24 Dec 2026 18:39:57 -0600",
+      "description": "1. THE FOLLOWING SECTOR SAN FRANCISCO BROADCAST NOTICE TO MARINERS ARE STILL IN EFFECT AS OF 242348Z DEC 26: A. SEC SSF BNM 0094-26 : SAFETY, ISSUED 040606Z SEP 26. B. SEC SSF BNM 0121-26 : SAFETY, ISSUED 071639Z NOV 26. C. SEC SSF BNM 0123-26 : SCHEDULED, ISSUED 130245Z NOV 26. D. SEC SSF BNM 0124-26 : SCHEDULED, ISSUED 130420Z NOV 26. E. SEC SSF BNM 0126-26 : SCHEDULED, ISSUED 172126Z NOV 26. F. SEC SSF BNM 0127-26 : SAFETY, ISSUED 191502Z NOV 26. G. SEC SSF BNM 0129-26 : SAFETY, ISSUED 221855Z NOV 26. H. SEC SSF BNM 0133-26 : SAFETY, ISSUED 241731Z NOV 26. I. SEC SSF BNM 0140-26 : SAFETY, I",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector San Francisco",
+      "category": "USCG BNM",
       "title": "SAFETY/ENTRANCE TO THE SAN FRANCISCO BAY/ATON/SEC SSF BNM 0149-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43768e0",
       "pubDate": "Tue, 22 Dec 2026 16:27:12 -0600",
@@ -8838,15 +8847,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4356e5b",
       "pubDate": "Mon, 07 Dec 2026 10:49:13 -0600",
       "description": "1. CANCEL SEC SSF BNM 0137-26 DTG 071542Z DEC 26 A. AID NAME: BENICIA-MARTINEZ UNION PACIFIC RAIL BRIDGE D. COMMENTS: BRIDGE IS BACK OPEN AND OPERATIONAL BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector San Francisco",
-      "category": "USCG BNM",
-      "title": "SCHEDULED/CALIFORNIA-CARQUINEZ STRAIT/ATON/SEC SSF BNM 0137-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4356d5f",
-      "pubDate": "Mon, 07 Dec 2026 10:40:22 -0600",
-      "description": "1. THE LIFT SPAN OF THE BENICIA-MARTINEZ UNION PACIFIC RAIL BRIDGE IS SECURED IN THE CLOSED-TO-NAVIGATION POSITION DUE TO ELECTRICAL ISSUES. ESTIMATED TIME OF REPAIR IS UNKNOWN. 2. WHEN CLOSED THE BRIDGE PROVIDES 70 FEET OF VERTICAL CLEARANCE AT MEAN HIGH WATER. VESSELS ABLE TO TRANSIT THE BRIDGE WHILE CLOSED CAN CONTINUE TO DO SO AT ANY TIME. BT",
       "has_geometry": false
     },
     {
@@ -10652,6 +10652,15 @@
     {
       "sector": "Southwest Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "SAFETY/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9170-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379b75",
+      "pubDate": "Thu, 24 Dec 2026 15:08:33 -0600",
+      "description": "1. SPACE LAUNCH OPERATIONS, WHICH MAY BE HAZARDOUS TO SURFACE VESSELS, WILL BE CONDUCTED WITHIN PORTIONS OF THE FOLLOWING HAZARD AREAS FOR SPACEX STARLINK G15-19 LAUNCH OPERATIONS: A. FROM 032-05-00N/119-08-00W TO 032-30-00N/119-18-00W TO 033-15-00N/119-38-00W TO 034-12-00N/120-06-00W TO 034-31-00N/120-18-00W TO 034-40-00N/120-38-00W TO 034-36-00N/120-39-00W TO 034-27-00N/120-37-00W TO 034-19-00N/120-34-00W TO 032-05-00N/119-09-00W TO BEGINNING B. FROM 030-46-00N/118-15-00W TO 031-23-00N/118-47-00W TO 030-26-00N/118-31-00W TO 029-35-00N/118-12-00W TO 029-52-00N/117-54-00W TO 029-48-00N/117-39-",
+      "has_geometry": true
+    },
+    {
+      "sector": "Southwest Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9166-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43798fb",
       "pubDate": "Thu, 24 Dec 2026 13:08:44 -0600",
@@ -10863,15 +10872,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d53e",
       "pubDate": "Mon, 23 Nov 2026 12:42:28 -0600",
       "description": "1. CANCEL CGD-SW BNM 9155-26 DTG 172104Z NOV 26 2. SPACEX NROL-136, MISSION COMPLETE. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Southwest Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9153-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d539",
-      "pubDate": "Mon, 23 Nov 2026 12:41:48 -0600",
-      "description": "1. CANCEL CGD-SW BNM 9153-26 DTG 132046Z NOV 26 2. SPACEX R-6 LAUNCH OPERATIONS, MISSION COMPLETE. BT",
       "has_geometry": false
     }
   ]
