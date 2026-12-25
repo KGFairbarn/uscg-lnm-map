@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T07:52:25.003890+00:00",
+  "updated_utc": "2026-12-25T15:25:22.385219+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -101,6 +101,15 @@
     "Southwest Coast Guard District (dpw)": "USCG BNM"
   },
   "alerts": [
+    {
+      "sector": "Atlantic Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a4fc",
+      "pubDate": "Fri, 25 Dec 2026 08:40:27 -0600",
+      "description": "The latest briefing for the western Atlantic is attached, updated for storm-force conditions continuing, associated with a strong cold front moving off of the east coast, and also looking ahead to a strong low pressure system expected to move north along the east coast late this weekend and early next week bringing the potential for more areas of storm-force sustained winds and seas of 25 to 30 feet. Mariners should monitor later forecasts, continue practicing avoidance due to conditions associated with the strong cold front, and be prepared for avoidance once again due to the expected strong ",
+      "has_geometry": false
+    },
     {
       "sector": "Atlantic Hazardous Weather Outlook",
       "category": "GPS & Weather",
@@ -315,15 +324,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42f8b0d",
       "pubDate": "Sat, 17 Oct 2026 12:52:06 -0500",
       "description": "The latest briefing for the western Atlantic is attached. This update covers the developing East Coast storm system, which is expected to reach storm-force with winds up to 50 kt, gusting to 60 kt and seas building to 25-27 ft. Impactful conditions will continue through much of the week as the low becomes trapped by strong high pressure over the Canadian Maritimes. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Sunday, OCT 18, by noon EDT or 1600 UTC. Thank you! USCG OCT 17 2026 - Atlantic.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Atlantic Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42cbdf1",
-      "pubDate": "Sun, 27 Sep 2026 08:50:34 -0500",
-      "description": "The latest briefing for the western Atlantic is attached, updated for the long-duration east coast low. This is the final briefing update on this event. If there are any questions email ncep.opc.idss@noaa.gov USCG SEP 27 2026 - Atlantic.pdf",
       "has_geometry": false
     },
     {
@@ -2328,6 +2328,15 @@
       "sector": "Pacific Hazardous Weather Outlook",
       "category": "GPS & Weather",
       "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a4fd",
+      "pubDate": "Fri, 25 Dec 2026 08:41:23 -0600",
+      "description": "The latest briefing for the Pacific Coast is attached. This update covers the developing hurricane-force low that will impact the outer Oregon and Washington waters with winds up to 70 kt gusting to 85 kt and seas building to 30-40 ft. Farther east, storm-force winds ahead of a powerful cold front will sweep WSW-ENE through Saturday, impacting the Pacific NW coastal waters by evening. Strong thunderstorms are also possible ahead of the front. If there are any questions email ncep.otc.marine-ops@noaa.gov The next scheduled briefing will be Saturday, December 26, by 1200 PST or 2000 UTC. Thank y",
+      "has_geometry": false
+    },
+    {
+      "sector": "Pacific Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379738",
       "pubDate": "Thu, 24 Dec 2026 11:33:58 -0600",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the current strong front moving through the inner waters today with isolated areas of storm-force winds possible. The next system will affect the northern half of the waters with storm- to hurricane-force winds expected from Saturday into Sunday. Winds up to 65-70 kt with gusts up to 80-85 kt are possible and seas will build to 30-42 ft! If there are any questions email ncep.otc.marine-ops@noaa.gov The next scheduled briefing will be Friday, December 25, by 1200 PST or 2000 UTC. Thank you! USCG DEC 24 2026 - Pacific.pdf",
@@ -2538,15 +2547,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40ad0c6",
       "pubDate": "Fri, 20 Feb 2026 12:12:46 -0600",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the developing storm-force low off the central and northern West Coast waters Sat into Sun with winds increase to 45-50 kt, gusting to 60-65 kt and seas increasing to 15-28 ft. Winds and seas will be higher in or near any thunderstorms.. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Saturday, FEB 21, by noon PST or 2000 UTC. Thank you! USCG FEB 20 2026 - Pacific.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Pacific Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40acf5f",
-      "pubDate": "Fri, 20 Feb 2026 11:55:36 -0600",
-      "description": "The latest briefing for the western Atlantic is attached. This update covers the developing storm-force low over the mid-Atlantic waters late Sun through Mon with winds increasing to 55-60 kt gusting to 70 kt and seas building to 20-34 ft. Hurricane-force conditions are becoming possible later on Mon into Mon night, therefore please stay tuned for further updates. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Saturday, FEB 21, by noon EST or 1700 UTC. Thank you! USCG FEB 20 2026 - Atlantic.pdf",
       "has_geometry": false
     },
     {
