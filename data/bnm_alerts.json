@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T15:25:22.385219+00:00",
+  "updated_utc": "2026-12-25T20:45:21.277206+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -7052,6 +7052,24 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "SAFETY/NJ - RARITAN RIVER/BRIDGE/SEC SNY BNM 0612-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a7c0",
+      "pubDate": "Fri, 25 Dec 2026 11:47:28 -0600",
+      "description": "1. THE RARITAN RIVER DRAWBRIDGE IN THE RARITAN RIVER WILL BE OOS DUE TO HIGH WINDS UNTIL FURTHER NOTICE. 2. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
+      "title": "SAFETY/NJ - RARITAN RIVER/BRIDGE/SEC SNY BNM 0612-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a6a0",
+      "pubDate": "Fri, 25 Dec 2026 10:08:55 -0600",
+      "description": "1. THE RARITAN RIVER DRAWBRIDGE IN THE RARITAN RIVER WILL BE OOS DUE TO HIGH WINDS UNTIL FURTHER NOTICE. 2. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SNY BNM 0611-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379bab",
       "pubDate": "Thu, 24 Dec 2026 16:00:06 -0600",
@@ -7254,24 +7272,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435337a",
       "pubDate": "Fri, 04 Dec 2026 16:18:19 -0600",
       "description": "SUBJ: ATON DISCREPANCY / BROADCAST NOTICE TO MARINERS 0596-26 1. PRIMARY: CG ANT SAUGERTIES 2. SECONDARY: N/A 3. AID NAME: HUDSON RIVER LIGHTED BUOY 87 4. LLNR: 35855 5. NARRATIVE: REPORT VERIFIED 6. BNM SEC 0596-26: HUDSON RIVER - NY (LLNR 35855). HUDSON RIVER LIGHTED BUOY 87 CONFIRMED OFF STATION. ALL MARINERS ARE ASKED TO PROCEED WITH CAUTION. BT BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SAFETY/SHREWSBURY RIVER - NEW JERSEY/ATON/SEC SNY BNM 0595-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4353278",
-      "pubDate": "Fri, 04 Dec 2026 15:40:54 -0600",
-      "description": "1. BNM SEC NY 0595-26 SHREWSBURY RIVER - NEW JERSEY 2. PRIMARY: CG ANT NEW YORK 3. SECONDARY: N/A 4. AID NAMES: SHREWSBURY RIVER CHANNEL BUOY 10 / SHREWSBURY RIVER CHANNEL BUOY 12 / SHREWSBURY RIVER CHANNEL BUOY 22 / SHREWSBURY RIVER CHANNEL BUOY 24 / SHREWSBURY RIVER CHANNEL BUOY 29 / SHREWSBURY RIVER CHANNEL BUOY 29A / SHREWSBURY RIVER CHANNEL BUOY 30A / SHREWSBURY RIVER CHANNEL BUOY 32 / SHREWSBURY RIVER CHANNEL BUOY 33 / SHREWSBURY RIVER CHANNEL BUOY 35 / SHREWSBURY RIVER CHANNEL BUOY 37 / SHREWSBURY RIVER CHANNEL BUOY 39 / SHREWSBURY RIVER CHANNEL BUOY 42 / SHREWSBURY RIVER CHANNEL BUOY 4",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SCHEDULED/HUDSON RIVER - WEEHAWKEN, NJ/MARINE EVENT/SEC SNY BNM 0594-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435031f",
-      "pubDate": "Thu, 03 Dec 2026 12:34:13 -0600",
-      "description": "1. NARRATIVE: SAFETY ZONE ENFORCEMENT, HUDSON RIVER IN THE VICINITY OF WEEHAWKEN WATERFRONT PARK, WEEHAWKEN, NJ. 2. NEW JERSEY \u2013 WEEHAWKEN, NJ - HUDSON RIVER \u2013 DRONE DISPLAY\u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED ON THE HUDSON RIVER FOR A 10-MINUTE DRONE DISPLAY CONSISTING OF APRROXIMATELY 600 DRONES FLYING IN THE VICINITY OF WEEHAWKEN WATERFRONT PARK IN WEEHAWKEN, NJ, ON December 2026, FROM 5:15 P.M. UNTIL 06:00 P.M. THE SAFETY ZONE ENCOMPASSES ALL WATERS WITHIN A 600-FOOT RADIUS AROUND APPROXIMATE POSITION 40\u00b0\u200e 45' 53\"N, 074\u00b0\u200e 00' 58\"W. VESSELS MAY NOT ENTER, REMAIN IN, OR",
       "has_geometry": false
     },
     {
@@ -7727,6 +7727,15 @@
     {
       "sector": "Sector Northern New England",
       "category": "USCG BNM",
+      "title": "SAFETY/MAINE - MUSCLE RIDGE CHANNEL/ATON/SEC NNE BNM 0156-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a7c2",
+      "pubDate": "Fri, 25 Dec 2026 11:49:04 -0600",
+      "description": "Garden Island Ledge Daybeacon 9 LLNR #4615 WAS REPORTED THAT IT WASHED ASHORE. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
       "title": "SAFETY/MAINE - CRANBERRY ISLES - WESTERN WAY /ATON/SEC NNE BNM 0155-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437356a",
       "pubDate": "Mon, 21 Dec 2026 11:57:10 -0600",
@@ -7938,15 +7947,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43346d1",
       "pubDate": "Wed, 18 Nov 2026 12:22:00 -0600",
       "description": "1. CANCEL SEC NNE BNM 0135-26 DTG 281506Z OCT 26 A. AID NAME: EAST MISSISQUOI BAY LIGHTED RESEARCH BUOY B. LLNR: 39348",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC NNE BNM 0134-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43345e8",
-      "pubDate": "Wed, 18 Nov 2026 12:20:48 -0600",
-      "description": "1. CANCEL SEC NNE BNM 0134-26 DTG 221418Z OCT 26 A. AID NAME: ST. CROIX RIVER BUOY 27, 29 B. LLNR: 990, 995",
       "has_geometry": false
     },
     {
@@ -10652,6 +10652,15 @@
     {
       "sector": "Southwest Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9167-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a705",
+      "pubDate": "Fri, 25 Dec 2026 11:18:02 -0600",
+      "description": "1. CANCEL CGD-SW BNM 9167-26 DTG 152114Z DEC 26 2. SPACEX STARLINK G15-19, MISSION COMPLETE. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Southwest Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "SAFETY/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9170-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379b75",
       "pubDate": "Thu, 24 Dec 2026 15:08:33 -0600",
@@ -10864,15 +10873,6 @@
       "pubDate": "Mon, 23 Nov 2026 12:43:45 -0600",
       "description": "1. SPACE LAUNCH OPERATIONS, WHICH MAY BE HAZARDOUS TO SURFACE VESSELS, WILL BE CONDUCTED WITHIN PORTIONS OF THE FOLLOWING HAZARD AREAS FOR SPACEX R-7 LAUNCH OPERATIONS: A. FROM 032-05-00N/119-08-00W TO 032-30-00N/119-18-00W TO 033-15-00N/119-38-00W TO 034-12-00N/120-06-00W TO 034-31-00N/120-18-00W TO 034-40-00N/120-38-00W TO 034-36-00N/120-39-00W TO 034-27-00N/120-37-00W TO 034-19-00N/120-34-00W TO 032-05-00N/119-09-00W TO BEGINNING B. FROM 030-46-00N/118-15-00W TO 031-23-00N/118-47-00W TO 030-26-00N/118-31-00W TO 029-35-00N/118-12-00W TO 029-52-00N/117-54-00W TO 029-48-00N/117-39-00W TO BEGIN",
       "has_geometry": true
-    },
-    {
-      "sector": "Southwest Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9155-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d53e",
-      "pubDate": "Mon, 23 Nov 2026 12:42:28 -0600",
-      "description": "1. CANCEL CGD-SW BNM 9155-26 DTG 172104Z NOV 26 2. SPACEX NROL-136, MISSION COMPLETE. BT",
-      "has_geometry": false
     }
   ]
 }
