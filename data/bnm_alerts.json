@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T06:56:09.405275+00:00",
+  "updated_utc": "2026-12-26T13:57:18.527885+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -7052,6 +7052,24 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0612-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437b02a",
+      "pubDate": "Sat, 26 Dec 2026 04:46:51 -0600",
+      "description": "1. CANCEL SEC SNY BNM 0612-26 DTG 251545Z DEC 26 BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
+      "title": "SAFETY/EAST RIVER/ATON/SEC SNY BNM 0614-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437b029",
+      "pubDate": "Sat, 26 Dec 2026 04:46:17 -0600",
+      "description": "UNCLAS SUBJ/ATON DISCREPANCY / SAFETY BROADCAST NOTICE TO MARINERS// 1. Primary: CG ANT New York 2. Aid name: POORHOUSE FLATS RANGE REAR LIGHT 3. LLNR: 27330 4. Narrative: Reported by MUNICIPLE TANKER REDHOOK 212-860-8253 5. BNM SEC NY 0614-26 - NY - EAST RIVER - POORHOUSE FLATS RANGE REAR LIGHT (LLNR 27330) is reported extinguished. All mariners are urged to use caution while transiting this area. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "SAFETY/NY - MAMARONECK HARBOR/ATON/SEC SNY BNM 0613-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437abaa",
       "pubDate": "Fri, 25 Dec 2026 19:30:13 -0600",
@@ -7254,24 +7272,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435cbdb",
       "pubDate": "Wed, 09 Dec 2026 16:43:09 -0600",
       "description": "1. CANCEL BNM SEC-0519-26 042349Z OCT 2026 2. AID NAME: HUDSON RIVER LIGHTED BUOY 74 LLNR 38285 3. DISCREPANCY CORRECTED. AID TO NAVIGATION IS WATCHING PROPERLY.",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SNY BNM 0575-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435b0f9",
-      "pubDate": "Wed, 09 Dec 2026 05:51:31 -0600",
-      "description": "1. CANCEL BNM SEC-0575-26 250849Z NOV 2026 2. AID NAME: HUDSON RIVER LIGHTED BUOY 5 LLNR 37675 3. DISCREPANCY CORRECTED. AID TO NAVIGATION IS WATCHING PROPERLY.",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SAFETY/NEW YORK, NY \u2013 LIBERTY ISLAND/MARINE EVENT/SEC SNY BNM 0599-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435718a",
-      "pubDate": "Mon, 07 Dec 2026 11:57:06 -0600",
-      "description": "NEW YORK, NY \u2013 LIBERTY ISLAND \u2013 FIREWORKS SAFETY ZONE 1. NARRATIVE: SAFETY ZONE ENFORCEMENT IN THE VICINITY OF LIBERTY ISLAND. 2. NEW YORK, NY \u2013 LIBERTY ISLAND \u2013 FIREWORKS SAFETY ZONE \u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED FOR A BARGE-BASED FIREWORKS DISPLAY, ON DECEMBER 11, 2026, FROM 6:00 PM UNTIL 8:00 PM. THE FIREWORKS BARGE WILL BE LOCATED SOUTHEAST OF LIBERTY ISLAND IN APPROXIMATE POSITION 41\u00b0 41\u2019 10\u201d N, 74\u00b0 02\u2019 26\u201d W AND THE SAFETY ZONE ENCOMPASSES ALL WATERS WITHIN A 1,000-FOOT RADIUS OF THE BARGE. VESSELS MAY NOT ENTER, REMAIN IN, OR TRANSIT THROUGH THE SAFETY ZONE ",
       "has_geometry": false
     },
     {
@@ -8177,6 +8177,15 @@
     {
       "sector": "Sector Puget Sound",
       "category": "USCG BNM",
+      "title": "SAFETY/WASHINGTON - PUGET SOUND - DUWAMISH WATERWAY /WEATHER/SEC SPS BNM 0133-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437af7b",
+      "pubDate": "Sat, 26 Dec 2026 04:45:08 -0600",
+      "description": "IN ANTICIPATION OF KING TIDES IN THE AREA, MARINERS TRANSITING THE DUWAMISH WATERWAY BETWEEN THE 1ST AVENUE SOUTH BRIDGE AND THE TURNING BASIN ARE REQUESTED TO TRANSIT AT SAFE SPEEDS FURING THE PERIODS LISTED BELOW DUE TO LOCALIZED FLOODING RISK AND POTENTIAL WAKE IMPACTS TO ADJACENT INLAND AREAS: 26 DECEMBER 2026: 0430-0830 AND 1430-1700 MARINERS ARE ENCOURAGED TO PLAN TRANSITS ACCORDINGLY AND USE CAUTION WHILE OPERATING IN THE AFFECTED AREA. CANCEL AT//280130Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Puget Sound",
+      "category": "USCG BNM",
       "title": "SAFETY/WASHINGTON - STRAIT OF JUAN DE FUCA/ATON/SEC SPS BNM 0132-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a9e1",
       "pubDate": "Fri, 25 Dec 2026 15:18:11 -0600",
@@ -8388,15 +8397,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43460ed",
       "pubDate": "Sat, 28 Nov 2026 10:47:52 -0600",
       "description": "SWINOMISH CHANNEL NORTH ENTRANCE BOUY 25 (LLNR 19160) IS OFF STATION. CANCEL AT//051639Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Puget Sound",
-      "category": "USCG BNM",
-      "title": "SAFETY/WASHINGTON - PUGET SOUND - PORT TOWNSEND/ATON/SEC SPS BNM 0110-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434588d",
-      "pubDate": "Fri, 27 Nov 2026 21:03:45 -0600",
-      "description": "OAK BAY LIGHT 2 (LLNR 17590) IS EXTINGUISHED. CANCEL AT//050143Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "SAFETY/HILLSBOROUGH BAY/ATON/SEC SSP BNM 0406-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437b019",
+      "pubDate": "Sat, 26 Dec 2026 04:44:28 -0600",
+      "description": "GADSDEN POINT CUT RANG REAR LIGHT (LLNR 22855) IS REPORTED EXTINGUISHED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//092359Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "SAFETY/HILLSBOROUGH BAY/ATON/SEC SSP BNM 0405-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437acfc",
       "pubDate": "Fri, 25 Dec 2026 21:25:20 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b56b",
       "pubDate": "Wed, 16 Dec 2026 21:16:19 -0600",
       "description": "CROSS FLORIDA GREENWAY DB 41 (LLNR 29335) IS REPORTED TO BE MISSING 1 DAYBOARD. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310301Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SSP BNM 0392-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436600e",
-      "pubDate": "Mon, 14 Dec 2026 16:50:37 -0600",
-      "description": "1. CANCEL SEC SSP BNM 0391-26 DTG 112110Z DEC 26 A. AID NAME: CATS POINT CHANNEL DAYBEACON 2 B. LLNR: 60590 C. SUPERCEDED BY: ANT ST PETERSBURG D. COMMENTS: LWP BT",
       "has_geometry": false
     },
     {
