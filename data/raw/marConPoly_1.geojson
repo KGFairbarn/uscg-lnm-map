@@ -2117,6 +2117,83 @@
         "coordinates": [
           [
             [
+              -74.76759999999996,
+              39.09122000000008
+            ],
+            [
+              -74.77188999999998,
+              39.08320000000003
+            ],
+            [
+              -74.77329999999995,
+              39.08051000000006
+            ],
+            [
+              -74.77322999999996,
+              39.07710000000003
+            ],
+            [
+              -74.76800999999995,
+              39.07390000000004
+            ],
+            [
+              -74.76714999999996,
+              39.07499000000007
+            ],
+            [
+              -74.77130999999997,
+              39.077150000000074
+            ],
+            [
+              -74.77174999999994,
+              39.080430000000035
+            ],
+            [
+              -74.77064999999999,
+              39.08341000000007
+            ],
+            [
+              -74.76645999999994,
+              39.091090000000065
+            ],
+            [
+              -74.76759999999996,
+              39.09122000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61034,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1798934400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.7676,39.09122],[-74.77189,39.0832],[-74.7733,39.08051],[-74.77323,39.0771],[-74.76801,39.0739],[-74.76715,39.07499],[-74.77131,39.07715],[-74.77175,39.08043],[-74.77065,39.08341],[-74.76646,39.09109],[-74.7676,39.09122]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798310630000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2027-01-03 To: 2027-02-28\n\nThe Dredge FULLERTON will be performing dredging operations, in Stone Harbor, NJ beginning on January 3, 2027, and continuing until February 28, 2027. Dredging will be conducted between Buoy 401 (Light List # 36475) and Marker 385 (Light List # 36427). There will be floating dredge pipeline utilized and will be pumping alongside Gull Island. Work will be conducted 24 hours a day Monday through Saturday. All Mariners are requested to contact Dredge FULLERTON prior to transiting the area, to make passing arrangements. The Dredge FULLERTON can be contacted via VHF radio channel 11, 13, and 16. Mariners are urged to maintain a safe distance from dredging equipment and transit the area with extreme caution. MSI# 61034",
+        "END_DATE": 1803859199000,
+        "ESRI_OID": 61034,
+        "MODIFIED_DATE": 1798310677000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secdelbayexcecozon:secdelbaytersea:secdelbaysublanact:capmayinl:newjerintwat",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61034,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
+        "WTRW_UID": 100116382911
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -72.08407999999997,
               41.34719000000007
             ],
