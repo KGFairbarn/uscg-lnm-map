@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T00:50:10.522459+00:00",
+  "updated_utc": "2026-12-26T06:56:09.405275+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -1229,6 +1229,15 @@
     {
       "sector": "GPS Operational Advisories",
       "category": "GPS & Weather",
+      "title": "GPS OPERATIONAL ADVISORY JDAY 360",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437ae55",
+      "pubDate": "Sat, 26 Dec 2026 00:21:32 -0600",
+      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 360.OA1 SUBJ: GPS STATUS 26 DEC 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
+      "has_geometry": false
+    },
+    {
+      "sector": "GPS Operational Advisories",
+      "category": "GPS & Weather",
       "title": "GPS OPERATIONAL ADVISORY JDAY 359",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379f9b",
       "pubDate": "Thu, 24 Dec 2026 21:07:32 -0600",
@@ -1440,15 +1449,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433cc21",
       "pubDate": "Mon, 23 Nov 2026 09:31:02 -0600",
       "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 327.OA1 SUBJ: GPS STATUS 23 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
-      "has_geometry": false
-    },
-    {
-      "sector": "GPS Operational Advisories",
-      "category": "GPS & Weather",
-      "title": "GPS OPERATIONAL ADVISORY JDAY 322",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4333285",
-      "pubDate": "Tue, 17 Nov 2026 23:36:58 -0600",
-      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 322.OA1 SUBJ: GPS STATUS 18 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
       "has_geometry": false
     },
     {
@@ -4352,6 +4352,24 @@
     {
       "sector": "Sector Houston/Galveston",
       "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0622-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437ae4c",
+      "pubDate": "Sat, 26 Dec 2026 00:19:40 -0600",
+      "description": "LYNCHBURG OUTBOUND RANGE REAR LIGHT (LLNR 25540) AID IS REPORTED SHOWING IMPROPER CHARACTERISTICS, DISPLAYING A WHITE LIGHT VERSUS A GREEN LIGHT. CANCEL AT//081200Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0621-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437ae4b",
+      "pubDate": "Sat, 26 Dec 2026 00:18:50 -0600",
+      "description": "LYNCHBURG OUTBOUND RANGE FRONT LIGHT (LLNR 25535) AID IS REPORTED SHOWING IMPROPER CHARACTERISTICS, DISPLAYING A WHITE LIGHT VERSUS A GREEN LIGHT. CANCEL AT//081300Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
       "title": "SAFETY/TEXAS - TEXAS CITY CONNECTION CHANNEL /ATON/SEC SHG BNM 0620-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a9e9",
       "pubDate": "Fri, 25 Dec 2026 15:22:56 -0600",
@@ -4554,24 +4572,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f63b",
       "pubDate": "Thu, 10 Dec 2026 18:54:05 -0600",
       "description": "CALCASIEU CHANNEL LIGHT 52 (LLNR 21435) IS REPORTED SHOWING IMPROPER CHARACTERISTICS. CANCEL AT//241200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - GALVESTON-FREEPORT/ATON/SEC SHG BNM 0601-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435e7ec",
-      "pubDate": "Thu, 10 Dec 2026 12:36:17 -0600",
-      "description": "WEST BAY LIGHT 15 (LLNR 36985) IS REPORTED DESTROYED, UNIT FOUND AID WITHOUT WRECKAGE ON SCENE. UNIT SET TRLB ON AP, LW. CANCEL AT//241200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - GALVESTON-FREEPORT/ATON/SEC SHG BNM 0600-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435e7ea",
-      "pubDate": "Thu, 10 Dec 2026 12:35:50 -0600",
-      "description": "WEST BAY LIGHT 2 (LLNR 36920) IS REPORTED DESTROYED, UNIT FOUND AID WITHOUT WRECKAGE ON SCENE. UNIT SET TRLB ON AP, LW. CANCEL AT//241200Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -5702,6 +5702,15 @@
     {
       "sector": "Sector Long Island Sound",
       "category": "USCG BNM",
+      "title": "SAFETY/LONG ISLAND SOUND (CONNECTICUT) - NEW HAVEN HARBOR - NEW HAVEN HARBOR OUTER CHANNEL RANGE FRONT LIGHT/ATON/SEC LIS BNM 0316-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437abab",
+      "pubDate": "Fri, 25 Dec 2026 19:30:46 -0600",
+      "description": "1. PRIMARY: CG ANT LONG ISLAND SOUND 2. AID NAME: NEW HAVEN HARBOR OUTER CHANNEL RANGE FRONT LIGHT 3. LLNR: 24020 4. NARRATIVE: JOHN HAZAL REPORTED AIDS TO NAVAGATION WAS SHOWING IMPROPER CHARACTERISTICS (UNVERIFIED). 5. QUOTE SEC LIS BNM 0316-26 - LONG ISLAND SOUND (CONNECTICUT) - NEW HAVEN HARBOR - NEW HAVEN HARBOR OUTER CHANNEL RANGE FRONT LIGHT (LLNR 24020) AIDS TO NAVAGATION HAS BEEN REPORTED SHOWING IMPROPER CHARACTERISTICS. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. UNQUOTE 6. BCST UPON RCPT AND EACH SCHEDULED BCST. CANCEL AT//290041Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Long Island Sound",
+      "category": "USCG BNM",
       "title": "SAFETY/NEW YORK - SHINNECOCK BAY TO EAST ROCKAWAY INLET - FIRE ISLAND INLET/ATON/SEC LIS BNM 0314-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436edcf",
       "pubDate": "Fri, 18 Dec 2026 11:54:17 -0600",
@@ -5913,15 +5922,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d9ce",
       "pubDate": "Mon, 23 Nov 2026 14:04:32 -0600",
       "description": "1. PRIMARY: CGC KATHERINE WALKER / SECONDARY: ANT LONG ISLAND SOUND 2. AID NAME: PORT JEFFERSON HARBOR ENTRANCE LIGHTED BUOY 1 3. LLNR: 26130 4. NARRATIVE: GOOD SAM - UNVERIFIED - SECTOR LONG ISLAND SOUND RCVD A UNVERIFIED REPORT THAT PORT JEFFERSON HARBOR ENTRANCE LIGHTED BUOY 1 WAS SIGHTED EXTINGUISHED. 5. SEC LIS BNM 0293-26 - LONG ISLAND SOUND - PORT JEFFERSON MOUNT SINAI HARBORS - PORT JEFFERSON HARBOR - THE PORT JEFFERSON HARBOR ENTRANCE LIGHTED BUOY 1 (LLNR 26130) IS EXTINGUISHED. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Long Island Sound",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC LIS BNM 0290-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433d97c",
-      "pubDate": "Mon, 23 Nov 2026 14:01:30 -0600",
-      "description": "1. CANCEL SEC LIS BNM 0290-26 DTG 231740Z NOV 26 A. AID NAME: PORT JEFFERSON HARBOR ENTRANCE LIGHTED BOUY 1 B. LLNR: LLNR (26130) C. SUPERCEDED BY: MAJOR AID MSG TO BE RELEASED D. COMMENTS: MSG RELEASED IN ERROR, WILL BE SUPERSCEDED BY MAJOR AID BNM.",
       "has_geometry": false
     },
     {
@@ -7052,6 +7052,15 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "SAFETY/NY - MAMARONECK HARBOR/ATON/SEC SNY BNM 0613-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437abaa",
+      "pubDate": "Fri, 25 Dec 2026 19:30:13 -0600",
+      "description": "1. PRIMARY: CG ANT NEW YORK / SECONDARY: N/A 2. AID NAME: MAMARONECK HARBOR CHANNEL LIGHTED BUOY 5 3. LLNR: 25605 4. NARRATIVE: REPORT NOT VERIFIED / MAMARONECK HABOR MASTER: JEFF LARUZO, (914)469-6208 5. BNM SEC-0613-26 NY-MAMARONECK HARBOR. MAMARONECK HARBOR CHANNEL LIGHTED BUOY 5 (LLNR-25605) IS REPORTED MISSING. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. REQUEST PRIMARY UNIT RESPOND VIA MESSAGE WITH DISCREPANCY UPDATE CONTAINING ANTICIPATED DISCREPANCY RESPONSE TIME AND DRF. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "SAFETY/NJ - RARITAN RIVER/BRIDGE/SEC SNY BNM 0612-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a7c0",
       "pubDate": "Fri, 25 Dec 2026 11:47:28 -0600",
@@ -7263,15 +7272,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435718a",
       "pubDate": "Mon, 07 Dec 2026 11:57:06 -0600",
       "description": "NEW YORK, NY \u2013 LIBERTY ISLAND \u2013 FIREWORKS SAFETY ZONE 1. NARRATIVE: SAFETY ZONE ENFORCEMENT IN THE VICINITY OF LIBERTY ISLAND. 2. NEW YORK, NY \u2013 LIBERTY ISLAND \u2013 FIREWORKS SAFETY ZONE \u2013 MARINERS ARE ADVISED THAT A SAFETY ZONE WILL BE ENFORCED FOR A BARGE-BASED FIREWORKS DISPLAY, ON DECEMBER 11, 2026, FROM 6:00 PM UNTIL 8:00 PM. THE FIREWORKS BARGE WILL BE LOCATED SOUTHEAST OF LIBERTY ISLAND IN APPROXIMATE POSITION 41\u00b0 41\u2019 10\u201d N, 74\u00b0 02\u2019 26\u201d W AND THE SAFETY ZONE ENCOMPASSES ALL WATERS WITHIN A 1,000-FOOT RADIUS OF THE BARGE. VESSELS MAY NOT ENTER, REMAIN IN, OR TRANSIT THROUGH THE SAFETY ZONE ",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "SAFETY/HUDSON RIVER - NEW YORK/ATON/SEC SNY BNM 0596-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435337a",
-      "pubDate": "Fri, 04 Dec 2026 16:18:19 -0600",
-      "description": "SUBJ: ATON DISCREPANCY / BROADCAST NOTICE TO MARINERS 0596-26 1. PRIMARY: CG ANT SAUGERTIES 2. SECONDARY: N/A 3. AID NAME: HUDSON RIVER LIGHTED BUOY 87 4. LLNR: 35855 5. NARRATIVE: REPORT VERIFIED 6. BNM SEC 0596-26: HUDSON RIVER - NY (LLNR 35855). HUDSON RIVER LIGHTED BUOY 87 CONFIRMED OFF STATION. ALL MARINERS ARE ASKED TO PROCEED WITH CAUTION. BT BT",
       "has_geometry": false
     },
     {
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "SAFETY/HILLSBOROUGH BAY/ATON/SEC SSP BNM 0405-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437acfc",
+      "pubDate": "Fri, 25 Dec 2026 21:25:20 -0600",
+      "description": "GADSDEN POINT CUT LIGHTED BUOY 3 (LLNR 22870) IS REPORTED EXTINGUISHED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//082359Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "SAFETY/TAMPA BAY/ATON/SEC SSP BNM 0404-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4378c71",
       "pubDate": "Wed, 23 Dec 2026 21:41:54 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436600e",
       "pubDate": "Mon, 14 Dec 2026 16:50:37 -0600",
       "description": "1. CANCEL SEC SSP BNM 0391-26 DTG 112110Z DEC 26 A. AID NAME: CATS POINT CHANNEL DAYBEACON 2 B. LLNR: 60590 C. SUPERCEDED BY: ANT ST PETERSBURG D. COMMENTS: LWP BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "SAFETY/TAMPA BAY/ATON/SEC SSP BNM 0392-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4363647",
-      "pubDate": "Sun, 13 Dec 2026 08:57:12 -0600",
-      "description": "WILLIAMS PARK DBN 2 (LLNR 23329.1) IS REPORTED DESTROYED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//272359Z DEC 26// BT",
       "has_geometry": false
     },
     {
