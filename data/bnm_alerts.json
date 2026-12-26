@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T20:45:21.277206+00:00",
+  "updated_utc": "2026-12-26T00:50:10.522459+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -4352,6 +4352,15 @@
     {
       "sector": "Sector Houston/Galveston",
       "category": "USCG BNM",
+      "title": "SAFETY/TEXAS - TEXAS CITY CONNECTION CHANNEL /ATON/SEC SHG BNM 0620-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a9e9",
+      "pubDate": "Fri, 25 Dec 2026 15:22:56 -0600",
+      "description": "TEXAS CITY CONNECTION CHANNEL BUOY 1 (LLNR 26185) IS REPORTED OFFSTATION NEAR POSITION 29-20.929N 094-49.150W CANCEL AT//082056Z JAN 27// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
       "title": "SAFETY/TEXAS - GULF OF AMERICA/ATON/SEC SHG BNM 0618-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436f806",
       "pubDate": "Fri, 18 Dec 2026 16:09:50 -0600",
@@ -4563,15 +4572,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435e7ea",
       "pubDate": "Thu, 10 Dec 2026 12:35:50 -0600",
       "description": "WEST BAY LIGHT 2 (LLNR 36920) IS REPORTED DESTROYED, UNIT FOUND AID WITHOUT WRECKAGE ON SCENE. UNIT SET TRLB ON AP, LW. CANCEL AT//241200Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - TEXAS CITY CHANNEL /ATON/SEC SHG BNM 0598-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435cbcc",
-      "pubDate": "Wed, 09 Dec 2026 16:37:21 -0600",
-      "description": "TEXAS CITY CHANNEL RANGE FRONT LIGHT (LLNR 26175) IS REPORTED WITH DAMAGED DAYBOARDS. CANCEL AT//091200Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -8177,6 +8177,15 @@
     {
       "sector": "Sector Puget Sound",
       "category": "USCG BNM",
+      "title": "SAFETY/WASHINGTON - STRAIT OF JUAN DE FUCA/ATON/SEC SPS BNM 0132-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437a9e1",
+      "pubDate": "Fri, 25 Dec 2026 15:18:11 -0600",
+      "description": "SALMON BANK LIGHTED GONG BOUY 3 (LLNR 16365) IS ADRIFT. CANCEL AT//012040Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Puget Sound",
+      "category": "USCG BNM",
       "title": "SAFETY/WASHINGTON - PUGET SOUND - SAN JUAN ISLAND/HAZARD/SEC SPS BNM 0131-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4379a3a",
       "pubDate": "Thu, 24 Dec 2026 14:10:31 -0600",
@@ -8388,15 +8397,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434588d",
       "pubDate": "Fri, 27 Nov 2026 21:03:45 -0600",
       "description": "OAK BAY LIGHT 2 (LLNR 17590) IS EXTINGUISHED. CANCEL AT//050143Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Puget Sound",
-      "category": "USCG BNM",
-      "title": "SAFETY/WASHINGTON - ROSARIO STRAIGHT/ATON/SEC SPS BNM 0109-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4341334",
-      "pubDate": "Wed, 25 Nov 2026 07:29:48 -0600",
-      "description": "THE REEF POINT JUNCTION LIGHTED BUOY (LLNR 19400) HAS BEEN REPORTED MISSING. CANCEL AT//021300Z DEC 26// BT",
       "has_geometry": false
     },
     {
