@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T02:11:57.678035+00:00",
+  "updated_utc": "2026-12-27T09:09:39.817650+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -1229,6 +1229,15 @@
     {
       "sector": "GPS Operational Advisories",
       "category": "GPS & Weather",
+      "title": "GPS OPERATIONAL ADVISORY JDAY 361",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437bafa",
+      "pubDate": "Sat, 26 Dec 2026 23:03:52 -0600",
+      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 361.OA1 SUBJ: GPS STATUS 27 DEC 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
+      "has_geometry": false
+    },
+    {
+      "sector": "GPS Operational Advisories",
+      "category": "GPS & Weather",
       "title": "GPS OPERATIONAL ADVISORY JDAY 360",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437ae55",
       "pubDate": "Sat, 26 Dec 2026 00:21:32 -0600",
@@ -1440,15 +1449,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e541",
       "pubDate": "Mon, 23 Nov 2026 23:21:22 -0600",
       "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 328.OA1 SUBJ: GPS STATUS 24 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
-      "has_geometry": false
-    },
-    {
-      "sector": "GPS Operational Advisories",
-      "category": "GPS & Weather",
-      "title": "GPS OPERATIONAL ADVISORY JDAY 327",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433cc21",
-      "pubDate": "Mon, 23 Nov 2026 09:31:02 -0600",
-      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 327.OA1 SUBJ: GPS STATUS 23 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
       "has_geometry": false
     },
     {
@@ -6827,6 +6827,15 @@
     {
       "sector": "Sector New Orleans",
       "category": "USCG BNM",
+      "title": "SAFETY/LA - GOA/ATON/SEC NOLA BNM 0717-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437babe",
+      "pubDate": "Sat, 26 Dec 2026 22:06:55 -0600",
+      "description": "THE CG RECEIVED NOTIFICATION THAT THE NORTH SIDE NAV AID LIGHT ON SOUTH TIMBALIER BLOCK 177 PLATFORM E POSN 28-30-34.800N 090-22.47.700W IS NOT OPERATIONAL. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//100353Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New Orleans",
+      "category": "USCG BNM",
       "title": "SAFETY/LA - HACKBERRY BAY/HAZARD/SEC NOLA BNM 0716-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43799b2",
       "pubDate": "Thu, 24 Dec 2026 14:09:06 -0600",
@@ -7039,15 +7048,6 @@
       "pubDate": "Wed, 16 Dec 2026 01:55:34 -0600",
       "description": "THE CG RECEIVED NOTIFICATION THAT SOUTHWEST PASS LIGHT 6 (LLNR 12785) IS DAMAGED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//300323Z DEC 26// BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Sector New Orleans",
-      "category": "USCG BNM",
-      "title": "SAFETY/LA-SHIP SHOAL BLOCK 150 PLATFORM B/ATON/SEC NOLA BNM 0697-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43688a2",
-      "pubDate": "Tue, 15 Dec 2026 17:10:47 -0600",
-      "description": "MARINERS ARE ADVISED THAT THE FOGHORN ON SHIP SHOAL BLOCK 150 PLATFORM B IN POSN 28-43-23.5338N 091-14-29.544W IS NOT SOUNDING . ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//292013Z DEC 26// BT",
-      "has_geometry": true
     },
     {
       "sector": "Sector New York",
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "SAFETY/TAMPA BAY CUT J CHANNEL/ATON/SEC SSP BNM 0408-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437bb86",
+      "pubDate": "Sat, 26 Dec 2026 23:06:33 -0600",
+      "description": "TAMPA BAY CUT J CHANNEL LIGHTED BUOY 10J (LLNR 23705) IS REPORTED DIM. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//102359Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "SAFETY/HILLSBOROUGH BAY/ATON/SEC SSP BNM 0406-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437b019",
       "pubDate": "Sat, 26 Dec 2026 04:44:28 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b56d",
       "pubDate": "Wed, 16 Dec 2026 21:17:30 -0600",
       "description": "CROSS FLORIDA GREENWAY DB 24 (LLNR 29250) IS REPORTED TO HAVE 2 DAYBOARDS MISSING. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310302Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "SAFETY/CROSS FLORIDA GREENWAY/ATON/SEC SSP BNM 0393-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b56b",
-      "pubDate": "Wed, 16 Dec 2026 21:16:19 -0600",
-      "description": "CROSS FLORIDA GREENWAY DB 41 (LLNR 29335) IS REPORTED TO BE MISSING 1 DAYBOARD. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310301Z DEC 26// BT",
       "has_geometry": false
     },
     {
