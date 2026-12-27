@@ -1325,6 +1325,112 @@
         "coordinates": [
           [
             [
+              -74.01678999999996,
+              40.74301000000003
+            ],
+            [
+              -74.01759999999996,
+              40.73920000000004
+            ],
+            [
+              -74.00991999999997,
+              40.73891000000003
+            ],
+            [
+              -74.00940999999995,
+              40.74249000000003
+            ],
+            [
+              -74.01678999999996,
+              40.74301000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60947,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.01679,40.74301],[-74.0176,40.7392],[-74.00992,40.73891],[-74.00941,40.74249],[-74.01679,40.74301]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798027225000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Fireworks\n\nFrom: 2026-12-30 To: 2027-01-01\n\nMariners are advised that a safety zone will be enforced for a barge-based fireworks display, scheduled to be held on the Hudson River, December 31, 2026, from 11:59 p.m. until 12:30 a.m. The fireworks barge will be in approximate position 40\u00b0 44\u2019 39\u201d  N, 74\u00b0 1\u2019 17\u201d W and the Safety Zone encompass all waters within a 720 yard radius from the barge. Vessels may not enter, remain in, or transit through the Safety Zone during the enforcement period unless authorized by the Coast Guard Captain of the Port. Other Federal, State and local agencies may assist these personnel in the enforcement of the Safety Zone.  \n\n",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60947,
+        "MODIFIED_DATE": 1798027294000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:maicha:hudriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60947,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Main Channel - Hudson River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Hudson River",
+        "WTRW_UID": 100116382131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -74.01728999999995,
+              40.76660000000004
+            ],
+            [
+              -74.01925999999997,
+              40.76353000000006
+            ],
+            [
+              -74.01531999999997,
+              40.762050000000045
+            ],
+            [
+              -74.01320999999996,
+              40.76507000000004
+            ],
+            [
+              -74.01728999999995,
+              40.76660000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60994,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.01729,40.7666],[-74.01926,40.76353],[-74.01532,40.76205],[-74.01321,40.76507],[-74.01729,40.7666]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798039972000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Other\n\nFrom: 2026-12-30 To: 2027-01-01\n\nMariners are advised that a safety zone will be enforced for a drone display, scheduled to be held on the Hudson River, December 31, 2026, from 11:30 p.m. until 11:45 p.m. The display will be in approximate position 40\u00b0 76\u2019 84\u201d  N, 74\u00b0 18\u2019 72\u201d W (NAD 83) and the Safety Zone encompass all waters within a 25 yard radius from the show on land. Vessels may not enter, remain in, or transit through the Safety Zone during the enforcement period unless authorized by the Coast Guard Captain of the Port. Other Federal, State and local agencies may assist these personnel in the enforcement of the Safety Zone.   \n\n\n\n\n",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60994,
+        "MODIFIED_DATE": 1798040031000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact:ambcha:maicha:hudriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60994,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Main Channel - Hudson River/General/Marine Events/Other",
+        "TYPE": "Other",
+        "WATERWAY_NAME": "Hudson River",
+        "WTRW_UID": 100116382131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -122.27411999999998,
               47.742260000000044
             ],
