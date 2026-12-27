@@ -7046,55 +7046,6 @@
         "WTRW_UID": 100116383296
       },
       "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -150.02758999999998,
-              70.58679000000006
-            ],
-            [
-              -150.00565999999998,
-              70.53583000000003
-            ],
-            [
-              -149.87998999999996,
-              70.57664000000005
-            ],
-            [
-              -150.02758999999998,
-              70.58679000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 47628,
-      "properties": {
-        "ATU": 17,
-        "BEGIN_DATE": 1782777600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-150.02759,70.58679],[-150.00566,70.53583],[-149.87999,70.57664],[-150.02759,70.58679]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1782856516000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "ConocoPhillips Alaska, Inc. (CPAI) plans to conduct marine ocean and\nseabed characterization studies near Oliktok Point. Studies will include buoy installation, tide\ngauge installation, bathymetric surveys, and navigational hazard surveys during the open water\nseasons of 2024, 2025, 2026, and 2027. Temporary monitoring equipment will be placed in the\narea to support the studies. This request is specific to activities planned for the 2026 season; an\nLMN will be submitted in subsequent years as needed.\nBuoy installation includes the deployment and recovery of three wave buoys offshore of Oliktok\nPoint during the 2026 open water season. Preliminary buoy locations are included in Table 1 and\nshown on the attached map; final buoy locations may vary by about 1 nautical mile from the\npreliminary locations based on planning with local vessel operators and conditions encountered\nin the field. Buoy 1 will be installed in shallow water, approximately 5 to 10 feet deep. Buoys 2 and\n3 will be installed in deeper water, approximately 25 to 30 feet deep. All buoys will float on the\nsurface. Final buoy locations, depths, and water depth will be recorded and submitted within two\ndays of deployment. Each Spotter buoy will be moored to the seafloor and will have a spar buoy\nequipped with an LED strobe light to alert mariners. Buoys will be deployed in late-July or early-\nAugust and recovered in late-September to mid-October.\nOne tide gauge will be installed at or near the Oliktok Point during the 2026 open water season. The\ntide gauge will consist of a pressure transducer located in a water depth of three to five feet, a cable to shore, and a data recorder onshore. The pressure transducer will be located about 20 feet from shore and will be mounted on a \u00be inch pipe that sticks up above the water approximately 3 feet. The pipe will be driven 2 to 3 feet into the seabed using a post drive and will\nbe clearly marked for safety. The onshore data recorder will be kept in a weather resistant container (e.g. cooler or bucket) and secured to the gravel bag jetty on the west side of Oliktok Point. A survey staff will be installed next to the pressure transducer to provide manual readout. The staff will also\nbe attached to a \u00be inch pipe driven into the seabed in the same manner as the pressure transducer. The tide gauge will be installed at the beginning of the open-water season. The tide gauge and associated materials will be removed prior to freeze up.\nThe stake on which the tide gauge is mounted could present a hazard for small boats transiting near the beach. Mariners should reduce wake when transiting the area and maintain a distance of at least\n100 feet from the stake in the water and the data recorder on shore.\nWork is planned to begin as early as July 10, 2026.\nPlease contact Miranda Buckmaster at (907) 263-4868 or miranda.buckmaster@conocophillips.com should you have any questions or require additional information.",
-        "END_DATE": 1798415999000,
-        "ESRI_OID": 47628,
-        "MODIFIED_DATE": 1782856523000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis17:secancexcecozon:secanctersea:secancsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 47628,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "Sector Anchorage, Territorial Sea - Sector Anchorage, Submerged Land Act (SLA)/General/Hazards To Navigation/Obstructions",
-        "TYPE": "Obstructions",
-        "WATERWAY_NAME": "Sector Anchorage, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116385232
-      },
-      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

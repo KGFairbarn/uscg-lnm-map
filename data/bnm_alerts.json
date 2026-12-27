@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T09:09:39.817650+00:00",
+  "updated_utc": "2026-12-27T16:27:55.241151+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -101,6 +101,15 @@
     "Southwest Coast Guard District (dpw)": "USCG BNM"
   },
   "alerts": [
+    {
+      "sector": "Atlantic Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437bf82",
+      "pubDate": "Sun, 27 Dec 2026 07:16:55 -0600",
+      "description": "The latest briefing for the western Atlantic is attached, updated for storm-force sustained winds, widespread storm-force wind gusts, pockets of hurricane-force wind gusts, and seas to at least 25 feet associated with strong low pressure expected to move north along the east coast through Tuesday. Mariners should prepare now for avoidance. The next scheduled briefing will be Monday, December 28 by noon EST. If there are any questions email ncep.otc.marine-ops@noaa.gov USCG DEC 27 2026 - Atlantic.pdf",
+      "has_geometry": false
+    },
     {
       "sector": "Atlantic Hazardous Weather Outlook",
       "category": "GPS & Weather",
@@ -315,15 +324,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42fb4d9",
       "pubDate": "Mon, 19 Oct 2026 13:45:46 -0500",
       "description": "The latest briefing for the western Atlantic is attached, updated for strengthening, meandering low pressure off of the east coast, with areas of storm-force winds. For this long-duration event, mariners should monitor later forecasts, including from the National Hurricane Center, and execute avoidance now as needed. The next scheduled briefing will be an update Tuesday, October 20, by noon EDT. If there are any questions email ncep.opc.idss@noaa.gov USCG OCT 19 2026 - Atlantic.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Atlantic Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Western Atlantic",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/42f94ba",
-      "pubDate": "Sun, 18 Oct 2026 07:52:59 -0500",
-      "description": "The latest briefing for the western Atlantic is attached, updated for strong, meandering low pressure off of the east coast, with areas of storm-force winds. For this long-duration event, mariners should monitor later forecasts, including from the National Hurricane Center, and execute avoidance now as needed. The next scheduled briefing will be an update Monday, October 19, by noon EDT. If there are any questions email ncep.opc.idss@noaa.gov USCG OCT 18 2026 - Atlantic.pdf",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "SCHEDULED/OHIO RIVER/SECURITY/SEC OHV BNM 0633-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437bd3f",
+      "pubDate": "Sun, 27 Dec 2026 03:14:59 -0600",
+      "description": "THE CAPTAIN OF THE PORT OHIO VALLEY HAS ESTABLISHED A SECURITY ZONE AT OHIO RIVER MM 469 TO 470 TO EXTEND THE ENTIRE WIDTH OF THE RIVER FROM 4:45 A.M. TO 6:45 A.M. LOCAL TIME ON DECEMBER 28, 2026. ALL VESSELS AND PERSONS ARE PROHIBITED FROM ENTERING THIS AREA UNLESS GRANTED PERMISSION BY THE U.S. COAST GUARD. THE COAST GUARD CAN BE CONTACTED ON VHF-FM CHANNEL 16 OR BY PHONE AT 1-800-253-7465. CANCEL AT//281200Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "SAFETY/OHR MM 469-470/SECURITY/SEC OHV BNM 0632-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437b320",
       "pubDate": "Sat, 26 Dec 2026 09:07:24 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43596c6",
       "pubDate": "Tue, 08 Dec 2026 11:59:24 -0600",
       "description": "THE VESSEL TRAFFIC SERVICE LOUISVILLE, KY WAS ACTIVATED ON 08 DEC 26 AT 1224 EASTERN TIME. THIS SYSTEM IS FROM MI 593.0 TO 606.8 OHR AND WILL REMAIN IN EFFECT WHILE MCALPINE L/D UPPER GAUGE READS 13.0 FT AND ABOVE. OPERATING PROCEDURES AND INSTRUCTIONS TO MARINERS ARE DESCRIBED IN 33 CFR 161. MARINERS ARE ADVISED TO EXERCISE CAUTION TRANSITING THE AREA. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/MM 67.8 OHR/ATON/SEC OHV BNM 0616-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4358af7",
-      "pubDate": "Tue, 08 Dec 2026 07:50:30 -0600",
-      "description": "CAPTAIN OF THE PORT OHIO VALLEY RECEIVED A REPORT OF EXTINGUISED BRIDGE LIGHTS ON THE OHIO-WEST VIRGINIA BRIDGE AT MILE MARKER 67.8 OHIO RIVER. LIGHTS ARE EXTINGUISHED UPBOUND AND DOWNBOUND. MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION AND MAINTAIN A SHARP LOOKOUT. BT",
       "has_geometry": false
     },
     {
