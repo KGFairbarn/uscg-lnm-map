@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T11:54:37.638954+00:00",
+  "updated_utc": "2026-12-27T12:57:32.524670+00:00",
   "source": "https://nauticalcharts.noaa.gov/publications/coast-pilot/index.html",
   "books": [
     {
@@ -79,7 +79,7 @@
           -75.4685
         ]
       ],
-      "feature_count": 692,
+      "feature_count": 691,
       "chapter_count": 13
     },
     {
