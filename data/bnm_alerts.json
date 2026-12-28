@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28T00:30:45.430637+00:00",
+  "updated_utc": "2026-12-28T07:39:53.762891+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -779,6 +779,33 @@
     {
       "sector": "Forces Micronesia/Sector Guam",
       "category": "USCG BNM",
+      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - OUTER APRA HARBOR AND AGAT BAY/HAZ OPS/SEC FMSG BNM 0601-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c80e",
+      "pubDate": "Sun, 27 Dec 2026 20:27:49 -0600",
+      "description": "MILITARY UNITS WILL BE CONDUCTING TRAINING IN THE OUTER APRA HARBOR AND AGAT BAY SURFACE LEVEL TO 1,000FT ON THE FOLLOWING DATE: 29 DEC / 1100K-2300K AGAT BAY LATITUDE LONGITUDE 13 23 54.06 N 144 39 16.85 E ALL MARINERS ARE ADVISED TO OPERATE WITH CAUTION. CANCEL AT//291300Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Forces Micronesia/Sector Guam",
+      "category": "USCG BNM",
+      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - ARSON & ICEBOX/HAZ OPS/SEC FMSG BNM 0600-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c7c3",
+      "pubDate": "Sun, 27 Dec 2026 20:27:02 -0600",
+      "description": "MILITARY UNITS WILL BE CONDUCTING LIVE WEAPONS TRAINING IN ARSON & ICEBOX FROM THE SURFACE TO AN ALTITUDE OF 1,000FT ON THE FOLLOWING DATE: 29 DEC / 1100K-2300K AREA 1 (ARSON) 3 NM Radius Circle Centered on: LATITUDE LONGITUDE 13 25 34.5354 N 145 09 51.8034 E AREA 2 (ICEBOX) 3 NM Radius Circle Centered on: LATITUDE LONGITUDE 13 42 N 144 36 E ALL VESSELS ARE ADVISED TO REMAIN CLEAR WITHIN A 12 NM RADIUS FROM THE SURFACE DANGER ZONE DURING LIVE FIRE OPERATIONS. CANCEL AT//290137Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Forces Micronesia/Sector Guam",
+      "category": "USCG BNM",
+      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - FDM AND W13 A/HAZ OPS/SEC FMSG BNM 0599-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c7c2",
+      "pubDate": "Sun, 27 Dec 2026 20:26:10 -0600",
+      "description": "MILITARY UNITS WILL BE CONDUCTING LIVE WEAPONS TRAINING ON FDM AND W-13A ON THE FOLLOWING DATE: 31 DEC / 1000K-2200K FDM, W-13A LATITUDE LONGITUDE 17 00 00 N 145 04 59 E 17 00 00 N 146 27 39 E 15 25 00 N 146 27 39 E 15 25 00 N 146 25 00 E 15 40 22 N 146 12 02 E 15 43 36 N 145 27 46 E ALL MARINERS ARE ADVISED TO REMAIN CLEAR OF FDM AND W-13A. CANCEL AT//311200Z DEC 26// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Forces Micronesia/Sector Guam",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC FMSG BNM 0597-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b72d",
       "pubDate": "Thu, 17 Dec 2026 00:41:33 -0600",
@@ -973,33 +1000,6 @@
       "pubDate": "Mon, 23 Nov 2026 23:24:17 -0600",
       "description": "MILITARY UNITS WILL BE CONDUCTING LIVE WEAPONS TRAINING AT THE SMALL ARMS RANGE LOCATED AT OROTE POINT GUAM ON THE FOLLOWING DATES: 01 DEC / 0800K-2000K 02 DEC / 0800K-1600K 04 DEC / 0400K-1000K WHILE THE RANGE IS ACTIVE NO PERSON OR VESSEL MAY ENTER FIRING DANGERZONE 334.1420 AS MARKED ON ISLANDS OF GUAM CHART 81048 EXCEPT WHEN AUTHORIZED BY COMMANDING OFFICER U.S. NAVAL STATION GUAM. CANCEL AT//040000Z DEC 26// BT",
       "has_geometry": false
-    },
-    {
-      "sector": "Forces Micronesia/Sector Guam",
-      "category": "USCG BNM",
-      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - W-517/HAZ OPS/SEC FMSG BNM 0576-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e546",
-      "pubDate": "Mon, 23 Nov 2026 23:24:00 -0600",
-      "description": "MILITARY UNITS WILL BE CONDUCTING LIVE WEAPONS TRAINING ON W-517S ON THE FOLLOWING DATES: 05 DEC / 0800K-1900K 06 DEC / 0800K-1900K W-517S LATITUDE LONGITUDE 12 40 00 144 45 00 11 00 00 144 45 00 11 00 00 143 00 00 11 45 00 143 00 00 12 40 00 144 16 09 ALL MARINERS ARE ADVISED TO REMAIN CLEAR OF W-517S. CANCEL AT//060900Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Forces Micronesia/Sector Guam",
-      "category": "USCG BNM",
-      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - OUTER APRA HARBOR /HAZ OPS/SEC FMSG BNM 0575-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e5e6",
-      "pubDate": "Mon, 23 Nov 2026 23:23:42 -0600",
-      "description": "MILITARY UNITS WILL BE CONDUCTING MILITARY TRAINING IN THE OUTER APRA HARBOR ON THE FOLLOWING DATES: 03 DEC / 1100K-2300K ALL MARINERS ARE ADVISED TO OPERATE WITH CAUTION. CANCEL AT//031300Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Forces Micronesia/Sector Guam",
-      "category": "USCG BNM",
-      "title": "SAFETY/PHILIPPINES SEA - MARIANA ISLANDS - GUAM - OUTER APRA HARBOR AND AGAT BAY/HAZ OPS/SEC FMSG BNM 0574-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e5e5",
-      "pubDate": "Mon, 23 Nov 2026 23:23:27 -0600",
-      "description": "MILITARY UNITS WILL BE CONDUCTING TRAINING IN THE OUTER APRA HARBOR AND AGAT BAY SURFACE LEVEL TO 1,000FT ON THE FOLLOWING DATES: 01 DEC / 1100K-2300K 02 DEC / 1100K-2300K AGAT BAY LATITUDE LONGITUDE 13 23 54.06 N 144 39 16.85 E ALL MARINERS ARE ADVISED TO OPERATE WITH CAUTION. CANCEL AT//021300Z DEC 26// BT",
-      "has_geometry": true
     },
     {
       "sector": "GPS Notice Advisories to Navstar Users (NANUs)",
@@ -1229,6 +1229,15 @@
     {
       "sector": "GPS Operational Advisories",
       "category": "GPS & Weather",
+      "title": "GPS OPERATIONAL ADVISORY JDAY 362",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437ca71",
+      "pubDate": "Mon, 28 Dec 2026 01:18:20 -0600",
+      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 362.OA1 SUBJ: GPS STATUS 28 DEC 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
+      "has_geometry": false
+    },
+    {
+      "sector": "GPS Operational Advisories",
+      "category": "GPS & Weather",
       "title": "GPS OPERATIONAL ADVISORY JDAY 361",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437bafa",
       "pubDate": "Sat, 26 Dec 2026 23:03:52 -0600",
@@ -1440,15 +1449,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4340b8a",
       "pubDate": "Tue, 24 Nov 2026 23:25:17 -0600",
       "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 329.OA1 SUBJ: GPS STATUS 25 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
-      "has_geometry": false
-    },
-    {
-      "sector": "GPS Operational Advisories",
-      "category": "GPS & Weather",
-      "title": "GPS OPERATIONAL ADVISORY JDAY 328",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e541",
-      "pubDate": "Mon, 23 Nov 2026 23:21:22 -0600",
-      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 328.OA1 SUBJ: GPS STATUS 24 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
       "has_geometry": false
     },
     {
@@ -3002,6 +3002,15 @@
     {
       "sector": "Sector Columbia River",
       "category": "USCG BNM",
+      "title": "SAFETY/CRIMS ISLAND/ATON/SEC SCR BNM 0230-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437ca4a",
+      "pubDate": "Mon, 28 Dec 2026 00:41:44 -0600",
+      "description": "CRIMS ISLAND LIGHTED BUOY 86 (LLNR 10655) HAS BEEN REPORTED EXTINGUISHED. CANCEL AT//040542Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SCR BNM 0223-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437860a",
       "pubDate": "Wed, 23 Dec 2026 15:20:01 -0600",
@@ -3213,15 +3222,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b07b",
       "pubDate": "Wed, 16 Dec 2026 16:57:46 -0600",
       "description": "DEPOE BAY REGULATED NAVIGATION AREA WARNING SIGN (LLNR 9805) IS EXTINGUISHED. CANCEL AT//232229Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SCR BNM 0207-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b111",
-      "pubDate": "Wed, 16 Dec 2026 16:56:21 -0600",
-      "description": "1. CANCEL SEC SCR BNM 0207-26 DTG 140426Z DEC 26 2. GRAYS HARBOR CHANNEL LIGHTED WHISTLE BUOY 13 (LLNR-15600) IS WATCHING PROPERLY. BT",
       "has_geometry": false
     },
     {
@@ -5252,6 +5252,15 @@
     {
       "sector": "Sector LA/LB",
       "category": "USCG BNM",
+      "title": "SAFETY/NEWPORT HARBOR ENTRANCE/ATON/SEC LALB BNM 0326-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c9a7",
+      "pubDate": "Mon, 28 Dec 2026 00:40:26 -0600",
+      "description": "1. NEWPORT HARBOR ENTRANCE LIGHTED BELL BUOY NWP (LLNR 2435) HAS BEEN REPORTED EXTINGUISHED. 2. ALL VESSELS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector LA/LB",
+      "category": "USCG BNM",
       "title": "SAFETY/SOUTHERN CA, PACIFIC OCEAN/SPACE OPERATIONS/SEC LALB BNM 0325-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43799b1",
       "pubDate": "Thu, 24 Dec 2026 14:08:22 -0600",
@@ -5463,15 +5472,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350e4e",
       "pubDate": "Thu, 03 Dec 2026 16:46:50 -0600",
       "description": "1. CANCEL SEC LALB BNM 0302-26 DTG 260146Z NOV 26 BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector LA/LB",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC LALB BNM 0307-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4350b56",
-      "pubDate": "Thu, 03 Dec 2026 15:32:27 -0600",
-      "description": "1. CANCEL SEC LALB BNM 0307-26 DTG 300557Z NOV 26 A. AID NAME: LONG BEACH CHANNEL LIGHT 9 B. LLNR: 3026 C. COMMENTS: DISCREP CORRECTED, WATCHING PROPERLY BT",
       "has_geometry": false
     },
     {
@@ -6827,6 +6827,15 @@
     {
       "sector": "Sector New Orleans",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC NOLA BNM 0718-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c7bf",
+      "pubDate": "Sun, 27 Dec 2026 20:24:26 -0600",
+      "description": "1. CANCEL SEC NOLA BNM 0718-26 DTG 271317Z DEC 26 A. AID NAME: LAKE COCODRIE BUOY 9 B. LLNR: 35050 C. SUPERCEDED BY: ANT MORGAN CITY D. COMMENTS: UNIT FOUND AID AS REPORTED APPROX 1,000 YDS OFF STATION. UNIT RECOVERED BUOY AND PLACED BACK ON STATION IN POSITION 29-36.760N 090-58.949W USING SEAMANS EYE DUE TO POSITIONING EQUIPMENT BEING INOP. UNIT WILL REVISIT FOR APR. LWP. REQUEST CANCEL BNM 0718-26. BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector New Orleans",
+      "category": "USCG BNM",
       "title": "SAFETY/LA - LAKE COCODRIE/ATON/SEC NOLA BNM 0718-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c2cb",
       "pubDate": "Sun, 27 Dec 2026 11:51:48 -0600",
@@ -7038,15 +7047,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436a60c",
       "pubDate": "Wed, 16 Dec 2026 12:26:24 -0600",
       "description": "MARINERS ARE ADVISED THAT BEGINNING ON DECEMBER 17, 2026, AND CONTINUING UNTIL JANUARY 18, 2027, THE DREDGE BELLA ROSE WILL BE WORKING AT MM 87.6 AHP ALONG THE LEFT DESCENDING BANK. THE DREDGE WILL WORK 24 HOURS A DAY, 7 DAYS A WEEK, AND CAN BE CONTACTED ON VHF CHANNEL 67 & 71. MARINERS ARE URGED TO PROCEED WITH CAUTION. THE POINTS OF CONTACT WITH BEVERLY INDUSTRIES, LLC ARE CAPT. JUSTIN PAJEAUD AT (504) 225-2036 AND BRAD TASSIN AT (504) 858-2925. CANCEL AT//010600Z JAN 27// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New Orleans",
-      "category": "USCG BNM",
-      "title": "UPDATE/LA - SOUTHWEST PASS/ATON/SEC NOLA BNM 0698-26 UPDATE-1",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4369f8c",
-      "pubDate": "Wed, 16 Dec 2026 10:21:35 -0600",
-      "description": "THE CG RECEIVED NOTIFICATION THAT SOUTHWEST PASS LIGHT 6 (LLNR 12785) DAYMARK REPORTED DAMAGED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//301540Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "SAFETY/OHIO RIVER MM 469-470 /SECURITY/SEC OHV BNM 0634-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c7c1",
+      "pubDate": "Sun, 27 Dec 2026 20:25:15 -0600",
+      "description": "THE CAPTAIN OF THE PORT OHIO VALLEY HAS ESTABLISHED A SECURITY ZONE AT OHIO RIVER MM 469 TO 470 TO EXTEND THE ENTIRE WIDTH OF THE RIVER FROM 8:00 A.M. TO 10:00 A.M. LOCAL TIME ON DECEMBER 28, 2026. ALL VESSELS AND PERSONS ARE PROHIBITED FROM ENTERING THIS AREA UNLESS GRANTED PERMISSION BY THE U.S. COAST GUARD. THE COAST GUARD CAN BE CONTACTED ON VHF-FM CHANNEL 16 OR BY PHONE AT 1-800-253-7465. CANCEL AT//290630Z DEC 26// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "UPDATE/OHIO RIVER/SECURITY/SEC OHV BNM 0633-26 UPDATE-1",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c493",
       "pubDate": "Sun, 27 Dec 2026 14:24:16 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43628bc",
       "pubDate": "Sat, 12 Dec 2026 11:13:10 -0600",
       "description": "1. CANCEL SEC OHV BNM 0617-26 DTG 081727Z DEC 26 BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/CMR MM190.7-191.1 /SAFETY ZONE/SEC OHV BNM 0618-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435b7a7",
-      "pubDate": "Wed, 09 Dec 2026 09:40:24 -0600",
-      "description": "THE CAPTAIN OF THE PORT SECTOR OHIO VALLEY HAS ESTABLISHED A SAFETY ZONE FROM MILE MARKER 190.7 TO 191.1 ON THE CUMBERLAND RIVER FROM 8:45 P.M. TO 9:15 P.M. LOCAL TIME ON MARCH 16, 2027, IN SUPPORT OF THE \"PRA ASTRAZENECA\" FIREWORK SHOW. ALL VESSELS ARE PROHIBITED FROM TRANSITING THIS AREA UNLESS SPECIFICALLY AUTHORIZED BY THE CAPTAIN OF THE PORT SECTOR OHIO VALLEY. FOR MORE INFORMATION ON THIS EVENT PLEASE CONTACT THE EVENT MANAGER AT (423) 871-6862. CANCEL AT//170315Z MAR 27// BT",
       "has_geometry": false
     },
     {

@@ -1122,6 +1122,75 @@
         "WTRW_UID": 100116381928
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.62429999999995,
+              27.956410000000062
+            ],
+            [
+              -82.62399999999997,
+              27.93187000000006
+            ],
+            [
+              -82.57623999999998,
+              27.93160000000006
+            ],
+            [
+              -82.57608999999997,
+              27.898700000000076
+            ],
+            [
+              -82.55151999999998,
+              27.898830000000032
+            ],
+            [
+              -82.55120999999997,
+              27.931460000000072
+            ],
+            [
+              -82.57501999999994,
+              27.93214000000006
+            ],
+            [
+              -82.57532999999995,
+              27.956270000000075
+            ],
+            [
+              -82.62429999999995,
+              27.956410000000062
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61043,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798329600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.6243,27.95641],[-82.624,27.93187],[-82.57624,27.9316],[-82.57609,27.8987],[-82.55152,27.89883],[-82.55121,27.93146],[-82.57502,27.93214],[-82.57533,27.95627],[-82.6243,27.95641]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798418925000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Autonomous Vessel Operations/Safety Zone (AVO)\n\nKraken Technology US will be testing new perception technology that is being integrated onboard the K3 Scout USV. Testing will occur in the South OPAREA, which is just north of the Gandy bridge. The USV will be towed to and from the OPAREA each day.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 61043,
+        "MODIFIED_DATE": 1798418931000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipetsublanact:mulkeycha:tambaycutfcha:cutgcha:tambaycutjcha:cutkcha:sougancha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61043,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Cut K Channel - South Gandy Channel/General/Autonomous Vessel Operations/Safety Zone (AVO)",
+        "TYPE": "Safety Zone (AVO)",
+        "WATERWAY_NAME": "South Gandy Channel",
+        "WTRW_UID": 100116383327
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

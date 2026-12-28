@@ -15805,6 +15805,143 @@
         "coordinates": [
           [
             [
+              -81.48603999999995,
+              30.780820000000062
+            ],
+            [
+              -81.49150999999995,
+              30.78019000000006
+            ],
+            [
+              -81.48921999999999,
+              30.76072000000005
+            ],
+            [
+              -81.49310999999994,
+              30.728000000000065
+            ],
+            [
+              -81.47952999999995,
+              30.71180000000004
+            ],
+            [
+              -81.45518999999996,
+              30.70485000000008
+            ],
+            [
+              -81.42504999999994,
+              30.70505000000003
+            ],
+            [
+              -81.43351999999999,
+              30.657530000000065
+            ],
+            [
+              -81.42457999999993,
+              30.636280000000056
+            ],
+            [
+              -81.43159999999995,
+              30.59899000000007
+            ],
+            [
+              -81.38733999999994,
+              30.600040000000035
+            ],
+            [
+              -81.31848999999994,
+              30.516300000000058
+            ],
+            [
+              -81.28247999999996,
+              30.517360000000053
+            ],
+            [
+              -81.28338999999994,
+              30.54943000000003
+            ],
+            [
+              -81.31971999999996,
+              30.54970000000003
+            ],
+            [
+              -81.31940999999995,
+              30.518410000000074
+            ],
+            [
+              -81.38638999999995,
+              30.60131000000007
+            ],
+            [
+              -81.38531999999998,
+              30.641500000000065
+            ],
+            [
+              -81.42788999999993,
+              30.652590000000032
+            ],
+            [
+              -81.42010999999997,
+              30.705280000000073
+            ],
+            [
+              -81.30261999999999,
+              30.708300000000065
+            ],
+            [
+              -81.30322999999999,
+              30.718540000000075
+            ],
+            [
+              -81.45230999999995,
+              30.713940000000036
+            ],
+            [
+              -81.47107999999997,
+              30.718800000000044
+            ],
+            [
+              -81.48373999999995,
+              30.730200000000025
+            ],
+            [
+              -81.48603999999995,
+              30.780820000000062
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61044,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798329600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.48604,30.78082],[-81.49151,30.78019],[-81.48922,30.76072],[-81.49311,30.728],[-81.47953,30.7118],[-81.45519,30.70485],[-81.42505,30.70505],[-81.43352,30.65753],[-81.42458,30.63628],[-81.4316,30.59899],[-81.38734,30.60004],[-81.31849,30.5163],[-81.28248,30.51736],[-81.28339,30.54943],[-81.31972,30.5497],[-81.31941,30.51841],[-81.38639,30.60131],[-81.38532,30.6415],[-81.42789,30.65259],[-81.42011,30.70528],[-81.30262,30.7083],[-81.30323,30.71854],[-81.45231,30.71394],[-81.47108,30.7188],[-81.48374,30.7302],[-81.48604,30.78082]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798420294000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n61044\n\nManson Construction Co. will be conducting hopper dredging with beach disposal and nearshore/offshore disposal of dredged material. Operations are expected to begin on or about December 26, 2026 with an estimated completion date of March 15, 2027.\n\nVessels being used:\nNEWPORT (hopper dredge) \nFREDRICK PAUP (hopper dredge)\nDEBORAH \u2013 crew/survey vessel\nSPEEDY \u2013 crew/survey vessel\nAGGIE \u2013 crew/survey vessel\nTBD - tugboat\n\nVessels will be monitoring VHF-FM channels 13, 16, and 66. \n\nManson respectfully requests that all vessels transiting the dredging, disposal, and pipe assembly/disassembly areas reduce speed and exercise caution in the vicinity of the dredges and other floating equipment.",
+        "END_DATE": 1809215999000,
+        "ESRI_OID": 61044,
+        "MODIFIED_DATE": 1798420429000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea:secjacsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61044,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Jacksonville, Territorial Sea - Sector Jacksonville, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector Jacksonville, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116384317
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -76.77375999999998,
               34.697100000000034
             ],
@@ -18326,72 +18463,92 @@
         "coordinates": [
           [
             [
-              -82.75356999999997,
-              27.584490000000073
+              -82.71003999999994,
+              27.62328000000008
             ],
             [
-              -82.75997999999998,
-              27.58179000000007
+              -82.71301999999997,
+              27.621860000000027
             ],
             [
-              -82.75570999999997,
-              27.57638000000003
+              -82.75106999999997,
+              27.584740000000068
             ],
             [
-              -82.76302999999996,
-              27.534980000000076
+              -82.76000999999997,
+              27.581770000000063
             ],
             [
-              -82.71175999999997,
-              27.46135000000004
+              -82.75573999999995,
+              27.57636000000008
             ],
             [
-              -82.69924999999995,
-              27.463250000000073
+              -82.76305999999994,
+              27.53496000000007
             ],
             [
-              -82.70897999999994,
-              27.489040000000045
+              -82.71178999999995,
+              27.461330000000032
             ],
             [
-              -82.68260999999995,
-              27.488920000000064
+              -82.69927999999999,
+              27.463230000000067
             ],
             [
-              -82.68181999999996,
-              27.48953000000006
+              -82.70900999999998,
+              27.48902000000004
             ],
             [
-              -82.68190999999996,
-              27.48962000000006
+              -82.68263999999994,
+              27.488900000000058
             ],
             [
-              -82.68283999999994,
-              27.488960000000077
+              -82.68184999999994,
+              27.489510000000053
             ],
             [
-              -82.70899999999995,
-              27.489080000000058
+              -82.68193999999994,
+              27.489600000000053
             ],
             [
-              -82.71816999999999,
-              27.506840000000068
+              -82.68286999999998,
+              27.48894000000007
             ],
             [
-              -82.74288999999999,
-              27.529300000000035
+              -82.70902999999998,
+              27.489060000000052
             ],
             [
-              -82.74562999999995,
-              27.539310000000057
+              -82.71819999999997,
+              27.50682000000006
             ],
             [
-              -82.75020999999998,
-              27.57665000000003
+              -82.74291999999997,
+              27.52928000000003
             ],
             [
-              -82.75356999999997,
-              27.584490000000073
+              -82.74565999999999,
+              27.53929000000005
+            ],
+            [
+              -82.75023999999996,
+              27.576630000000023
+            ],
+            [
+              -82.75099999999998,
+              27.584740000000068
+            ],
+            [
+              -82.71495999999996,
+              27.61987000000005
+            ],
+            [
+              -82.70907999999997,
+              27.621790000000033
+            ],
+            [
+              -82.71003999999994,
+              27.62328000000008
             ]
           ]
         ],
@@ -18401,7 +18558,7 @@
       "properties": {
         "ATU": 7,
         "BEGIN_DATE": 1796860800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.75357,27.58449],[-82.75998,27.58179],[-82.75571,27.57638],[-82.76303,27.53498],[-82.71176,27.46135],[-82.69925,27.46325],[-82.70898,27.48904],[-82.68261,27.48892],[-82.68182,27.48953],[-82.68191,27.48962],[-82.68284,27.48896],[-82.709,27.48908],[-82.71817,27.50684],[-82.74289,27.5293],[-82.74563,27.53931],[-82.75021,27.57665],[-82.75357,27.58449]]]}",
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.71004,27.62328],[-82.71302,27.62186],[-82.75107,27.58474],[-82.76001,27.58177],[-82.75574,27.57636],[-82.76306,27.53496],[-82.71179,27.46133],[-82.69928,27.46323],[-82.70901,27.48902],[-82.68264,27.4889],[-82.68185,27.48951],[-82.68194,27.4896],[-82.68287,27.48894],[-82.70903,27.48906],[-82.7182,27.50682],[-82.74292,27.52928],[-82.74566,27.53929],[-82.75024,27.57663],[-82.751,27.58474],[-82.71496,27.61987],[-82.70908,27.62179],[-82.71004,27.62328]]]}",
         "COORDINATES_TYPE": "Polygon",
         "CREATE_DATE": 1796924145000,
         "DECIMAL_LATITUDE": null,
@@ -18409,7 +18566,7 @@
         "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n60211\nMarinex Construction, Inc. will perform dredging work to renourishment Anna Maria Island\u2019s Beach.\nCrews from the DREDGE SAVANNAH will arrive to the marine staging area just South East of Egmont Key as early as December 7, 2026. Crews will install submerged pipeline from the first borrow site located approximately 1 mile offshore of Bean Point/Anna Maria Island (27-31-40.9789N / 082-45-32.3278W) to approximately the 77th Street Beach Access. The initial pipeline placement will be reconfigured two more times as the Dredge Savannah renourishes the Beach and utilizes a second Borrow Site also situated offshore approximately 1.5 miles offshore Anna Maria Island (27-30-43.4652N / 082-45-16.5939W).\nThe DREDGE WADMALAW will operate 24/7 and monitor VHF-FM channels 13 and 16, from approximately December 7, 2026, with an estimated completion date of June 30, 2027.",
         "END_DATE": 1817078399000,
         "ESRI_OID": 60211,
-        "MODIFIED_DATE": 1798417781000,
+        "MODIFIED_DATE": 1798418061000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipeterseala",
         "MSI_GROUP": "General",
         "MSI_UID": 60211,
