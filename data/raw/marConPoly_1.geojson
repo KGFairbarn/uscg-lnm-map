@@ -163,10 +163,10 @@
         "CREATE_DATE": 1775575721000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-04-07 \n40757\n\nLocation:\n28-09-14.544N/080-36-39.384W\n28-07-10.092N/080-35-28.176W\n28-02-43.980N/080-33-14.688W\n28-02-02.976N/080-34-46.632W\n28-08-45.348N/080-38-00.420W\n28-09-14.544N/080-36-39.384W\n\nGator Dredging will begin dredging of the Indian River on or about April 7, 2026, with an estimated completion dats of April 1, 2027. Dredge vessel MACKENZIE LYNNE will be working 7 days per week during daylight hours. Mariners are urged to use extreme caution in the area, transit at their slowest safe speed to minimize wake, and proceed with caution after passing arrangements have been made. floating and submerged high density polyethylene (hdpe) and steel pipeline associated with the hydraulic dredging operations of the river will be utilized. Pipeline, work vessels, dredge barge, booster pump barge(s) and buoys will be visibly lighted and marked according to Coast Guard regulations and will be in the area until all work is complete and can change configuration daily. Vessels and/or Equipment will be in multiple locations at the same time. Dredge vessel MACKENZIE LYNNE  will be monitoring VHF-FM channel 16.\n\nFor Further information contact: CHARLIE GERTZ (727) 902-6055,\nHORACE HUGGINS (850) 447-4757, or\nCHRIS COUGHLIN (727) 742-4704",
-        "END_DATE": 1814399999000,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-04-07 \n40757\n\nLocation:\n28-09-14.544N/080-36-39.384W\n28-07-10.092N/080-35-28.176W\n28-02-43.980N/080-33-14.688W\n28-02-02.976N/080-34-46.632W\n28-08-45.348N/080-38-00.420W\n28-09-14.544N/080-36-39.384W\n\nGator Dredging will begin dredging of the Indian River on or about April 7, 2026, with an estimated completion date of December 10, 2027. Dredge vessel MACKENZIE LYNNE will be working 7 days per week during daylight hours. Mariners are urged to use extreme caution in the area, transit at their slowest safe speed to minimize wake, and proceed with caution after passing arrangements have been made. floating and submerged high density polyethylene (hdpe) and steel pipeline associated with the hydraulic dredging operations of the river will be utilized. Pipeline, work vessels, dredge barge, booster pump barge(s) and buoys will be visibly lighted and marked according to Coast Guard regulations and will be in the area until all work is complete and can change configuration daily. Vessels and/or Equipment will be in multiple locations at the same time. Dredge vessel MACKENZIE LYNNE  will be monitoring VHF-FM channel 16.",
+        "END_DATE": 1832975999000,
         "ESRI_OID": 40757,
-        "MODIFIED_DATE": 1781374231000,
+        "MODIFIED_DATE": 1798413075000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea:secjacsublanact:canhar:canbarcan:banriv:indrivnorsec",
         "MSI_GROUP": "General",
         "MSI_UID": 40757,
@@ -448,6 +448,91 @@
         "coordinates": [
           [
             [
+              -80.07926999999995,
+              26.950990000000047
+            ],
+            [
+              -80.08027999999996,
+              26.94795000000005
+            ],
+            [
+              -80.07783999999998,
+              26.94482000000005
+            ],
+            [
+              -80.07078999999999,
+              26.943580000000054
+            ],
+            [
+              -80.07137999999998,
+              26.94315000000006
+            ],
+            [
+              -80.07116999999994,
+              26.941520000000025
+            ],
+            [
+              -80.06987999999996,
+              26.938420000000065
+            ],
+            [
+              -80.06632999999994,
+              26.92226000000005
+            ],
+            [
+              -80.07022999999998,
+              26.944360000000074
+            ],
+            [
+              -80.07739999999995,
+              26.945840000000032
+            ],
+            [
+              -80.07991999999996,
+              26.947780000000023
+            ],
+            [
+              -80.07913999999994,
+              26.950780000000066
+            ],
+            [
+              -80.07926999999995,
+              26.950990000000047
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61042,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798329600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.07927,26.95099],[-80.08028,26.94795],[-80.07784,26.94482],[-80.07079,26.94358],[-80.07138,26.94315],[-80.07117,26.94152],[-80.06988,26.93842],[-80.06633,26.92226],[-80.07023,26.94436],[-80.0774,26.94584],[-80.07992,26.94778],[-80.07914,26.95078],[-80.07927,26.95099]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798416717000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\n61042\n\nSea Hawk Maritime will be conducting operations for the Jupiter Inlet sand trap maintenance dredging and beach renourishment project. Operations are expected to begin on or about January 4, 2027 with the DREDGE CLEARWATER conducting operations 24/7. The estimated completion date is April 30, 2027.\n\nMariners are urged to use extreme caution in the area, transit at their slowest safe speed to Minimize wake, and proceed with caution after passing arrangements have been made. Floating and submerged high density polyethylene (hope) and steel pipeline associated with the hydraulic Dredging operations of the channel will be utilized. Pipeline, work vessels, dredge barge, Booster pump barge(s) and buoys will be visibly lighted and marked according to coast guard Regulations and will be in the area until all work is complete and can change configuration Daily. Vessels and/or equipment will be in multiple locations at the same time. Vessels will be monitoring VHF-FM channel 16.",
+        "END_DATE": 1813967999000,
+        "ESRI_OID": 61042,
+        "MODIFIED_DATE": 1798416757000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secmiaexcecozon:secmiatersea:secmiasublanact:jupinl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61042,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Miami, Submerged Land Act (SLA) - Jupiter Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Jupiter Inlet",
+        "WTRW_UID": 100116383789
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -82.79397999999998,
               28.01377000000008
             ],
@@ -576,6 +661,83 @@
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secmiaexcecozon:secmiatersea:secmiasublanact:forpieinl",
         "MSI_GROUP": "General",
         "MSI_UID": 57398,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Miami, Submerged Land Act (SLA) - Fort Pierce Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Fort Pierce Inlet",
+        "WTRW_UID": 100116383374
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.28814999999997,
+              27.473840000000052
+            ],
+            [
+              -80.30203999999998,
+              27.470120000000065
+            ],
+            [
+              -80.32339999999994,
+              27.460170000000062
+            ],
+            [
+              -80.32262999999995,
+              27.45658000000003
+            ],
+            [
+              -80.31698999999998,
+              27.45888000000008
+            ],
+            [
+              -80.31675999999999,
+              27.460710000000063
+            ],
+            [
+              -80.29897999999997,
+              27.469440000000077
+            ],
+            [
+              -80.28951999999998,
+              27.470800000000054
+            ],
+            [
+              -80.29035999999996,
+              27.467480000000023
+            ],
+            [
+              -80.28310999999997,
+              27.45252000000005
+            ],
+            [
+              -80.28814999999997,
+              27.473840000000052
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61040,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798329600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.28815,27.47384],[-80.30204,27.47012],[-80.3234,27.46017],[-80.32263,27.45658],[-80.31699,27.45888],[-80.31676,27.46071],[-80.29898,27.46944],[-80.28952,27.4708],[-80.29036,27.46748],[-80.28311,27.45252],[-80.28815,27.47384]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798413597000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n61040\n\nCavache Inc. will perform hydraulic maintenance dredging of the Fort Pierce Harbor federal navigation channel and turning basin. Suitable dredged material will be placed on Fort Pierce Beach. Operations are scheduled to begin on or about January 20, 2027, with an estimated completion date of  March 30, 2027.\nMariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after arrangements have been made. Dredge and support vessels will be monitoring VHF-FM channels 13 and 16.",
+        "END_DATE": 1809129599000,
+        "ESRI_OID": 61040,
+        "MODIFIED_DATE": 1798415397000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secmiaexcecozon:secmiatersea:secmiasublanact:forpieinl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61040,
         "STATUS": "Approved",
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Sector Miami, Submerged Land Act (SLA) - Fort Pierce Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
@@ -18188,6 +18350,30 @@
               27.463250000000073
             ],
             [
+              -82.70897999999994,
+              27.489040000000045
+            ],
+            [
+              -82.68260999999995,
+              27.488920000000064
+            ],
+            [
+              -82.68181999999996,
+              27.48953000000006
+            ],
+            [
+              -82.68190999999996,
+              27.48962000000006
+            ],
+            [
+              -82.68283999999994,
+              27.488960000000077
+            ],
+            [
+              -82.70899999999995,
+              27.489080000000058
+            ],
+            [
               -82.71816999999999,
               27.506840000000068
             ],
@@ -18215,18 +18401,99 @@
       "properties": {
         "ATU": 7,
         "BEGIN_DATE": 1796860800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.75357,27.58449],[-82.75998,27.58179],[-82.75571,27.57638],[-82.76303,27.53498],[-82.71176,27.46135],[-82.69925,27.46325],[-82.71817,27.50684],[-82.74289,27.5293],[-82.74563,27.53931],[-82.75021,27.57665],[-82.75357,27.58449]]]}",
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.75357,27.58449],[-82.75998,27.58179],[-82.75571,27.57638],[-82.76303,27.53498],[-82.71176,27.46135],[-82.69925,27.46325],[-82.70898,27.48904],[-82.68261,27.48892],[-82.68182,27.48953],[-82.68191,27.48962],[-82.68284,27.48896],[-82.709,27.48908],[-82.71817,27.50684],[-82.74289,27.5293],[-82.74563,27.53931],[-82.75021,27.57665],[-82.75357,27.58449]]]}",
         "COORDINATES_TYPE": "Polygon",
         "CREATE_DATE": 1796924145000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n60211\nMarinex Construction, Inc. will perform dredging work to renourishment Anna Maria Island\u2019s Beach.\nCrews from the DREDGE SAVANNAH will arrive to the marine staging area just SouthEast of Egmont Key as early as December 7, 2026. Crews will install submerged pipeline from the first borrow site located approximately 1 mile offshore of Bean Point/Anna Maria Island (27-31-40.9789N / 082-45-32.3278W) to approximately the 77th Street Beach Access. The initial pipeline placement will be reconfigured two more times as the Dredge Savannah renourishes the Beach and utilizes a second Borrow Site also situated offshore approximately 1.5 miles offshore Anna Maria Island (27-30-43.4652N / 082-45-16.5939W).\nThe DREDGE WADMALAW will operate 24/7 and monitor VHF-FM channels 13 and 16, from approximately December 7, 2026 through June 30, 2027.",
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n60211\nMarinex Construction, Inc. will perform dredging work to renourishment Anna Maria Island\u2019s Beach.\nCrews from the DREDGE SAVANNAH will arrive to the marine staging area just South East of Egmont Key as early as December 7, 2026. Crews will install submerged pipeline from the first borrow site located approximately 1 mile offshore of Bean Point/Anna Maria Island (27-31-40.9789N / 082-45-32.3278W) to approximately the 77th Street Beach Access. The initial pipeline placement will be reconfigured two more times as the Dredge Savannah renourishes the Beach and utilizes a second Borrow Site also situated offshore approximately 1.5 miles offshore Anna Maria Island (27-30-43.4652N / 082-45-16.5939W).\nThe DREDGE WADMALAW will operate 24/7 and monitor VHF-FM channels 13 and 16, from approximately December 7, 2026, with an estimated completion date of June 30, 2027.",
         "END_DATE": 1817078399000,
         "ESRI_OID": 60211,
-        "MODIFIED_DATE": 1796924229000,
+        "MODIFIED_DATE": 1798417781000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipeterseala",
         "MSI_GROUP": "General",
         "MSI_UID": 60211,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sector St. Petersburg, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116383296
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.24497999999994,
+              26.73822000000007
+            ],
+            [
+              -82.25929999999994,
+              26.71685000000008
+            ],
+            [
+              -82.25673999999998,
+              26.716420000000028
+            ],
+            [
+              -82.25258999999994,
+              26.717900000000043
+            ],
+            [
+              -82.24270999999999,
+              26.709240000000023
+            ],
+            [
+              -82.23503999999997,
+              26.69953000000004
+            ],
+            [
+              -82.19944999999996,
+              26.713230000000067
+            ],
+            [
+              -82.20757999999995,
+              26.723760000000027
+            ],
+            [
+              -82.24246999999997,
+              26.709500000000048
+            ],
+            [
+              -82.25231999999994,
+              26.71810000000005
+            ],
+            [
+              -82.23609999999996,
+              26.733600000000024
+            ],
+            [
+              -82.24497999999994,
+              26.73822000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61037,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798329600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.24498,26.73822],[-82.2593,26.71685],[-82.25674,26.71642],[-82.25259,26.7179],[-82.24271,26.70924],[-82.23504,26.69953],[-82.19945,26.71323],[-82.20758,26.72376],[-82.24247,26.7095],[-82.25232,26.7181],[-82.2361,26.7336],[-82.24498,26.73822]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798411454000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n61037\n\nGreat Lakes Dredge and Dock Company, LLC (GLDD) will begin work for the Manasota Key and South Beach Fill Hurricane Recovery Project. Operations are expected to begin on or about December 21, 2026, with an estimated completion date of May 30, 2027.\nAll pipelines will be lit in accordance with US Coast Guard Regulations\nGLDD has three 780 feet Subline Raft to be staged in the Boca Grande Staging Area. The crane barge, Multicat, 2x tugs, 3x 780 feet subline rafts will be onsite beginning December 21st, 2026, supporting offshore operations as required.\nAll vessel traffic is advised to avoid active work areas. Mariners are urged to exercise extreme caution, maintain a slow safe speed to minimize wake, and coordinate passing arrangements before transiting the area. All floating and submerged pipelines, anchors, and related equipment are marked in accordance with U.S. Coast Guard regulations.\nOperations are being conducted 24/7.\nEquipment: Multi-Cat Vessel CAPE HATTERAS, Tug BAYOU BRAVE, Tug TEX B, Booster REGGIE, Booster BARNEY, Derrick Barge, 3x 780 feet Subline Raft, Survey Boat OHIO RIVER, mooring cubes &amp; float hose, 30 inch pipeline. Vessels will be monitoring VHF-FM channel 13 and 16.",
+        "END_DATE": 1814399999000,
+        "ESRI_OID": 61037,
+        "MODIFIED_DATE": 1798411472000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipeterseala",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61037,
         "STATUS": "Approved",
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Sector St. Petersburg, Territorial Sea - Sector St. Petersburg, Submerged Land Act (SLA)/General/Marine Construction (Excluding Bridges)/Dredging",

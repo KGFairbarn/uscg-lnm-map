@@ -712,6 +712,112 @@
         "coordinates": [
           [
             [
+              -118.45253999999994,
+              33.96710000000007
+            ],
+            [
+              -118.46353999999997,
+              33.96183000000008
+            ],
+            [
+              -118.46205999999995,
+              33.95959000000005
+            ],
+            [
+              -118.45064999999994,
+              33.96529000000004
+            ],
+            [
+              -118.45253999999994,
+              33.96710000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59978,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.45254,33.9671],[-118.46354,33.96183],[-118.46206,33.95959],[-118.45065,33.96529],[-118.45254,33.9671]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796746807000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The County of Los Angeles Department of Beaches and Harbors will sponsor a New Year\u2019s Eve fireworks display on December 31, 2026. Two identical 10-minute displays are scheduled, one at 09:00 PM on December 31, 2026, and the second at 12:00 a.m. on January 1, 2027. A 1,000-foot-radius safety zone will be enforced around the Ballona Creek Jetty launch location, centered at approximately 33.962889, -118.455167. Vessels are prohibited from entering, transiting through, or loitering within the safety zone without permission from the Captain of the Port Los Angeles-Long Beach or a designated representative. For further information or comments, contact Paul Speight at 909-953-6267. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 59978,
+        "MODIFIED_DATE": 1796748993000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:mardelrey",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59978,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - Marina Del Rey/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Marina Del Rey",
+        "WTRW_UID": 100116385508
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -118.18953999999997,
+              33.75641000000007
+            ],
+            [
+              -118.19154999999995,
+              33.75335000000007
+            ],
+            [
+              -118.18352999999996,
+              33.75010000000003
+            ],
+            [
+              -118.18137999999999,
+              33.75317000000007
+            ],
+            [
+              -118.18953999999997,
+              33.75641000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 59979,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.18954,33.75641],[-118.19155,33.75335],[-118.18353,33.7501],[-118.18138,33.75317],[-118.18954,33.75641]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1796747083000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Queen Mary will sponsor the Queen Mary New Year\u2019s Eve Fireworks Display from 11:50 P.M. on December 31, 2026, through 12:15 A.M. on January 1, 2027. A 500-foot-radius safety zone will be enforced around the Long Beach Terminal Pier, centered at approximately 33.751889, -118.187139. Vessels are prohibited from entering, transiting through, or loitering within the safety zone without permission from the Captain of the Port Los Angeles-Long Beach or a designated representative. For further information or comments, contact Steve Jeffries at 909-223-0454. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 59979,
+        "MODIFIED_DATE": 1796749098000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:sanpedbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 59979,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - San Pedro Bay/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "San Pedro Bay",
+        "WTRW_UID": 100116385485
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -75.13910999999996,
               39.94489000000004
             ],
@@ -1082,6 +1188,87 @@
         "coordinates": [
           [
             [
+              -118.18036999999998,
+              33.764140000000054
+            ],
+            [
+              -118.18225999999999,
+              33.76335000000006
+            ],
+            [
+              -118.18834999999996,
+              33.760290000000055
+            ],
+            [
+              -118.18851999999998,
+              33.75658000000004
+            ],
+            [
+              -118.18705999999997,
+              33.75037000000003
+            ],
+            [
+              -118.17993999999999,
+              33.75815000000006
+            ],
+            [
+              -118.15847999999994,
+              33.75436000000008
+            ],
+            [
+              -118.12071999999995,
+              33.73873000000003
+            ],
+            [
+              -118.11737,
+              33.74416000000008
+            ],
+            [
+              -118.14860999999996,
+              33.75815000000006
+            ],
+            [
+              -118.17032999999998,
+              33.762500000000045
+            ],
+            [
+              -118.18036999999998,
+              33.764140000000054
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60795,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798761600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-118.18037,33.76414],[-118.18226,33.76335],[-118.18835,33.76029],[-118.18852,33.75658],[-118.18706,33.75037],[-118.17994,33.75815],[-118.15848,33.75436],[-118.12072,33.73873],[-118.11737,33.74416],[-118.14861,33.75815],[-118.17033,33.7625],[-118.18037,33.76414]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797869887000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The United States Sailing Center\u2013Long Beach will sponsor the Rose Bowl Regatta from January 1 through January 3, 2027, from 1200 to 1700 daily in the Long Beach Outer Harbor. The event will involve approximately 100 sailing vessels, divided into two groups of 50, racing on courses near Belmont Shore Beach at approximately 33.753000, -118.143000. Mariners are requested to transit the area with caution. For further information or comments, contact Todd Smith at 562-252-6613. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1799107199000,
+        "ESRI_OID": 60795,
+        "MODIFIED_DATE": 1797873040000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact:sanpedbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60795,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Los Angeles, Submerged Land Act (SLA) - San Pedro Bay/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "San Pedro Bay",
+        "WTRW_UID": 100116385485
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -122.45782999999994,
               47.925320000000056
             ],
@@ -1423,6 +1610,59 @@
         "TYPE": "Regatta (Race)",
         "WATERWAY_NAME": "Lake Washington",
         "WTRW_UID": 100116385917
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -80.67593999999997,
+              32.43089000000003
+            ],
+            [
+              -80.67511999999994,
+              32.42668000000003
+            ],
+            [
+              -80.67021999999997,
+              32.425940000000026
+            ],
+            [
+              -80.66992999999997,
+              32.42918000000003
+            ],
+            [
+              -80.67593999999997,
+              32.43089000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61041,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798329600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.67594,32.43089],[-80.67512,32.42668],[-80.67022,32.42594],[-80.66993,32.42918],[-80.67594,32.43089]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798415346000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Fireworks\n61041\n\nThe 2026 Beaufort New Year\u2019s Eve Fireworks will take place on Thursday, December 31, 2026, from 8 p.m. until 10 p.m. on the Beaufort River. A 200-yard safety zone will be established surrounding the fireworks barge for the duration of the event. Vessels and persons will not be allowed to enter the zone during this time, unless authorized by the Captain of the Port or the event safety patrol. Concerned vessel traffic can contact the official event patrol via VHF-FM channel 16.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 61041,
+        "MODIFIED_DATE": 1798415375000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secchaexcecozon:secchatersea:secchasublanact:porroysou:beariv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61041,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Port Royal Sound - Beaufort River/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Beaufort River",
+        "WTRW_UID": 100116384295
       },
       "type": "Feature"
     }

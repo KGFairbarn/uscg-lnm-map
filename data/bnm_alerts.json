@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T20:53:08.552016+00:00",
+  "updated_utc": "2026-12-28T00:30:45.430637+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -7052,6 +7052,15 @@
     {
       "sector": "Sector New York",
       "category": "USCG BNM",
+      "title": "CANCELLATION/SEC SNY BNM 0614-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c571",
+      "pubDate": "Sun, 27 Dec 2026 16:21:11 -0600",
+      "description": "SUBJ: BROADCAST NOTICE TO MARINERS CANCELLATION 1. CANCEL BNM SEC 0614-26 272046Z DEC 26 2. Aid Name: POORHOUSE FLATS RANGE REAR LIGHT LLNR 27330 3. CG ANT NEW YORK FOUND AS REPORTED. REPLACED BROKEN WIRES AND BATTERIES. AID LWP. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New York",
+      "category": "USCG BNM",
       "title": "SAFETY/NEWARK BAY/ATON/SEC SNY BNM 0615-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c4f2",
       "pubDate": "Sun, 27 Dec 2026 14:41:02 -0600",
@@ -7263,15 +7272,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435cc79",
       "pubDate": "Wed, 09 Dec 2026 16:47:47 -0600",
       "description": "1. CANCEL BNM SEC-0565-26 171814Z NOV 2026 2. AID NAME(S): SHREWSBURY RIVER CHANNEL LIGHTED BUOY 11 / SHREWSBURY RIVER CHANNEL LIGHTED BUOY 18 / SHREWSBURY RIVER JUNCTION LIGHTED BUOY NS 3. LLNR(S): 35785 / 35830 / 35810. 4. DISCREPANCY CORRECTED. ALL AIDS TO NAVIGATION ARE WATCHING PROPERLY.",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector New York",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SNY BNM 0597-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435cbe7",
-      "pubDate": "Wed, 09 Dec 2026 16:47:07 -0600",
-      "description": "1. CANCEL BNM SEC-0597-26 050323Z DEC 2026 2. AID NAME: RARITAN BAY LIGHT 20 LLNR 36165 3. DISCREPANCY CORRECTED. AID TO NAVIGATION IS WATCHING PROPERLY.",
       "has_geometry": false
     },
     {
@@ -9527,6 +9527,15 @@
     {
       "sector": "Sector St. Petersburg",
       "category": "USCG BNM",
+      "title": "SAFETY/WIGGINGS PASS/ATON/SEC SSP BNM 0409-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437c583",
+      "pubDate": "Sun, 27 Dec 2026 16:41:06 -0600",
+      "description": "WIGGINGS PASS DBN 10 (LLRN 17805) IS RPT DAMAGED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//102359Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector St. Petersburg",
+      "category": "USCG BNM",
       "title": "SAFETY/TAMPA BAY CUT J CHANNEL/ATON/SEC SSP BNM 0408-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437bb86",
       "pubDate": "Sat, 26 Dec 2026 23:06:33 -0600",
@@ -9738,15 +9747,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436ed99",
       "pubDate": "Fri, 18 Dec 2026 11:47:38 -0600",
       "description": "POINT PINELLAS CHANNEL LIGHT 10 (LLNR 24735.2) IS REPORTED DESTROYED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//012359Z JAN 27// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector St. Petersburg",
-      "category": "USCG BNM",
-      "title": "SAFETY/CROSS FLORIDA GREENWAY/ATON/SEC SSP BNM 0394-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436b56d",
-      "pubDate": "Wed, 16 Dec 2026 21:17:30 -0600",
-      "description": "CROSS FLORIDA GREENWAY DB 24 (LLNR 29250) IS REPORTED TO HAVE 2 DAYBOARDS MISSING. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//310302Z DEC 26// BT",
       "has_geometry": false
     },
     {
