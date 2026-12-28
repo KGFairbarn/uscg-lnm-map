@@ -1145,6 +1145,232 @@
         "WTRW_UID": 100116382294
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -84.49033999999995,
+              39.10766000000007
+            ],
+            [
+              -84.49342999999999,
+              39.10435000000007
+            ],
+            [
+              -84.49488999999994,
+              39.10242000000005
+            ],
+            [
+              -84.49788999999998,
+              39.09979000000004
+            ],
+            [
+              -84.50232999999997,
+              39.097120000000075
+            ],
+            [
+              -84.50048999999996,
+              39.09526000000005
+            ],
+            [
+              -84.49794999999995,
+              39.096400000000074
+            ],
+            [
+              -84.49151999999998,
+              39.101600000000076
+            ],
+            [
+              -84.48685999999998,
+              39.106940000000066
+            ],
+            [
+              -84.49033999999995,
+              39.10766000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61092,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.49034,39.10766],[-84.49343,39.10435],[-84.49489,39.10242],[-84.49789,39.09979],[-84.50233,39.09712],[-84.50049,39.09526],[-84.49795,39.0964],[-84.49152,39.1016],[-84.48686,39.10694],[-84.49034,39.10766]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798462016000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 28, 2026, from 8:00 a.m. until 10:00 a.m., and again from 10:30 p.m. December 28, 2026, until 12:30 a.m. December 29, 2026, the U.S. Coast Guard COTP Ohio Valley has established a Safety Zone between approximate Miles 469.0 and 470.0.  Entry into this zone is prohibited to all vessels unless otherwise authorized by the U.S. Coast Guard, or a designated representative.  Mariners may contact the U.S. Coast Guard Sector Ohio Valley via VHF-FM Channel 16, or at (800) 253-7465, for additional information.",
+        "END_DATE": 1798675199000,
+        "ESRI_OID": 61092,
+        "MODIFIED_DATE": 1798463618000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61092,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Lower Mississippi River - Ohio River/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.05144999999999,
+              29.961490000000026
+            ],
+            [
+              -90.05294999999995,
+              29.96139000000005
+            ],
+            [
+              -90.05453999999997,
+              29.961080000000038
+            ],
+            [
+              -90.05629999999996,
+              29.96058000000005
+            ],
+            [
+              -90.05934999999994,
+              29.958530000000053
+            ],
+            [
+              -90.05970999999994,
+              29.958720000000028
+            ],
+            [
+              -90.06013999999999,
+              29.958200000000033
+            ],
+            [
+              -90.06236999999999,
+              29.955840000000023
+            ],
+            [
+              -90.06294999999994,
+              29.954480000000046
+            ],
+            [
+              -90.06266999999997,
+              29.953960000000052
+            ],
+            [
+              -90.06273999999996,
+              29.95156000000003
+            ],
+            [
+              -90.06232999999997,
+              29.94957000000005
+            ],
+            [
+              -90.06153999999998,
+              29.94392000000005
+            ],
+            [
+              -90.06090999999998,
+              29.936270000000036
+            ],
+            [
+              -90.06119999999999,
+              29.934090000000026
+            ],
+            [
+              -90.05960999999996,
+              29.933880000000045
+            ],
+            [
+              -90.05920999999995,
+              29.93500000000006
+            ],
+            [
+              -90.05916999999994,
+              29.936720000000037
+            ],
+            [
+              -90.05922999999996,
+              29.938480000000027
+            ],
+            [
+              -90.05953999999997,
+              29.941630000000032
+            ],
+            [
+              -90.05998999999997,
+              29.944870000000037
+            ],
+            [
+              -90.06027999999998,
+              29.94772000000006
+            ],
+            [
+              -90.06075999999996,
+              29.951230000000066
+            ],
+            [
+              -90.06080999999995,
+              29.95312000000007
+            ],
+            [
+              -90.06007999999997,
+              29.95539000000008
+            ],
+            [
+              -90.05880999999994,
+              29.957140000000038
+            ],
+            [
+              -90.05687999999998,
+              29.958720000000028
+            ],
+            [
+              -90.05457999999999,
+              29.959940000000074
+            ],
+            [
+              -90.05140999999998,
+              29.960300000000075
+            ],
+            [
+              -90.05144999999999,
+              29.961490000000026
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61124,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.05145,29.96149],[-90.05295,29.96139],[-90.05454,29.96108],[-90.0563,29.96058],[-90.05935,29.95853],[-90.05971,29.95872],[-90.06014,29.9582],[-90.06237,29.95584],[-90.06295,29.95448],[-90.06267,29.95396],[-90.06274,29.95156],[-90.06233,29.94957],[-90.06154,29.94392],[-90.06091,29.93627],[-90.0612,29.93409],[-90.05961,29.93388],[-90.05921,29.935],[-90.05917,29.93672],[-90.05923,29.93848],[-90.05954,29.94163],[-90.05999,29.94487],[-90.06028,29.94772],[-90.06076,29.95123],[-90.06081,29.95312],[-90.06008,29.95539],[-90.05881,29.95714],[-90.05688,29.95872],[-90.05458,29.95994],[-90.05141,29.9603],[-90.05145,29.96149]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798468224000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mississippi River - New Orleans Harbor - Security Zone --- From: 2026-12-31 To: 2027-01-01 --- The U.S. Coast Guard will enforce a Security Zone from 3:00 p.m., December 31, 2026, until 3:00 a.m., January 1, 2027, in the New Orleans Harbor.  The Security Zone will cover all navigable waters extending out 300 yards from the LDB from Mile 94.0 to Mile 96.0, AHOP.  All vessels are prohibited from entering the Security Zone unless they have been granted permission by the U.S. Coast Guard COTP New Orleans or a designated representative. To seek permission to enter and for further information, mariners can contact the COTP at (504) 365-2545 or on VHF-FM Channel 16 or 67.",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 61124,
+        "MODIFIED_DATE": 1798469457000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61124,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Head Of Passes To New Orleans - New Orleans Harbor/General/LAA/RNA/Security Zone",
+        "TYPE": "Security Zone",
+        "WATERWAY_NAME": "New Orleans Harbor",
+        "WTRW_UID": 100116385060
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

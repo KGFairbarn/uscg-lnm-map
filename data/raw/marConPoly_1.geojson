@@ -6204,6 +6204,59 @@
         "coordinates": [
           [
             [
+              -82.86237999999997,
+              38.656310000000076
+            ],
+            [
+              -82.86161999999996,
+              38.64095000000003
+            ],
+            [
+              -82.85993999999994,
+              38.641050000000064
+            ],
+            [
+              -82.86117999999999,
+              38.65628000000004
+            ],
+            [
+              -82.86237999999997,
+              38.656310000000076
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61096,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.86238,38.65631],[-82.86162,38.64095],[-82.85994,38.64105],[-82.86118,38.65628],[-82.86238,38.65631]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798463021000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing January 12, 2027, and continuing until January 22, 2027, Amherst Madison, a contractor for the USACE will conduct dredging operations at the Greenup L/D, in the vicinity of Mile 341.0.  The contractor\u2019s floating plant will consist of the M/V MILTON and BUS BROWN, 2 dump scows and one barge-mounted crane.  Work will be conducted from 6:00 a.m. until midnight, 7-days a week.  During non-working hours, the contractors floating plant will be moored at the worksite and lighted accordingly.  The contractor\u2019s floating plant will monitor VHF-FM Channel 13 and 16.  Mariners are urged to transit the area at their slowest safe speed to minimize their wake and proceed with caution after passing arrangements have been made.",
+        "END_DATE": 1800748799000,
+        "ESRI_OID": 61096,
+        "MODIFIED_DATE": 1798463739000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61096,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -74.02699999999999,
               40.44814000000008
             ],
@@ -13074,22 +13127,22 @@
         ],
         "type": "Polygon"
       },
-      "id": 38473,
+      "id": 61123,
       "properties": {
         "ATU": 8,
-        "BEGIN_DATE": 1772668800000,
+        "BEGIN_DATE": 1798416000000,
         "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.38127,28.89728],[-95.38862,28.89664],[-95.38865,28.89547],[-95.38074,28.89615],[-95.38127,28.89728]]]}",
         "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1772737490000,
+        "CREATE_DATE": 1798467563000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Brazos River Floodgates - GIWW, Mile 400.8, WHL - Floodgate Closure --- From: 2024-02-29 To: 2026-12-31 --- The Brazos River Floodgates on the GIWW, Mile 400.8, WHL, will undergo repairs to the guide-walls and sector gates.  The floodgates will have daily daytime closures to marine traffic, Monday through Friday,  from 7:00 a.m. to 7:00 p.m.  Work will not be performed on weekends or Federal Holidays.  Mariners should confirm closure times prior to transiting the area to avoid delays.  POC: Lockmaster (979) 402-2888",
-        "END_DATE": 1798847999000,
-        "ESRI_OID": 38473,
-        "MODIFIED_DATE": 1787758853000,
+        "DESCRIPTION": "Brazos River Floodgates - GIWW - Floodgate Closure --- From: 2024-02-29 To: 2027-03-26 --- The Brazos River Floodgates on the GIWW, Mile 400.8, WHL, will undergo repairs to the guide-walls and sector gates.  The floodgates will have daily daytime closures to marine traffic, Monday through Friday, from 7:00 a.m. to 7:00 p.m.  Work will not be performed on weekends or Federal Holidays.  Mariners should confirm closure times prior to transiting the area to avoid delays.  POC: Lockmaster (979) 402-2888",
+        "END_DATE": 1806191999000,
+        "ESRI_OID": 61123,
+        "MODIFIED_DATE": 1798467637000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:brarivcro",
         "MSI_GROUP": "General",
-        "MSI_UID": 38473,
+        "MSI_UID": 61123,
         "STATUS": "Approved",
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Brazos River Crossing/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
