@@ -1485,6 +1485,240 @@
         "WTRW_UID": 100116385131
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -84.46721999999994,
+              39.12290000000007
+            ],
+            [
+              -84.46841999999998,
+              39.12282000000005
+            ],
+            [
+              -84.47195999999997,
+              39.12197000000003
+            ],
+            [
+              -84.47552999999994,
+              39.12032000000005
+            ],
+            [
+              -84.47820999999999,
+              39.11928000000006
+            ],
+            [
+              -84.47789999999998,
+              39.118750000000034
+            ],
+            [
+              -84.47552999999994,
+              39.119650000000036
+            ],
+            [
+              -84.47150999999997,
+              39.121410000000026
+            ],
+            [
+              -84.46721999999994,
+              39.12197000000003
+            ],
+            [
+              -84.46244999999999,
+              39.12194000000005
+            ],
+            [
+              -84.45918999999998,
+              39.12146000000007
+            ],
+            [
+              -84.45873999999998,
+              39.12213000000003
+            ],
+            [
+              -84.46134999999998,
+              39.12264000000005
+            ],
+            [
+              -84.46412999999995,
+              39.12285000000003
+            ],
+            [
+              -84.46721999999994,
+              39.12290000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61172,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.46722,39.1229],[-84.46842,39.12282],[-84.47196,39.12197],[-84.47553,39.12032],[-84.47821,39.11928],[-84.4779,39.11875],[-84.47553,39.11965],[-84.47151,39.12141],[-84.46722,39.12197],[-84.46245,39.12194],[-84.45919,39.12146],[-84.45874,39.12213],[-84.46135,39.12264],[-84.46413,39.12285],[-84.46722,39.1229]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798548704000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "On December 29, 2026, from 8:00 a.m. until 3:00 p.m., the U.S. Coast Guard COTP Ohio Valley has established a Safety Zone 100 yards off the RDB, between approximate Miles 467.0 and 468.0.  Entry into this zone is prohibited to all vessels unless otherwise authorized by the U.S. Coast Guard, or a designated representative.  Mariners may contact the U.S. Coast Guard Sector Ohio Valley via VHF-FM Channel 16, or at (800) 253-7465, for additional information.",
+        "END_DATE": 1798675199000,
+        "ESRI_OID": 61172,
+        "MODIFIED_DATE": 1798549830000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61172,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Lower Mississippi River - Ohio River/General/LAA/RNA/Security Zone",
+        "TYPE": "Security Zone",
+        "WATERWAY_NAME": "Ohio River",
+        "WTRW_UID": 100116381306
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ],
+            [
+              -71.17839999999995,
+              41.22912000000008
+            ],
+            [
+              -71.26582999999994,
+              41.16092000000003
+            ],
+            [
+              -71.26536999999996,
+              41.15265000000005
+            ],
+            [
+              -71.12025999999997,
+              41.15575000000007
+            ],
+            [
+              -71.11064999999996,
+              41.14541000000003
+            ],
+            [
+              -71.08729999999997,
+              41.13713000000007
+            ],
+            [
+              -71.08775999999995,
+              41.12403000000006
+            ],
+            [
+              -71.06944999999996,
+              41.12300000000005
+            ],
+            [
+              -71.06623999999994,
+              41.07298000000003
+            ],
+            [
+              -70.94126999999997,
+              41.07436000000007
+            ],
+            [
+              -70.94126999999997,
+              41.09678000000008
+            ],
+            [
+              -70.92845999999997,
+              41.10713000000004
+            ],
+            [
+              -70.83277999999996,
+              41.10955000000007
+            ],
+            [
+              -70.83460999999994,
+              41.135410000000036
+            ],
+            [
+              -70.91334999999998,
+              41.136790000000076
+            ],
+            [
+              -70.92524999999995,
+              41.132310000000075
+            ],
+            [
+              -70.94996999999995,
+              41.11507000000006
+            ],
+            [
+              -70.94950999999998,
+              41.10230000000007
+            ],
+            [
+              -70.98612999999995,
+              41.10161000000005
+            ],
+            [
+              -70.98704999999995,
+              41.11713000000003
+            ],
+            [
+              -71.03099999999995,
+              41.11782000000005
+            ],
+            [
+              -71.03236999999996,
+              41.156780000000026
+            ],
+            [
+              -70.96690999999998,
+              41.15644000000003
+            ],
+            [
+              -70.96736999999996,
+              41.16747000000004
+            ],
+            [
+              -71.05799999999994,
+              41.16781000000003
+            ],
+            [
+              -71.05799999999994,
+              41.233250000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61175,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.058,41.23325],[-71.1784,41.22912],[-71.26583,41.16092],[-71.26537,41.15265],[-71.12026,41.15575],[-71.11065,41.14541],[-71.0873,41.13713],[-71.08776,41.12403],[-71.06945,41.123],[-71.06624,41.07298],[-70.94127,41.07436],[-70.94127,41.09678],[-70.92846,41.10713],[-70.83278,41.10955],[-70.83461,41.13541],[-70.91335,41.13679],[-70.92525,41.13231],[-70.94997,41.11507],[-70.94951,41.1023],[-70.98613,41.10161],[-70.98705,41.11713],[-71.031,41.11782],[-71.03237,41.15678],[-70.96691,41.15644],[-70.96737,41.16747],[-71.058,41.16781],[-71.058,41.23325]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798556197000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-12-30 To: 2027-01-07\n\nA 500-meter Safety Zone may be enforced around \u00d8rsted Northeast Program operations from 8:00am, December 30, 2026, to 8:00am, January 06, 2027, Mariners are to avoid transiting within 500-meters of the following positions:\n\nSunrise Wind Lease Area 487 Offshore Converter Station (OCS):\nAU08: 40-59-36.262N, 071-07-16.954W.\n\nSunrise Wind Lease Area 487 Wind Turbine Generator (WTG)\nAV09: 40-58-36.944N, 71-05-55.245W\n\nNortheast Program\nSCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. After completion of AV09, SCYLLA is expected to transit to New London for scheduled maintenance. \n\nLEVIATHAN is stationed at AU08 for offshore converter station commissioning.\n\nARIES RAM XII is conducting maintenance at Block Island Wind Farm.\n",
+        "END_DATE": 1799366399000,
+        "ESRI_OID": 61175,
+        "MODIFIED_DATE": 1798556205000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61175,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116382374
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

@@ -15528,10 +15528,10 @@
         "CREATE_DATE": 1796235142000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-07 To: 2027-01-10\n\nBarnstable County Dredge Department will be conducting dredging operations in Buck\u2019s Creek Channel, Chatham from December 7, 2026, to January 9, 2027, Monday through Saturday, between 7:00am to 4:30pm. Dredging will take place within the channel area with the dredge pipe running from the dredge to the discharge location on the adjacent shoreline.  The dredge SAND SHIFTER, one pushboat The Sandman, and two small skiffs and approximately 1,500 feet of pipeline.  Mariners are advised to use extreme caution when navigating in this area and to give adequate clearance to the equipment at all times.  Contact the dredge on VHF Channel 18 or Channel 16 for passing arrangements as needed. The dredge Sand Shifter is stationary and has limited maneuverability. The discharge pipe will be floating at times during dredging operations. There may be cables extending on both the port and starboard side of the forward part of the dredge leading to anchors with floats marking their locations. \nMariners are requested to always give adequate clearance to the equipment and to contact the dredge to arrange for passing arrangements when operating in the area.\nWhen the dredge is not on station, a large yellow floating pontoon will be anchored supporting the dredge pipe near the channel and it may be mistaken as an overturned boat. The dredge pipe will be marked with yellow/orange poly balls.",
-        "END_DATE": 1799625599000,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-12-07 To: 2027-01-10\n\nBarnstable County Dredge Department will be conducting dredging operations in Buck\u2019s Creek Channel, Chatham from December 7, 2026, to January 30, 2027, Monday through Saturday, between 7:00am to 4:30pm. Dredging will take place within the channel area with the dredge pipe running from the dredge to the discharge location on the adjacent shoreline.  The dredge SAND SHIFTER, one pushboat The Sandman, and two small skiffs and approximately 1,500 feet of pipeline.  Mariners are advised to use extreme caution when navigating in this area and to give adequate clearance to the equipment at all times.  Contact the dredge on VHF Channel 18 or Channel 16 for passing arrangements as needed. The dredge Sand Shifter is stationary and has limited maneuverability. The discharge pipe will be floating at times during dredging operations. There may be cables extending on both the port and starboard side of the forward part of the dredge leading to anchors with floats marking their locations. \nMariners are requested to always give adequate clearance to the equipment and to contact the dredge to arrange for passing arrangements when operating in the area.\nWhen the dredge is not on station, a large yellow floating pontoon will be anchored supporting the dredge pipe near the channel and it may be mistaken as an overturned boat. The dredge pipe will be marked with yellow/orange poly balls.",
+        "END_DATE": 1801439999000,
         "ESRI_OID": 59504,
-        "MODIFIED_DATE": 1796306126000,
+        "MODIFIED_DATE": 1798541430000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact",
         "MSI_GROUP": "General",
         "MSI_UID": 59504,
@@ -16239,67 +16239,6 @@
         "coordinates": [
           [
             [
-              -93.05140999999998,
-              44.93091000000004
-            ],
-            [
-              -93.05121999999994,
-              44.92920000000004
-            ],
-            [
-              -93.05180999999999,
-              44.92698000000007
-            ],
-            [
-              -93.05079999999998,
-              44.92702000000003
-            ],
-            [
-              -93.04993999999994,
-              44.92910000000006
-            ],
-            [
-              -93.05013999999994,
-              44.93089000000003
-            ],
-            [
-              -93.05140999999998,
-              44.93091000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58545,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1794787200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.05141,44.93091],[-93.05122,44.9292],[-93.05181,44.92698],[-93.0508,44.92702],[-93.04994,44.9291],[-93.05014,44.93089],[-93.05141,44.93091]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1794841447000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Continuing until December 28, 2026, facility construction will be conducted along the LDB in the vicinity of Mile 836.5.  Work will be conducted from 7:00 a.m. to 5:00 p.m., Monday through Friday.  The M/V ANNE MARIE will monitor VHF-FM Channels 13 and 16.  Mariners are urged to transit the area at their slowest safe speed and proceed with caution.",
-        "END_DATE": 1798588799000,
-        "ESRI_OID": 58545,
-        "MODIFIED_DATE": 1794860382000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58545,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Upper Mississippi River",
-        "WTRW_UID": 100116381438
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -90.69238999999999,
               39.01094000000006
             ],
@@ -16461,6 +16400,59 @@
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.17738999999995,
+              38.64752000000004
+            ],
+            [
+              -90.18026999999995,
+              38.64740000000006
+            ],
+            [
+              -90.17981999999995,
+              38.64101000000005
+            ],
+            [
+              -90.17691999999994,
+              38.640990000000045
+            ],
+            [
+              -90.17738999999995,
+              38.64752000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61173,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.17739,38.64752],[-90.18027,38.6474],[-90.17982,38.64101],[-90.17692,38.64099],[-90.17739,38.64752]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798548956000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Continuing until January 1, 2027, the Dredge POTTER will be conducting dredging operations in the vicinity of Mile 181.0.  Work will be conducted 24-hours a day, 7-days a week.  The floating plant will consist of the Dredge POTTER, tender boats, small boats, barges and pipeline.  While dredging, dredge spoils will be pumped through a pontoon line or self-floating pipeline, which may be crossing the channel and is placed outside of the navigation channel.  The Dredge POTTER will monitor VHF-FM Channel 13, 16 or 82, and requests 30-minutes advance notice of passage.  Mariners are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.\n",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 61173,
+        "MODIFIED_DATE": 1798549872000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61173,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
         "WATERWAY_NAME": "Upper Mississippi River",
         "WTRW_UID": 100116381438
       },
