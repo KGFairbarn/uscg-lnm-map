@@ -4236,6 +4236,63 @@
         "coordinates": [
           [
             [
+              -132.10604999999998,
+              55.33594000000005
+            ],
+            [
+              -132.13461999999998,
+              55.32794000000007
+            ],
+            [
+              -132.15445999999997,
+              55.32188000000008
+            ],
+            [
+              -132.11996,
+              55.28504000000004
+            ],
+            [
+              -132.07137999999998,
+              55.301360000000045
+            ],
+            [
+              -132.10604999999998,
+              55.33594000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61204,
+      "properties": {
+        "ATU": 17,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-132.10605,55.33594],[-132.13462,55.32794],[-132.15446,55.32188],[-132.11996,55.28504],[-132.07138,55.30136],[-132.10605,55.33594]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798580925000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Hazards To Navigation/Hazards:\n\nCanadian ATON with the markings \u201cEB-4\u201d drifting northbound IVO Clover Point \n\nFrom: 2026-12-29 To: 2027-06-27\n\nLocation:\n55-20-09.384N/132-06-21.780W\n55-18-04.896N/132-04-16.968W\n55-17-06.144N/132-07-11.856W\n55-19-18.768N/132-09-16.056W\n55-19-40.584N/132-08-04.632W\n55-20-09.384N/132-06-21.780W\n\n",
+        "END_DATE": 1814140799000,
+        "ESRI_OID": 61204,
+        "MODIFIED_DATE": 1798581127000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis17:secsoualaexcecozon:secsoualatersea:secsoualasublanact:dixent:clastr",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61204,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Hazards To Navigation",
+        "TITLE": "Dixon Entrance - Clarence Strait/General/Hazards To Navigation/Hazards",
+        "TYPE": "Hazards",
+        "WATERWAY_NAME": "Clarence Strait",
+        "WTRW_UID": 100116385368
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -73.07049999999998,
               40.726000000000056
             ],

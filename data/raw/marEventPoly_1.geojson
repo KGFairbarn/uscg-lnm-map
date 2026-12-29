@@ -1852,6 +1852,115 @@
         "WTRW_UID": 100116384295
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -117.19699999999995,
+              32.72422000000006
+            ],
+            [
+              -117.21456999999998,
+              32.723010000000045
+            ],
+            [
+              -117.23850999999996,
+              32.699760000000026
+            ],
+            [
+              -117.24014999999997,
+              32.69735000000003
+            ],
+            [
+              -117.23632999999995,
+              32.670060000000035
+            ],
+            [
+              -117.22120999999999,
+              32.67626000000007
+            ],
+            [
+              -117.22467999999998,
+              32.68491000000006
+            ],
+            [
+              -117.22804999999994,
+              32.69050000000004
+            ],
+            [
+              -117.22523999999999,
+              32.704300000000046
+            ],
+            [
+              -117.20886999999999,
+              32.71457000000004
+            ],
+            [
+              -117.18910999999997,
+              32.71267000000006
+            ],
+            [
+              -117.19039999999995,
+              32.70679000000007
+            ],
+            [
+              -117.16583999999995,
+              32.69766000000004
+            ],
+            [
+              -117.16317999999995,
+              32.68459000000007
+            ],
+            [
+              -117.15789999999998,
+              32.68046000000004
+            ],
+            [
+              -117.14198999999996,
+              32.689640000000054
+            ],
+            [
+              -117.17399999999998,
+              32.70983000000007
+            ],
+            [
+              -117.17533999999995,
+              32.722230000000025
+            ],
+            [
+              -117.19699999999995,
+              32.72422000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61195,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-117.197,32.72422],[-117.21457,32.72301],[-117.23851,32.69976],[-117.24015,32.69735],[-117.23633,32.67006],[-117.22121,32.67626],[-117.22468,32.68491],[-117.22805,32.6905],[-117.22524,32.7043],[-117.20887,32.71457],[-117.18911,32.71267],[-117.1904,32.70679],[-117.16584,32.69766],[-117.16318,32.68459],[-117.1579,32.68046],[-117.14199,32.68964],[-117.174,32.70983],[-117.17534,32.72223],[-117.197,32.72422]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798568695000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "San Diego Yacht Club (SDYC) will be sponsoring the New Year\u2019s Day Race on January 1, 2027, from 8 AM to 8 PM. The sailboat race will consist of 60 sailboats racing in North San Diego Bay ranging from the Coronado Bridge to Ballast Point. Mariners are requested to transit the area with caution. For more details or comments, contact Jeff Johnson at 619-758-6310.",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 61195,
+        "MODIFIED_DATE": 1798568856000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsandieexcecozon:secsandietersea:secsandiesublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61195,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector San Diego, Territorial Sea - Sector San Diego, Submerged Lands Act (SLA)/General/Marine Events/Regatta (Race)",
+        "TYPE": "Regatta (Race)",
+        "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116385453
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

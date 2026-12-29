@@ -1252,6 +1252,59 @@
         "WTRW_UID": 100116385724
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -119.41680999999994,
+              34.31478000000004
+            ],
+            [
+              -119.48812999999996,
+              34.234060000000056
+            ],
+            [
+              -119.39083999999997,
+              34.17480000000006
+            ],
+            [
+              -119.31967999999995,
+              34.25559000000004
+            ],
+            [
+              -119.41680999999994,
+              34.31478000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61194,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-119.41681,34.31478],[-119.48813,34.23406],[-119.39084,34.1748],[-119.31968,34.25559],[-119.41681,34.31478]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798568176000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Fathomwerx Proving Ground (FPG) will be conducting unmanned vessel operations in the Santa Barbara Channel. These exercises are scheduled to take place daily from 7:00 a.m. to 7:00 p.m. during the following periods in 2027:\nJanuary 5 to January 8;\n\nJanuary 11 to January 15;\n\nJanuary 18 to January 22; and\n\nJanuary 25 to January 29.\n\nThe operations will be confined to a 5x5 nautical mile area defined by the following corner coordinates (WGS-84):\n34.31478, -119.41681;\n\n34.25559, -119.31968;\n\n34.17480, -119.39084; and\n\n34.23406, -119.48813.\n\nApproximately 7 vessels will be involved in the exercise. The FPG Support perimeter security vessel will monitor VHF-FM Channel 16 (hail \"FPG Support Vessel Water Lead\"). Mariners are requested to maintain a safe distance from the testing area and the FPG Support perimeter security vessel.\nFor more details or comments, contact Wes Boyle at (805) 837-7468. All mariners are advised to transit the area with caution.",
+        "END_DATE": 1801353599000,
+        "ESRI_OID": 61194,
+        "MODIFIED_DATE": 1798568193000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:seclosangexcecozon:seclosangtersea:seclosangsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61194,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Los Angeles, Territorial Sea - Sector Los Angeles, Submerged Land Act (SLA)/General/Autonomous Vessel Operations/RNA (AVO)",
+        "TYPE": "RNA (AVO)",
+        "WATERWAY_NAME": "Sector Los Angeles, Submerged Land Act (SLA)",
+        "WTRW_UID": 100116385490
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

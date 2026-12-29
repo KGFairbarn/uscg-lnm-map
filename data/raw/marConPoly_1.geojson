@@ -13580,6 +13580,203 @@
         "coordinates": [
           [
             [
+              -80.12195999999994,
+              25.84158000000008
+            ],
+            [
+              -80.12400999999994,
+              25.841360000000066
+            ],
+            [
+              -80.12321999999995,
+              25.83940000000007
+            ],
+            [
+              -80.12304999999998,
+              25.834150000000022
+            ],
+            [
+              -80.12372999999997,
+              25.830290000000048
+            ],
+            [
+              -80.12331999999998,
+              25.825290000000052
+            ],
+            [
+              -80.12443999999994,
+              25.82215000000008
+            ],
+            [
+              -80.12408999999997,
+              25.81850000000003
+            ],
+            [
+              -80.12480999999997,
+              25.814680000000067
+            ],
+            [
+              -80.12522999999999,
+              25.81215000000003
+            ],
+            [
+              -80.12541999999996,
+              25.80842000000007
+            ],
+            [
+              -80.12632999999994,
+              25.806520000000035
+            ],
+            [
+              -80.12690999999995,
+              25.805360000000064
+            ],
+            [
+              -80.12713999999994,
+              25.803810000000055
+            ],
+            [
+              -80.12709999999998,
+              25.80197000000004
+            ],
+            [
+              -80.12737999999996,
+              25.80084000000005
+            ],
+            [
+              -80.12773999999996,
+              25.800370000000044
+            ],
+            [
+              -80.12883999999997,
+              25.799840000000074
+            ],
+            [
+              -80.12885999999997,
+              25.799690000000055
+            ],
+            [
+              -80.12783999999994,
+              25.800130000000024
+            ],
+            [
+              -80.12677999999994,
+              25.800760000000025
+            ],
+            [
+              -80.12641999999994,
+              25.80135000000007
+            ],
+            [
+              -80.12642999999997,
+              25.802400000000034
+            ],
+            [
+              -80.12692999999996,
+              25.80265000000003
+            ],
+            [
+              -80.12697999999995,
+              25.803630000000055
+            ],
+            [
+              -80.12683999999996,
+              25.80460000000005
+            ],
+            [
+              -80.12611999999996,
+              25.80639000000008
+            ],
+            [
+              -80.12505999999996,
+              25.807520000000068
+            ],
+            [
+              -80.12464999999997,
+              25.808290000000056
+            ],
+            [
+              -80.12470999999994,
+              25.80958000000004
+            ],
+            [
+              -80.12464999999997,
+              25.811870000000056
+            ],
+            [
+              -80.12389999999994,
+              25.81510000000003
+            ],
+            [
+              -80.12299999999993,
+              25.820370000000025
+            ],
+            [
+              -80.12253999999996,
+              25.824050000000057
+            ],
+            [
+              -80.12201999999996,
+              25.827220000000068
+            ],
+            [
+              -80.12242999999995,
+              25.830260000000067
+            ],
+            [
+              -80.12162999999998,
+              25.834880000000055
+            ],
+            [
+              -80.12175999999994,
+              25.835230000000024
+            ],
+            [
+              -80.12192999999996,
+              25.837470000000053
+            ],
+            [
+              -80.12184999999994,
+              25.839030000000037
+            ],
+            [
+              -80.12195999999994,
+              25.84158000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61193,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-80.12196,25.84158],[-80.12401,25.84136],[-80.12322,25.8394],[-80.12305,25.83415],[-80.12373,25.83029],[-80.12332,25.82529],[-80.12444,25.82215],[-80.12409,25.8185],[-80.12481,25.81468],[-80.12523,25.81215],[-80.12542,25.80842],[-80.12633,25.80652],[-80.12691,25.80536],[-80.12714,25.80381],[-80.1271,25.80197],[-80.12738,25.80084],[-80.12774,25.80037],[-80.12884,25.79984],[-80.12886,25.79969],[-80.12784,25.80013],[-80.12678,25.80076],[-80.12642,25.80135],[-80.12643,25.8024],[-80.12693,25.80265],[-80.12698,25.80363],[-80.12684,25.8046],[-80.12612,25.80639],[-80.12506,25.80752],[-80.12465,25.80829],[-80.12471,25.80958],[-80.12465,25.81187],[-80.1239,25.8151],[-80.123,25.82037],[-80.12254,25.82405],[-80.12202,25.82722],[-80.12243,25.83026],[-80.12163,25.83488],[-80.12176,25.83523],[-80.12193,25.83747],[-80.12185,25.83903],[-80.12196,25.84158]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798567944000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes\n\n61193\n\nOn behalf of Florida Power and Light Company, Atkins R\u00e9alis will be conducting the second phase of the FPL transmission cable project. The areas affect are: Collins Canal, Lake Pancoast, and Indian Creek.\n\nCollins Canal will be closed to vessel traffic between the 23rd Street bridge and the pedestrian bridge at 24th Street from January 2027- September 2027. Hours of Closure: 24 hours a day/7 days a week. This closure is due to the presence of equipment 24 hours a day/7 days a week within this portion of the canal and not necessarily active construction. In-water work will be limited to daylight hours.\n\nA temporary stationary platform #1 and support barge (~35 ft x ~120 ft) will be installed in Lake Pancoast. The temporary stationary platform #1 will be surrounded by a turbidity curtain (work area measures ~135 ft x ~150 ft). Directional drilling equipment will be loaded onto the platform from Collins Avenue Right of Way (ROW). Signage and lighting will be posted on the platform for boater awareness. Boaters will continue to have access along the western side of the waterway and will be separated from the work area by the turbidity curtain. This platform will be in place from January 2027-April 2028. \n\n\nTemporary stationary platforms #2, #3, and #4 and their support barges (each ~35 ft x ~120 ft) will be installed in Indian Creek. The temporary stationary platforms will be surrounded by turbidity curtains (work area measuring ~135 ft x ~150 ft for platform 2, ~100 ft x ~230 ft for platform 3, and ~130 ft x ~185 ft for platform 4). Directional drilling equipment will be loaded onto the platforms from Collins Avenue Right of Way (ROW) or the adjacent substation. These platforms will be in place from January 2027-April 2028. Indian Creek will not be closed to vessel traffic. Signage and lighting will be posted on the platforms for boater awareness and boaters will continue to have access within the waterway. Boaters will be separated from the work areas by the turbidity curtain surrounding each work area.\n\nThis project will also require the stringing of floating, bundled conduit within Indian Creek between the platforms. This bundled conduit will mostly be placed along the eastern shoreline of the waterway; however, there will be portions toward the center of the waterway near the platforms. In order to hold the floating conduit bundle in place prior to and during conduit pullback into the bore hole, temporary anchors will be set on the waterway bottom every 120 ft. Piles may also be installed every 500 ft for additional support. Lighting will be installed along the floating conduit bundle for boater awareness. This floating conduit bundle between a specific set of platforms will be in place 24 hours a day for a two week period.",
+        "END_DATE": 1825027199000,
+        "ESRI_OID": 61193,
+        "MODIFIED_DATE": 1798568079000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secmiaexcecozon:secmiatersea:secmiasublanact:bisbay:miabeacha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61193,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Miami Beach Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "WATERWAY_NAME": "Miami Beach Channel",
+        "WTRW_UID": 100116383976
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -82.50050999999996,
               27.192670000000078
             ],
@@ -17288,6 +17485,107 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
         "WTRW_UID": 100116384754
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -76.36476999999996,
+              31.581330000000037
+            ],
+            [
+              -81.09817999999996,
+              29.48335000000003
+            ],
+            [
+              -80.88099999999997,
+              29.48572000000007
+            ],
+            [
+              -80.73369999999994,
+              29.55797000000007
+            ],
+            [
+              -80.39192999999995,
+              29.730450000000076
+            ],
+            [
+              -80.08272999999997,
+              29.90333000000004
+            ],
+            [
+              -79.70759999999996,
+              30.029700000000048
+            ],
+            [
+              -79.26191999999998,
+              30.17960000000005
+            ],
+            [
+              -78.99999999999994,
+              30.267130000000066
+            ],
+            [
+              -78.67966999999999,
+              30.373350000000073
+            ],
+            [
+              -78.38766999999996,
+              30.469250000000045
+            ],
+            [
+              -77.80197999999996,
+              30.659070000000042
+            ],
+            [
+              -77.50827999999996,
+              30.752980000000036
+            ],
+            [
+              -77.21401999999995,
+              30.846230000000048
+            ],
+            [
+              -76.85077999999999,
+              30.983970000000056
+            ],
+            [
+              -76.54594999999995,
+              31.359750000000076
+            ],
+            [
+              -76.36476999999996,
+              31.581330000000037
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61187,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.36477,31.58133],[-81.09818,29.48335],[-80.881,29.48572],[-80.7337,29.55797],[-80.39193,29.73045],[-80.08273,29.90333],[-79.7076,30.0297],[-79.26192,30.1796],[-79,30.26713],[-78.67967,30.37335],[-78.38767,30.46925],[-77.80198,30.65907],[-77.50828,30.75298],[-77.21402,30.84623],[-76.85078,30.98397],[-76.54595,31.35975],[-76.36477,31.58133]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798565213000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n61187\n\nSubCom LLC will be conducting a shallow-water geophysical route survey beginning on or about December 28, 2026, with an estimated completion date of February 20, 2027. Operations will be conducted 24/7. Survey vessel FUGRO DISCOVERY will be utilizing hull mounted and towed equipment astern on a cable of up to approximately 1,000 meters. The vessel will be restricted in her ability to maneuver.\n",
+        "END_DATE": 1805414399000,
+        "ESRI_OID": 61187,
+        "MODIFIED_DATE": 1798565977000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secjacexcecozon:secjactersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61187,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Jacksonville, Territorial Sea/General/Marine Construction (Excluding Bridges)/Survey Operations",
+        "TYPE": "Survey Operations",
+        "WATERWAY_NAME": "Sector Jacksonville, Territorial Sea",
+        "WTRW_UID": 100116383746
       },
       "type": "Feature"
     },

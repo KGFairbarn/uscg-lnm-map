@@ -346,10 +346,10 @@
         "CREATE_DATE": 1730323637000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Intermittent missile firing operations are conducted by the Pacific Missile Range Facility (PMRF), Barking Sands, Kauai, in the Whiskey 188 (W-188) operating area. Operations are conducted periodically throughout each week in an area bound by the following coordinates:\n\n22:00N/159:51W, 22:00N/160:00W, 22:04N/160:06W, 21:59.5N/160:21W, 22:05N/161:35W, 22:45N/161:25W, 22:56N/161:49W,\n23:34N/161:18.6W, 23:57N/160:41W, 25:41N/161:36W, 26:00N/159:58W, 25:47N/158:15W, 23:54N/158:15W, 22:20N/159:09W,\n22:21N/159:30W, 22:13N/159:42W, 22:00N/159:51W\n\nIntermittent high power radar operations are conducted by PMRF at the following position: 22:03N/159:47W\n\nRequest all mariners remain at least one mile off the coastline between Kokole Point and Nohili Point.\n\nVessels may be requested to alter course due to firing operations and are requested to contact \"Pacific Missile Range Facility\" on VHF-Ch 16 prior to entering the above boundaries. If unable to contact the PMRF prior to entering or while in the warning area, relay messages through U.S. Coast Guard Honolulu. Vessels inbound and outbound for Hawaiian ports will create the least interference to firing operations as well as enhance vessel's safety by passing South of the Islands of Kauai and Niihau during the specified times. Federal law provides for civil penalties of $40,000 and/or criminal penalties of 6 years in prison for each violation of the PMRF safety zone during the schedule of designated activity (33CFR 165.1406).\n\nThe following are hazardous operations to mariners for December 23rd, 2026 through December 30th, 2026:\n\n23 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n24 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n25 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n26 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n27 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n28 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n29 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n30 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n\n",
+        "DESCRIPTION": "Intermittent missile firing operations are conducted by the Pacific Missile Range Facility (PMRF), Barking Sands, Kauai, in the Whiskey 188 (W-188) operating area. Operations are conducted periodically throughout each week in an area bound by the following coordinates:\n\n22:00N/159:51W, 22:00N/160:00W, 22:04N/160:06W, 21:59.5N/160:21W, 22:05N/161:35W, 22:45N/161:25W, 22:56N/161:49W,\n23:34N/161:18.6W, 23:57N/160:41W, 25:41N/161:36W, 26:00N/159:58W, 25:47N/158:15W, 23:54N/158:15W, 22:20N/159:09W,\n22:21N/159:30W, 22:13N/159:42W, 22:00N/159:51W\n\nIntermittent high power radar operations are conducted by PMRF at the following position: 22:03N/159:47W\n\nRequest all mariners remain at least one mile off the coastline between Kokole Point and Nohili Point.\n\nVessels may be requested to alter course due to firing operations and are requested to contact \"Pacific Missile Range Facility\" on VHF-Ch 16 prior to entering the above boundaries. If unable to contact the PMRF prior to entering or while in the warning area, relay messages through U.S. Coast Guard Honolulu. Vessels inbound and outbound for Hawaiian ports will create the least interference to firing operations as well as enhance vessel's safety by passing South of the Islands of Kauai and Niihau during the specified times. Federal law provides for civil penalties of $40,000 and/or criminal penalties of 6 years in prison for each violation of the PMRF safety zone during the schedule of designated activity (33CFR 165.1406).\n\nThe following are hazardous operations to mariners for December 29th, 2026 through January 6th, 2027:\n\n29 DEC NO HAZARDOUS OPERATIONS SCHEDULED.\n30 DEC NO HAZARDOUS OPERATIONS SCHEDULED. \n31 DEC NO HAZARDOUS OPERATIONS SCHEDULED. \n01 JAN NO HAZARDOUS OPERATIONS SCHEDULED.\n02 JAN NO HAZARDOUS OPERATIONS SCHEDULED.\n03 JAN NO HAZARDOUS OPERATIONS SCHEDULED.\n04 JAN NO HAZARDOUS OPERATIONS SCHEDULED.\n05 JAN NO HAZARDOUS OPERATIONS SCHEDULED. \n06 JAN NO HAZARDOUS OPERATIONS SCHEDULED.\n\n\n",
         "END_DATE": 2194905599000,
         "ESRI_OID": 3951,
-        "MODIFIED_DATE": 1797878646000,
+        "MODIFIED_DATE": 1798567730000,
         "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:kauisl",
         "MSI_GROUP": "General",
         "MSI_UID": 3951,
@@ -1926,6 +1926,135 @@
         "TYPE": "Naval Gunnery Exercises",
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
         "WTRW_UID": 100116385453
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -158.26115999999996,
+              24.881170000000054
+            ],
+            [
+              -159.25541999999996,
+              22.65936000000005
+            ],
+            [
+              -159.08512999999996,
+              22.573150000000055
+            ],
+            [
+              -158.91483999999997,
+              22.476750000000038
+            ],
+            [
+              -158.82694999999998,
+              22.263390000000072
+            ],
+            [
+              -158.82145999999997,
+              22.095530000000053
+            ],
+            [
+              -158.56876999999997,
+              22.22780000000006
+            ],
+            [
+              -158.54405999999997,
+              22.17440000000005
+            ],
+            [
+              -158.53855999999996,
+              22.15151000000003
+            ],
+            [
+              -158.53306999999998,
+              22.123520000000042
+            ],
+            [
+              -158.52207999999996,
+              22.095530000000053
+            ],
+            [
+              -158.49186999999998,
+              22.087900000000047
+            ],
+            [
+              -158.45615999999998,
+              22.103170000000034
+            ],
+            [
+              -158.26939999999996,
+              22.15405000000004
+            ],
+            [
+              -158.19523999999998,
+              22.24052000000006
+            ],
+            [
+              -158.13480999999996,
+              22.25577000000004
+            ],
+            [
+              -158.03867999999997,
+              22.207460000000026
+            ],
+            [
+              -158.07438999999997,
+              22.34725000000003
+            ],
+            [
+              -158.43693999999996,
+              22.30406000000005
+            ],
+            [
+              -156.52531999999997,
+              23.27639000000005
+            ],
+            [
+              -156.67912999999996,
+              24.021100000000047
+            ],
+            [
+              -157.06364999999997,
+              24.381840000000068
+            ],
+            [
+              -157.47013999999996,
+              24.641740000000027
+            ],
+            [
+              -158.26115999999996,
+              24.881170000000054
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61202,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1799107200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-158.26116,24.88117],[-159.25542,22.65936],[-159.08513,22.57315],[-158.91484,22.47675],[-158.82695,22.26339],[-158.82146,22.09553],[-158.56877,22.2278],[-158.54406,22.1744],[-158.53856,22.15151],[-158.53307,22.12352],[-158.52208,22.09553],[-158.49187,22.0879],[-158.45616,22.10317],[-158.2694,22.15405],[-158.19524,22.24052],[-158.13481,22.25577],[-158.03868,22.20746],[-158.07439,22.34725],[-158.43694,22.30406],[-156.52532,23.27639],[-156.67913,24.0211],[-157.06365,24.38184],[-157.47014,24.64174],[-158.26116,24.88117]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798574325000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "TIMEFRAME: 051000W-051300WJAN27\n\nLAT/LONG\n23.89167, -158.25000\n23.81472, -158.09667\n23.68750, -157.90444\n23.68750, -157.90444\n23.51139, -157.65917\n23.31826, -157.49717\n22.77291, -157.49722\n21.65293, -158.41242\n21.97972, -158.88889\n22.06889, -158.89861\n22.16917, -158.94556\n22.25639, -159.01722\n22.32806, -159.11528\n22.34611, -159.14722\n23.89167, -158.25000\n\nRETURN TO ORIGIN\n21.74739, -158.33835\n21.68418, -158.38641\n21.62210, -158.29715\n21.63371, -158.19602\n21.62965, -158.14796\n21.73000, -158.06369\n21.77986, -157.99627\n21.74681, -157.88141\n21.93686, -157.91762\n21.74739, -158.33835\nEXERCISE-HAZARDOUS OPS          \n\nHAZARDOUS OPERATIONS ARE SCHEDULED TO BE CONDUCTED IN THE ABOVE AREA. IN THE INTEREST OF SAFETY, ALL VESSELS NOT INVOLVED REMAIN CLEAR OF THIS AREA.\n",
+        "END_DATE": 1814140799000,
+        "ESRI_OID": 61202,
+        "MODIFIED_DATE": 1798574337000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61202,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Naval Activity",
+        "TITLE": "Sector Honolulu, Exclusive Economic Zone (EEZ) /General/Naval Activity/Military Operations",
+        "TYPE": "Military Operations",
+        "WATERWAY_NAME": "Sector Honolulu, Exclusive Economic Zone (EEZ) ",
+        "WTRW_UID": 100116385823
       },
       "type": "Feature"
     }
