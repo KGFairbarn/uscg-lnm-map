@@ -13030,10 +13030,10 @@
         "CREATE_DATE": 1786710233000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Timbalier Bay - Port Fourchon - Dredge Operation --- From: 2026-09-01 To: 2026-12-31 --- The Dredges C.R. McCASKILL, MAGDALEN, and R.B. WEEKS will conduct dredging operations offshore, approximately 7.5 nm south of Whiskey Pass.  Dredged material will be transported via scow barges inshore and pumped into the designated fill placement area using a combination of 30-inch diameter submerged, floating and shore pipelines.  Dredge pipeline, placement areas and equipment will be located in the vicinity of Timbalier Bay, near Port Fourchon, and will be bound by approximate positions: \n29-07-31.20N 090-18-12.56W,\n29-07-00.29N 090-12-23.81W,\n29-02-10.32N 090-12-42.14W and\n29-02-51.32N 090-19-02.11W.\nOperations will be conducted 24-hours a day, 7-days a week.  Mariners are urged to use extreme caution and transit the project areas at their slowest safe speed to create minimum wake after passing arrangements have been made.  VHF-FM Channels: 13, 16 and 72, POC: (224) 563-4367, (336) 473-4060, or (224) 221-9834",
-        "END_DATE": 1798847999000,
+        "DESCRIPTION": "Timbalier Bay - Port Fourchon - Dredge Operation --- From: 2026-09-01 To: 2027-01-20 --- Dredging operations that took place offshore, approximately 7.5 nm south of Whiskey Pass, are complete.  Demobilization is underway in the area.  A staging area located in the vicinity of Timbalier Bay/Port Fourchon will be used for the duration of the project.  Work limits for the pipeline corridors and staged equipment will be bound by the following approximate positions: \n29-07-31.20N 090-18-12.56W,\n29-07-00.29N 090-12-23.81W,\n29-02-10.32N 090-12-42.14W and\n29-02-51.32N 090-19-02.11W.\nOperations will be conducted 24-hours a day, 7-days a week.  Mariners are urged to transit the project areas at their slowest safe speed to create minimum wake after passing arrangements have been made.  VHF-FM Channels: 13, 16 and 72, POC: (224) 563-4367, (336) 473-4060, or (224) 221-9834",
+        "END_DATE": 1800575999000,
         "ESRI_OID": 51253,
-        "MODIFIED_DATE": 1791918112000,
+        "MODIFIED_DATE": 1798484785000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:catislpas:hounavcan:timterbay",
         "MSI_GROUP": "General",
         "MSI_UID": 51253,
@@ -17296,59 +17296,6 @@
         "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "Sector Houston-Galveston, Submerged Land Act (SLA)",
         "WTRW_UID": 100116384754
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -90.93470999999994,
-              28.931500000000028
-            ],
-            [
-              -90.93493999999998,
-              28.900510000000054
-            ],
-            [
-              -90.66596999999996,
-              28.89483000000007
-            ],
-            [
-              -90.66524999999996,
-              28.92091000000005
-            ],
-            [
-              -90.93470999999994,
-              28.931500000000028
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 51255,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1786665600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.93471,28.9315],[-90.93494,28.90051],[-90.66597,28.89483],[-90.66525,28.92091],[-90.93471,28.9315]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1786710506000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Timbalier Bay - Dredge Operation --- From: 2026-09-13 To: 2026-12-31 --- The Dredges C.R. McCASKILL, MAGDALEN and R.B. WEEKS will conduct dredging operations offshore, approximately 7.5 nm south of Whiskey Pass, for the West Bell Headland repair project.  Operations will be conducted 24-hours a day, 7-days a week.  The dredges will operate in an area bound by approximate positions:\n28-55-53.40N 090-56-04.96W,\n28-55-15.28N 090-39-54.91W,\n28-53-41.38N 090-39-57.50W and\n28-54-01.83N 090-56-05.77W.\nDredged material will be transported via scow barges inshore and pumped into the designated fill placement area near Timbalier Bay using a combination of 30-inch diameter submerged, floating and shore pipelines.  Mariners are urged to use extreme caution and transit the project areas at their slowest safe speed to create minimum wake after passing arrangements have been made.  VHF-FM Channels: 13, 16 and 72, POC: (224) 563-4367, (336) 473-4060, or (224) 221-9834",
-        "END_DATE": 1798847999000,
-        "ESRI_OID": 51255,
-        "MODIFIED_DATE": 1791918043000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea",
-        "MSI_GROUP": "General",
-        "MSI_UID": 51255,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector New Orleans, Exclusive Economic Zone (EEZ) - Sector New Orleans, Territorial Sea/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Sector New Orleans, Territorial Sea",
-        "WTRW_UID": 100116384637
       },
       "type": "Feature"
     },

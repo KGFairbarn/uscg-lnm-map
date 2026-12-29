@@ -2727,59 +2727,6 @@
         "coordinates": [
           [
             [
-              -90.71471999999994,
-              29.38906000000003
-            ],
-            [
-              -90.71529999999996,
-              29.389000000000067
-            ],
-            [
-              -90.71524999999997,
-              29.388570000000072
-            ],
-            [
-              -90.71469999999994,
-              29.388630000000035
-            ],
-            [
-              -90.71471999999994,
-              29.38906000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60773,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1797811200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.71472,29.38906],[-90.7153,29.389],[-90.71525,29.38857],[-90.7147,29.38863],[-90.71472,29.38906]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797861737000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Bayou Grand Caillou - Partially Submerged Metal Pipe --- Reported: 2026-12-20 --- A stationary rusted metal pipe has been reported protruding 3 ft above the waterline in the middle of Bayou Grand Caillou near approximate position 29-23-20.04N 090-42-55.74W.  The pipe is reportedly not marked.  Mariners are urged to transit the area with caution. ",
-        "END_DATE": 1800489599000,
-        "ESRI_OID": 60773,
-        "MODIFIED_DATE": 1797865406000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:baygracai",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60773,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "Sector New Orleans, Submerged Land Act (SLA) - Bayou Grand Caillou/General/Hazards To Navigation/Hazards",
-        "TYPE": "Hazards",
-        "WATERWAY_NAME": "Bayou Grand Caillou",
-        "WTRW_UID": 100116905468
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -75.55774999999994,
               39.56488000000007
             ],

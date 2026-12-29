@@ -712,6 +712,63 @@
         "coordinates": [
           [
             [
+              -82.71353999999997,
+              41.460030000000074
+            ],
+            [
+              -82.71516999999994,
+              41.45990000000006
+            ],
+            [
+              -82.71619999999996,
+              41.45906000000008
+            ],
+            [
+              -82.71464999999995,
+              41.45832000000007
+            ],
+            [
+              -82.71331999999995,
+              41.45890000000003
+            ],
+            [
+              -82.71353999999997,
+              41.460030000000074
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 58732,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.71354,41.46003],[-82.71517,41.4599],[-82.7162,41.45906],[-82.71465,41.45832],[-82.71332,41.4589],[-82.71354,41.46003]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1795024054000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The Sandusky NYE Celebration Fireworks is an event hosted by Sandusky Fireworks located on Sandusky Bay in Sandusky, OH. This Fireworks show will be conducted from 1800-1830 on December 31, 2026 and from 0000-0030 on January 1, 2026 from the Jackson St. Pier.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 58732,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri:wesendoflakeri:sanbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 58732,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "WEST END OF LAKE ERIE - SanduskyBay/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "SanduskyBay",
+        "WTRW_UID": 100116386048
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -118.45253999999994,
               33.96710000000007
             ],
@@ -1188,6 +1245,59 @@
         "coordinates": [
           [
             [
+              -78.87882999999994,
+              43.02197000000007
+            ],
+            [
+              -78.87891999999994,
+              43.02136000000007
+            ],
+            [
+              -78.87715999999995,
+              43.02095000000003
+            ],
+            [
+              -78.87702999999993,
+              43.021870000000035
+            ],
+            [
+              -78.87882999999994,
+              43.02197000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60591,
+      "properties": {
+        "ATU": 9,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-78.87883,43.02197],[-78.87892,43.02136],[-78.87716,43.02095],[-78.87703,43.02187],[-78.87883,43.02197]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797510280000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The City of North Tonawanda NYE Fireworks is an event hosted by Skylighters of New York LLC located on The Renaissance Bridge in Tonawanda, NY. This Fireworks show will be conducted from 12:00 a.m. - 12:15 a.m. on January 1, 2027 near the Erie Canal. All mariners are advised that no vessel may transit through the 238ft radius fallout zone.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60591,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis9:stlawsea:lakame:lowniariv:niariv:lakeri",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60591,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Niagara River - Lake Erie/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Lake Erie",
+        "WTRW_UID": 100117076333
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -118.18036999999998,
               33.764140000000054
             ],
@@ -1261,6 +1371,83 @@
         "TYPE": "Regatta (Race)",
         "WATERWAY_NAME": "San Pedro Bay",
         "WTRW_UID": 100116385485
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -156.44473999999997,
+              20.685830000000067
+            ],
+            [
+              -156.44765999999998,
+              20.68503000000004
+            ],
+            [
+              -156.45138999999998,
+              20.684190000000058
+            ],
+            [
+              -156.45185999999998,
+              20.680890000000034
+            ],
+            [
+              -156.45014999999998,
+              20.67921000000007
+            ],
+            [
+              -156.44739999999996,
+              20.678770000000043
+            ],
+            [
+              -156.44494999999998,
+              20.67945000000003
+            ],
+            [
+              -156.44404999999998,
+              20.68178000000006
+            ],
+            [
+              -156.44344999999998,
+              20.683260000000075
+            ],
+            [
+              -156.44417999999996,
+              20.68467000000004
+            ],
+            [
+              -156.44473999999997,
+              20.685830000000067
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60833,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-156.44474,20.68583],[-156.44766,20.68503],[-156.45139,20.68419],[-156.45186,20.68089],[-156.45015,20.67921],[-156.4474,20.67877],[-156.44495,20.67945],[-156.44405,20.68178],[-156.44345,20.68326],[-156.44418,20.68467],[-156.44474,20.68583]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1797880806000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "HI \u2013 MAUI \u2013 OFFSHORE GRAND WAILEA RESORT AT WAILEA\u2013 FIREWORKS DISPLAY\n\nA fireworks display will occur from a floating platform (remain clear of this zone during the operating times.\n\nMariners are advised to maintain a sharp navigational watch and strictly avoid the 560-foot safety zone. Offshore Grand Wailea Resort  Maui. at approximate position 20\u00b0 41' 2.13\" N  156\u00b0 26' 44.11 \"W from December 31st at 2359 to January 1st 0010.\n\nMariners are advised to maintain a sharp navigational watch and strictly avoid the 560-foot safety zone.",
+        "END_DATE": 1798847999000,
+        "ESRI_OID": 60833,
+        "MODIFIED_DATE": null,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:mauisl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60833,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Sector Honolulu, Territorial Sea - Maui Island/General/Marine Events/Fireworks",
+        "TYPE": "Fireworks",
+        "WATERWAY_NAME": "Maui Island",
+        "WTRW_UID": 100116385709
       },
       "type": "Feature"
     },

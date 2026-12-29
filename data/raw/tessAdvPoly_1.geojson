@@ -582,6 +582,59 @@
         "WTRW_UID": 100116382294
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -75.40044999999998,
+              36.24980000000005
+            ],
+            [
+              -75.37656999999996,
+              35.58832000000007
+            ],
+            [
+              -74.76037999999994,
+              35.586370000000045
+            ],
+            [
+              -74.74604999999997,
+              36.244020000000035
+            ],
+            [
+              -75.40044999999998,
+              36.24980000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61160,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1798416000000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.40045,36.2498],[-75.37657,35.58832],[-74.76038,35.58637],[-74.74605,36.24402],[-75.40045,36.2498]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798487300000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT EAST OF NAGS HEAD, NORTH CAROLINA TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH JANUARY 11, 2027. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. \n\nTHE EAST OF NAGS HEAD SLOW ZONE AREA IS BOUNDED BY: 36 DEGREES 27 MINUTES NORTH, 35 DEGREES 55 MINUTES NORTH, 075 DEGREES 39 MINUTES WEST, 074 DEGREES 59 MINUTES WEST. \n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES. \n\nFrom: 2026-12-28 To: 2027-01-11\n\nLocation:\n36-14-59.280N/075-24-01.620W\n36-14-38.472N/074-44-45.780W\n35-35-10.932N/074-45-37.368W\n35-35-17.952N/075-22-35.652W\n36-14-59.280N/075-24-01.620W\n\n",
+        "END_DATE": 1799711999000,
+        "ESRI_OID": 61160,
+        "MODIFIED_DATE": 1798487314000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61160,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector North Carolina, Exclusive Economic Zone (EEZ)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector North Carolina, Exclusive Economic Zone (EEZ)",
+        "WTRW_UID": 100116383155
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"

@@ -1191,6 +1191,67 @@
         "WTRW_UID": 100116383327
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -155.87499999999997,
+              20.45944000000003
+            ],
+            [
+              -156.71777999999998,
+              20.167220000000043
+            ],
+            [
+              -155.90332999999998,
+              19.93056000000007
+            ],
+            [
+              -155.85221999999996,
+              19.969440000000077
+            ],
+            [
+              -155.84138999999996,
+              20.00278000000003
+            ],
+            [
+              -156.14103999999998,
+              20.125810000000058
+            ],
+            [
+              -155.87499999999997,
+              20.45944000000003
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61153,
+      "properties": {
+        "ATU": 14,
+        "BEGIN_DATE": 1798761600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-155.875,20.45944],[-156.71778,20.16722],[-155.90333,19.93056],[-155.85222,19.96944],[-155.84139,20.00278],[-156.14104,20.12581],[-155.875,20.45944]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798484096000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Liquid Robotics (www.liquid-robotics.com) will conduct continuous autonomous, unmanned maritime vehicle operations for several weeks at a time throughout 2027 (Jan 1, 2027 \u2013 Dec 31, 2027) in vicinity of Kawaihae Bay, Hawaii within the following coordinates:\n \n19-55-50N/ 155-54-12W\n \n19-58-10N/ 155-51-08W\n \n20-00-10N/ 155-50-29W\n \n20-07-19N/ 156-09-32W\n \n20-27-34N/ 155-52-30W\n \n20-10-02N/ 156-43-04W\n \nOperations consist of scientific ocean data collection. A Wave Glider carries no fuel, lubricants, or hydrocarbons, is wave powered, remotely attended 24/7 from our Wave Glider Operations Center (WGOC), moving at speeds of typically 1kt, and designed to give way if encountered by a vessel. They range in size from 10 feet to 18 feet in length, copper in color, with a contact plaque and mast extending 1 meter above the surface supporting a flag and a solid white light for use at night. Mariners are urged to transit the area with caution.\n \nFor up-to-date information, mariners can contact Liquid Robotics Operations Center at +1 703 376 9300, or by email at support@liquid-robotics.com.\n",
+        "END_DATE": 1830297599000,
+        "ESRI_OID": 61153,
+        "MODIFIED_DATE": 1798484253000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:islofhaw",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61153,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Autonomous Vessel Operations",
+        "TITLE": "Sector Honolulu, Territorial Sea - Island Of Hawaii/General/Autonomous Vessel Operations/Safety Zone (AVO)",
+        "TYPE": "Safety Zone (AVO)",
+        "WATERWAY_NAME": "Island Of Hawaii",
+        "WTRW_UID": 100116385724
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
