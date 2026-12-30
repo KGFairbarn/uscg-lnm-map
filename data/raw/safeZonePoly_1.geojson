@@ -1719,6 +1719,63 @@
         "WTRW_UID": 100116382374
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ],
+            [
+              -73.56928999999997,
+              40.358940000000075
+            ],
+            [
+              -73.34773999999999,
+              40.261900000000026
+            ],
+            [
+              -73.26991999999996,
+              40.301360000000045
+            ],
+            [
+              -73.26899999999995,
+              40.320910000000026
+            ],
+            [
+              -73.56562999999994,
+              40.37952000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61219,
+      "properties": {
+        "ATU": 1,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-73.56563,40.37952],[-73.56929,40.35894],[-73.34774,40.2619],[-73.26992,40.30136],[-73.269,40.32091],[-73.56563,40.37952]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798626233000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/LAA/RNA/Safety Zone\n\nFrom: 2026-12-30 To: 2027-01-07\n\nA 500-meter Safety Zone will be enforced around Empire Wind operations from 8:00am, December 30, 2026, to 8:00am, January 06, 2027, Mariners are to avoid transiting within 500 meters of the following positions:\n\nC09: 40\u00b020\u203225.307N, 073\u00b026\u203250.160W; C10: 40\u00b020\u203215.2898N, 73\u00b025\u203258.653W.\n\n\nOffshore vessels include: ECO LIBERTY, C PIONEER, CROSSWAY EAGLE, PERSISTENCE LAB, BRAVENES and PATRIOT LEADER. Local fishing vessels will also support this work to promote communication and safety on the waterway. Potential vessels include: PAMELA ANN, GABRIELLE ELIZABETH, TRIUNFO, BARBARA ANN, ITALIAN PRINCESS, REDEMPTION, ENFORCER, FLEET KING, FLEET QUEEN, OCEAN QUEEN, NEW HORIZON, OCEAN PRIDE, MISTER MARCO, MADISON KATE and JO ANN V.\n\n\n\n",
+        "END_DATE": 1799366399000,
+        "ESRI_OID": 61219,
+        "MODIFIED_DATE": 1798626243000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnewyorexcecozon:secnewyortersea:secnewyorsublanact",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61219,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Sector New York, Submerged Lands Act (SLA)/General/LAA/RNA/Safety Zone",
+        "TYPE": "Safety Zone",
+        "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
+        "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
