@@ -2161,75 +2161,6 @@
         "coordinates": [
           [
             [
-              -74.36574999999993,
-              39.500330000000076
-            ],
-            [
-              -74.38312999999994,
-              39.499430000000075
-            ],
-            [
-              -74.38364999999999,
-              39.489990000000034
-            ],
-            [
-              -74.37617999999998,
-              39.48436000000004
-            ],
-            [
-              -74.37364999999994,
-              39.48618000000005
-            ],
-            [
-              -74.37935999999996,
-              39.49029000000007
-            ],
-            [
-              -74.37930999999998,
-              39.49695000000003
-            ],
-            [
-              -74.36609999999996,
-              39.49758000000003
-            ],
-            [
-              -74.36574999999993,
-              39.500330000000076
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 54372,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1790553600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-74.36575,39.50033],[-74.38313,39.49943],[-74.38365,39.48999],[-74.37618,39.48436],[-74.37365,39.48618],[-74.37936,39.49029],[-74.37931,39.49695],[-74.3661,39.49758],[-74.36575,39.50033]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1790335661000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "All Mariners please be advised that maintenance dredging of the New Jersey Intracoastal Waterway near Great Bay, NJ will commence on or about September 28, 2026, and continue until December 30, 2026. The Dredge Fullerton will be starting up 500\u2019 past marker #144 and roughly 500\u2019 past marker #136N. Dredging will also be completed between markers #144, #141, and #138, #136. Dredging will be conducted 24 hours a day in three 8-hour shifts, Monday through Saturday. The Dredge Fullerton will monitor VHF radio channels 13 and 16. Mariners are advised to transit the area with caution.  ",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 54372,
-        "MODIFIED_DATE": 1790335675000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secdelbayexcecozon:secdelbaytersea:secdelbaysublanact:capmayinl:newjerintwat",
-        "MSI_GROUP": "General",
-        "MSI_UID": 54372,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Cape May Inlet - New Jersey Intracoastal Waterway/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "New Jersey Intracoastal Waterway",
-        "WTRW_UID": 100116382911
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -74.66339999999997,
               39.19464000000005
             ],
@@ -3117,59 +3048,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Elizabeth River",
         "WTRW_UID": 100116382768
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -76.44394999999997,
-              36.98371000000003
-            ],
-            [
-              -76.44630999999998,
-              36.98303000000004
-            ],
-            [
-              -76.44216999999998,
-              36.977850000000046
-            ],
-            [
-              -76.44027999999997,
-              36.97901000000007
-            ],
-            [
-              -76.44394999999997,
-              36.98371000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 53088,
-      "properties": {
-        "ATU": 5,
-        "BEGIN_DATE": 1788480000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-76.44395,36.98371],[-76.44631,36.98303],[-76.44217,36.97785],[-76.44028,36.97901],[-76.44395,36.98371]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1788525326000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Mariners are advised that Precon Marine, on behalf of Newport News Shipyard, will be changing the configuration of the waterfront security barriers on the James River from 30SEP26 until 30DEC26. Mariners are requested to proceed at a slow bell with minimal wake when in the vicinity of the Newport News Shipyard.  The on scene T/V KRISTINA MARIE or T/V IDA M can be reached on VHF-FM channel 16. Mariners should caution when transiting the area.",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 53088,
-        "MODIFIED_DATE": 1788525335000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea:secvirsublanact:checha:jamriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 53088,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Chesapeake Channel - James River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "James River",
-        "WTRW_UID": 100116382605
       },
       "type": "Feature"
     },
@@ -8742,6 +8620,123 @@
         "coordinates": [
           [
             [
+              -88.12030999999996,
+              30.53418000000005
+            ],
+            [
+              -88.12091999999996,
+              30.529800000000023
+            ],
+            [
+              -88.11745999999994,
+              30.52807000000007
+            ],
+            [
+              -88.11685999999997,
+              30.52834000000007
+            ],
+            [
+              -88.11599999999999,
+              30.53195000000005
+            ],
+            [
+              -88.10977999999994,
+              30.530730000000062
+            ],
+            [
+              -88.10792999999995,
+              30.530140000000074
+            ],
+            [
+              -88.10194999999999,
+              30.527680000000032
+            ],
+            [
+              -88.08604999999994,
+              30.51810000000006
+            ],
+            [
+              -88.08563999999996,
+              30.516940000000034
+            ],
+            [
+              -88.08209999999997,
+              30.514980000000037
+            ],
+            [
+              -88.08063999999996,
+              30.515160000000037
+            ],
+            [
+              -88.02031999999997,
+              30.480940000000032
+            ],
+            [
+              -88.01928999999996,
+              30.479540000000043
+            ],
+            [
+              -88.01937999999996,
+              30.482090000000028
+            ],
+            [
+              -88.02175999999997,
+              30.48336000000006
+            ],
+            [
+              -88.03647999999998,
+              30.491780000000063
+            ],
+            [
+              -88.07220999999998,
+              30.51248000000004
+            ],
+            [
+              -88.08765999999997,
+              30.52123000000006
+            ],
+            [
+              -88.10541999999998,
+              30.531210000000044
+            ],
+            [
+              -88.12030999999996,
+              30.53418000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61226,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.12031,30.53418],[-88.12092,30.5298],[-88.11746,30.52807],[-88.11686,30.52834],[-88.116,30.53195],[-88.10978,30.53073],[-88.10793,30.53014],[-88.10195,30.52768],[-88.08605,30.5181],[-88.08564,30.51694],[-88.0821,30.51498],[-88.08064,30.51516],[-88.02032,30.48094],[-88.01929,30.47954],[-88.01938,30.48209],[-88.02176,30.48336],[-88.03648,30.49178],[-88.07221,30.51248],[-88.08766,30.52123],[-88.10542,30.53121],[-88.12031,30.53418]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798638268000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Theodore Ship Channel - Dredge Operation --- From: 2027-01-04 To: 2027-03-05 --- The Dredge E. STROUD will conduct maintenance dredging operations in the Theodore Ship Channel.  The dredge will work 24-hours a day, 7-days a week.  Dredged material will be pumped into Gaillard Island located north of the channel.  Mariners are urged to transit the area at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16,  POC: (251) 957-6019\n",
+        "END_DATE": 1804377599000,
+        "ESRI_OID": 61226,
+        "MODIFIED_DATE": 1798643470000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:theshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61226,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Mobile Channel - Theodore Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Theodore Ship Channel",
+        "WTRW_UID": 100116384525
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -87.61480999999998,
               30.302440000000047
             ],
@@ -9702,6 +9697,59 @@
         "coordinates": [
           [
             [
+              -88.11659999999995,
+              30.35498000000007
+            ],
+            [
+              -88.12288999999998,
+              30.34615000000008
+            ],
+            [
+              -88.13670999999994,
+              30.315480000000036
+            ],
+            [
+              -88.11372999999998,
+              30.346480000000042
+            ],
+            [
+              -88.11659999999995,
+              30.35498000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61241,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.1166,30.35498],[-88.12289,30.34615],[-88.13671,30.31548],[-88.11373,30.34648],[-88.1166,30.35498]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798647439000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mobile Bay - Dredge and Shoreline Operation --- From: 2026-12-29 To: 2027-03-02 --- Dredging and shoreline restoration wll be conducted in Mobile Bay near the Dauphin Island Causeway.  Operations will be conducted 24-hours a day, 7-days a week.  The dredge will work near an existing berm and at the approach channel.  Dredged material will be transported via pipeline to the marsh restoration placement areas.  Additional shoreline restoration will take place along the shore with vessels and excavators building dikes and placing rocks and oyster shells.  Submerged dredge pipe will be located throughout the project area and marked with orange buoys, flashing yellow lights, and \u201cDANGER SUBMERGED PIPELINE\u201d signs every 150 ft.  On-scene vessels and equipment will include the Dredge OSPREY, 16 inch HDPE pipeline, two marsh buggy excavators, two crew support boats, and a support spud barge.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake after passing arrangements have been made.  VHF-FM Channels: 13 and 16,  POC: (832) 982-1823",
+        "END_DATE": 1804118399000,
+        "ESRI_OID": 61241,
+        "MODIFIED_DATE": 1798648040000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobbay",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61241,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Mobile Bar - Mobile Bay/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Mobile Bay",
+        "WTRW_UID": 100116384537
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -90.06176999999997,
               35.21237000000008
             ],
@@ -10422,65 +10470,65 @@
         "coordinates": [
           [
             [
-              -95.08930999999995,
-              29.76389000000006
+              -95.20160999999996,
+              29.743370000000027
             ],
             [
-              -95.09004999999996,
-              29.763190000000066
+              -95.20279999999997,
+              29.74306000000007
             ],
             [
-              -95.09104999999994,
-              29.762270000000058
+              -95.20245999999997,
+              29.741460000000075
             ],
             [
-              -95.09166999999997,
-              29.761790000000076
+              -95.20407999999998,
+              29.739580000000046
             ],
             [
-              -95.09203999999994,
-              29.761430000000075
+              -95.20202999999998,
+              29.737580000000037
             ],
             [
-              -95.09175999999997,
-              29.759700000000066
+              -95.19998999999996,
+              29.739420000000052
             ],
             [
-              -95.09050999999994,
-              29.761430000000075
+              -95.19756999999998,
+              29.740920000000074
             ],
             [
-              -95.08936999999997,
-              29.762470000000064
+              -95.19787999999994,
+              29.742660000000058
             ],
             [
-              -95.08837999999997,
-              29.763150000000053
+              -95.20106999999996,
+              29.74204000000003
             ],
             [
-              -95.08930999999995,
-              29.76389000000006
+              -95.20160999999996,
+              29.743370000000027
             ]
           ]
         ],
         "type": "Polygon"
       },
-      "id": 60278,
+      "id": 61243,
       "properties": {
         "ATU": 8,
-        "BEGIN_DATE": 1796947200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.08931,29.76389],[-95.09005,29.76319],[-95.09105,29.76227],[-95.09167,29.76179],[-95.09204,29.76143],[-95.09176,29.7597],[-95.09051,29.76143],[-95.08937,29.76247],[-95.08838,29.76315],[-95.08931,29.76389]]]}",
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.20161,29.74337],[-95.2028,29.74306],[-95.20246,29.74146],[-95.20408,29.73958],[-95.20203,29.73758],[-95.19999,29.73942],[-95.19757,29.74092],[-95.19788,29.74266],[-95.20107,29.74204],[-95.20161,29.74337]]]}",
         "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797004003000,
+        "CREATE_DATE": 1798648077000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-23 To: Until Further Notice --- The Dredge EMIL KURTZ will be conducting dredging operation along the Houston Ship Channel at the Cemex Docks.  Mariners are urged to transit the area with caution and at their slowest safe speed to minimize wake.  VHF-FM Channels: 13 and 80, POC: (361) 487-6471",
-        "END_DATE": 1800143999000,
-        "ESRI_OID": 60278,
-        "MODIFIED_DATE": 1797870540000,
+        "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-12-29 To: 2027-01-04 --- The Dredge MBI-12 will be conducting dredging operations along the Houston Ship Channel in the vicinity of the OneOK Galena Park Terminal.  Dredged material will be loaded into regulation hopper barges and transported to an unloader barge located at Adloy along the San Jacinto River.  On-scene support vessels will include the T/Vs WALKER BOONE, CHUCK BOONE, GRAND ANN, TOWNES JEFFERY and JACKSON FOSTER.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 76 or 78, POC: (409) 277-5775",
+        "END_DATE": 1799193599000,
+        "ESRI_OID": 61243,
+        "MODIFIED_DATE": 1798648300000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
-        "MSI_UID": 60278,
+        "MSI_UID": 61243,
         "STATUS": "Approved",
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
@@ -10584,111 +10632,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Tombigbee River",
         "WTRW_UID": 100116385081
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -88.10446999999994,
-              32.79860000000008
-            ],
-            [
-              -88.10605999999996,
-              32.79772000000003
-            ],
-            [
-              -88.10548999999997,
-              32.797070000000076
-            ],
-            [
-              -88.10420999999997,
-              32.795920000000024
-            ],
-            [
-              -88.10350999999997,
-              32.79544000000004
-            ],
-            [
-              -88.10242999999997,
-              32.79504000000003
-            ],
-            [
-              -88.10124999999994,
-              32.79472000000004
-            ],
-            [
-              -88.10055999999997,
-              32.79481000000004
-            ],
-            [
-              -88.09883999999994,
-              32.79499000000004
-            ],
-            [
-              -88.09690999999998,
-              32.795870000000036
-            ],
-            [
-              -88.09529999999995,
-              32.79650000000004
-            ],
-            [
-              -88.09591999999998,
-              32.79781000000003
-            ],
-            [
-              -88.09738999999996,
-              32.79743000000008
-            ],
-            [
-              -88.09921999999995,
-              32.79684000000003
-            ],
-            [
-              -88.10060999999996,
-              32.796710000000076
-            ],
-            [
-              -88.10181999999998,
-              32.79695000000004
-            ],
-            [
-              -88.10318999999998,
-              32.79774000000003
-            ],
-            [
-              -88.10446999999994,
-              32.79860000000008
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60603,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1797465600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-88.10447,32.7986],[-88.10606,32.79772],[-88.10549,32.79707],[-88.10421,32.79592],[-88.10351,32.79544],[-88.10243,32.79504],[-88.10125,32.79472],[-88.10056,32.79481],[-88.09884,32.79499],[-88.09691,32.79587],[-88.0953,32.7965],[-88.09592,32.79781],[-88.09739,32.79743],[-88.09922,32.79684],[-88.10061,32.79671],[-88.10182,32.79695],[-88.10319,32.79774],[-88.10447,32.7986]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797518522000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Tennessee Tombigbee River - Dredge Operation --- from: 2026-12-22 To: 2026-12-29 --- The Dredge E. STROUD will conduct dredging operations in the Tennessee Tombigbee River near Mile 262.5 (Demopolis Lake).  Operations will take place 24-hours a day, 7-days a week.  Dredged material will be placed in the permitted upland disposal area D-33.  The dredge requests 1-hour advance notice for vessels transiting the area.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution.  VHF-FM Channel: 16, POC: USACE (662) 245-5500",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 60603,
-        "MODIFIED_DATE": 1797519152000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secmobexcecozon:secmobtersea:secmobsublanact:mobbay:mobbar:mobcha:mobriv:tomriv:tentomriv:mm327mm328",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60603,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Tennessee Tombigbee River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Tennessee Tombigbee River",
-        "WTRW_UID": 100116385074
       },
       "type": "Feature"
     },
@@ -11811,6 +11754,71 @@
         "coordinates": [
           [
             [
+              -78.23206999999996,
+              33.92192000000006
+            ],
+            [
+              -78.24115999999998,
+              33.92055000000005
+            ],
+            [
+              -78.24123999999995,
+              33.91964000000007
+            ],
+            [
+              -78.23876999999999,
+              33.91993000000008
+            ],
+            [
+              -78.23740999999995,
+              33.91907000000003
+            ],
+            [
+              -78.23456999999996,
+              33.91945000000004
+            ],
+            [
+              -78.23203999999998,
+              33.920920000000024
+            ],
+            [
+              -78.23206999999996,
+              33.92192000000006
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61224,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1799020800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-78.23207,33.92192],[-78.24116,33.92055],[-78.24124,33.91964],[-78.23877,33.91993],[-78.23741,33.91907],[-78.23457,33.91945],[-78.23204,33.92092],[-78.23207,33.92192]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798634099000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2027-01-04 To: 2027-03-10\n\nLocation:\n33-55-18.912N/078-13-55.452W\n33-55-15.312N/078-13-55.344W\n33-55-10.020N/078-14-04.452W\n33-55-08.652N/078-14-14.676W\n33-55-11.748N/078-14-19.572W\n33-55-10.704N/078-14-28.464W\n33-55-13.980N/078-14-28.176W\n33-55-18.912N/078-13-55.452W\n Southwind Construction Corp. will be conducting dredging operations in Lockwoods Folly Crossing in Brunswick Co, NC. Dredging is expected to run 24 hours a day beginning 04 January until 01 March 2027. The project will have submerged and floating pipelines. Mariners are requested to use extreme caution in the area and to transit at the slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made. Pipeline and vessels will be visibly lit and marked pursuant to Coast Guard regulations. Submerged pipelines will be positioned parallel along the east shoreline of Lockwoods Folly Inlet traversing southerly, then easterly to the Oak Island Beach Placement Area. Operations include the Dredge Wilko, work boats Danny Joe, Ann Kay and Elle Renea; they can be contacted on VHF-FM channels 13,16 &amp; 78. The project manager is Darrell Stewart, (812) 868-7006. MSI #61224.\n",
+        "END_DATE": 1804723199000,
+        "ESRI_OID": 61224,
+        "MODIFIED_DATE": 1798634482000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secnorcarexcecozon:secnorcartersea:secnorcarsublanact:capfeariv:capfearivlitriv:locfolinl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61224,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Cape Fear River Little River - Lockwoods Folly Inlet/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Lockwoods Folly Inlet",
+        "WTRW_UID": 100116382990
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -75.15609999999998,
               38.787420000000054
             ],
@@ -12018,6 +12026,195 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sparrows Point Channel",
         "WTRW_UID": 100116382567
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.25194999999997,
+              29.151760000000024
+            ],
+            [
+              -89.24941999999999,
+              29.14119000000005
+            ],
+            [
+              -89.24743999999998,
+              29.13763000000006
+            ],
+            [
+              -89.24400999999995,
+              29.132270000000062
+            ],
+            [
+              -89.24211999999994,
+              29.114720000000034
+            ],
+            [
+              -89.24087999999995,
+              29.11086000000006
+            ],
+            [
+              -89.24005999999997,
+              29.10865000000007
+            ],
+            [
+              -89.23838999999998,
+              29.10573000000005
+            ],
+            [
+              -89.22984999999994,
+              29.092940000000056
+            ],
+            [
+              -89.22284999999994,
+              29.084610000000055
+            ],
+            [
+              -89.21349999999995,
+              29.073210000000074
+            ],
+            [
+              -89.21233999999998,
+              29.071330000000046
+            ],
+            [
+              -89.20564999999993,
+              29.057110000000023
+            ],
+            [
+              -89.19778999999994,
+              29.04559000000006
+            ],
+            [
+              -89.17941999999994,
+              29.024510000000078
+            ],
+            [
+              -89.16517999999996,
+              29.01434000000006
+            ],
+            [
+              -89.14796999999999,
+              28.999250000000075
+            ],
+            [
+              -89.14264999999995,
+              28.994750000000067
+            ],
+            [
+              -89.13792999999998,
+              28.98870000000005
+            ],
+            [
+              -89.13054999999997,
+              28.985550000000046
+            ],
+            [
+              -89.11577999999997,
+              28.97989000000007
+            ],
+            [
+              -89.11487999999997,
+              28.981910000000028
+            ],
+            [
+              -89.13663999999994,
+              28.98980000000006
+            ],
+            [
+              -89.14075999999994,
+              28.99532000000005
+            ],
+            [
+              -89.14263999999997,
+              28.99723000000006
+            ],
+            [
+              -89.15087999999997,
+              29.004210000000057
+            ],
+            [
+              -89.16551999999996,
+              29.01678000000004
+            ],
+            [
+              -89.17800999999997,
+              29.025750000000073
+            ],
+            [
+              -89.19671999999997,
+              29.047520000000077
+            ],
+            [
+              -89.20495999999997,
+              29.059780000000046
+            ],
+            [
+              -89.21138999999994,
+              29.073290000000043
+            ],
+            [
+              -89.22228999999999,
+              29.086600000000033
+            ],
+            [
+              -89.23615999999998,
+              29.105350000000044
+            ],
+            [
+              -89.23937999999998,
+              29.112060000000042
+            ],
+            [
+              -89.24040999999994,
+              29.115740000000073
+            ],
+            [
+              -89.24194999999997,
+              29.132640000000038
+            ],
+            [
+              -89.24735999999996,
+              29.140820000000076
+            ],
+            [
+              -89.25031999999999,
+              29.15169000000003
+            ],
+            [
+              -89.25194999999997,
+              29.151760000000024
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61225,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.25195,29.15176],[-89.24942,29.14119],[-89.24744,29.13763],[-89.24401,29.13227],[-89.24212,29.11472],[-89.24088,29.11086],[-89.24006,29.10865],[-89.23839,29.10573],[-89.22985,29.09294],[-89.22285,29.08461],[-89.2135,29.07321],[-89.21234,29.07133],[-89.20565,29.05711],[-89.19779,29.04559],[-89.17942,29.02451],[-89.16518,29.01434],[-89.14797,28.99925],[-89.14265,28.99475],[-89.13793,28.9887],[-89.13055,28.98555],[-89.11578,28.97989],[-89.11488,28.98191],[-89.13664,28.9898],[-89.14076,28.99532],[-89.14264,28.99723],[-89.15088,29.00421],[-89.16552,29.01678],[-89.17801,29.02575],[-89.19672,29.04752],[-89.20496,29.05978],[-89.21139,29.07329],[-89.22229,29.0866],[-89.23616,29.10535],[-89.23938,29.11206],[-89.24041,29.11574],[-89.24195,29.13264],[-89.24736,29.14082],[-89.25032,29.15169],[-89.25195,29.15176]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798637645000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "South Pass - Dredge Operation --- From: 2026-12-29 To: 2027-03-31 --- The Dredge ROBERT M. WHITE will be working in the South Pass Channel from Mile 0.0 at Head of Passes to South Pass Lighted Buoy 2 (LLNR-12575).  The dredge will work 24-hours a day, 7-days a week.  Dredged material will be deposited through a combination of floating and submerged pipelines to various placement areas adjacent to the channel.  The dredge should be contacted for passing arrangements prior to transiting the area.  Mariners are urged to transit at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16,  POC: (504) 862-1842 or (504) 862-1253",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 61225,
+        "MODIFIED_DATE": 1798637836000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61225,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector New Orleans, Submerged Land Act (SLA) - South Pass/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "South Pass",
+        "WTRW_UID": 100116384955
       },
       "type": "Feature"
     },
@@ -12879,6 +13076,87 @@
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "General/Marine Construction (Excluding Bridges)/Dredging",
         "TYPE": "Dredging",
+        "WATERWAY_NAME": "New Orleans Port Arthur",
+        "WTRW_UID": 100118285173
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.94055999999995,
+              29.56666000000007
+            ],
+            [
+              -90.94085999999999,
+              29.566130000000044
+            ],
+            [
+              -90.94062999999994,
+              29.56483000000003
+            ],
+            [
+              -90.93920999999995,
+              29.564730000000054
+            ],
+            [
+              -90.93875999999995,
+              29.564850000000035
+            ],
+            [
+              -90.93358999999998,
+              29.562380000000076
+            ],
+            [
+              -90.93317999999994,
+              29.560520000000054
+            ],
+            [
+              -90.93248999999997,
+              29.560050000000047
+            ],
+            [
+              -90.93025999999998,
+              29.559300000000064
+            ],
+            [
+              -90.92806999999999,
+              29.559470000000033
+            ],
+            [
+              -90.92759999999998,
+              29.559960000000046
+            ],
+            [
+              -90.94055999999995,
+              29.56666000000007
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61248,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.94056,29.56666],[-90.94086,29.56613],[-90.94063,29.56483],[-90.93921,29.56473],[-90.93876,29.56485],[-90.93359,29.56238],[-90.93318,29.56052],[-90.93249,29.56005],[-90.93026,29.5593],[-90.92807,29.55947],[-90.9276,29.55996],[-90.94056,29.56666]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798652731000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "GIWW - Bank Restoration --- From: 2027-02-04 To: 2027-04-04 --- Marine construction activities will take place along the southern bank of the GIWW near Mile 74.0, WHL.  Operations will be conducted 12-hours a day, daily.  Construction will include the installation of treated timber pilings and boards for shoreline protection at three sites along the GIWW using barge-mounted construction equipment.  On-scene vessels will include the Spud Barge KELLY and the T/V JOHN POPS SETTOON.  Barges and floating equipment may be staged along the bank and may temporarily reduce channel widths.  Mariners are urged to transit the area at their slowest safe speed to minimize wake and proceed with caution after passing arrangements have been made.  VHF-FM Channels: 13 and 16, POC: (985) 498-2447",
+        "END_DATE": 1806969599000,
+        "ESRI_OID": 61248,
+        "MODIFIED_DATE": 1798653344000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:sechouexcecozon:secneworltersea:sechoutersea:secneworlsublanact:sechousublanact:neworl",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61248,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "New Orleans Port Arthur/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
         "WATERWAY_NAME": "New Orleans Port Arthur",
         "WTRW_UID": 100118285173
       },
@@ -16477,10 +16755,10 @@
         "CREATE_DATE": 1798034809000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Continuing through May 2027, construction will be conducted for a new 50 ft diameter guide cell downstream of Lock and Dam 25.  The new guide cell will be constructed approximately 340 ft downstream of the existing guide cell.  Intermittent periods of active construction will take place adjacent to the navigation channel throughout the duration of the project.  L/D 25 will be closed from 7:00 a.m. to 7:00 p.m., on January 5,6,8 and 9, 2027.  Additional Lock closures may be required as construction of the guide cell continues.  Mariners should be on the lookout for construction activities and related equipment to include barges, cranes, and work boats that will be operating in the area.  All vessels should be alert for, and abide by, any special instructions that may be issued by the Lockmaster.  Mariners may contact the Lockmaster via VHF-FM Channel 14, or at (636) 566-8120, for further information.",
+        "DESCRIPTION": "Continuing through May 2027, construction will be conducted for a new 50 ft diameter guide cell downstream of Lock and Dam 25.  The new guide cell will be constructed approximately 340 ft downstream of the existing guide cell.  Intermittent periods of active construction will take place adjacent to the navigation channel throughout the duration of the project.  L/D 25 will be closed from 7:00 a.m. to 7:00 p.m., on January 8,9,11 and 12, 2027.  Additional Lock closures may be required as construction of the guide cell continues.  Mariners should be on the lookout for construction activities and related equipment to include barges, cranes, and work boats that will be operating in the area.  All vessels should be alert for, and abide by, any special instructions that may be issued by the Lockmaster.  Mariners may contact the Lockmaster via VHF-FM Channel 14, or at (636) 566-8120, for further information.",
         "END_DATE": 1809215999000,
         "ESRI_OID": 60975,
-        "MODIFIED_DATE": 1798041733000,
+        "MODIFIED_DATE": 1798646741000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
         "MSI_GROUP": "General",
         "MSI_UID": 60975,

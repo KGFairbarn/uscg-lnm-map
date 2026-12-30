@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30T11:03:17.322876+00:00",
+  "updated_utc": "2026-12-30T18:38:59.192669+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -554,6 +554,24 @@
     {
       "sector": "East Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "SAFETY/VA-NC-VIRGINIA CAPES OPERATING AREA (VCOA)-HAZOPS-WEEK OF 04-10 JAN 27/HAZ OPS/CGD-E BNM 0583-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438090f",
+      "pubDate": "Wed, 30 Dec 2026 08:37:11 -0600",
+      "description": "1. FIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE VCOA DURING THE SUBJECT WEEK: A. CONTINUOUSLY IN THE DAM NECK FIRING AREA (DANGER AREA D-334.390), WARNING AREAS 50 A-C, AND RESTRICTED AREA R-6606. B. CONTINUOUSLY IN THE DAM NECK RIFLE IMPACT AREA (DANGER AREA D-334.380). C. CONTINUOUSLY IN D-334.410 (HARVEY POINT R-5301). D. 0700-2000 LOCAL MON-FRI BEGINNING AT 37-30.00N 075-34.50W TO 37-30.00N 075-30.00W TO 37-00.00N 075-30.00W TO 37-00.00N 075-54.00W TO 37-03.00N 075-54.00W THEN 3 NM FROM AND PARALLEL TO THE SHORELINE THEN TO",
+      "has_geometry": true
+    },
+    {
+      "sector": "East Coast Guard District (dpw)",
+      "category": "USCG BNM",
+      "title": "SAFETY/NC-CHERRY POINT OPERATING AREA (CPOA)-HAZOPS-WEEK OF 04-10 JAN 27/HAZ OPS/CGD-E BNM 0582-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4380908",
+      "pubDate": "Wed, 30 Dec 2026 08:35:56 -0600",
+      "description": "1. FIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE CPOA DURING THE SUBJECT WEEK: DATE TIME (LOCAL) SURFACE GRIDS AREA BOUND BY ---- ------------ ------------- ------------- 07 JAN 1845-2215 13-14, 20-23 31-39N6 077-45W3 08 JAN 1815-2145 33-30N9 075-33W8 09 JAN 1800-2130 33-36N5 075-22W6 10 JAN 1745-2115 33-36N5 074-48W3 33-29N7 074-37W1 33-08N4 074-38W2 33-01N7 074-49W4 31-18N3 077-23W9 09 JAN 0800-1300 22 32-39N7 077-24W0 32-39N7 076-50W8 32-12N8 076-50W8 32-20N7 077-20W6 2. FOR SECTOR NORTH CAROLINA, BROADCAST UNTIL CANCELLED. C",
+      "has_geometry": false
+    },
+    {
+      "sector": "East Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "CANCELLATION/CGD-E BNM 0577-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437e9af",
       "pubDate": "Tue, 29 Dec 2026 07:06:41 -0600",
@@ -756,24 +774,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4366da5",
       "pubDate": "Tue, 15 Dec 2026 07:48:47 -0600",
       "description": "1. FIRING EXERCISES HAZARDOUS TO SURFACE VESSELS WILL BE CONDUCTED DURING THE FOLLOWING TIMES AND LOCATIONS IN THE CPOA DURING THE SUBJECT WEEK: DATE TIME (L) SURFACE GRIDS AREA BOUND BY ------- --------- ---------------- --------------------------------- 19 Dec 0345-0730 W-122(13-14, 33-00N6 077-29W5 20 Dec 0315-0700 20-23) 32-20N7 077-20W6 32-12N8 076-49W6 33-36N5 074-52W8 34-01N8 075-19W2 33-00N6 076-42W9 2. FOR SECTOR NORTH CAROLINA, BROADCAST UNTIL CANCELLED. CANCEL AT//210630Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "East Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "SAFETY/NC-NEW TOPSAIL INLET/ATON/CGD-E BNM 0564-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365002",
-      "pubDate": "Mon, 14 Dec 2026 10:57:21 -0600",
-      "description": "1. THE FOLLOWING AIDS TO NAVIGATION HAVE BEEN RELOCATED. A. NEW TOPSAIL INLET BUOY 1 (LLNR 29975) TO APPROXIMATE POSITION 34-20-10.010N, 077-39-17.002W. B. NEW TOPSAIL INLET BUOY 2 (LLNR 29985) TO APPROXIMATE POSITION 34-20-12.001N, 077-39-09.002W. CANCEL AT//281628Z DEC 26// BT",
-      "has_geometry": true
-    },
-    {
-      "sector": "East Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/CGD-E UMIB 0042-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4363648",
-      "pubDate": "Sun, 13 Dec 2026 08:57:45 -0600",
-      "description": "1. CANCEL SUBJ: URGENT MARINE INFORMATION BROADCAST //D// BROADCAST AT N// CGD-E UMIB 0042-26 NEW BERN NC TO DAYTONA FL AT 130300Z DEC 26, U.S. COAST GUARD SECTOR NORTH CAROLINA HAS RECIEVED A REPORT OF AN UNREPORTED 36 FT WHITE BAYFIELD S/V KOLIBRIE WITH A WILLIAM SCOTT ELLIOT AND DOUG AND LISA BRANDOW ON BOARD. THE S/V DEPARTED FROM NEWBERN NC ENROUTE TO DAYTONA FL. ALL MARINERS TRANSITING THROUGH THIS AREA ARE REQUESTED TO KEEP A SHARP LOOKOUT, IF THE VESSEL IS SPOTTED PLEASE MAKE CONTACT, AND MAKE ALL REPORTS TO SECTOR NORTH CAROLINA THROUGH RCC NORFOLK. PHONE: 757-398-6231 EMAIL: RCCNORFO",
       "has_geometry": false
     },
     {
@@ -2328,6 +2328,15 @@
       "sector": "Pacific Hazardous Weather Outlook",
       "category": "GPS & Weather",
       "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4380905",
+      "pubDate": "Wed, 30 Dec 2026 08:35:03 -0600",
+      "description": "The latest briefing for the Pacific Coast is attached. This update covers the continued large swell that will impact the entire U.S. west coast over the next few days. Gale-force winds up to 40-45 kt can be expected in spots, but the 12-18 ft swell, with peak values approaching 25 ft will continue to be a threat into Fri. If there are any questions email ncep.otc.marine-ops@noaa.gov The next scheduled briefing will be Thursday, December 31 by 1200 PST or 2000 UTC. Thank you! USCG DEC 30 2026 - Pacific.pdf",
+      "has_geometry": false
+    },
+    {
+      "sector": "Pacific Hazardous Weather Outlook",
+      "category": "GPS & Weather",
+      "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437eb0f",
       "pubDate": "Tue, 29 Dec 2026 08:11:09 -0600",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the next in a series of strong low pressure systems affecting the central and northern west coast waters. Winds near the inner waters are expected to approach 50-55 kt gusting up to 65 kt and seas will build to 24-28 ft. Conditions begin to improve on Wed, but long period swell will continue through the week as additional waves of storminess move farther south toward the southern waters. If there are any questions email ncep.otc.marine-ops@noaa.gov The next scheduled briefing will be Wednesday, December 30 by 1200 PST or",
@@ -2538,15 +2547,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40f9e3a",
       "pubDate": "Mon, 23 Mar 2026 11:52:41 -0500",
       "description": "The latest briefing for the Pacific Coast is attached. This update covers the fast-moving, strengthening low pressure system that will move near the Oregon and Washington waters later tonight into Tuesday spreading winds of 45-50 knots, gusting to 60 knots, and seas building to 12-18 ft with max seas to 20 ft. If there are any questions email ncep.opc.idss@noaa.gov The next scheduled briefing will be Tuesday, MAR 24, by noon PDT. Thank you! USCG MAR 23 2026 - Pacific.pdf",
-      "has_geometry": false
-    },
-    {
-      "sector": "Pacific Hazardous Weather Outlook",
-      "category": "GPS & Weather",
-      "title": "Situational Update - Hazardous Weather Outlook for the Pacific Coast",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/40f7929",
-      "pubDate": "Sun, 22 Mar 2026 10:44:30 -0500",
-      "description": "The latest briefing for the Pacific Coast is attached, updated for fast-moving, strengthening low pressure moving off of the Pacific Northwest by Tuesday with areas of storm-force sustained winds and gusts to near hurricane force. The next briefing will be an update Monday, March 23 by noon PDT. If there are any questions email ncep.opc.idss@noaa.gov USCG MAR 22 2026 - Pacific.pdf",
       "has_geometry": false
     },
     {
@@ -4352,6 +4352,15 @@
     {
       "sector": "Sector Houston/Galveston",
       "category": "USCG BNM",
+      "title": "UPDATE/HOUSTON SHIP CHANNEL /ATON/SEC SHG BNM 0625-26 UPDATE-1",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438090b",
+      "pubDate": "Wed, 30 Dec 2026 08:36:36 -0600",
+      "description": "HOUSTON SHIP CHANNEL LIGHTED BUOY 25 (LLNR 23955) AID IS REPORTED AS EXTINGUISHED. CANCEL AT//131200Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Houston/Galveston",
+      "category": "USCG BNM",
       "title": "SAFETY/HOUSTON SHIP CHANNEL /ATON/SEC SHG BNM 0625-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43800e4",
       "pubDate": "Tue, 29 Dec 2026 22:44:39 -0600",
@@ -4563,15 +4572,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4365069",
       "pubDate": "Mon, 14 Dec 2026 10:50:46 -0600",
       "description": "SABINE PASS LIGHT 39 (LLNR 22635) TRLB IS OFF STATION NEAR PORT ARTHUR CANAL LIGHT 40 CANCEL AT//281800Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Houston/Galveston",
-      "category": "USCG BNM",
-      "title": "SAFETY/TEXAS - HOUSTON SHIP CHANNEL/ATON/SEC SHG BNM 0609-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4363fb3",
-      "pubDate": "Sun, 13 Dec 2026 22:18:01 -0600",
-      "description": "HOUSTON SHIP CHANNEL LIGHT 130 (LLNR 25720) IS REPORTED DESTORYED. CANCEL AT//280414Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -4802,6 +4802,15 @@
     {
       "sector": "Sector Jacksonville",
       "category": "USCG BNM",
+      "title": "SAFETY/TROUT RIVER/ATON/SEC JAX BNM 0240-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43808ff",
+      "pubDate": "Wed, 30 Dec 2026 08:33:34 -0600",
+      "description": "1. TROUT RIVER RANGE REAR LIGHT (LLNR 7535) IS REPORTED DIMLY LIT. 2. ALL MARINERS BE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//131211Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Jacksonville",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC JAX BNM 0238-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437fc0a",
       "pubDate": "Tue, 29 Dec 2026 16:49:20 -0600",
@@ -5013,15 +5022,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4355379",
       "pubDate": "Sun, 06 Dec 2026 10:09:34 -0600",
       "description": "1. ST MARY'S SOUTH JETTY BUOY B (LLNR 6615) IS REPORTED OFF STATION. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//201513Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Jacksonville",
-      "category": "USCG BNM",
-      "title": "SAFETY/HALIFAX RIVER/ATON/SEC JAX BNM 0225-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43542ee",
-      "pubDate": "Sat, 05 Dec 2026 10:53:52 -0600",
-      "description": "1. HALIFAX RIVER DAYBEACON 42 (LLNR 40185) IS REPORTED MISSING 01 DAYBOARD. 2. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//191642Z DEC 26// BT",
       "has_geometry": false
     },
     {
@@ -6827,6 +6827,15 @@
     {
       "sector": "Sector New Orleans",
       "category": "USCG BNM",
+      "title": "SAFETY/LA-LMR/ATON/SEC NOLA BNM 0725-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438084d",
+      "pubDate": "Wed, 30 Dec 2026 08:38:34 -0600",
+      "description": "THE CG RCVD A RPT OF A GREEN CAN BUOY OFF STATION IVO OF LMR MM 215 APROX. 600FT OFF OF THE LEFT DESCENDING BANK. ALL MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION AND RPT ALL UPDATES TO USCG SECTOR NEW ORLEANS. CANCEL AT//131403Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector New Orleans",
+      "category": "USCG BNM",
       "title": "CANCELLATION - MULTIPLE/SEC NOLA",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43801f5",
       "pubDate": "Wed, 30 Dec 2026 00:16:02 -0600",
@@ -7039,15 +7048,6 @@
       "pubDate": "Fri, 18 Dec 2026 11:54:41 -0600",
       "description": "THE CG RCVD NOTIFICATION THAT SOUTH MARSH ISLAND BLOCK 238 PLATFROM CA NAV-AID LIGHT IS EXTINGUISHED IN POSN 28-59-26.8N 91-52-28.1W MARINERS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//011721Z JAN 27// BT",
       "has_geometry": true
-    },
-    {
-      "sector": "Sector New Orleans",
-      "category": "USCG BNM",
-      "title": "SAFETY/LA - PORT ALLEN ROUTE MM 01/ATON/SEC NOLA BNM 0707-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436ee6a",
-      "pubDate": "Fri, 18 Dec 2026 11:52:50 -0600",
-      "description": "THE CG RECIEVED REPORT THAT UNTIL DECEMBER 21ST 2026 AT 7PM, A PARTIAL CHANNEL BLOCKAGE WILL OCCUR AT PORT ALLEN ROUTE, MILE MARKER 1, NEAR PERFORMANCE CONTRACTORS SHIPYARD DUE TO BARGE OPERATIONS IN THE VICINITY. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION AND TO MAKE PASSING ARRANGMENTS WITH TUGS VIA VHF/FM CHANNEL 13. FOR MORE INFORMATION CONTACT THE MARINE SAFETY UNIT MORGAN CITY WATERWAYS MANAGEMENT DIVISION AT 985-397-3277. CANCEL AT//220100Z DEC 26// BT",
-      "has_geometry": false
     },
     {
       "sector": "Sector New York",
@@ -7952,6 +7952,15 @@
     {
       "sector": "Sector Ohio Valley",
       "category": "USCG BNM",
+      "title": "SAFETY/OHIO RIVER/SAFETY ZONE/SEC OHV BNM 0640-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4380848",
+      "pubDate": "Wed, 30 Dec 2026 08:37:43 -0600",
+      "description": "THE CAPTAIN OF THE PORT PITTSBURGH HAS ESTABLISHED A FULL RIVER SAFETY ZONE ON THE OHIO RIVER FROM MILE MARKER 73 TO MILE MARKER 74. THIS SAFETY ZONE WILL BE IN EFFECT 31 DECEMBER 2026 FROM 11:00 P.M. UNTIL 01 JANUARY 2027 01:00 A.M. ENTRY OF VESSELS OR PERSONS INTO THIS ZONE IS PROHIBITED UNLESS AUTHORIZED BY THE COAST GUARD CAPTAIN OF THE PORT PITTSBURGH. THE COAST GUARD CAN BE REACHED ON VHF-FM CHANNEL 16. CANCEL AT//010700Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Ohio Valley",
+      "category": "USCG BNM",
       "title": "SAFETY/OHIO RIVER/ATON/SEC OHV BNM 0639-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437fe69",
       "pubDate": "Tue, 29 Dec 2026 19:24:36 -0600",
@@ -8163,15 +8172,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436aa1a",
       "pubDate": "Wed, 16 Dec 2026 13:55:11 -0600",
       "description": "The Wilson lock's IS CLOSED at mile marker 259.1 on the TENNESSEE river FROM DECEMBER 16, 2026 AT 1:30 P.M. UNTIL 4:30 p.m. for repairs. For more information on this event please contact the lock master via the radio. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Ohio Valley",
-      "category": "USCG BNM",
-      "title": "SAFETY/CUMBERLAND RIVER MM 190.7-191.1/CLOSURE/SEC OHV BNM 0625-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436aa16",
-      "pubDate": "Wed, 16 Dec 2026 13:54:51 -0600",
-      "description": "THE CAPTAIN OF THE PORT SECTOR OHIO VALLEY ADVISES ALL MARINERS THAT A TEMPORARY CLOSURE WILL BE IN EFFECT ON THE CUMBERLAND RIVER BETWEEN MILE MARKER 190.7 THROUGH 191.1 ADJACENT TO NISSAN STADIUM DUE TO THE TENNESSEE TITANS GAME DRONE SHOW. THE DRONE DISPLAY WILL BE TAKING PLACE DURING THE HALFTIME OF THE TITANS NFL GAME AND IS EXPECTED TO LAST FOR A 30 MINUTE PERIOD BETWEEN 12:30 P.M. AND 1:30. FOR MORE INFORMATION ON THIS EVENT PLEASE CONTACT THE EVENT MANAGER AT (931) 265-7864. CANCEL AT//171918Z DEC 26// BT",
       "has_geometry": false
     },
     {

@@ -1151,79 +1151,6 @@
         "coordinates": [
           [
             [
-              -84.49033999999995,
-              39.10766000000007
-            ],
-            [
-              -84.49342999999999,
-              39.10435000000007
-            ],
-            [
-              -84.49488999999994,
-              39.10242000000005
-            ],
-            [
-              -84.49788999999998,
-              39.09979000000004
-            ],
-            [
-              -84.50232999999997,
-              39.097120000000075
-            ],
-            [
-              -84.50048999999996,
-              39.09526000000005
-            ],
-            [
-              -84.49794999999995,
-              39.096400000000074
-            ],
-            [
-              -84.49151999999998,
-              39.101600000000076
-            ],
-            [
-              -84.48685999999998,
-              39.106940000000066
-            ],
-            [
-              -84.49033999999995,
-              39.10766000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 61092,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1798416000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.49034,39.10766],[-84.49343,39.10435],[-84.49489,39.10242],[-84.49789,39.09979],[-84.50233,39.09712],[-84.50049,39.09526],[-84.49795,39.0964],[-84.49152,39.1016],[-84.48686,39.10694],[-84.49034,39.10766]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1798462016000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "On December 28, 2026, from 8:00 a.m. until 10:00 a.m., and again from 10:30 p.m. December 28, 2026, until 12:30 a.m. December 29, 2026, the U.S. Coast Guard COTP Ohio Valley has established a Safety Zone between approximate Miles 469.0 and 470.0.  Entry into this zone is prohibited to all vessels unless otherwise authorized by the U.S. Coast Guard, or a designated representative.  Mariners may contact the U.S. Coast Guard Sector Ohio Valley via VHF-FM Channel 16, or at (800) 253-7465, for additional information.",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 61092,
-        "MODIFIED_DATE": 1798463618000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 61092,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Lower Mississippi River - Ohio River/General/LAA/RNA/Safety Zone",
-        "TYPE": "Safety Zone",
-        "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -90.05144999999999,
               29.961490000000026
             ],
@@ -1369,213 +1296,6 @@
         "TYPE": "Security Zone",
         "WATERWAY_NAME": "New Orleans Harbor",
         "WTRW_UID": 100116385060
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -95.08938999999998,
-              29.767310000000066
-            ],
-            [
-              -95.09237999999999,
-              29.764400000000023
-            ],
-            [
-              -95.08990999999997,
-              29.762270000000058
-            ],
-            [
-              -95.08458999999999,
-              29.765930000000026
-            ],
-            [
-              -95.08795999999995,
-              29.766230000000064
-            ],
-            [
-              -95.08938999999998,
-              29.767310000000066
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 61151,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1798416000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.08939,29.76731],[-95.09238,29.7644],[-95.08991,29.76227],[-95.08459,29.76593],[-95.08796,29.76623],[-95.08939,29.76731]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1798483552000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Old River - Houston Ship Channel - VTS Waterway Closure --- On: 2026-12-29 --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no vessel movements inbound or outbound near the mouth of the Old River, from 10:00 a.m. to 1:00 p.m., due to dredge pipeline operations.  Vessels will not be allowed to stop or push-in along the channel during the closure.  Houston Ship Channel traffic will be unaffected.  For additional information on the closure, mariners can contact the U.S. Coast Guard VTS Houston-Galveston at (281) 464-4837.",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 61151,
-        "MODIFIED_DATE": 1798484737000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 61151,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/LAA/RNA/COTP Restriction",
-        "TYPE": "COTP Restriction",
-        "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -95.01972999999998,
-              29.717110000000048
-            ],
-            [
-              -95.02216999999996,
-              29.717010000000073
-            ],
-            [
-              -95.02249999999998,
-              29.71112000000005
-            ],
-            [
-              -95.01950999999997,
-              29.711140000000057
-            ],
-            [
-              -95.01961999999997,
-              29.713700000000074
-            ],
-            [
-              -95.01972999999998,
-              29.717110000000048
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 61152,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1798416000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-95.01973,29.71711],[-95.02217,29.71701],[-95.0225,29.71112],[-95.01951,29.71114],[-95.01962,29.7137],[-95.01973,29.71711]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1798483924000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Houston Ship Channel - VTS Waterway Closure --- On: 2026-12-29 --- U.S. Coast Guard Vessel Traffic Service Houston-Galveston directs no vessel movements in the Houston Ship Channel at Houston Ship Channel Light 107 (LLNR-25220), from 10:00 a.m. to 2:00 p.m., due to dredge pipeline operations.  Vessels will not be allowed to stop or push-in along the channel during the closure.  For additional information on the closure, mariners can contact the U.S. Coast Guard VTS Houston-Galveston at (281) 464-4837.",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 61152,
-        "MODIFIED_DATE": 1798484653000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
-        "MSI_GROUP": "General",
-        "MSI_UID": 61152,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/LAA/RNA/COTP Restriction",
-        "TYPE": "COTP Restriction",
-        "WATERWAY_NAME": "Houston Ship Channel",
-        "WTRW_UID": 100116385131
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -84.46721999999994,
-              39.12290000000007
-            ],
-            [
-              -84.46841999999998,
-              39.12282000000005
-            ],
-            [
-              -84.47195999999997,
-              39.12197000000003
-            ],
-            [
-              -84.47552999999994,
-              39.12032000000005
-            ],
-            [
-              -84.47820999999999,
-              39.11928000000006
-            ],
-            [
-              -84.47789999999998,
-              39.118750000000034
-            ],
-            [
-              -84.47552999999994,
-              39.119650000000036
-            ],
-            [
-              -84.47150999999997,
-              39.121410000000026
-            ],
-            [
-              -84.46721999999994,
-              39.12197000000003
-            ],
-            [
-              -84.46244999999999,
-              39.12194000000005
-            ],
-            [
-              -84.45918999999998,
-              39.12146000000007
-            ],
-            [
-              -84.45873999999998,
-              39.12213000000003
-            ],
-            [
-              -84.46134999999998,
-              39.12264000000005
-            ],
-            [
-              -84.46412999999995,
-              39.12285000000003
-            ],
-            [
-              -84.46721999999994,
-              39.12290000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 61172,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1798502400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.46722,39.1229],[-84.46842,39.12282],[-84.47196,39.12197],[-84.47553,39.12032],[-84.47821,39.11928],[-84.4779,39.11875],[-84.47553,39.11965],[-84.47151,39.12141],[-84.46722,39.12197],[-84.46245,39.12194],[-84.45919,39.12146],[-84.45874,39.12213],[-84.46135,39.12264],[-84.46413,39.12285],[-84.46722,39.1229]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1798548704000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "On December 29, 2026, from 8:00 a.m. until 3:00 p.m., the U.S. Coast Guard COTP Ohio Valley has established a Safety Zone 100 yards off the RDB, between approximate Miles 467.0 and 468.0.  Entry into this zone is prohibited to all vessels unless otherwise authorized by the U.S. Coast Guard, or a designated representative.  Mariners may contact the U.S. Coast Guard Sector Ohio Valley via VHF-FM Channel 16, or at (800) 253-7465, for additional information.",
-        "END_DATE": 1798675199000,
-        "ESRI_OID": 61172,
-        "MODIFIED_DATE": 1798549830000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 61172,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "LAA/RNA",
-        "TITLE": "Lower Mississippi River - Ohio River/General/LAA/RNA/Security Zone",
-        "TYPE": "Security Zone",
-        "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306
       },
       "type": "Feature"
     },
@@ -1774,6 +1494,111 @@
         "TYPE": "Safety Zone",
         "WATERWAY_NAME": "Sector New York, Submerged Lands Act (SLA)",
         "WTRW_UID": 100116382294
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.05149999999998,
+              29.961400000000026
+            ],
+            [
+              -90.05455999999998,
+              29.961080000000038
+            ],
+            [
+              -90.05639999999994,
+              29.960450000000037
+            ],
+            [
+              -90.05961999999994,
+              29.958600000000047
+            ],
+            [
+              -90.06200999999999,
+              29.95619000000005
+            ],
+            [
+              -90.06277999999998,
+              29.954450000000065
+            ],
+            [
+              -90.06272999999999,
+              29.951790000000074
+            ],
+            [
+              -90.06219999999996,
+              29.94873000000007
+            ],
+            [
+              -90.06199999999995,
+              29.948140000000024
+            ],
+            [
+              -90.05548999999996,
+              29.948390000000074
+            ],
+            [
+              -90.05611999999996,
+              29.950370000000078
+            ],
+            [
+              -90.05581999999998,
+              29.951080000000047
+            ],
+            [
+              -90.05592999999999,
+              29.953370000000064
+            ],
+            [
+              -90.05553999999995,
+              29.954740000000072
+            ],
+            [
+              -90.05482999999998,
+              29.95560000000006
+            ],
+            [
+              -90.05351999999993,
+              29.955840000000023
+            ],
+            [
+              -90.05117999999999,
+              29.955800000000067
+            ],
+            [
+              -90.05149999999998,
+              29.961400000000026
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61228,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.0515,29.9614],[-90.05456,29.96108],[-90.0564,29.96045],[-90.05962,29.9586],[-90.06201,29.95619],[-90.06278,29.95445],[-90.06273,29.95179],[-90.0622,29.94873],[-90.062,29.94814],[-90.05549,29.94839],[-90.05612,29.95037],[-90.05582,29.95108],[-90.05593,29.95337],[-90.05554,29.95474],[-90.05483,29.9556],[-90.05352,29.95584],[-90.05118,29.9558],[-90.0515,29.9614]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798638904000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Mississippi River - New Orleans Harbor - VTS Restriction --- From: 2026-12-31 To: 2027-01-01 --- The U.S. Coast Guard Vessel Traffic Service (VTS) Lower Mississippi River will implement VTS Measures to temporarily close the Mississippi River between Mile 94.0 and 95.0 (Algiers Point), AHOP, for the New Years Eve Crescent City Countdown Club fireworks display.  The closure will take place from 11:45 p.m., December 31, 2026, through 12:30 a.m., January 1, 2027.  Mariners will not be permitted to transit this area for the duration of the closure.  For additional information, mariners can contact (985) 789-6812 or (504) 365-2514.  VHF-FM Channels: 12, 67, or 1005",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 61228,
+        "MODIFIED_DATE": 1798643521000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61228,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "LAA/RNA",
+        "TITLE": "Head Of Passes To New Orleans - New Orleans Harbor/General/LAA/RNA/COTP Restriction",
+        "TYPE": "COTP Restriction",
+        "WATERWAY_NAME": "New Orleans Harbor",
+        "WTRW_UID": 100116385060
       },
       "type": "Feature"
     }
