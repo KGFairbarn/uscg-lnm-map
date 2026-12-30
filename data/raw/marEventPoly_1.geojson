@@ -1720,6 +1720,139 @@
         "coordinates": [
           [
             [
+              -122.41166999999996,
+              37.81325000000004
+            ],
+            [
+              -122.42127999999997,
+              37.81295000000006
+            ],
+            [
+              -122.42320999999998,
+              37.811860000000024
+            ],
+            [
+              -122.42389999999995,
+              37.81108000000006
+            ],
+            [
+              -122.42419999999998,
+              37.81027000000006
+            ],
+            [
+              -122.42578999999995,
+              37.810100000000034
+            ],
+            [
+              -122.42578999999995,
+              37.807830000000024
+            ],
+            [
+              -122.42458999999997,
+              37.80705000000006
+            ],
+            [
+              -122.42346999999995,
+              37.80729000000008
+            ],
+            [
+              -122.42205999999999,
+              37.80796000000004
+            ],
+            [
+              -122.42119999999994,
+              37.808880000000045
+            ],
+            [
+              -122.42342999999994,
+              37.81044000000003
+            ],
+            [
+              -122.42097999999999,
+              37.81179000000003
+            ],
+            [
+              -122.41183999999998,
+              37.811960000000056
+            ],
+            [
+              -122.40050999999994,
+              37.80796000000004
+            ],
+            [
+              -122.39192999999995,
+              37.79844000000003
+            ],
+            [
+              -122.39067999999997,
+              37.79433000000006
+            ],
+            [
+              -122.38518999999997,
+              37.791480000000035
+            ],
+            [
+              -122.38329999999996,
+              37.793420000000026
+            ],
+            [
+              -122.38677999999999,
+              37.79782000000006
+            ],
+            [
+              -122.39153999999996,
+              37.80332000000004
+            ],
+            [
+              -122.39664999999997,
+              37.80840000000006
+            ],
+            [
+              -122.40193,
+              37.81129000000004
+            ],
+            [
+              -122.40874999999994,
+              37.81302000000005
+            ],
+            [
+              -122.41166999999996,
+              37.81325000000004
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 60996,
+      "properties": {
+        "ATU": 11,
+        "BEGIN_DATE": 1798761600000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-122.41167,37.81325],[-122.42128,37.81295],[-122.42321,37.81186],[-122.4239,37.81108],[-122.4242,37.81027],[-122.42579,37.8101],[-122.42579,37.80783],[-122.42459,37.80705],[-122.42347,37.80729],[-122.42206,37.80796],[-122.4212,37.80888],[-122.42343,37.81044],[-122.42098,37.81179],[-122.41184,37.81196],[-122.40051,37.80796],[-122.39193,37.79844],[-122.39068,37.79433],[-122.38519,37.79148],[-122.3833,37.79342],[-122.38678,37.79782],[-122.39154,37.80332],[-122.39665,37.8084],[-122.40193,37.81129],[-122.40875,37.81302],[-122.41167,37.81325]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798042217000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "The South End Rowing Club and Dolphin Club will conduct the annual New Year\u2019s Day Bay Bridge Swim on January 1, 2027, from 0900 to 1200. Swimmers will enter the water from SFFD Boathouse No. 35 and proceed along the San Francisco waterfront to Aquatic Park Cove. Rigid-hull inflatable boats, kayaks, and San Francisco Police Department marine personal watercraft will support the event. Latitude and longitude coordinates and VHF-FM channels monitored were not provided. Mariners are advised to maintain a safe distance from swimmers and escort vessels and to transit the area with caution. For further information or comments, contact Lead Pilot Sean Johnson at 925-336-9534.",
+        "END_DATE": 1798934399000,
+        "ESRI_OID": 60996,
+        "MODIFIED_DATE": 1798045657000,
+        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanfraoakbaybriwescro:sanfrabaynorcha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 60996,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "San Francisco Oakland Bay Bridge West Crossing - San Francisco Bay North Channel/General/Marine Events/Swim",
+        "TYPE": "Swim",
+        "WATERWAY_NAME": "San Francisco Bay North Channel",
+        "WTRW_UID": 100116385434
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -122.27411999999998,
               47.742260000000044
             ],
@@ -1959,6 +2092,63 @@
         "TYPE": "Regatta (Race)",
         "WATERWAY_NAME": "Sector San Diego, Submerged Lands Act (SLA)",
         "WTRW_UID": 100116385453
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -82.57872999999995,
+              27.879910000000052
+            ],
+            [
+              -82.61000999999999,
+              27.870670000000075
+            ],
+            [
+              -82.54920999999996,
+              27.863320000000044
+            ],
+            [
+              -82.54172999999997,
+              27.863460000000032
+            ],
+            [
+              -82.53638999999998,
+              27.868780000000072
+            ],
+            [
+              -82.57872999999995,
+              27.879910000000052
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61206,
+      "properties": {
+        "ATU": 7,
+        "BEGIN_DATE": 1798502400000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-82.57873,27.87991],[-82.61001,27.87067],[-82.54921,27.86332],[-82.54173,27.86346],[-82.53639,27.86878],[-82.57873,27.87991]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798593878000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Marine Events/Swim\n61206\n\nVessels are requested to exercise caution in the vicinity South of Gandy Bridge starting at 8 a.m. until 12 noon on January 10, 2027. For the period annotated, there will be 150 swimmers and 150 kayakers traversing Tampa Bay from West (Gandy Beach) to East ( American Legion). Vessels are requested to exercise extreme caution on the East side of Tampa Bay North of Port Tampa and South of Gandy Bridge. Swimmers and kayakers will be crossing the deep-water channel .5 NM North of C \u201c11 K\u201d. Race officials will be monitoring VHF-FM channels 16 and 69.",
+        "END_DATE": 1799711999000,
+        "ESRI_OID": 61206,
+        "MODIFIED_DATE": 1798593911000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:secsaipetexcecozon:secsaipettersea:secsaipetsublanact:mulkeycha:tambaycutfcha:cutgcha:tambaycutjcha:cutkcha:sougancha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61206,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Events",
+        "TITLE": "Cut K Channel - South Gandy Channel/General/Marine Events/Swim",
+        "TYPE": "Swim",
+        "WATERWAY_NAME": "South Gandy Channel",
+        "WTRW_UID": 100116383327
       },
       "type": "Feature"
     }
