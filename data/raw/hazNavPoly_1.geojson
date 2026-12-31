@@ -5473,63 +5473,6 @@
         "coordinates": [
           [
             [
-              -89.59809999999999,
-              29.268590000000074
-            ],
-            [
-              -89.59826999999996,
-              29.266860000000065
-            ],
-            [
-              -89.59726999999998,
-              29.266850000000034
-            ],
-            [
-              -89.59687999999994,
-              29.267360000000053
-            ],
-            [
-              -89.59733999999997,
-              29.268440000000055
-            ],
-            [
-              -89.59809999999999,
-              29.268590000000074
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 44295,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1779408000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.5981,29.26859],[-89.59827,29.26686],[-89.59727,29.26685],[-89.59688,29.26736],[-89.59734,29.26844],[-89.5981,29.26859]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1779453637000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Scofield Bay \u2013 Uncharted and Unlit Platforms --- Reported: 2026-05-22 --- Uncharted, unlit platforms and piles have been reported in Scofield Bay, on May 22, 2026.  Mariners are urged to avoid this area.",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 44295,
-        "MODIFIED_DATE": 1779455135000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 44295,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "Sector New Orleans, Territorial Sea - Sector New Orleans, Submerged Land Act (SLA)/General/Hazards To Navigation/Obstructions",
-        "TYPE": "Obstructions",
-        "WATERWAY_NAME": "Sector New Orleans, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384639
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -94.77420999999998,
               29.338870000000043
             ],
@@ -6698,59 +6641,6 @@
         "TYPE": "Hazards",
         "WATERWAY_NAME": "NAVAREA IV",
         "WTRW_UID": 100116382366
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -97.05964999999998,
-              25.978060000000028
-            ],
-            [
-              -97.06873999999999,
-              25.977950000000078
-            ],
-            [
-              -97.06873999999999,
-              25.972800000000063
-            ],
-            [
-              -97.05953999999997,
-              25.972780000000057
-            ],
-            [
-              -97.05964999999998,
-              25.978060000000028
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 13074,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1741564800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-97.05965,25.97806],[-97.06874,25.97795],[-97.06874,25.9728],[-97.05954,25.97278],[-97.05965,25.97806]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1741619884000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Gulf of America - Obstruction --- Reported: 2025-03-10 --- Industrial debris has been reported in the Gulf of America, south of the Brazos Santiago Pass South Anchorage.  Industrial debris can range in size and may be completely submerged or visible above the waterline.  Mariners are urged to avoid the area.",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 13074,
-        "MODIFIED_DATE": 1767110728000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:seccorchrexcecozon:seccorchrtersea:seccorchrsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 13074,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "General/Hazards To Navigation/Obstructions",
-        "TYPE": "Obstructions",
-        "WATERWAY_NAME": "Sector Corpus Christi, Submerged Land Act (SLA)",
-        "WTRW_UID": 100116384647
       },
       "type": "Feature"
     },

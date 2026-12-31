@@ -3280,59 +3280,6 @@
         "coordinates": [
           [
             [
-              -71.38614999999999,
-              41.76905000000005
-            ],
-            [
-              -71.38769999999994,
-              41.76903000000004
-            ],
-            [
-              -71.38746999999995,
-              41.767660000000035
-            ],
-            [
-              -71.38608999999997,
-              41.76794000000007
-            ],
-            [
-              -71.38614999999999,
-              41.76905000000005
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 58400,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1794528000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-71.38615,41.76905],[-71.3877,41.76903],[-71.38747,41.76766],[-71.38609,41.76794],[-71.38615,41.76905]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1794601382000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Dredging\n\nFrom: 2026-11-13 To: 2026-12-31\n\nLocation:\n41-46-08.580N/071-23-10.140W\n41-46-04.584N/071-23-09.924W\n41-46-03.576N/071-23-14.892W\n41-46-08.508N/071-23-15.720W\n41-46-08.580N/071-23-10.140W\nMariners are advised that OSM Marine will conduct Maintenance dredging inside marina basin of the Rhode Island Yacht Club with disposal of the material into the Providence River CAD cell. from November 18 through December 31, 2026. There will be 8 \u2013 10 dumps over the course of the project. The primary work site is located near 41\u00b0 48\u2019 33.28\u2032\u201dN, 71\u00b023\u2019 47.83\u2032\u201dW, with a lay barge positioned near Buoy 19 at approximately 41\u00b001.3\u2032 N, 73\u00b007.1\u2032 W. Vessels may contact project equipment on VHF-FM Channels 13 and 16. Mariners are urged to proceed at their slowest safe speed to minimize wake and use caution when passing.\n",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 58400,
-        "MODIFIED_DATE": 1795006065000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon:secsounewengtersea:secsounewengsublanact:easapp:easpas:prorivapp:proriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 58400,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Providence River Approach - Providence River/General/Marine Construction (Excluding Bridges)/Dredging",
-        "TYPE": "Dredging",
-        "WATERWAY_NAME": "Providence River",
-        "WTRW_UID": 100116382348
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -74.25588999999997,
               40.55525000000006
             ],
@@ -5814,59 +5761,6 @@
         "coordinates": [
           [
             [
-              -84.97364999999996,
-              38.775510000000054
-            ],
-            [
-              -84.97371999999996,
-              38.77469000000008
-            ],
-            [
-              -84.95885999999996,
-              38.77331000000004
-            ],
-            [
-              -84.95873999999998,
-              38.77410000000003
-            ],
-            [
-              -84.97364999999996,
-              38.775510000000054
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 56929,
-      "properties": {
-        "ATU": 2,
-        "BEGIN_DATE": 1792627200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-84.97365,38.77551],[-84.97372,38.77469],[-84.95886,38.77331],[-84.95874,38.7741],[-84.97365,38.77551]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1792690004000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Continuing until further notice, the Markland L/D Auxiliary Lock will be closed for repairs.  The Main Chamber will remain open for lockage.  Mariners should take all directions from the Markland L/D operators for current lockage procedures.",
-        "END_DATE": 1798847999000,
-        "ESRI_OID": 56929,
-        "MODIFIED_DATE": 1792696399000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:ohiriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 56929,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Lower Mississippi River - Ohio River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Ohio River",
-        "WTRW_UID": 100116381306
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -82.13724999999994,
               38.862790000000075
             ],
@@ -6869,632 +6763,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Oakland Inner Harbor",
         "WTRW_UID": 100116385443
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -121.86516999999998,
-              38.07030000000003
-            ],
-            [
-              -121.86572999999999,
-              38.06937000000005
-            ],
-            [
-              -121.86584999999997,
-              38.06854000000004
-            ],
-            [
-              -121.86612999999994,
-              38.06791000000004
-            ],
-            [
-              -121.86599999999999,
-              38.06675000000007
-            ],
-            [
-              -121.86612999999994,
-              38.06612000000007
-            ],
-            [
-              -121.86681999999996,
-              38.06514000000004
-            ],
-            [
-              -121.86741999999998,
-              38.06470000000007
-            ],
-            [
-              -121.86812999999995,
-              38.06410000000005
-            ],
-            [
-              -121.86853999999994,
-              38.06335000000007
-            ],
-            [
-              -121.86896999999999,
-              38.06293000000005
-            ],
-            [
-              -121.86936999999995,
-              38.06268000000006
-            ],
-            [
-              -121.86984999999999,
-              38.062580000000025
-            ],
-            [
-              -121.87087999999994,
-              38.061770000000024
-            ],
-            [
-              -121.87172999999996,
-              38.061600000000055
-            ],
-            [
-              -121.87323999999995,
-              38.06092000000007
-            ],
-            [
-              -121.87434999999999,
-              38.06021000000004
-            ],
-            [
-              -121.87458999999996,
-              38.06023000000005
-            ],
-            [
-              -121.87541999999996,
-              38.05954000000003
-            ],
-            [
-              -121.87632999999994,
-              38.05896000000007
-            ],
-            [
-              -121.87760999999995,
-              38.05857000000003
-            ],
-            [
-              -121.87812999999994,
-              38.05832000000004
-            ],
-            [
-              -121.87863999999996,
-              38.05791000000005
-            ],
-            [
-              -121.87902999999994,
-              38.057660000000055
-            ],
-            [
-              -121.87921999999998,
-              38.05761000000007
-            ],
-            [
-              -121.87938999999994,
-              38.05756000000008
-            ],
-            [
-              -121.87941999999998,
-              38.057360000000074
-            ],
-            [
-              -121.88018999999997,
-              38.056850000000054
-            ],
-            [
-              -121.88147999999995,
-              38.05624000000006
-            ],
-            [
-              -121.88156999999995,
-              38.05611000000005
-            ],
-            [
-              -121.88199999999995,
-              38.05594000000008
-            ],
-            [
-              -121.88284999999996,
-              38.055810000000065
-            ],
-            [
-              -121.88393999999994,
-              38.05589000000003
-            ],
-            [
-              -121.88505999999995,
-              38.055810000000065
-            ],
-            [
-              -121.88585999999998,
-              38.05555000000004
-            ],
-            [
-              -121.88704999999999,
-              38.05511000000007
-            ],
-            [
-              -121.88832999999994,
-              38.054580000000044
-            ],
-            [
-              -121.88989999999995,
-              38.054410000000075
-            ],
-            [
-              -121.89124999999996,
-              38.05447000000004
-            ],
-            [
-              -121.89122999999995,
-              38.05433000000005
-            ],
-            [
-              -121.89041999999995,
-              38.054230000000075
-            ],
-            [
-              -121.88995999999997,
-              38.05415000000005
-            ],
-            [
-              -121.88888999999995,
-              38.054320000000075
-            ],
-            [
-              -121.88832999999994,
-              38.05438000000004
-            ],
-            [
-              -121.88820999999996,
-              38.054400000000044
-            ],
-            [
-              -121.88815999999997,
-              38.05451000000005
-            ],
-            [
-              -121.88549999999998,
-              38.05529000000007
-            ],
-            [
-              -121.88516999999996,
-              38.055360000000064
-            ],
-            [
-              -121.88482999999997,
-              38.05543000000006
-            ],
-            [
-              -121.88449999999995,
-              38.05552000000006
-            ],
-            [
-              -121.88373999999999,
-              38.05551000000003
-            ],
-            [
-              -121.88343999999995,
-              38.05553000000003
-            ],
-            [
-              -121.88242999999994,
-              38.05562000000003
-            ],
-            [
-              -121.88094999999998,
-              38.056080000000065
-            ],
-            [
-              -121.88029999999998,
-              38.054580000000044
-            ],
-            [
-              -121.87450999999999,
-              38.05749000000003
-            ],
-            [
-              -121.86947999999995,
-              38.05977000000007
-            ],
-            [
-              -121.86403999999999,
-              38.06407000000007
-            ],
-            [
-              -121.86223999999999,
-              38.07004000000006
-            ],
-            [
-              -121.86516999999998,
-              38.07030000000003
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 59925,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1796774400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.86517,38.0703],[-121.86573,38.06937],[-121.86585,38.06854],[-121.86613,38.06791],[-121.866,38.06675],[-121.86613,38.06612],[-121.86682,38.06514],[-121.86742,38.0647],[-121.86813,38.0641],[-121.86854,38.06335],[-121.86897,38.06293],[-121.86937,38.06268],[-121.86985,38.06258],[-121.87088,38.06177],[-121.87173,38.0616],[-121.87324,38.06092],[-121.87435,38.06021],[-121.87459,38.06023],[-121.87542,38.05954],[-121.87633,38.05896],[-121.87761,38.05857],[-121.87813,38.05832],[-121.87864,38.05791],[-121.87903,38.05766],[-121.87922,38.05761],[-121.87939,38.05756],[-121.87942,38.05736],[-121.88019,38.05685],[-121.88148,38.05624],[-121.88157,38.05611],[-121.882,38.05594],[-121.88285,38.05581],[-121.88394,38.05589],[-121.88506,38.05581],[-121.88586,38.05555],[-121.88705,38.05511],[-121.88833,38.05458],[-121.8899,38.05441],[-121.89125,38.05447],[-121.89123,38.05433],[-121.89042,38.05423],[-121.88996,38.05415],[-121.88889,38.05432],[-121.88833,38.05438],[-121.88821,38.0544],[-121.88816,38.05451],[-121.8855,38.05529],[-121.88517,38.05536],[-121.88483,38.05543],[-121.8845,38.05552],[-121.88374,38.05551],[-121.88344,38.05553],[-121.88243,38.05562],[-121.88095,38.05608],[-121.8803,38.05458],[-121.87451,38.05749],[-121.86948,38.05977],[-121.86404,38.06407],[-121.86224,38.07004],[-121.86517,38.0703]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1796675966000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Marine operations for material placement will be conducted along the eastern side of Van Sickle Island in Solano County, California, from December 9 through December 31, 2026. The project will use crane barge TM20, a tugboat, and a material barge. TM20 will be secured by spuds at various locations within and along the construction area. The crane barge and tugboat will mobilize from Dutra\u2019s Rio Vista Yard to Van Sickle Island. Work will begin at the northeastern corner of the island and progress southward, while loaded material barges will be towed out of the construction area. Work will occur during daylight hours; however, barge maneuvering outside the construction area may continue at all hours. At the end of each shift, the barges and other marine equipment will display steady-burning white lights on all corners. Project vessels will monitor VHF-FM Channels 9 and 16, with Channel 68A as the working channel. Mariners may also contact the project at 707-333-5029. Mariners are advised to exercise extreme caution while transiting the construction site, proceed at their slowest safe speed, and minimize wake. Latitude and longitude coordinates were not provided. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 59925,
-        "MODIFIED_DATE": 1796748892000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay",
-        "MSI_GROUP": "General",
-        "MSI_UID": 59925,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Carquinez Strait - Suisun Bay/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Suisun Bay",
-        "WTRW_UID": 100116385511
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -121.53748999999999,
-              38.21386000000007
-            ],
-            [
-              -121.53799999999995,
-              38.21342000000004
-            ],
-            [
-              -121.53681999999998,
-              38.212090000000046
-            ],
-            [
-              -121.53654999999998,
-              38.211640000000045
-            ],
-            [
-              -121.53671999999995,
-              38.21115000000003
-            ],
-            [
-              -121.53879999999998,
-              38.210680000000025
-            ],
-            [
-              -121.53977999999995,
-              38.21031000000005
-            ],
-            [
-              -121.54070999999999,
-              38.20954000000006
-            ],
-            [
-              -121.54154999999997,
-              38.20711000000006
-            ],
-            [
-              -121.54110999999995,
-              38.20456000000007
-            ],
-            [
-              -121.54453999999998,
-              38.200540000000046
-            ],
-            [
-              -121.54514999999998,
-              38.20002000000005
-            ],
-            [
-              -121.54601999999994,
-              38.198830000000044
-            ],
-            [
-              -121.54652999999996,
-              38.19822000000005
-            ],
-            [
-              -121.54708999999997,
-              38.19732000000005
-            ],
-            [
-              -121.54744,
-              38.19649000000004
-            ],
-            [
-              -121.5478,
-              38.19593000000003
-            ],
-            [
-              -121.54883999999998,
-              38.19533000000007
-            ],
-            [
-              -121.55013999999994,
-              38.194660000000056
-            ],
-            [
-              -121.55120999999997,
-              38.19401000000005
-            ],
-            [
-              -121.55212999999998,
-              38.193350000000066
-            ],
-            [
-              -121.55303999999995,
-              38.19241000000005
-            ],
-            [
-              -121.55501999999996,
-              38.19129000000004
-            ],
-            [
-              -121.55674999999997,
-              38.190450000000055
-            ],
-            [
-              -121.55801999999994,
-              38.189640000000054
-            ],
-            [
-              -121.55892999999998,
-              38.188780000000065
-            ],
-            [
-              -121.55966999999998,
-              38.18796000000003
-            ],
-            [
-              -121.56123999999994,
-              38.18671000000006
-            ],
-            [
-              -121.56261999999998,
-              38.18629000000004
-            ],
-            [
-              -121.56456999999995,
-              38.18568000000005
-            ],
-            [
-              -121.56651999999997,
-              38.18486000000007
-            ],
-            [
-              -121.57143999999994,
-              38.18208000000004
-            ],
-            [
-              -121.57401999999996,
-              38.182030000000054
-            ],
-            [
-              -121.57588999999996,
-              38.181970000000035
-            ],
-            [
-              -121.57707999999997,
-              38.18177000000003
-            ],
-            [
-              -121.57811999999996,
-              38.18118000000004
-            ],
-            [
-              -121.57896,
-              38.179970000000026
-            ],
-            [
-              -121.57944999999995,
-              38.17900000000003
-            ],
-            [
-              -121.58054999999996,
-              38.17676000000006
-            ],
-            [
-              -121.58084999999994,
-              38.17560000000003
-            ],
-            [
-              -121.58042999999998,
-              38.17211000000003
-            ],
-            [
-              -121.58094999999997,
-              38.170420000000036
-            ],
-            [
-              -121.58186999999998,
-              38.16877000000005
-            ],
-            [
-              -121.58281999999997,
-              38.16740000000004
-            ],
-            [
-              -121.58335999999997,
-              38.16613000000007
-            ],
-            [
-              -121.58382999999998,
-              38.16443000000004
-            ],
-            [
-              -121.58454999999998,
-              38.162840000000074
-            ],
-            [
-              -121.58529999999996,
-              38.161410000000046
-            ],
-            [
-              -121.58618999999999,
-              38.159350000000074
-            ],
-            [
-              -121.58705999999995,
-              38.157970000000034
-            ],
-            [
-              -121.58644999999996,
-              38.15769000000006
-            ],
-            [
-              -121.58358999999996,
-              38.163230000000055
-            ],
-            [
-              -121.58230999999995,
-              38.16707000000008
-            ],
-            [
-              -121.58050999999995,
-              38.16923000000003
-            ],
-            [
-              -121.57957999999996,
-              38.17273000000006
-            ],
-            [
-              -121.58021999999994,
-              38.17535000000004
-            ],
-            [
-              -121.57864999999998,
-              38.178960000000075
-            ],
-            [
-              -121.57750999999996,
-              38.18101000000007
-            ],
-            [
-              -121.57461999999998,
-              38.18156000000005
-            ],
-            [
-              -121.57158999999996,
-              38.18157000000008
-            ],
-            [
-              -121.56715999999994,
-              38.183700000000044
-            ],
-            [
-              -121.56440999999995,
-              38.18508000000003
-            ],
-            [
-              -121.56113999999997,
-              38.186060000000055
-            ],
-            [
-              -121.55752999999999,
-              38.18921000000006
-            ],
-            [
-              -121.5555,
-              38.19044000000008
-            ],
-            [
-              -121.55286999999998,
-              38.191940000000045
-            ],
-            [
-              -121.54963999999995,
-              38.194150000000036
-            ],
-            [
-              -121.54722999999996,
-              38.195700000000045
-            ],
-            [
-              -121.54616999999996,
-              38.19747000000007
-            ],
-            [
-              -121.54332999999997,
-              38.200420000000065
-            ],
-            [
-              -121.54029999999995,
-              38.20163000000008
-            ],
-            [
-              -121.53980999999999,
-              38.20232000000004
-            ],
-            [
-              -121.54041999999998,
-              38.20473000000004
-            ],
-            [
-              -121.54091999999997,
-              38.20711000000006
-            ],
-            [
-              -121.53914999999995,
-              38.20999000000006
-            ],
-            [
-              -121.53583999999995,
-              38.210510000000056
-            ],
-            [
-              -121.53505999999999,
-              38.21103000000005
-            ],
-            [
-              -121.53544,
-              38.21177000000006
-            ],
-            [
-              -121.53677999999996,
-              38.21297000000004
-            ],
-            [
-              -121.53748999999999,
-              38.21386000000007
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60390,
-      "properties": {
-        "ATU": 11,
-        "BEGIN_DATE": 1797724800000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-121.53749,38.21386],[-121.538,38.21342],[-121.53682,38.21209],[-121.53655,38.21164],[-121.53672,38.21115],[-121.5388,38.21068],[-121.53978,38.21031],[-121.54071,38.20954],[-121.54155,38.20711],[-121.54111,38.20456],[-121.54454,38.20054],[-121.54515,38.20002],[-121.54602,38.19883],[-121.54653,38.19822],[-121.54709,38.19732],[-121.54744,38.19649],[-121.5478,38.19593],[-121.54884,38.19533],[-121.55014,38.19466],[-121.55121,38.19401],[-121.55213,38.19335],[-121.55304,38.19241],[-121.55502,38.19129],[-121.55675,38.19045],[-121.55802,38.18964],[-121.55893,38.18878],[-121.55967,38.18796],[-121.56124,38.18671],[-121.56262,38.18629],[-121.56457,38.18568],[-121.56652,38.18486],[-121.57144,38.18208],[-121.57402,38.18203],[-121.57589,38.18197],[-121.57708,38.18177],[-121.57812,38.18118],[-121.57896,38.17997],[-121.57945,38.179],[-121.58055,38.17676],[-121.58085,38.1756],[-121.58043,38.17211],[-121.58095,38.17042],[-121.58187,38.16877],[-121.58282,38.1674],[-121.58336,38.16613],[-121.58383,38.16443],[-121.58455,38.16284],[-121.5853,38.16141],[-121.58619,38.15935],[-121.58706,38.15797],[-121.58645,38.15769],[-121.58359,38.16323],[-121.58231,38.16707],[-121.58051,38.16923],[-121.57958,38.17273],[-121.58022,38.17535],[-121.57865,38.17896],[-121.57751,38.18101],[-121.57462,38.18156],[-121.57159,38.18157],[-121.56716,38.1837],[-121.56441,38.18508],[-121.56114,38.18606],[-121.55753,38.18921],[-121.5555,38.19044],[-121.55287,38.19194],[-121.54964,38.19415],[-121.54723,38.1957],[-121.54617,38.19747],[-121.54333,38.20042],[-121.5403,38.20163],[-121.53981,38.20232],[-121.54042,38.20473],[-121.54092,38.20711],[-121.53915,38.20999],[-121.53584,38.21051],[-121.53506,38.21103],[-121.53544,38.21177],[-121.53678,38.21297],[-121.53749,38.21386]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797274030000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "The Dutra Group will conduct marine operations for levee rehabilitation in Georgiana Slough, just north of the Tyler Island Bridge. Waterside work is scheduled to begin on December 20, 2026, and continue through no later than December 31, 2026. Operations will include one crane barge, TM20, a work boat, a tugboat, and rotating flat-deck barges, with one material barge expected to remain on site for most of the project. The crane barge will be spudded at various locations within the construction area. The crane barge and work boats will mobilize from Dutra\u2019s Rio Vista Yard, while the flat-deck barges will transit between the project site and San Rafael Rock Quarry and may use existing moorings along the route and the Sacramento River. Work will occur during daylight hours; however, barge maneuvering outside the construction area may continue at all hours. At the end of each shift, barges and other marine equipment will display steady-burning white lights on all corners. Project vessels will monitor VHF-FM Channels 9 and 16, with Channel 68A as the working channel, and may be contacted at 707-333-5029. Mariners are advised to exercise extreme caution while transiting the construction area, proceed at their slowest safe speed, and minimize wake. For further information or comments, contact Scott Brooks at 707-333-5029. All mariners are advised to transit the area with caution.",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 60390,
-        "MODIFIED_DATE": 1797279505000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis11:secsanfraexcecozon:secsanfratersea:secsanfrasublanact:enttosanfrabay:golgatbri:sanfrabay:sanpabbay:carstr:suibay:sacrivdeewatshicha:sacriv",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60390,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sacramento River Deep Water Ship Channel - Sacramento River/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "TYPE": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
-        "WATERWAY_NAME": "Sacramento River",
-        "WTRW_UID": 100116385523
       },
       "type": "Feature"
     },
@@ -10289,9 +9557,9 @@
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
         "DESCRIPTION": "Houston Ship Channel - Dredge Operation --- From: 2026-10-14 To: 2026-12-31 --- The Dredge NIMITZ will conduct dredging in the Houston Ship Channel from Houston Ship Channel Lighted Buoy 95 (LLNR-24790.1) to Houston Ship Channel Light 109A (LLNR-25265).  Work will be conducted 24-hours a day, 7-days a week.  Dredged material will be pumped through pipeline to Alexander Island.  Subline will cross the channel near the dredge and will be marked with anchor buoys.  Additional on-scene vessels will include a crane barge, two deck barges, a fuel barge, and the T/Vs MISS PAULA, COURTNEY LUNDIN and KIRA MADISON.  Vessels should coordinate with the dredge at least 30-minutes in advance to ensure equipment can be moved from the channel.  Mariners are urged to transit the area with caution and at their slowest safe speed after passing arrangements have been made.  VHF-FM Channels: 13 and 79, POC: (337) 290-6926 or (713) 913-7207",
-        "END_DATE": 1798847999000,
+        "END_DATE": 1806623999000,
         "ESRI_OID": 55068,
-        "MODIFIED_DATE": 1796059879000,
+        "MODIFIED_DATE": 1798725233000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 55068,
@@ -10529,6 +9797,79 @@
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
         "MSI_GROUP": "General",
         "MSI_UID": 61243,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Houston Ship Channel",
+        "WTRW_UID": 100116385131
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -94.98515999999995,
+              29.68667000000005
+            ],
+            [
+              -94.98745999999994,
+              29.685400000000072
+            ],
+            [
+              -94.98972999999995,
+              29.684390000000064
+            ],
+            [
+              -94.99584999999996,
+              29.683350000000075
+            ],
+            [
+              -94.99524999999994,
+              29.681650000000047
+            ],
+            [
+              -94.98957999999999,
+              29.682430000000068
+            ],
+            [
+              -94.98955999999998,
+              29.68223000000006
+            ],
+            [
+              -94.98238999999995,
+              29.682660000000055
+            ],
+            [
+              -94.98294999999996,
+              29.683980000000076
+            ],
+            [
+              -94.98515999999995,
+              29.68667000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61270,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-94.98516,29.68667],[-94.98746,29.6854],[-94.98973,29.68439],[-94.99585,29.68335],[-94.99525,29.68165],[-94.98958,29.68243],[-94.98956,29.68223],[-94.98239,29.68266],[-94.98295,29.68398],[-94.98516,29.68667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798723905000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Barbours Terminal Channel - Houston Ship Channel - Dredge Operation --- From: 2026-12-31 To: Until Further Notice --- The Dredge KINGFISHER and T/V LYNN R will be working in the Barbour\u2019s Cut Flare along the Houston Ship Channel.  An anchor buoy will be staged 20 feet into the entrance to Barbours Cut.  Operations will be conducted 24-hours a day, 7-days a week.  The dredge requests 30-minutes notice for all Barbours Cut vessel traffic.  Mariners are urged to transit the area at their slowest safe speed to minimize wake and proceed with caution.  POC: (361) 920-6786 or (346) 297-7044",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 61270,
+        "MODIFIED_DATE": 1798724668000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:galbayentcha:houshicha",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61270,
         "STATUS": "Approved",
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Galveston Bay Entrance Channel - Houston Ship Channel/General/Marine Construction (Excluding Bridges)/Dredging",
@@ -14120,9 +13461,9 @@
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
         "DESCRIPTION": "Algiers Canal \u2013 GIWW \u2013 Lock Precautions --- From: 2026-06-23 To: Until Further Notice --- Mariners are to avoid making contact with the canal end long guidewall at Algiers Lock, due to deteriorating timbers and wall instability.  Additionally, Algiers Lock is experiencing surges in the lock chamber due to the low water in the Mississippi River and the Algiers Canal.  Tows are to navigate with extreme caution while entering and exiting the lock and at slow safe speeds to avoid the canal long guidewall area entirely.  If mariners experience a surge, it is recommended that they back out slowly while maintaining control to allow the surge to settle.  For up-to-date information, the Lockmaster at Algiers Lock can be reached at (504) 354-1795 or the Lockwall can be contacted at (504) 354-1861.  ",
-        "END_DATE": 1798847999000,
+        "END_DATE": 1806623999000,
         "ESRI_OID": 46962,
-        "MODIFIED_DATE": 1789742455000,
+        "MODIFIED_DATE": 1798725463000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:viamisrivandharcan:algaltrou",
         "MSI_GROUP": "General",
         "MSI_UID": 46962,
@@ -15517,169 +14858,6 @@
         "coordinates": [
           [
             [
-              -69.03332999999998,
-              43.116660000000024
-            ],
-            [
-              -69.43332999999996,
-              42.825000000000045
-            ],
-            [
-              -69.29165999999998,
-              42.708330000000046
-            ],
-            [
-              -68.97499999999997,
-              42.72500000000008
-            ],
-            [
-              -68.84165999999993,
-              42.775000000000034
-            ],
-            [
-              -68.76665999999994,
-              42.825000000000045
-            ],
-            [
-              -69.03332999999998,
-              43.116660000000024
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 39798,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1774310400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-69.03333,43.11666],[-69.43333,42.825],[-69.29166,42.70833],[-68.975,42.725],[-68.84166,42.775],[-68.76666,42.825],[-69.03333,43.11666]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1774361048000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n\nFrom: 2026-04-01 To: 2026-12-31\n\nSAILDRONE INC. intends to conduct operations with up to ten Uncrewed Surface Vehicles (USVs), contracted by the United States Coast Guard District Northeast from 01 April through 31 December 2026. The SAILDRONE VOYAGER is 33 feet in length, 19 feet tall, gray in color with an orange wing, and has a tricolor light on the top wing and is marked \u201cSAILDRONE.\u201d  These vehicles will be operating in waters predominantly offshore of Maine in the New England Grey Zone area, down to 300NM off the coast of Connecticut and New York. Mariners are requested to maintain 500m CPA from the vehicle. The plan for Saildrone USVs is to transit from Portland, Maine ",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 39798,
-        "MODIFIED_DATE": 1774361056000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon",
-        "MSI_GROUP": "General",
-        "MSI_UID": 39798,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Boston, Exclusive Economic Zone (EEZ)/General/Marine Construction (Excluding Bridges)/Survey Operations",
-        "TYPE": "Survey Operations",
-        "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -70.24999999999994,
-              43.25000000000006
-            ],
-            [
-              -70.24999999999994,
-              42.25000000000006
-            ],
-            [
-              -69.99999999999994,
-              42.25000000000006
-            ],
-            [
-              -69.99999999999994,
-              43.25000000000006
-            ],
-            [
-              -70.24999999999994,
-              43.25000000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 39800,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1774310400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-70.25,43.25],[-70.25,42.25],[-70,42.25],[-70,43.25],[-70.25,43.25]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1774361615000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n\nFrom: 2026-04-01 To: 2026-12-31\n\nSAILDRONE INC. intends to conduct operations with up to ten Uncrewed Surface Vehicles (USVs), contracted by the United States Coast Guard District Northeast from 01 April through 31 December 2026. The SAILDRONE VOYAGER is 33 feet in length, 19 feet tall, gray in color with an orange wing, and has a tricolor light on the top wing and is marked \u201cSAILDRONE.\u201d  These vehicles will be operating in waters predominantly offshore of Maine in the New England Grey Zone area, down to 300NM off the coast of Connecticut and New York. Mariners are requested to maintain 500m CPA from the vehicle. The plan for Saildrone USVs is to transit from Portland, Maine ",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 39800,
-        "MODIFIED_DATE": 1774361622000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secbosexcecozon",
-        "MSI_GROUP": "General",
-        "MSI_UID": 39800,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "General/Marine Construction (Excluding Bridges)/Survey Operations",
-        "TYPE": "Survey Operations",
-        "WATERWAY_NAME": "Sector Boston, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100117260294
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -67.33332999999993,
-              42.36660000000006
-            ],
-            [
-              -67.33332999999993,
-              40.00000000000006
-            ],
-            [
-              -65.87682999999998,
-              40.00000000000006
-            ],
-            [
-              -67.33332999999993,
-              42.36660000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 39803,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1774310400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-67.33333,42.3666],[-67.33333,40],[-65.87683,40],[-67.33333,42.3666]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1774362043000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n\nFrom: 2026-04-01 To: 2026-12-31\n\nSAILDRONE INC. intends to conduct operations with up to ten Uncrewed Surface Vehicles (USVs), contracted by the United States Coast Guard District Northeast from 01 April through 31 December 2026. The SAILDRONE VOYAGER is 33 feet in length, 19 feet tall, gray in color with an orange wing, and has a tricolor light on the top wing and is marked \u201cSAILDRONE.\u201d  These vehicles will be operating in waters predominantly offshore of Maine in the New England Grey Zone area, down to 300NM off the coast of Connecticut and New York. Mariners are requested to maintain 500m CPA from the vehicle. The plan for Saildrone USVs is to transit from Portland, Maine \n",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 39803,
-        "MODIFIED_DATE": 1774362050000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secsounewengexcecozon",
-        "MSI_GROUP": "General",
-        "MSI_UID": 39803,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "General/Marine Construction (Excluding Bridges)/Survey Operations",
-        "TYPE": "Survey Operations",
-        "WATERWAY_NAME": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
-        "WTRW_UID": 100116382374
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -70.31567999999999,
               41.612370000000055
             ],
@@ -15810,91 +14988,6 @@
         "TYPE": "Dredging",
         "WATERWAY_NAME": "Sector Southeastern New England, Submerged Lands Act (SLA)",
         "WTRW_UID": 100116987495
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -66.93199999999996,
-              44.75066000000004
-            ],
-            [
-              -67.44815999999997,
-              44.40216000000004
-            ],
-            [
-              -67.28682999999995,
-              44.18533000000008
-            ],
-            [
-              -67.14465999999999,
-              44.23700000000008
-            ],
-            [
-              -67.04532999999998,
-              44.363500000000045
-            ],
-            [
-              -67.04282999999998,
-              44.42316000000005
-            ],
-            [
-              -67.06482999999997,
-              44.48433000000006
-            ],
-            [
-              -67.04599999999994,
-              44.511330000000044
-            ],
-            [
-              -67.05215999999996,
-              44.55950000000007
-            ],
-            [
-              -67.01332999999994,
-              44.61683000000005
-            ],
-            [
-              -66.96315999999996,
-              44.65600000000006
-            ],
-            [
-              -66.93832999999995,
-              44.74466000000007
-            ],
-            [
-              -66.93199999999996,
-              44.75066000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 39771,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1774310400000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-66.932,44.75066],[-67.44816,44.40216],[-67.28683,44.18533],[-67.14466,44.237],[-67.04533,44.3635],[-67.04283,44.42316],[-67.06483,44.48433],[-67.046,44.51133],[-67.05216,44.5595],[-67.01333,44.61683],[-66.96316,44.656],[-66.93833,44.74466],[-66.932,44.75066]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1774357720000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Marine Construction (Excluding Bridges)/Survey Operations\n\nFrom: 2026-04-01 To: 2026-12-31\n\nSAILDRONE INC. intends to conduct operations with up to ten Uncrewed Surface Vehicles (USVs), contracted by the United States Coast Guard District Northeast from 01 April through 31 December 2026. The SAILDRONE VOYAGER is 33 feet in length, 19 feet tall, gray in color with an orange wing, and has a tricolor light on the top wing and is marked \u201cSAILDRONE.\u201d  These vehicles will be operating in waters predominantly offshore of Maine in the New England Grey Zone area, down to 300NM off the coast of Connecticut and New York. Mariners are requested to maintain 500m CPA from the vehicle. The plan for Saildrone USVs is to transit from Portland, Maine \n",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 39771,
-        "MODIFIED_DATE": 1774360217000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 39771,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
-        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA)/General/Marine Construction (Excluding Bridges)/Survey Operations",
-        "TYPE": "Survey Operations",
-        "WATERWAY_NAME": "Sector Northern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116381693
       },
       "type": "Feature"
     },
@@ -16718,6 +15811,132 @@
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
         "MSI_GROUP": "General",
         "MSI_UID": 61173,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -90.18199999999996,
+              38.67118000000005
+            ],
+            [
+              -90.18521999999996,
+              38.67053000000004
+            ],
+            [
+              -90.18317999999994,
+              38.668690000000026
+            ],
+            [
+              -90.18232999999998,
+              38.66494000000006
+            ],
+            [
+              -90.18068999999997,
+              38.66520000000003
+            ],
+            [
+              -90.18105999999995,
+              38.66882000000004
+            ],
+            [
+              -90.18199999999996,
+              38.67118000000005
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61268,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-90.182,38.67118],[-90.18522,38.67053],[-90.18318,38.66869],[-90.18233,38.66494],[-90.18069,38.6652],[-90.18106,38.66882],[-90.182,38.67118]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798720584000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing January 1, 2027, and continuing until January 2, 2027, the Dredge POTTER will be conducting dredging operations in the vicinity of Mile 182.7.  The river will be closed from 4:00 p.m. January 1, 2027, through 10:00 p.m. January 2, 2027.  The dredge and attendant plant will include tender boats, small boats, barges and pipeline.  Work will be conducted 24-hours a day, 7-days a week.  Dredged material will be pumped through a pontoon pipeline or self-floating pipeline, which may cross the channel and will be placed outside of the navigation channel.  Mariners should be on the lookout for tender boats, barges, small survey boats, and pipeline when transiting the dredge project area.  The Dredge POTTER will monitor VHF-FM Channel 13 or 16.  Vessels are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.    ",
+        "END_DATE": 1799020799000,
+        "ESRI_OID": 61268,
+        "MODIFIED_DATE": 1798721193000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61268,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Upper Mississippi River",
+        "WTRW_UID": 100116381438
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -89.73349999999994,
+              37.842580000000055
+            ],
+            [
+              -89.73507999999998,
+              37.84253000000007
+            ],
+            [
+              -89.73449999999997,
+              37.84009000000003
+            ],
+            [
+              -89.73387999999994,
+              37.83775000000003
+            ],
+            [
+              -89.73325999999997,
+              37.836020000000076
+            ],
+            [
+              -89.73140999999998,
+              37.83656000000008
+            ],
+            [
+              -89.73277999999999,
+              37.839540000000056
+            ],
+            [
+              -89.73349999999994,
+              37.842580000000055
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61269,
+      "properties": {
+        "ATU": 2,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.7335,37.84258],[-89.73508,37.84253],[-89.7345,37.84009],[-89.73388,37.83775],[-89.73326,37.83602],[-89.73141,37.83656],[-89.73278,37.83954],[-89.7335,37.84258]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798720848000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Commencing January 4, 2027 and continuing until January 7, 2027, the Dredge POTTER will be conducting dredging operations in the vicinity of Mile 102.6.  The dredge and attendant plant will include tender boats, small boats, barges and pipeline.  Work will be conducted 24-hours a day, 7-days a week.  Dredged material will be pumped through a pontoon pipeline or self-floating pipeline, which may cross the channel and will be placed outside of the navigation channel.  Mariners should be on the lookout for tender boats, barges, small survey boats, and pipeline when transiting the dredge project area.  The Dredge POTTER will monitor VHF-FM Channel 13 or 16.  Vessels are urged to transit the area at their slowest safe speed and proceed with caution after passing arrangements have been made.",
+        "END_DATE": 1799452799000,
+        "ESRI_OID": 61269,
+        "MODIFIED_DATE": 1798721136000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:soupas:heaofpastoneworl:neworlhar:neworltobatrou:lowmisriv:uppmisriv",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61269,
         "STATUS": "Approved",
         "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
         "TITLE": "Lower Mississippi River - Upper Mississippi River/General/Marine Construction (Excluding Bridges)/Dredging",

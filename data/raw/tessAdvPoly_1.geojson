@@ -111,59 +111,6 @@
         "coordinates": [
           [
             [
-              -67.79999999999995,
-              44.50000000000006
-            ],
-            [
-              -67.79999999999995,
-              43.50000000000006
-            ],
-            [
-              -66.86665999999997,
-              43.50000000000006
-            ],
-            [
-              -66.86665999999997,
-              44.50000000000006
-            ],
-            [
-              -67.79999999999995,
-              44.50000000000006
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 60789,
-      "properties": {
-        "ATU": 1,
-        "BEGIN_DATE": 1797811200000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-67.8,44.5],[-67.8,43.5],[-66.86666,43.5],[-66.86666,44.5],[-67.8,44.5]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1797868882000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-21 To: 2026-12-31\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT EAST OF BAR HARBOR, MAINE TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 30, 2026. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. \n\nTHE EAST OF BAR HARBOR SLOW ZONE AREA IS BOUNDED BY: 44 DEGREES 30 MINUTES NORTH, 43 DEGREES 50 MINUTES NORTH, 067 DEGREES 48 MINUTES WEST, 066 DEGREES 52 MINUTES WEST. \n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\n\n\n",
-        "END_DATE": 1798761599000,
-        "ESRI_OID": 60789,
-        "MODIFIED_DATE": 1797868889000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis1:secnornewengexcecozon:secnornewengtersea:secnornewengsublanact",
-        "MSI_GROUP": "General",
-        "MSI_UID": 60789,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
-        "TITLE": "Sector Northern New England, Submerged Lands Act (SLA)/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
-        "TYPE": "Marine Wildlife Migration",
-        "WATERWAY_NAME": "Sector Northern New England, Submerged Lands Act (SLA)",
-        "WTRW_UID": 100116381693
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -70.61665999999997,
               42.116670000000056
             ],
