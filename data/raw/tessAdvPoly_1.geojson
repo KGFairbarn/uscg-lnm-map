@@ -582,6 +582,59 @@
         "WTRW_UID": 100116383155
       },
       "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
+              -75.78332999999998,
+              36.96667000000008
+            ],
+            [
+              -75.78332999999998,
+              36.46667000000008
+            ],
+            [
+              -75.16666999999995,
+              36.46667000000008
+            ],
+            [
+              -75.16666999999995,
+              36.96667000000008
+            ],
+            [
+              -75.78332999999998,
+              36.96667000000008
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61255,
+      "properties": {
+        "ATU": 5,
+        "BEGIN_DATE": 1798588800000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-75.78333,36.96667],[-75.78333,36.46667],[-75.16667,36.46667],[-75.16667,36.96667],[-75.78333,36.96667]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798657792000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration\n\nFrom: 2026-12-30 To: 2027-01-14\n\nLocation:\n36-58-00.012N/075-46-59.988W\n36-58-00.012N/075-10-00.012W\n36-28-00.012N/075-10-00.012W\n36-28-00.012N/075-46-59.988W\n36-58-00.012N/075-46-59.988W\n\nNOAA FISHERIES ANNOUNCES THAT A VOLUNTARY VESSEL SPEED RESTRICTION ZONE UNDER THE RIGHT WHALE SLOW ZONE PROGRAM IS CURRENTLY IN EFFECT EAST OF VIRGINIA BEACH, VIRGINIA  TO PROTECT RIGHT WHALES. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH JANUARY 13, 2027. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS.\n\nTHE EAST OF VIRGINIA BEACH SLOW ZONE AREA IS BOUNDED BY: 36 DEGREES 58  MINUTES NORTH, 36 DEGREES 28 MINUTES NORTH, 075 DEGREES 47 MINUTES WEST, 075 DEGREES 10 MINUTES WEST.\n\nINFORMATION ABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA.GOV/NATIONAL/ENDANGERED-SPECIES-CONSERVATION/REDUCING-VESSEL-STRIKES-NORTH-ATLANTIC-RIGHT-WHALES.\nMSI #61255.\n",
+        "END_DATE": 1799971199000,
+        "ESRI_OID": 61255,
+        "MODIFIED_DATE": 1798657819000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis5:secvirexcecozon:secvirtersea",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61255,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Threatened And Endangered Species Advisory (TESS Advisory)",
+        "TITLE": "Sector Virginia, Exclusive Economic Zone (EEZ) - Sector Virginia, Territorial Sea/General/Threatened And Endangered Species Advisory (TESS Advisory)/Marine Wildlife Migration",
+        "TYPE": "Marine Wildlife Migration",
+        "WATERWAY_NAME": "Sector Virginia, Territorial Sea",
+        "WTRW_UID": 100116383169
+      },
+      "type": "Feature"
     }
   ],
   "type": "FeatureCollection"
