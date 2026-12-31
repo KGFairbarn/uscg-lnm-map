@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31T15:12:55.568765+00:00",
+  "updated_utc": "2026-12-31T21:29:03.502942+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -10652,6 +10652,15 @@
     {
       "sector": "Southwest Coast Guard District (dpw)",
       "category": "USCG BNM",
+      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9168-26",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4382a2b",
+      "pubDate": "Thu, 31 Dec 2026 10:48:26 -0600",
+      "description": "1. CANCEL CGD-SW BNM 9168-26 DTG 211754Z DEC 26 2. SPACEX R-9 LAUNCH OPERATIONS, MODIFICATION. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Southwest Coast Guard District (dpw)",
+      "category": "USCG BNM",
       "title": "SAFETY/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9171-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438230f",
       "pubDate": "Thu, 31 Dec 2026 06:24:46 -0600",
@@ -10864,15 +10873,6 @@
       "pubDate": "Tue, 01 Dec 2026 06:57:55 -0600",
       "description": "1. SPACE LAUNCH OPERATIONS, WHICH MAY BE HAZARDOUS TO SURFACE VESSELS, WILL BE CONDUCTED WITHIN PORTIONS OF THE FOLLOWING HAZARD AREAS FOR SPACEX NROL-132 LAUNCH OPERATIONS: A. FROM 032-05-00N/119-08-00W TO 032-30-00N/119-18-00W TO 033-15-00N/119-38-00W TO 034-12-00N/120-06-00W TO 034-31-00N/120-18-00W TO 034-40-00N/120-38-00W TO 034-36-00N/120-39-00W TO 034-27-00N/120-37-00W TO 034-19-00N/120-34-00W TO 032-05-00N/119-09-00W TO BEGINNING B. FROM 030-46-00N/118-15-00W TO 031-23-00N/118-47-00W TO 030-26-00N/118-31-00W TO 029-35-00N/118-12-00W TO 029-52-00N/117-54-00W TO 029-48-00N/117-39-00W TO ",
       "has_geometry": true
-    },
-    {
-      "sector": "Southwest Coast Guard District (dpw)",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/Pacific Ocean/SPACE OPERATIONS/CGD-SW BNM 9150-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43411bc",
-      "pubDate": "Wed, 25 Nov 2026 06:20:20 -0600",
-      "description": "1. CANCEL CGD-SW BNM 9150-26 DTG 110210Z NOV 26 2. STRATOLAUNCH TALON INGRID LAUNCH OPERATIONS, MISSION SCRUBBED . BT",
-      "has_geometry": false
     }
   ]
 }

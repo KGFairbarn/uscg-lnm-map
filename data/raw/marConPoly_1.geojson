@@ -7191,6 +7191,59 @@
         "coordinates": [
           [
             [
+              -93.83198999999996,
+              29.687050000000056
+            ],
+            [
+              -93.83965999999998,
+              29.68518000000006
+            ],
+            [
+              -93.82819999999998,
+              29.642780000000073
+            ],
+            [
+              -93.82159999999999,
+              29.64527000000004
+            ],
+            [
+              -93.83198999999996,
+              29.687050000000056
+            ]
+          ]
+        ],
+        "type": "Polygon"
+      },
+      "id": 61279,
+      "properties": {
+        "ATU": 8,
+        "BEGIN_DATE": 1798675200000,
+        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-93.83199,29.68705],[-93.83966,29.68518],[-93.8282,29.64278],[-93.8216,29.64527],[-93.83199,29.68705]]]}",
+        "COORDINATES_TYPE": "Polygon",
+        "CREATE_DATE": 1798734565000,
+        "DECIMAL_LATITUDE": null,
+        "DECIMAL_LONGITUDE": null,
+        "DESCRIPTION": "Sabine Pass - Dragging and Dredging Operation --- From: 2026-12-31 To: Until Further Notice --- The M/V JESSICA MARIE is conducting trawling/drag operations and the Dredge DODGE ISLAND is dredging between Sabine Pass Lighted Buoy 26 (LLNR-22505) and Sabine Pass Lighted Buoy 17 (LLNR-22470).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, OHIO RIVER, and SUN RAY.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "END_DATE": 1806623999000,
+        "ESRI_OID": 61279,
+        "MODIFIED_DATE": 1798735809000,
+        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabpas",
+        "MSI_GROUP": "General",
+        "MSI_UID": 61279,
+        "STATUS": "Approved",
+        "SUB_CATEGORY": "Marine Construction (Excluding Bridges)",
+        "TITLE": "Sector Houston-Galveston, Submerged Land Act (SLA) - Sabine Pass/General/Marine Construction (Excluding Bridges)/Dredging",
+        "TYPE": "Dredging",
+        "WATERWAY_NAME": "Sabine Pass",
+        "WTRW_UID": 100116385196
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          [
+            [
               -94.86474999999996,
               29.640610000000038
             ],
@@ -9928,10 +9981,10 @@
         "CREATE_DATE": 1796395410000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/V PAPPYS PRIDE and Dredge DODGE ISLAND are conducting dragging/dredging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 26 (LLNR-22395).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "DESCRIPTION": "Sabine Bank Channel - Dragging and Dredging Operation --- From: 2026-09-08 To: Until Further Notice --- The M/V MR. TOMMY is conducting dragging operations in the Sabine Bank Channel near Sabine Bank Channel Lighted Buoy 26 (LLNR-22395).  Additional on-scene vessels may include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, SUN RAY, and OHIO RIVER.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
         "END_DATE": 1806883199000,
         "ESRI_OID": 59761,
-        "MODIFIED_DATE": 1797614249000,
+        "MODIFIED_DATE": 1798735873000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
         "MSI_GROUP": "General",
         "MSI_UID": 59761,
@@ -9981,10 +10034,10 @@
         "CREATE_DATE": 1797614057000,
         "DECIMAL_LATITUDE": null,
         "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Sabine Bank Channel - Drag Operation --- From: 2026-12-18 To: Until Further Notice --- The M/Vs ANNAMARIA ROSE, MR. TOMMY, JESSICA MARIE, and PAMLICO SOUND are conducting trawling/drag operations and the Dredges AMELIA ISLAND and ELLIS ISLAND are dredging near the Sabine Bank Channel entrance, south of Sabine Bank Channel Lighted Buoy SB (LLNR-1085).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, OHIO RIVER, and SUN RAY.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
+        "DESCRIPTION": "Sabine Bank Channel - Drag Operation --- From: 2026-12-18 To: Until Further Notice --- The M/Vs ANNAMARIA ROSE, SMITH INVADER, PAPPYS PRIDE, and PAMLICO SOUND are conducting trawling/drag operations and the Dredge ELLIS ISLAND are dredging near the Sabine Bank Channel entrance, south of Sabine Bank Channel Lighted Buoy SB (LLNR-1085).  Additional on-scene vessels include the Survey Vessels JONATHAN WOODWARD, LADY BECKY, FM BROWN, OHIO RIVER, and SUN RAY.  Mariners are urged to transit the area with caution after passing arrangements have been made.  VHF-FM Channel: 16",
         "END_DATE": 1806623999000,
         "ESRI_OID": 60713,
-        "MODIFIED_DATE": 1797614198000,
+        "MODIFIED_DATE": 1798734099000,
         "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:sechouexcecozon:sechoutersea:sechousublanact:sabbancha",
         "MSI_GROUP": "General",
         "MSI_UID": 60713,
