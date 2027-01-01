@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T02:00:37.637738+00:00",
+  "updated_utc": "2027-01-01T09:37:30.992126+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -8627,6 +8627,15 @@
     {
       "sector": "Sector San Francisco",
       "category": "USCG BNM",
+      "title": "SAFETY/SF BAY AREA /ATON/SEC SSF BNM 0154-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43838a2",
+      "pubDate": "Thu, 31 Dec 2026 22:36:42 -0600",
+      "description": "1. SOUTHAMPTON SHOAL CHANNEL LIGHTED BUOY 7 REPORTED TO BE EXTINGUISHED. LLNR (5660). 2. REPORTED BY LOCAL MARINER BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector San Francisco",
+      "category": "USCG BNM",
       "title": "SAFETY/SF BAY AREA/ATON/SEC SSF BNM 0153-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4381f7c",
       "pubDate": "Wed, 30 Dec 2026 23:04:02 -0600",
@@ -8838,15 +8847,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436ae2b",
       "pubDate": "Wed, 16 Dec 2026 15:31:55 -0600",
       "description": "1. THE FOLLOWING SECTOR SAN FRANCISCO BROADCAST NOTICE TO MARINERS ARE STILL IN EFFECT AS OF 162036Z DEC 26: A. SEC SSF BNM 0094-26 : SAFETY, ISSUED 040606Z SEP 26. B. SEC SSF BNM 0121-26 : SAFETY, ISSUED 071639Z NOV 26. C. SEC SSF BNM 0123-26 : SCHEDULED, ISSUED 130245Z NOV 26. D. SEC SSF BNM 0124-26 : SCHEDULED, ISSUED 130420Z NOV 26. E. SEC SSF BNM 0126-26 : SCHEDULED, ISSUED 172126Z NOV 26. F. SEC SSF BNM 0127-26 : SAFETY, ISSUED 191502Z NOV 26. G. SEC SSF BNM 0129-26 : SAFETY, ISSUED 221855Z NOV 26. H. SEC SSF BNM 0133-26 : SAFETY, ISSUED 241731Z NOV 26. I. SEC SSF BNM 0138-26 : SCHEDULED",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector San Francisco",
-      "category": "USCG BNM",
-      "title": "SUMMARY/SEC SSF",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436a9a2",
-      "pubDate": "Wed, 16 Dec 2026 13:54:28 -0600",
-      "description": "1. THE FOLLOWING SECTOR SAN FRANCISCO BROADCAST NOTICE TO MARINERS ARE STILL IN EFFECT AS OF 161849Z DEC 26: A. SEC SSF BNM 0121-26 : SAFETY, ISSUED 071639Z NOV 26. B. SEC SSF BNM 0123-26 : SCHEDULED, ISSUED 130245Z NOV 26. C. SEC SSF BNM 0124-26 : SCHEDULED, ISSUED 130420Z NOV 26. D. SEC SSF BNM 0126-26 : SCHEDULED, ISSUED 172126Z NOV 26. E. SEC SSF BNM 0127-26 : SAFETY, ISSUED 191502Z NOV 26. F. SEC SSF BNM 0129-26 : SAFETY, ISSUED 221855Z NOV 26. G. SEC SSF BNM 0133-26 : SAFETY, ISSUED 241731Z NOV 26. H. SEC SSF BNM 0138-26 : SCHEDULED, ISSUED 071627Z DEC 26. I. SEC SSF BNM 0139-26 : SAFETY",
       "has_geometry": false
     },
     {
