@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T17:53:50.506879+00:00",
+  "updated_utc": "2027-01-01T23:09:39.080208+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -3002,6 +3002,15 @@
     {
       "sector": "Sector Columbia River",
       "category": "USCG BNM",
+      "title": "SAFETY/OCEAN PARK WA/ATON/SEC SCR BNM 0001-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438423c",
+      "pubDate": "Fri, 01 Jan 2027 12:35:08 -0600",
+      "description": "RED NAV BUOY RPTD OFF-STATION IN POSN 46-33.01N 124-08.30W CANCEL AT//081736Z JAN 27// BT",
+      "has_geometry": true
+    },
+    {
+      "sector": "Sector Columbia River",
+      "category": "USCG BNM",
       "title": "SAFETY/COLUMBIA RIVER - CRIMS ISLAND TO VANCOUVER - MULTNOMAH CHANNEL/ATON/SEC SCR BNM 0238-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4382038",
       "pubDate": "Wed, 30 Dec 2026 23:58:34 -0600",
@@ -3213,15 +3222,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436fb48",
       "pubDate": "Fri, 18 Dec 2026 17:29:50 -0600",
       "description": "1. CANCEL SEC SCR BNM 0210-26 DTG 141914Z DEC 26 2. UMPQUA RIVER REGULATED BOATTING AREA WARNING SIGN LLNR: 9250 LWP BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Columbia River",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SCR BNM 0205-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/436f80c",
-      "pubDate": "Fri, 18 Dec 2026 16:10:11 -0600",
-      "description": "1. CANCEL SEC SCR BNM 0205-26 DTG 111800Z DEC 26 2. CHETCO RIVER BRAVO BAR WARNING SIGN IS WATCHING PROPERLY. BT",
       "has_geometry": false
     },
     {
@@ -5477,6 +5477,24 @@
     {
       "sector": "Sector Lake Michigan",
       "category": "USCG BNM",
+      "title": "SAFETY/IL - ILLIOIS WATERWAY - DES PLAINES RIVER/CONSTRUCTION/SEC SLM BNM 0002-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43841bb",
+      "pubDate": "Fri, 01 Jan 2027 12:34:24 -0600",
+      "description": "1. THE COAST GUARD HAS RECEIVED A REPORT OF CONSTRUCTION OPERATIONS ON THE LEFT DESCENDING SIDE OF THE NAVIGATIONAL CHANNEL DOWNSTREAM OF BRANDON ROAD LOCK AND DAM AT MM 285.5. OPERATIONS WILL BE MONDAY THROUGH FRIDAY FROM 0600 TO 1800 UNTIL JANUARY 31ST 2027. MARINERS ARE REQUESTED TO CONTACT M/V BARBARA B ON CH 13 OR 16, 60 MINUTES PRIOR TO TRANSIT TO MOVE OUT OF THE CHANNEL AS NEEDED. MARINERS ARE URGED TO TRANSIT AT THEIR SLOWEST SAFE SPEED TO MINIMIZE WAKE AND PROCEED WITH CAUTION AFTER PASSING ARRANGEMENTS HAVE BEEN MADE. PLEASE CALL BRANDON ROAD LOCK AND DAM AT (815) 744-1714 OR CHANNEL",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Lake Michigan",
+      "category": "USCG BNM",
+      "title": "SAFETY/IL - ILLINOIS WATERWAY - DES PLAINES RIVER/CLOSURE/SEC SLM BNM 0001-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43841b6",
+      "pubDate": "Fri, 01 Jan 2027 12:34:04 -0600",
+      "description": "1. THE COAST GUARD RECEIVED A REPORT THAT THE BRANDON ROAD LOCK AND DAM ON THE DES PLAINES RIVER MM 286.0 WILL BE CLOSED MONDAY THROUGH FRIDAY, FROM 0600-1800, BEGINNING FEBRUARY 1ST 2027 AND ANTICIPATED TO LAST UNTIL APRIL 28TH 2028. THE CLOSURE IS DUE TO ROCK EXCAVATION AND WALL CONSTRUCTION OF THE BRANDON ROAD INTERBASIN PROJECT LEADING EDGE LOCATED IN THE ENTRANCE TO THE LOCK APPROACH AREA. MARINERS ARE REQUESTED TO AVOID TYING UP TO THE UPPER GUIDEWALL DURING THIS TIME UNLESS DIRECTED BY LOCK STAFF. THERE MAY BE TIMES WHEN WORK IS NOT BEING CONDUCTED DURING CERTAIN PERIODS AND THE LOCK MA",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Lake Michigan",
+      "category": "USCG BNM",
       "title": "CANCELLATION/SEC SLM BNM 0344-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/437f6f3",
       "pubDate": "Tue, 29 Dec 2026 13:50:57 -0600",
@@ -5679,24 +5697,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43501b3",
       "pubDate": "Thu, 03 Dec 2026 12:00:39 -0600",
       "description": "1. THE NORFOLK SOUTHERN RAILROAD BRIDGE OVER THE CALUMET RIVER AT MM 1.36 IS CURRENTLY STUCK IN THE DOWN POSITION DUE TO MECHANICAL ISSUES. ESTIMATED REPAIR TIME IS 3 HOURS. ALL VESSELS ARE REQUESTED TO TRANSIT THE AREA WITH CAUTION. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Lake Michigan",
-      "category": "USCG BNM",
-      "title": "SAFETY/MI - LAKE MICHIGAN - BLACK RIVER/GENERAL/SEC SLM BNM 0374-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434deed",
-      "pubDate": "Wed, 02 Dec 2026 12:49:09 -0600",
-      "description": "1. ALL MARINERS BE ADVISED A LAND BASED FIREWORKS DISPLAY IS SCHEDULED TO TAKE PLACE FROM THE SOUTH HAVEN MARINA SOUTH DOCKS, ON THE BLACK RIVER, IN SOUTH HAVEN, MI. THE DISPLAY WILL BEGIN AT APPROXIMATELY MIDNIGHT ON JANUARY 1, 2027, AND WILL LAST 5 MINUTES. THE FALLOUT ZONE FOR THE FIREWORKS WILL AFFECT APPROXIMATELY 210 FEET AROUND THE FIREWORKS LAUNCH SITE. MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION AND MAINTAIN A SAFE DISTANCE FROM THE FIREWORKS LAUNCH SITE. CANCEL AT//010530Z JAN 27// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Lake Michigan",
-      "category": "USCG BNM",
-      "title": "UPDATE/MI \u2013 ST. JOSEPH RIVER \u2013 ST. JOSEPH \u00a0/HAZARD/SEC SLM BNM 0373-26 UPDATE-1",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43498a2",
-      "pubDate": "Mon, 30 Nov 2026 15:43:28 -0600",
-      "description": "1. ALL MARINERS BE ADVISED THAT MJ ELECTRIC WILL BE INSTALLING NEW ELECTRIC TRANSMISSION LINES ACROSS THE ST. JOSEPH RIVER IN THE VINCINITY OF CORRANDE PARK AND RIVERVIEW PARK IN ST. JOSEPH, MI. WORK WILL BE CONDUCTED DAILY FROM 7AM TO 7PM BEGINNING ON DECEMBER 2, 2026, AND CONTINUE UNTIL DECEMBER 19, 2026. THE OVERHEAD CABLES WILL BE MAINTAINED AT A MINIMUM VERTICAL CLEARANCE OF 32 FEET. MJ ELECTRIC WILL HAVE A SAFETY BOAT ON SCENE DURING ACTIVE WORK OPERATIONS THAT CAN BE CONTACTED VIA VHF-FM RADIO CHANNEL 16. MARINERS ARE REQUESTED TO VERIFY THE VERTICAL CLEARANCE OF THEIR VESSEL, ALL MARIN",
       "has_geometry": false
     },
     {
@@ -7727,6 +7727,24 @@
     {
       "sector": "Sector Northern New England",
       "category": "USCG BNM",
+      "title": "SAFETY/MAINE \u2013 PENOBSCOT BAY - ROCKPORT HARBOR/ATON/SEC NNE BNM 0002-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4384285",
+      "pubDate": "Fri, 01 Jan 2027 12:36:27 -0600",
+      "description": "For safety and each scheduled broadcast 1. Prime: USCGC Tackle / Secondary: ANT Southwest Harbor 2. Aid Name: Seal Ledge Daybeacon 4 3. LLNR: 4285 4. Narrative Report Not Verified. Station Rockland reported daybeacon missing a dayboard. 5. BNM SEC-002-27 Maine \u2013 Penobscot bay - Rockport Harbor. Seal Ledge Daybeacon 4 (LLNR-4285) has been reported missing a dayboard. Mariners are urged to use caution while transiting the area. Request primary unit respond via message with discrepancy update containing anticipated discrepancy response time and DRF. BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
+      "title": "SAFETY/WELLS HARBOR MAINE/ATON/SEC NNE BNM 0001-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4384235",
+      "pubDate": "Fri, 01 Jan 2027 12:33:45 -0600",
+      "description": "SUBJ: ATON DISCREPANCY / SAFETY BROADCAST NOTICE TO MARINERS 1. PRIMARY: CGC THUNDER BAY 2. SECONDARY: CG ANT SOUTH PORTLAND 3. AID NAME: WELLS HARBOR NORTH JETTY LIGHT 2 4. LLNR: 8210 5. NARRATIVE: WELLS HARBOR NORTH JETTY LIGHT 2 IS REPORTED DAMAGED. ANT SOUTH PORTLAND WILL WORK WITH CGC THUNDER BAY TO RESPOND WITHIN DRF, W/X AND OPS PERMITTING. VERIFIED 6. POC: ANT SOUTH PORTLAND OOD (207) 318-1092 7. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 8. SNNE BNM 161-26 - Maine - WELLS HARBOR - WELLS HARBOR NORTH JETTY LIGHT 2 (LLNR 8210) WELLS HARBOR NORTH JETTY LIGHT 2 IS REPORTED DAM",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Northern New England",
+      "category": "USCG BNM",
       "title": "SAFETY/SCARBOROUGH /ATON/SEC NNE BNM 0160-26",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43832c0",
       "pubDate": "Thu, 31 Dec 2026 15:41:12 -0600",
@@ -7929,24 +7947,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43480d7",
       "pubDate": "Mon, 30 Nov 2026 07:38:42 -0600",
       "description": "1. PRIMARY: USCGC OAK 2. SECONDARY: ANT SOUTHWEST HARBOR 3. AID NAME: WEST PENOBSCOT BAY ENTRANCE LIGHTED GONG BUOY PA 4. LLNR: 4050 5. NARRATIVE: GOOD SAM REPORTED AID MISSING / NOT VERIFIED 6. POC: SNNE SITUATION UNIT CONTROLLER (833) 449-2407 7. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 8. SNNE BNM 144-26 - MAINE - WEST PENOBSCOT BAY - WEST PENOBSCOT BAY ENTRANCE LIGHTED GONG BUOY PA (LLNR 4050) IS REPORTED MISSING. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC NNE BNM 0142-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e054",
-      "pubDate": "Mon, 23 Nov 2026 16:59:36 -0600",
-      "description": "1. CANCEL BNM: 142-26 2. DTG OF THE BNM: 231557Z NOV 26 3. AID NAME: TOWNSEND GUT LIGHT 7 (CORRETION: CAMERON POINT LIGHT 7) 4. LLNR: 5565 5. NARRATIVE: CANX MSG 231557Z NOV 26, SENDING CORRECTION MSG.",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Northern New England",
-      "category": "USCG BNM",
-      "title": "SAFETY/MAINE - SHEEPSCOT RIVER - TOWNSEND GUT /ATON/SEC NNE BNM 0143-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/433e051",
-      "pubDate": "Mon, 23 Nov 2026 16:59:01 -0600",
-      "description": "1. PRIMARY: USCGC THUNDER BAY 2. SECONDARY: COGARD ANT SOUTH PORTLAND ME 3. AID NAME: CAMERON POINT LIGHT 7 4. LLNR: 5565 5. NARRATIVE: GOOD SAM (DAVID EASTWOOD 207-633-4748) REPORTED LIGHT EXTINGUISHED / NOT VERIFIED 6. POC: SNNE SITUATION UNIT CONTROLLER (833) 449-2407 7. BNM BROADCAST: FOR SAFETY AND EACH SCHEDULED BROADCAST 8. SNNE BNM 143-26 - MAINE - SHEEPSCOT RIVER - TOWNSEND GUT - CAMERON POINT LIGHT 7 (LLNR 5565) IS REPORTED EXTINGUISHED. MARINERS ARE URGED TO USE CAUTION WHILE TRANSITING THE AREA. BT",
       "has_geometry": false
     },
     {
@@ -9977,6 +9977,15 @@
     {
       "sector": "Sector Virginia",
       "category": "USCG BNM",
+      "title": "SAFETY/VA - CHINCOTEAGUE CHANNEL/ATON/SEC SVA BNM 0003-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438423a",
+      "pubDate": "Fri, 01 Jan 2027 12:34:51 -0600",
+      "description": "1. CHINCOTEAGUE CHANNEL BUOY 14 (LLNR 5336) RPTD OFF STATION. CANCEL AT//081657Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Virginia",
+      "category": "USCG BNM",
       "title": "CANCELLATION - MULTIPLE/SEC SVA",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4383cd2",
       "pubDate": "Fri, 01 Jan 2027 06:04:56 -0600",
@@ -10188,15 +10197,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f614",
       "pubDate": "Thu, 10 Dec 2026 18:36:34 -0600",
       "description": "WACHAPREAGUE CHANNEL LIGHTED WRECK BUOY WR4 (LLNR 6660) RPTD OFF STATION. CANCEL AT//172356Z DEC 26// BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Virginia",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SVA BNM 0396-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/435f384",
-      "pubDate": "Thu, 10 Dec 2026 16:58:26 -0600",
-      "description": "1. CANCEL SEC SVA BNM 0396-26 DTG 101929Z DEC 26 A. AID NAME: YORK RIVER ENTRANCE CHANNEL LIGHTED BUOY 7 / 14 B. LLNR: 13425 / 13475 C. COMMENTS: FOUND AID ON STA USING MANUAL METHOD BT",
       "has_geometry": false
     },
     {
