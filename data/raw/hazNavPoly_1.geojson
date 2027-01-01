@@ -2833,71 +2833,6 @@
         "coordinates": [
           [
             [
-              -89.96709999999996,
-              29.29472000000004
-            ],
-            [
-              -90.10735999999997,
-              29.268210000000067
-            ],
-            [
-              -90.18371999999994,
-              29.25487000000004
-            ],
-            [
-              -90.20734999999996,
-              29.250080000000025
-            ],
-            [
-              -90.20734999999996,
-              29.246890000000064
-            ],
-            [
-              -90.10727999999995,
-              29.263420000000053
-            ],
-            [
-              -89.96233999999998,
-              29.284820000000025
-            ],
-            [
-              -89.96709999999996,
-              29.29472000000004
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 34713,
-      "properties": {
-        "ATU": 8,
-        "BEGIN_DATE": 1767744000000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-89.9671,29.29472],[-90.10736,29.26821],[-90.18372,29.25487],[-90.20735,29.25008],[-90.20735,29.24689],[-90.10728,29.26342],[-89.96234,29.28482],[-89.9671,29.29472]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1767792959000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Southwestern Louisiana Canal - Bay Des Llettes - Shoaling --- Reported: 2026-01-06 --- Shoaling has been reported in the Southwestern Louisiana Canal (Leeville Cut) and Bay Des Llettes, from the Barataria Waterway to Bayou Lafourche in Leeville, LA.  Mariners are urged to transit this area with extreme caution. ",
-        "END_DATE": 1798847999000,
-        "ESRI_OID": 34713,
-        "MODIFIED_DATE": 1767799983000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis8:secneworlexcecozon:secneworltersea:secneworlsublanact:barpas:bayrig:barwat:barbay",
-        "MSI_GROUP": "General",
-        "MSI_UID": 34713,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "General/Hazards To Navigation/Shoaling Reported",
-        "TYPE": "Shoaling Reported",
-        "WATERWAY_NAME": "Barataria Bay",
-        "WTRW_UID": 100116384935
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
               -76.01848999999999,
               37.99546000000004
             ],
@@ -3183,59 +3118,6 @@
         "TYPE": "Shoaling Reported",
         "WATERWAY_NAME": "Illinois River",
         "WTRW_UID": 100116381277
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -157.75933999999998,
-              21.470560000000035
-            ],
-            [
-              -157.75929999999997,
-              21.46900000000005
-            ],
-            [
-              -157.75787999999997,
-              21.46900000000005
-            ],
-            [
-              -157.75791999999998,
-              21.470560000000035
-            ],
-            [
-              -157.75933999999998,
-              21.470560000000035
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 23349,
-      "properties": {
-        "ATU": 14,
-        "BEGIN_DATE": 1752105600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-157.75934,21.47056],[-157.7593,21.469],[-157.75788,21.469],[-157.75792,21.47056],[-157.75934,21.47056]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1752190535000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "Wave Energy Converter (OE-35) experienced structural failure on the port sea duct. Four large pieces of structure (up to 22 MT) have detached from the buoy and fallen to the seafloor. Further sea duct failure may occur. Suspension of deployment is imminent and coordination of tow to lay berth is in process. Mariners are requested to maintain 1000 FT from buoy.",
-        "END_DATE": 1798847999000,
-        "ESRI_OID": 23349,
-        "MODIFIED_DATE": 1752713088000,
-        "MRN": "urn:mrn:iala:wwy:us:navXII:dis14:sechonexcecozon:sechontersea:mokpen",
-        "MSI_GROUP": "General",
-        "MSI_UID": 23349,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "Sector Honolulu, Territorial Sea - Mokapu Peninsula/General/Hazards To Navigation/Hazards",
-        "TYPE": "Hazards",
-        "WATERWAY_NAME": "Mokapu Peninsula",
-        "WTRW_UID": 100118266174
       },
       "type": "Feature"
     },
@@ -6641,59 +6523,6 @@
         "TYPE": "Hazards",
         "WATERWAY_NAME": "NAVAREA IV",
         "WTRW_UID": 100116382366
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -81.39913999999999,
-              24.563380000000052
-            ],
-            [
-              -81.40044999999998,
-              24.56275000000005
-            ],
-            [
-              -81.56667999999996,
-              24.561450000000036
-            ],
-            [
-              -81.39869999999996,
-              24.562100000000044
-            ],
-            [
-              -81.39913999999999,
-              24.563380000000052
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      },
-      "id": 55461,
-      "properties": {
-        "ATU": 7,
-        "BEGIN_DATE": 1791417600000,
-        "COORDINATES_JSON": "{\"type\":\"Polygon\",\"coordinates\":[[[-81.39914,24.56338],[-81.40045,24.56275],[-81.56668,24.56145],[-81.3987,24.5621],[-81.39914,24.56338]]]}",
-        "COORDINATES_TYPE": "Polygon",
-        "CREATE_DATE": 1791474675000,
-        "DECIMAL_LATITUDE": null,
-        "DECIMAL_LONGITUDE": null,
-        "DESCRIPTION": "General/Hazards To Navigation/Hazards\n\nFrom: 2026-10-08 To: 2026-12-15\n\nLocation:\n24-33-48.168N/081-23-56.904W\n24-33-43.560N/081-23-55.320W\n24-33-41.220N/081-34-00.048W\n24-33-45.900N/081-24-01.620W\n24-33-48.168N/081-23-56.904W\n\nOperations are expected to begin on or about October 6, 2026 with an estimated completion date of November 30, 2026.\n\nFour pencil buoys will be deployed to mark to corners of a floating structure serving as a shading structure to safeguard a coral nursery. The buoys and structure will have white flashing lights. There will be a total of three hexagonally shaped inflated structures approximately 6 meters in diameter. Structures deployed may change day to day depending on weather conditions. All mariners should transit the area with caution. ",
-        "END_DATE": 1798847999000,
-        "ESRI_OID": 55461,
-        "MODIFIED_DATE": 1794927083000,
-        "MRN": "urn:mrn:iala:wwy:us:navIV:dis7:seckeywesexcecozon:seckeywestersea",
-        "MSI_GROUP": "General",
-        "MSI_UID": 55461,
-        "STATUS": "Approved",
-        "SUB_CATEGORY": "Hazards To Navigation",
-        "TITLE": "Sector Key West, Exclusive Economic Zone (EEZ)  - Sector Key West, Territorial Sea/General/Hazards To Navigation/Hazards",
-        "TYPE": "Hazards",
-        "WATERWAY_NAME": "Sector Key West, Territorial Sea",
-        "WTRW_UID": 100116384385
       },
       "type": "Feature"
     },
