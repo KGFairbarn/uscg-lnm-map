@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-02T03:36:46.409547+00:00",
+  "updated_utc": "2027-01-02T11:02:20.605494+00:00",
   "sectors": [
     "Atlantic Hazardous Weather Outlook",
     "Civil GPS Service Interface Committee",
@@ -1229,6 +1229,15 @@
     {
       "sector": "GPS Operational Advisories",
       "category": "GPS & Weather",
+      "title": "GPS OPERATIONAL ADVISORY JDAY 002",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43848a2",
+      "pubDate": "Sat, 02 Jan 2027 01:07:55 -0600",
+      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 002.OA1 SUBJ: GPS STATUS 02 JAN 2027 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
+      "has_geometry": false
+    },
+    {
+      "sector": "GPS Operational Advisories",
+      "category": "GPS & Weather",
       "title": "GPS OPERATIONAL ADVISORY JDAY 001",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4383b92",
       "pubDate": "Fri, 01 Jan 2027 04:46:45 -0600",
@@ -1440,15 +1449,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43479f8",
       "pubDate": "Sun, 29 Nov 2026 23:11:59 -0600",
       "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 334.OA1 SUBJ: GPS STATUS 30 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
-      "has_geometry": false
-    },
-    {
-      "sector": "GPS Operational Advisories",
-      "category": "GPS & Weather",
-      "title": "GPS OPERATIONAL ADVISORY JDAY 333",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43469e4",
-      "pubDate": "Sat, 28 Nov 2026 22:57:44 -0600",
-      "description": "UNCLASSIFIED GPS OPERATIONAL ADVISORY 333.OA1 SUBJ: GPS STATUS 29 NOV 2026 1. SATELLITES, PLANES, AND CLOCKS (CS=CESIUM RB=RUBIDIUM): A. BLOCK I : NONE B. BLOCK II : PRNS 2, 3, 5, 6, 7, 8, 9, 10, 12, 15, 16, 17, 19, 22 PLANE : SLOT D1, E1, E3, D4, A4, C3, F3, E2, B4, F2, B1, C4, C5, B3 CLOCK : RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB, RB BLOCK II : PRNS 24, 25, 26, 27, 29, 30, 31, 32 PLANE : SLOT A1, B2, B5, C2, C1, A3, A2, F1 CLOCK : RB, RB, RB, CS, RB, RB, RB, RB C. BLOCK III: PRNS 1, 4, 11, 13, 14, 18, 20, 21, 23, 28 PLANE : SLOT D2, F4, D5, A5, B6, D6, F5, E6, E5, A6 CLOCK : RB, ",
       "has_geometry": false
     },
     {
@@ -3227,6 +3227,24 @@
     {
       "sector": "Sector Corpus Christi",
       "category": "USCG BNM",
+      "title": "SAFETY/TX - CORPUS CHRISTI/ATON/SEC SCC BNM 0002-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43847c9",
+      "pubDate": "Fri, 01 Jan 2027 23:06:56 -0600",
+      "description": "CORPUS CHRISTI CUT A WEST RANGE REAR LIGHT (LLNR: 28625) IS REPORTED EXTINGUISHED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//131800Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Corpus Christi",
+      "category": "USCG BNM",
+      "title": "SAFETY/TX - CORPUS CHRISTI/ATON/SEC SCC BNM 0001-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43847c8",
+      "pubDate": "Fri, 01 Jan 2027 23:06:15 -0600",
+      "description": "CORPUS CHRISTI CUT A WEST RANGE FRONT LIGHT (LLNR: 28620) IS REPORTED EXTINGUISHED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//131800Z JAN 27// BT",
+      "has_geometry": false
+    },
+    {
+      "sector": "Sector Corpus Christi",
+      "category": "USCG BNM",
       "title": "UPDATE/TX - ARANSAS BAY/ATON/SEC SCC BNM 0467-26 UPDATE-1",
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43832d6",
       "pubDate": "Thu, 31 Dec 2026 15:49:25 -0600",
@@ -3432,21 +3450,21 @@
       "has_geometry": false
     },
     {
-      "sector": "Sector Corpus Christi",
+      "sector": "Sector Delaware Bay",
       "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SCC BNM 0432-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e989",
-      "pubDate": "Wed, 02 Dec 2026 16:54:34 -0600",
-      "description": "1. CANCEL SEC SCC BNM 0432-26 DTG 012135Z DEC 26 A. AID NAME: ARANSAS BAY ALTERNATE ROUTE LIGHTED DANGER BUOY B B. LLNR: (39705) D. COMMENTS: CORRECTED BT",
+      "title": "SAFETY/DELAWARE RIVER MAIN CHANNEL/ATON/SEC SDB BNM 0002-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/43848a1",
+      "pubDate": "Sat, 02 Jan 2027 01:05:36 -0600",
+      "description": "1. DELAWARE RIVER LIGHTED BUOY 13 (LLNR 2740) RPTD EXT. CANCEL AT//100000Z JAN 27// BT",
       "has_geometry": false
     },
     {
-      "sector": "Sector Corpus Christi",
+      "sector": "Sector Delaware Bay",
       "category": "USCG BNM",
-      "title": "SAFETY/TX-ARANSAS BAY /ATON/SEC SCC BNM 0437-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e8ef",
-      "pubDate": "Wed, 02 Dec 2026 16:52:57 -0600",
-      "description": "ARANSAS BAY ALTERNATE ROUTE DAYBEACON 52 (LLNR:39625) HAS BEEN REPORTED AS DESTROYED. ALL MARINERS ARE ADVISED TO TRANSIT THE AREA WITH CAUTION. CANCEL AT//162244Z DEC 26// BT",
+      "title": "SAFETY/DELAWARE BAY MAIN CHANNEL/ATON/SEC SDB BNM 0001-27",
+      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/438483e",
+      "pubDate": "Fri, 01 Jan 2027 23:05:18 -0600",
+      "description": "1. BRANDYWINE SHOAL LIGHT (LLNR 1555) REPORTED EXTINGUISHED. CANCEL AT//090000Z JAN 27// BT",
       "has_geometry": false
     },
     {
@@ -3654,24 +3672,6 @@
       "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/4351eb5",
       "pubDate": "Fri, 04 Dec 2026 08:31:12 -0600",
       "description": "1. CANCEL SEC SDB BNM 0302-26 DTG 020028Z DEC 26 A. AID NAME: NEW JERSEY INTRACOASTAL WATERWAY LIGHT 392. B. LLNR: 36450 C. SUPERCEDED BY: OS2 LOPEZ D. COMMENTS: REPLACED WITH NEW DAYBOARDS. BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Delaware Bay",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SDB BNM 0301-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e883",
-      "pubDate": "Wed, 02 Dec 2026 16:36:52 -0600",
-      "description": "1. CANCEL SEC SDB BNM 0301-26 DTG 012358Z DEC 26 A. AID NAME: TOWNSENDS INLET LIGHTED BUOY 3 B. LLNR: 1407 C. SUPERCEDED BY: ANT CAPE MAY D. COMMENTS: SET SEASONAL AID BT",
-      "has_geometry": false
-    },
-    {
-      "sector": "Sector Delaware Bay",
-      "category": "USCG BNM",
-      "title": "CANCELLATION/SEC SDB BNM 0299-26",
-      "link": "https://content.govdelivery.com/accounts/USDHSCG/bulletins/434e7d8",
-      "pubDate": "Wed, 02 Dec 2026 16:35:53 -0600",
-      "description": "1. CANCEL SEC SDB BNM 0299-26 DTG 271638Z NOV 26 A. TOWNSENDS INLET LIGHTED BUOY 3 B. LLNR 1407 C. SUPERCEDED BY: ANT CAPE MAY D. COMMENTS: SET SEASONAL AID BT",
       "has_geometry": false
     },
     {
